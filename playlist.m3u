@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.112114.xyz/pp.xml,https://live.fanmingming.cn/e.xml,https://us261123.uber.space/rotation-epg.xml.gz,https://us261123.uber.space/epg-fabricated.xml.gz"
-# Uberspace 个人中继 · 3773 台（含国内直连 3769 台，未经德国实测，仅供本人使用）
+# Uberspace 个人中继 · 3774 台（含国内直连 3770 台，未经德国实测，仅供本人使用）
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/hoytv.png",HOY TV
 https://cdn.qd.je/163189/hoy2
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/hoytv.png",HOY TV
@@ -37441,9 +37441,9 @@ https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TCM Latin America Chile" tvg-name="TCM Latin America Chile" group-title="🇺🇸 美国电影" tvg-logo="https://us261123.uber.space/logo/tcm.png" vpn="1",TCM Latin America Chile
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="新华网" tvg-name="新华网" group-title="小红书直播",新华网
-https://live-source-play.xhscdn.com/live/570559546487980759.m3u8
+https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
 #EXTINF:-1 tvg-id="新华网" tvg-name="新华网" group-title="小红书直播",新华网
-https://live-source-play.xhscdn.com/live/570559546487980759.flv
+https://live-source-play.xhscdn.com/live/570563983759709923.flv
 #EXTINF:-1 tvg-id="大司马" tvg-name="大司马" group-title="抖音直播" tvg-logo="https://us261123.uber.space/logo/avatar-douyin-627858614.png",大司马
 https://douyinn.pages.dev/douyin/627858614?type=flv
 #EXTINF:-1 tvg-id="大司马" tvg-name="大司马" group-title="抖音直播" tvg-logo="https://us261123.uber.space/logo/avatar-douyin-627858614.png",大司马
@@ -57926,3 +57926,5 @@ sop://br4.gmtv.net:80/50021
 sop://br4.gmtv.net:80/50019
 #EXTINF:-1 tvg-id="TVMU ID" tvg-name="TVMU ID" group-title="🌍 海外频道",TVMU ID
 sop://br4.gmtv.net:80/50039
+#EXTINF:-1 tvg-id="延边综合频道" tvg-name="延边综合频道" group-title="吉林综合",延边综合频道
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
