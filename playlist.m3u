@@ -3336,6 +3336,8 @@ https://tv.iill.top/litv/litv-ftv17
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2023
 #EXTINF:-1 tvg-id="好消息2台" tvg-name="好消息2台" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/haoxiaoxi2tai.png" vpn="1",好消息2台
 http://free.xiptv.x10.bz/4gtv.php?id=litv-ftv17
+#EXTINF:-1 tvg-id="好消息2台" tvg-name="好消息2台" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/haoxiaoxi2tai.png" vpn="1",好消息2台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
 #EXTINF:-1 tvg-id="stream-d42beaf3-23e2-4107-81fe-b2671f6432b9" tvg-name="年代新闻" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/niandaixinwen.png" vpn="1",年代新闻
 http://php.jdshipin.com:8880/smt.php?id=niandainews_twn
 #EXTINF:-1 tvg-id="stream-d42beaf3-23e2-4107-81fe-b2671f6432b9" tvg-name="年代新闻" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/niandaixinwen.png" vpn="1",年代新闻
@@ -43138,6 +43140,8 @@ https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch
 http://8.138.7.223/so/tool/live/20261106191353_00001.m3u8
 #EXTINF:-1 tvg-id="Good TV (Taiwan)" tvg-name="好消息1台" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/haoxiaoxi1tai.png" vpn="1",好消息1台
 http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-3.m3u8
+#EXTINF:-1 tvg-id="Good TV (Taiwan)" tvg-name="好消息1台" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/haoxiaoxi1tai.png" vpn="1",好消息1台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
 #EXTINF:-1 tvg-id="TTV News" tvg-name="TTV News" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/ttvnews.png" vpn="1",TTV News
 https://live.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-id="Supreme Master TV" tvg-name="Supreme Master TV" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/suprememastertv.png" vpn="1",Supreme Master TV
