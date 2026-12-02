@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.112114.xyz/pp.xml,https://live.fanmingming.cn/e.xml,https://us261123.uber.space/rotation-epg.xml.gz,https://us261123.uber.space/epg-fabricated.xml.gz"
-# Uberspace 个人中继 · 9109 台（含国内直连 3832 台，未经德国实测，仅供本人使用）
+# Uberspace 个人中继 · 9110 台（含国内直连 3833 台，未经德国实测，仅供本人使用）
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/hoytv.png",HOY TV
 https://cdn.qd.je/163189/hoy2
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/hoytv.png",HOY TV
@@ -22752,6 +22752,8 @@ http://173.208.212.130:8181/720p/cctv4k.m3u8
 http://173.208.212.130:8181/720p/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV4.png",CCTV4
 http://202.120.58.89/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV4.png",CCTV4
+http://104.152.209.49:8181/720p/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV5.png",CCTV5
 http://39.134.65.106/PLTV/88888888/224/3221225818/1.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV5.png",CCTV5
@@ -79098,3 +79100,5 @@ http://50.7.233.114:8278/afc_twn/playlist.m3u8
 http://45.38.60.54:21012/lr/dLQ2dLm7jWyuxUnyvUggVR6b6564jNt8QZe8vZnBjRBl6PF/playlist.m3u8?cu=881505fa&cd=b0bd86e1&cp=6663ce6a&cn=0cf7213d&rp=nE04dlF4nLm4nP_&tid=m9c00d3e4b8fb&ct=20789&tsum=6e2f5c307420401ba9ccaade9c9e10ba
 #EXTINF:-1 tvg-id="Bread TV面包台" tvg-name="Bread TV面包台" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/breadtvmianbaotai.png" vpn="1",Bread TV面包台
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
+#EXTINF:-1 tvg-id="TVB Pearl Drama" tvg-name="TVB Pearl Drama" group-title="🇭🇰 香港频道" vpn="1",TVB Pearl Drama
+https://amg01868-tvb-amg01868c1-plex-us-1579.playouts.now.amagi.tv/65ddf185-64b8-487e-98d0-6aa6a63ac76b/playlist.m3u8
