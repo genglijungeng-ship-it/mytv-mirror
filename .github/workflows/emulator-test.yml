@@ -69,10 +69,11 @@ jobs:
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
           echo "no" | avdmanager create avd -n tvtest -k "$IMG" -d "Android TV (1080p)" --force 2>/dev/null || echo "no" | avdmanager create avd -n tvtest -k "$IMG" --force
           # HVF (hardware hypervisor) is UNAVAILABLE on GitHub-hosted macOS
-          # runners (emulator dies with "HVF error: HV_UNSUPPORTED"), so use
-          # TCG software emulation. The emulator refuses -accel off unless
-          # ANDROID_I_WANT_MY_TCG=yes is set. Slower: allow up to 30 min.
-          ANDROID_I_WANT_MY_TCG=yes emulator -avd tvtest -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot-load -no-snapshot-save -accel off -memory 2048 -wipe-data > emulator.log 2>&1 &
+          # runners (emulator dies with "HVF error: HV_UNSUPPORTED"), and the
+          # launcher still passes HVF to QEMU even with -accel off +
+          # ANDROID_I_WANT_MY_TCG=yes. Last resort: force QEMU's accel
+          # directly with -qemu -accel tcg.
+          ANDROID_I_WANT_MY_TCG=yes emulator -avd tvtest -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot-load -no-snapshot-save -accel off -memory 2048 -wipe-data -qemu -accel tcg > emulator.log 2>&1 &
           EMU_PID=$!
           WAITED=0
           while [ -z "$(adb devices 2>/dev/null | tail -n +2 | grep -v '^$')" ]; do
