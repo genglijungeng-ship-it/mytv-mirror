@@ -1,0 +1,228 @@
+name: Emulator Test Linux
+
+# Linux ARM64 variant: GitHub-hosted macOS runners cannot run the Android
+# emulator at all (HVF unavailable, and the macOS emulator build still tries
+# HVF even with -accel off + ANDROID_I_WANT_MY_TCG=yes). The ubuntu-24.04-arm
+# runner (4 cores, 15GB RAM, 106GB disk) runs TCG software emulation.
+# One app per run. Triggered manually only.
+
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: 'App to test'
+        required: true
+        default: 'mymovie'
+        type: choice
+        options:
+          - mymovie
+          - mytv
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 180
+    env:
+      ANDROID_HOME: /home/runner/Android/sdk
+      ANDROID_SDK_ROOT: /home/runner/Android/sdk
+    steps:
+      - name: Free disk space
+        run: |
+          df -h
+          free -h
+          nproc
+
+      - name: Set up Android SDK
+        run: |
+          set -e
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          if [ ! -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+            echo "cmdline-tools missing, downloading..."
+            mkdir -p "$ANDROID_HOME/cmdline-tools"
+            cd /tmp
+            curl -sL -o cmdtools.zip "https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip"
+            unzip -q cmdtools.zip -d "$ANDROID_HOME/cmdline-tools/tmp"
+            mv "$ANDROID_HOME/cmdline-tools/tmp/cmdline-tools" "$ANDROID_HOME/cmdline-tools/latest"
+            rm -rf "$ANDROID_HOME/cmdline-tools/tmp" cmdtools.zip
+            cd "$GITHUB_WORKSPACE"
+          fi
+          java -version 2>&1 || true
+          yes | sdkmanager --licenses >/dev/null 2>&1 || true
+          sdkmanager --list_installed || true
+
+      - name: Install system image
+        run: |
+          set -e
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          IMG="system-images;android-34;android-tv;arm64-v8a"
+          if ! sdkmanager "$IMG"; then
+            echo "android-tv image failed, falling back to google_apis"
+            IMG="system-images;android-34;google_apis;arm64-v8a"
+            sdkmanager "$IMG"
+          fi
+          sdkmanager "platform-tools" "emulator"
+          echo "IMG=$IMG" >> "$GITHUB_ENV"
+          echo "Using image: $IMG"
+          ls /dev/kvm 2>/dev/null || echo "no /dev/kvm (TCG expected)"
+
+      - name: Create AVD and boot emulator
+        run: |
+          set -e
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          echo "no" | avdmanager create avd -n tvtest -k "$IMG" -d "Android TV (1080p)" --force 2>/dev/null || echo "no" | avdmanager create avd -n tvtest -k "$IMG" --force
+          # No KVM on hosted runners: TCG software emulation. Linux build
+          # honors -accel off + ANDROID_I_WANT_MY_TCG=yes. First boot is
+          # slow: allow up to 30 min.
+          ANDROID_I_WANT_MY_TCG=yes emulator -avd tvtest -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot-load -no-snapshot-save -accel off -memory 2048 -wipe-data > emulator.log 2>&1 &
+          EMU_PID=$!
+          if ! timeout 300 adb wait-for-device; then echo "NO DEVICE after 300s"; echo "--- emulator.log tail ---"; tail -80 emulator.log; kill $EMU_PID || true; exit 1; fi
+          echo "device seen"
+          BOOTED=""
+          for i in $(seq 1 120); do
+            if [ "$(timeout 20 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then BOOTED=1; echo "booted after $((i * 15))s"; break; fi
+            if ! kill -0 $EMU_PID 2>/dev/null; then echo "EMULATOR PROCESS DIED DURING BOOT"; echo "--- emulator.log tail ---"; tail -80 emulator.log; exit 1; fi
+            sleep 15
+          done
+          if [ -z "$BOOTED" ]; then echo "EMULATOR DID NOT BOOT"; echo "--- emulator.log tail ---"; tail -50 emulator.log; adb devices || true; exit 1; fi
+          adb shell settings put global device_provisioned 1 || true
+          adb shell settings put secure user_setup_complete 1 || true
+          adb shell input keyevent KEYCODE_HOME || true
+          sleep 3
+          adb shell wm size
+          mkdir -p shots
+          adb exec-out screencap -p > shots/00_launcher.png
+          echo "launcher shot: $(wc -c < shots/00_launcher.png) bytes"
+
+      - name: Download APK from draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          APP="${{ inputs.app }}"
+          dl_asset() {
+            local id="$1" out="$2"
+            echo "downloading asset $id -> $out"
+            curl -sL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" "https://api.github.com/repos/${GITHUB_REPOSITORY}/releases/assets/${id}" -o "$out"
+            echo "$out: $(wc -c < "$out") bytes"
+          }
+          if [ "$APP" = "mymovie" ]; then
+            dl_asset 823665374 MyMovie-1.0.19.apk
+            echo "88aae8022b9e1b4547c4acbe8bdcb079229e6a995620569d344a89940098efe3  MyMovie-1.0.19.apk" | sha256sum -c -
+            echo "APK=MyMovie-1.0.19.apk" >> "$GITHUB_ENV"
+            echo "PKG=com.mymovie.tv" >> "$GITHUB_ENV"
+          else
+            dl_asset 823630791 MyTV-2.2.56.apk.part00
+            dl_asset 823630781 MyTV-2.2.56.apk.part01
+            dl_asset 823630767 MyTV-2.2.56.apk.part02
+            dl_asset 823630799 MyTV-2.2.56.apk.part03
+            dl_asset 823630785 MyTV-2.2.56.apk.part04
+            cat MyTV-2.2.56.apk.part00 MyTV-2.2.56.apk.part01 MyTV-2.2.56.apk.part02 MyTV-2.2.56.apk.part03 MyTV-2.2.56.apk.part04 > MyTV-2.2.56.apk
+            echo "36b942fce4da8582d7f76b4ffbb606f3f78c0ef7a52dbf854903ffea6c167cc0  MyTV-2.2.56.apk" | sha256sum -c -
+            rm -f MyTV-2.2.56.apk.part0*
+            echo "APK=MyTV-2.2.56.apk" >> "$GITHUB_ENV"
+            echo "PKG=com.mytv.player" >> "$GITHUB_ENV"
+          fi
+          ls -la *.apk
+
+      - name: Install APK and launch
+        run: |
+          set -e
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          adb install -r -g "$APK"
+          adb shell pm list packages | grep "$PKG"
+          ACT=$(adb shell cmd package resolve-activity --brief -c android.intent.category.LAUNCHER "$PKG" | tail -1 | tr -d '\r')
+          echo "launcher activity: $ACT"
+          adb shell am start -n "$ACT" || adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1
+          sleep 5
+
+      - name: Drive My Movie and screenshot
+        if: inputs.app == 'mymovie'
+        run: |
+          set -e
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          shot() { adb exec-out screencap -p > "shots/$1.png"; echo "shot $1: $(wc -c < "shots/$1.png") bytes"; }
+          dump() { adb shell uiautomator dump /sdcard/window_dump.xml >/dev/null 2>&1; adb pull /sdcard/window_dump.xml "shots/$1.xml" >/dev/null 2>&1 || true; }
+          key() { adb shell input keyevent "$1"; sleep 2; }
+          sleep 20
+          shot 01_home
+          sleep 15
+          shot 02_home_settled
+          dump 02_home
+          key KEYCODE_DPAD_DOWN
+          key KEYCODE_DPAD_DOWN
+          key KEYCODE_DPAD_RIGHT
+          shot 03_home_moved
+          key KEYCODE_DPAD_LEFT
+          key KEYCODE_DPAD_DOWN
+          key KEYCODE_DPAD_DOWN
+          shot 04_nav
+          adb shell input keyevent KEYCODE_DPAD_CENTER; sleep 10
+          shot 05_library
+          dump 05_library
+          key KEYCODE_DPAD_DOWN
+          shot 06_library_grid
+          key KEYCODE_DPAD_RIGHT
+          key KEYCODE_DPAD_RIGHT
+          shot 07_library_focus
+          adb shell input keyevent KEYCODE_DPAD_CENTER; sleep 8
+          shot 08_detail
+          dump 08_detail
+          key KEYCODE_DPAD_DOWN
+          shot 09_detail_episodes
+          key KEYCODE_DPAD_UP
+          adb shell input keyevent KEYCODE_DPAD_CENTER; sleep 10
+          shot 10_player
+          dump 10_player
+          for i in $(seq 1 20); do adb shell input keyevent KEYCODE_DPAD_RIGHT; sleep 1; done
+          shot 11_player_end
+          for i in $(seq 1 12); do adb shell input keyevent KEYCODE_DPAD_LEFT; sleep 1; done
+          shot 12_player_left
+          adb logcat -d -t 3000 > shots/logcat.txt || true
+          ls -la shots/
+
+      - name: Drive My TV and screenshot
+        if: inputs.app == 'mytv'
+        run: |
+          set -e
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          shot() { adb exec-out screencap -p > "shots/$1.png"; echo "shot $1: $(wc -c < "shots/$1.png") bytes"; }
+          dump() { adb shell uiautomator dump /sdcard/window_dump.xml >/dev/null 2>&1; adb pull /sdcard/window_dump.xml "shots/$1.xml" >/dev/null 2>&1 || true; }
+          key() { adb shell input keyevent "$1"; sleep 2; }
+          sleep 20
+          shot 01_list
+          sleep 15
+          shot 02_list_settled
+          dump 02_list
+          key KEYCODE_DPAD_DOWN
+          key KEYCODE_DPAD_DOWN
+          key KEYCODE_DPAD_DOWN
+          shot 03_list_focus
+          adb shell input keyevent KEYCODE_DPAD_CENTER; sleep 15
+          shot 04_play
+          dump 04_play
+          key KEYCODE_DPAD_DOWN
+          shot 05_osd
+          adb shell input keyevent KEYCODE_DPAD_CENTER; sleep 3
+          shot 06_osd2
+          adb shell input keyevent KEYCODE_BACK; sleep 3
+          shot 07_back_list
+          key KEYCODE_DPAD_LEFT
+          shot 08_groups
+          key KEYCODE_DPAD_DOWN
+          key KEYCODE_DPAD_DOWN
+          shot 09_groups_moved
+          adb shell input keyevent KEYCODE_CHANNEL_UP; sleep 5
+          shot 10_surf_up
+          adb shell input keyevent KEYCODE_CHANNEL_DOWN; sleep 5
+          shot 11_surf_down
+          adb logcat -d -t 3000 > shots/logcat.txt || true
+          ls -la shots/
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots-linux-${{ inputs.app }}
+          path: shots/
+          if-no-files-found: warn
+          retention-days: 7
