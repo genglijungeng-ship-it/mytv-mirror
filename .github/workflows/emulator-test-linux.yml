@@ -54,13 +54,15 @@ jobs:
         run: |
           set -e
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          # platform-tools + emulator FIRST: sdkmanager refuses the system
+          # image otherwise ("Dependant package with key emulator not found").
+          sdkmanager "platform-tools" "emulator"
           IMG="system-images;android-34;android-tv;arm64-v8a"
           if ! sdkmanager "$IMG"; then
             echo "android-tv image failed, falling back to google_apis"
             IMG="system-images;android-34;google_apis;arm64-v8a"
             sdkmanager "$IMG"
           fi
-          sdkmanager "platform-tools" "emulator"
           echo "IMG=$IMG" >> "$GITHUB_ENV"
           echo "Using image: $IMG"
           ls /dev/kvm 2>/dev/null || echo "no /dev/kvm (TCG expected)"
