@@ -19,7 +19,7 @@ on:
 
 jobs:
   test:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 180
     env:
       ANDROID_HOME: /Users/runner/Library/Android/sdk
