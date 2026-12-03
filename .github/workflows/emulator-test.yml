@@ -68,14 +68,25 @@ jobs:
           set -e
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
           echo "no" | avdmanager create avd -n tvtest -k "$IMG" -d "Android TV (1080p)" --force 2>/dev/null || echo "no" | avdmanager create avd -n tvtest -k "$IMG" --force
-          emulator -avd tvtest -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot-load -no-snapshot-save &
-          adb wait-for-device
-          BOOTED=""
-          for i in $(seq 1 60); do
-            if [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then BOOTED=1; echo "booted after $((i * 10))s"; break; fi
-            sleep 10
+          # HVF (hardware hypervisor) is UNAVAILABLE on GitHub-hosted macOS
+          # runners (emulator dies with "HVF error: HV_UNSUPPORTED"), so use
+          # TCG software emulation. Slower: allow up to 30 min for first boot.
+          emulator -avd tvtest -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot-load -no-snapshot-save -accel off -memory 2048 -wipe-data > emulator.log 2>&1 &
+          EMU_PID=$!
+          WAITED=0
+          while [ -z "$(adb devices 2>/dev/null | tail -n +2 | grep -v '^$')" ]; do
+            sleep 10; WAITED=$((WAITED + 10))
+            if ! kill -0 $EMU_PID 2>/dev/null; then echo "EMULATOR PROCESS DIED"; echo "--- emulator.log tail ---"; tail -80 emulator.log; exit 1; fi
+            if [ "$WAITED" -ge 300 ]; then echo "NO DEVICE after 300s"; echo "--- emulator.log tail ---"; tail -50 emulator.log; kill $EMU_PID || true; exit 1; fi
           done
-          if [ -z "$BOOTED" ]; then echo "EMULATOR DID NOT BOOT"; adb shell getprop sys.boot_completed || true; exit 1; fi
+          echo "device seen after ${WAITED}s"
+          BOOTED=""
+          for i in $(seq 1 120); do
+            if [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then BOOTED=1; echo "booted after $((i * 15))s"; break; fi
+            if ! kill -0 $EMU_PID 2>/dev/null; then echo "EMULATOR PROCESS DIED DURING BOOT"; tail -80 emulator.log; exit 1; fi
+            sleep 15
+          done
+          if [ -z "$BOOTED" ]; then echo "EMULATOR DID NOT BOOT"; echo "--- emulator.log tail ---"; tail -50 emulator.log; adb devices || true; exit 1; fi
           adb shell settings put global device_provisioned 1 || true
           adb shell settings put secure user_setup_complete 1 || true
           adb shell input keyevent KEYCODE_HOME || true
