@@ -69056,6 +69056,8 @@ sop://br4.gmtv.net:80/20899
 sop://br4.gmtv.net:80/20183
 #EXTINF:-1 tvg-id="BSテレ東" tvg-name="BSテレ東" group-title="🇯🇵 日本频道" vpn="1",BSテレ東
 https://stream01.willfonk.com/live_playlist.m3u8?cid=BS171&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+#EXTINF:-1 tvg-id="BSテレ東" tvg-name="BSテレ東" group-title="🇯🇵 日本频道" vpn="1",BSテレ東
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs05&isp=10&bind=0&uin=159413&playseek=0
 #EXTINF:-1 tvg-id="BSフジ" tvg-name="BSフジ" group-title="🇯🇵 日本频道" vpn="1",BSフジ
 sop://br4.gmtv.net:80/20168
 #EXTINF:-1 tvg-id="BSフジ" tvg-name="BSフジ" group-title="🇯🇵 日本频道" vpn="1",BSフジ
