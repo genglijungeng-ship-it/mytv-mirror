@@ -25340,6 +25340,8 @@ http://218.3.138.25:1111/tsfile/live/1005_1.m3u8
 https://cntv.sbs/tv?auth=230927&id=cctv6
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV6.png",CCTV6
 http://121.29.157.53:7788/624878396
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV6.png",CCTV6
+https://0a73-927f-c5b9-8335.kylintv.tv/live/cctv6hd_iphone.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV7.png",CCTV7
 http://204.12.221.218:8181/3m1080p/cctv7.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="央视" tvg-logo="https://epg.112114.xyz/logo/CCTV7.png",CCTV7
@@ -39434,6 +39436,8 @@ https://www.goodiptv.club/yy/1394156613
 https://goodiptv.club/yy/1394156613
 #EXTINF:-1 tvg-id="《石敢当》六耳猕猴" tvg-name="《石敢当》六耳猕猴" group-title="YY一起看·国内直连",《石敢当》六耳猕猴
 https://live.metshop.top/yy/1394156613
+#EXTINF:-1 tvg-id="《石敢当》六耳猕猴" tvg-name="《石敢当》六耳猕猴" group-title="YY一起看·国内直连",《石敢当》六耳猕猴
+https://mursor.ottiptv.cc/yy/1394156613
 #EXTINF:-1 tvg-id="狂飙" tvg-name="狂飙" group-title="YY一起看·国内直连",狂飙
 video://https://www.yy.com/1354806550
 #EXTINF:-1 tvg-id="狂飙" tvg-name="狂飙" group-title="YY一起看·国内直连",狂飙
@@ -43494,6 +43498,8 @@ https://10.fast.hidns.vip/163189/hjhjt/
 https://php.946985.filegear-sg.me/mytv265.php?id=TVO
 #EXTINF:-1 tvg-id="黄金华剧台" tvg-name="黄金华剧台" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/huangjinhuajutai.png",黄金华剧台
 http://cdn10.123.rr.kg/163189/hjhjt/
+#EXTINF:-1 tvg-id="黄金华剧台" tvg-name="黄金华剧台" group-title="🇭🇰 香港频道" tvg-logo="https://us261123.uber.space/logo/huangjinhuajutai.png",黄金华剧台
+https://stream1.freetv.fun/bedd12b5e35ca590f97dba15b55825b71c6a066cc95328f49b2d92c23927b910.ctv
 #EXTINF:-1 tvg-id="龍華偶像台" tvg-name="龍華偶像台" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/longhuaouxiangtai.png" vpn="1",龍華偶像台
 https://cdn.qd.je/163189/lhox
 #EXTINF:-1 tvg-id="龍華偶像台" tvg-name="龍華偶像台" group-title="🇹🇼 台湾频道" tvg-logo="https://us261123.uber.space/logo/longhuaouxiangtai.png" vpn="1",龍華偶像台
@@ -66968,6 +66974,8 @@ https://edge-sg1.vediostream.com/abr/tvikim/live/tvikim_source/playlist.m3u8
 https://edge-sg1.vediostream.com/abr/tvikim/live/tvikim_source/chunks.m3u8
 #EXTINF:-1 tvg-id="TV Ikim" tvg-name="TV Ikim" group-title="🇲🇾 马来西亚" tvg-logo="https://us261123.uber.space/logo/tvikim.png" vpn="1",TV Ikim
 https://mifntechnology.github.io/siaranMy/channels/TvIkim/index.m3u8
+#EXTINF:-1 tvg-id="TV Ikim" tvg-name="TV Ikim" group-title="🇲🇾 马来西亚" tvg-logo="https://us261123.uber.space/logo/tvikim.png" vpn="1",TV Ikim
+http://edge.vediostream.com:80/abr/tvikim/live/tvikim_source/chunks.m3u8
 #EXTINF:-1 tvg-id="Astro Shuang Xing" tvg-name="Astro Shuang Xing" group-title="🇲🇾 马来西亚" tvg-logo="https://astrocontent.s3.amazonaws.com/Images/ChannelLogo/Pos/307_300.png" vpn="1",Astro Shuang Xing
 http://50.7.161.82:8278/streams/d/Shuangxing/playlist.m3u8
 #EXTINF:-1 tvg-id="Astro Xiao Tai Yang" tvg-name="Astro Xiao Tai Yang" group-title="🇲🇾 马来西亚" tvg-logo="https://astrocontent.s3.amazonaws.com/Images/ChannelLogo/Pos/304_300.png" vpn="1",Astro Xiao Tai Yang
@@ -67852,6 +67860,8 @@ sop://br4.gmtv.net:80/20169
 https://z88.ubtvfans.com/live/rx2/3213/9aae5785d8c6883543c4199651bdcb89/index.m3u8
 #EXTINF:-1 tvg-id="BS朝日" tvg-name="BS朝日" group-title="🇯🇵 日本频道" vpn="1",BS朝日
 https://z88.ubtvfans.com/live/rx3/241/f674dcda73b16d3202d2e7cc5a51d096/index.m3u8
+#EXTINF:-1 tvg-id="BS朝日" tvg-name="BS朝日" group-title="🇯🇵 日本频道" vpn="1",BS朝日
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs03&isp=10&bind=0&uin=159413&playseek=0
 #EXTINF:-1 tvg-id="JAPANEWS 24" tvg-name="JAPANEWS 24" group-title="🇯🇵 日本频道",JAPANEWS 24
 sop://br4.gmtv.net:80/20181
 #EXTINF:-1 tvg-id="JPNスポーツ 1" tvg-name="JPNスポーツ 1" group-title="🇯🇵 日本频道",JPNスポーツ 1
@@ -67868,8 +67878,10 @@ sop://br4.gmtv.net:80/20175
 sop://br4.gmtv.net:80/20192
 #EXTINF:-1 tvg-id="NHK 総合大阪" tvg-name="NHK 総合大阪" group-title="🇯🇵 日本频道",NHK 総合大阪
 sop://br4.gmtv.net:80/20179
-#EXTINF:-1 tvg-id="WOWOW プライム" tvg-name="WOWOW プライム" group-title="🇯🇵 日本频道",WOWOW プライム
+#EXTINF:-1 tvg-id="WOWOW プライム" tvg-name="WOWOW プライム" group-title="🇯🇵 日本频道" vpn="1",WOWOW プライム
 sop://br4.gmtv.net:80/20184
+#EXTINF:-1 tvg-id="WOWOW プライム" tvg-name="WOWOW プライム" group-title="🇯🇵 日本频道" vpn="1",WOWOW プライム
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs12&isp=10&bind=0&uin=159413&playseek=0
 #EXTINF:-1 tvg-id="WOWOW ライブ" tvg-name="WOWOW ライブ" group-title="🇯🇵 日本频道",WOWOW ライブ
 sop://br4.gmtv.net:80/20185
 #EXTINF:-1 tvg-id="キッズステーション" tvg-name="キッズステーション" group-title="🇯🇵 日本频道" vpn="1",キッズステーション
@@ -71074,7 +71086,7 @@ https://us261123.uber.space/s/5257.m3u8
 https://us261123.uber.space/s/5258.m3u8
 #EXTINF:-1 tvg-id="Movies Thriller" tvg-name="Movies Thriller" group-title="🎬 电影频道",Movies Thriller
 https://us261123.uber.space/s/5259.m3u8
-#EXTINF:-1 tvg-id="Movies!" tvg-name="Movies!" group-title="🎬 电影频道",Movies!
+#EXTINF:-1 tvg-id="Movies!" tvg-name="Movies!" group-title="🎬 电影频道" vpn="1",Movies!
 https://us261123.uber.space/s/5260.m3u8
 #EXTINF:-1 tvg-id="Music Box Classic" tvg-name="Music Box Classic" group-title="🎵 音乐频道",Music Box Classic
 https://us261123.uber.space/s/5261.m3u8
@@ -71090,7 +71102,7 @@ https://us261123.uber.space/s/5265.m3u8
 https://us261123.uber.space/s/5266.m3u8
 #EXTINF:-1 tvg-id="Muzvar" tvg-name="Muzvar" group-title="🎵 音乐频道",Muzvar
 https://us261123.uber.space/s/5267.m3u8
-#EXTINF:-1 tvg-id="My Cinema Europe" tvg-name="My Cinema Europe" group-title="🎬 电影频道",My Cinema Europe
+#EXTINF:-1 tvg-id="My Cinema Europe" tvg-name="My Cinema Europe" group-title="🎬 电影频道" vpn="1",My Cinema Europe
 https://us261123.uber.space/s/5268.m3u8
 #EXTINF:-1 tvg-id="MyTime Movie Network" tvg-name="MyTime Movie Network" group-title="🎬 电影频道",MyTime Movie Network
 https://us261123.uber.space/s/5269.m3u8
@@ -77022,7 +77034,7 @@ https://us261123.uber.space/s/8239.m3u8
 https://us261123.uber.space/s/8240.m3u8
 #EXTINF:-1 tvg-id="德鲁纳酒店-韩剧" tvg-name="德鲁纳酒店-韩剧" group-title="YY一起看·国内直连",德鲁纳酒店-韩剧
 https://us261123.uber.space/s/8241.m3u8
-#EXTINF:-1 tvg-id="心动0距离" tvg-name="心动0距离" group-title="YY一起看·国内直连",心动0距离
+#EXTINF:-1 tvg-id="心动0距离" tvg-name="心动0距离" group-title="YY一起看·国内直连" vpn="1",心动0距离
 https://us261123.uber.space/s/8242.m3u8
 #EXTINF:-1 tvg-id="心动信号甜蜜发酵" tvg-name="心动信号甜蜜发酵" group-title="YY一起看·国内直连",心动信号甜蜜发酵
 https://us261123.uber.space/s/8243.m3u8
