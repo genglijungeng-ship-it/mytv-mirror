@@ -123,7 +123,7 @@ Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 BSTV,http://183.224.43.150:8007/TV/0/00000001000000050000000000000094/101.m3u8
 Celestial Movies,http://50.7.233.114:8278/Celestial/playlist.m3u8
 Mei Ah,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-NOW爆谷台,http://rihou.cc:555/tv/[Bx]Now爆谷
+NOW爆谷台,https://test.946985.filegear-sg.me/proxy/9be13a85b8220ace
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 TVB Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
@@ -2144,7 +2144,7 @@ CCTV2,http://39.134.65.106/PLTV/88888888/224/3221225599/1.m3u8
 CCTV3,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
 CCTV4,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
 CCTV5,http://39.134.65.106/PLTV/88888888/224/3221225818/1.m3u8
-CCTV5+,http://192.151.150.154/live/cctv5p.m3u8
+CCTV5+,http://219.147.245.238:25480/newlive/live/hls/6/live.m3u8
 CCTV6,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 CCTV7,http://204.12.221.218:8181/3m1080p/cctv7.m3u8
 CCTV8,http://116.237.170.51:7788/624878356
