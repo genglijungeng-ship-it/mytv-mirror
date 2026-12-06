@@ -16,7 +16,7 @@ NHK World-Japan,https://cdn.pishow.tv/ott/live/455/master.m3u8
 Arirang TV,https://freem3u.xyz/api/live/play.m3u8?vid=111
 ZooMoo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 Nickelodeon,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
-Nick Jr.,video://https://www.4gtv.tv/channel/4gtv-live032?set=1&ch=219
+Nick Jr.,http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 SUPER Music,https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 Action Hollywood Movies,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 NewsWorld,https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
@@ -86,9 +86,9 @@ TVB Drama,https://cdn.qd.je/163189/tvbd
 香港有线新闻,https://epg.pw/stream/4c65fc12a950810e9f068c55b2abf43cf7937762e9c5d4d44381205743c731bf.ctv
 香港電台普通話台,https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8
 Golden Jade,http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
-CMusic,video://https://www.4gtv.tv/channel/4gtv-live031?set=1&ch=218
-梦工场动漫,video://https://www.4gtv.tv/channel/4gtv-live017?set=1&ch=282
-精选动漫台,video://https://www.4gtv.tv/channel/4gtv-live024?set=1&ch=204
+CMusic,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+梦工场动漫,http://caonima.898757.xyz/l/mzj_g7rnC1GgCQRSRm4CsWCrocHR5-Sbt8G7sRLxlwDQqIN3j9ocPhd1_n1gA10R/index.m3u8
+精选动漫台,http://caonima.898757.xyz/l/2KhM8v5NRCbLKaym8bFPdskmKLZXPwW1zGIKpntGS1Vo-I1HOQPneOavXkgD0x8Y/index.m3u8
 TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
 TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 HOY 76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
@@ -192,7 +192,7 @@ CinemaWorld,http://pili-live-hdl.qhmywl.com:80/dsdtv/357252de83720e30d40c00bfba6
 My Cinema Europe HD 我的歐洲電影,https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 人間衛視,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
-TVBS精采台,http://pull-l3-cny.douyincdn.com/third/stream-e6b6ef594c30eb3f3de0fa4ba0ce86e6.m3u8
+TVBS精采台,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 wedotv Movies,https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 东森幼幼 Yoyo TV,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
 中天亚洲台,http://php.jdshipin.com:8880/smt.php?id=ctiasia_twn
@@ -224,7 +224,7 @@ WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist
 好消息1台,https://live.streamingfast.net/osmflivech1.m3u8
 TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
-龙祥时代,https://cdn.qd.je/163189/lxsd
+龙祥时代,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 AXN Asia Taiwan (1080p),http://50.7.233.114:8278/axn_twn/playlist.m3u8
 Animax Asia Taiwan,http://pili-live-hdl.qhmywl.com:80/dsdtv/13b6c6ecbb388c105fd9d98338162abb.m3u8
 Cinemax Asia Taiwan (1080p),http://php.jdshipin.com:8880/smt.php?id=cinemax_twn
@@ -242,21 +242,21 @@ HBO Asia Taiwan (1080p),http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 公视,http://php.jdshipin.com:8880/smt.php?id=ctv_taiwan
 大爱二台,https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 民視閩南頻道,http://37.27.111.214:8080/live/6/hls.m3u8
-靖天国际台,video://https://www.4gtv.tv/channel/4gtv-4gtv063?set=1&ch=84
-三立新闻,https://pull-l3-cny.douyincdn.com/live/d61a774c221aca2aa91da6d214f88f0f.m3u8
+靖天国际台,http://caonima.898757.xyz/l/t3pbRySu7l9UCrjBcZkB-t9fRbRpxuIuVYybmbZGYhaysmiCkTNZsHYt-hJuQ6uu/index.m3u8
+三立新闻,video://https://www.youtube.com/watch?v=yeYC0mbSIOo
 华视新闻,http://jiandjh.51vip.biz:9000/jmsytb.m3u8?c=4
 TVBS新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=738
 民视第一台,https://hami.gxdx.org/hami/1535.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-鏡電視新聞台,video://https://www.4gtv.tv/channel/4gtv-4gtv075?set=1&ch=268
+鏡電視新聞台,http://caonima.898757.xyz/l/ag3lMl9bkdz0M5KjCMEabcyNsB13MCWKt4Foere9LZHuYHJsYV2Xi_WY1k671SBs/index.m3u8
 八大精彩台,http://106.107.177.216:5000/litv/4gtv-4gtv034
 八大綜藝台,http://106.107.177.216:5000/litv/4gtv-4gtv039
-靖天綜合台,video://https://www.4gtv.tv/channel/4gtv-4gtv046?set=1&ch=21
-靖天戲劇台,video://https://www.4gtv.tv/channel/4gtv-4gtv058?set=1&ch=116
-靖洋戲劇台,video://https://www.4gtv.tv/channel/4gtv-4gtv045?set=1&ch=118
-民視綜藝台,video://https://www.4gtv.tv/channel/4gtv-4gtv004?set=1&ch=16
-豬哥亮歌廳秀,video://https://www.4gtv.tv/channel/4gtv-4gtv006?set=1&ch=113
-LiveABC互動英語頻道,video://https://www.4gtv.tv/channel/4gtv-live030?set=1&ch=188
-達文西頻道,video://https://www.4gtv.tv/channel/4gtv-4gtv018?set=1&ch=11
+靖天綜合台,http://caonima.898757.xyz/l/yhRtosk8apvevQF21FUlFISJ6mr3zZFmnuITiX3xfVaUWq6f2RA5qPVr7szM9CWE/index.m3u8
+靖天戲劇台,http://caonima.898757.xyz/l/T-4YbHZHFbx4mA6yKjYsRh_14mqLdHg9WyNLYxddJSvTZIt58njqM38JRXVmKIyk/index.m3u8
+靖洋戲劇台,http://caonima.898757.xyz/l/AEvoh6qLokAcfefLFxrBPb0pw7lEYOPSqBr7Cp5nSyTjRPsaWk4AXRHT7lJzqaNY/index.m3u8
+民視綜藝台,http://caonima.898757.xyz/l/M-iDadYfXq8aUkA4RT8D2-vAAKwSEe-BbmzELBcTsiSOuQB_T2NE0TuaQ7zhdxc-/index.m3u8
+豬哥亮歌廳秀,http://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
+LiveABC互動英語頻道,http://caonima.898757.xyz/l/QM-7FcBtI8cnA2iylxjSCPSUDjsmamIinoMAi8AJRLtpxLSHPPNF2GJVCyWCBsVH/index.m3u8
+達文西頻道,http://caonima.898757.xyz/l/Fbrnirt7HtM16pICtsIrP2idrKDXCp2kSzv-ekrJqQ_wWdEdQrQ9RA6OSNhpCiVA/index.m3u8
 公视戏剧,https://cdn.qd.je/163189/gsxj
 东森电影,http://120.84.96.73:808/hls/32/index.m3u8
 中国电影,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
@@ -9346,12 +9346,12 @@ TVB经典台·影视,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 翡翠台·影视,https://cdn3.indevs.in/stream/tvb/fct/
 臺灣戲劇臺·影视,sop://br4.gmtv.net:80/20795
 金光布袋戲·影视,sop://br4.gmtv.net:80/20237
-靖天戲劇台·影视,video://https://www.4gtv.tv/channel/4gtv-4gtv058?set=1&ch=116
-靖洋戲劇台·影视,video://https://www.4gtv.tv/channel/4gtv-4gtv045?set=1&ch=118
+靖天戲劇台·影视,http://caonima.898757.xyz/l/T-4YbHZHFbx4mA6yKjYsRh_14mqLdHg9WyNLYxddJSvTZIt58njqM38JRXVmKIyk/index.m3u8
+靖洋戲劇台·影视,http://caonima.898757.xyz/l/AEvoh6qLokAcfefLFxrBPb0pw7lEYOPSqBr7Cp5nSyTjRPsaWk4AXRHT7lJzqaNY/index.m3u8
 黄金华剧台·影视,https://cdn.qd.je/163189/hjhjt
 龙华戏剧·影视,https://cdn.qd.je/163189/lhxj
 龙华经典·影视,https://cdn8.163189.xyz/live/lhjd/stream.m3u8
-龙祥时代·影视,https://cdn.qd.je/163189/lxsd
+龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 CINEMAX(TW)·影视,sop://br4.gmtv.net:80/20771
 Cinemax Asia Taiwan (1080p)·影视,http://php.jdshipin.com:8880/smt.php?id=cinemax_twn
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
@@ -9401,7 +9401,7 @@ TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 华丽翡翠台·影视,https://cdn3.indevs.in/stream/live/hlt/
 TVBS欢乐台·影视,https://pull-l3-cny.douyincdn.com/live/0502faa0f2ecacd2c854947406e203bd.m3u8
-TVBS精采台·影视,http://pull-l3-cny.douyincdn.com/third/stream-e6b6ef594c30eb3f3de0fa4ba0ce86e6.m3u8
+TVBS精采台·影视,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 KIX动作电影·影视,http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 EYE戏剧台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF942xL9p9gQmEsnt7JqADsZtG
 怀旧剧场·影视,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
