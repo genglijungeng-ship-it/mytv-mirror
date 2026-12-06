@@ -37656,6 +37656,8 @@ http://8.218.49.207:9999/小果.php?id=lnwsCHC-HDH265_4000&Cf.m3u8
 tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943NFXar8J8TUkY6DRDvriiF
 #EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chcyingmidianying.png",CHC影迷电影
 http://194.147.100.152/jsy/p3.php/?id=PZmHDDXEKbvS8_Sg17FVrQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chcyingmidianying.png",CHC影迷电影
+http://114.228.118.207:7788/952383261
 #EXTINF:-1 tvg-id="中国教育3" tvg-name="中国教育3" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongguojiaoyu3.png",中国教育3
 http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
 #EXTINF:-1 tvg-id="中国教育3" tvg-name="中国教育3" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongguojiaoyu3.png",中国教育3
@@ -48064,6 +48066,8 @@ http://114.228.118.193:7788/884121956
 http://114.228.118.207:7788/884121956
 #EXTINF:-1 tvg-id="老故事" tvg-name="老故事" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1302.png",老故事
 http://47.242.38.45:9999/bfgd.php?id=166
+#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1302.png",老故事
+http://42.94.209.175:7788/884121956
 #EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1303.png",发现之旅
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl
 #EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1303.png",发现之旅
@@ -48140,6 +48144,8 @@ https://my9.ltd/tv/migu/?pid=624878970
 http://114.228.118.207:7788/624878970
 #EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1303.png",发现之旅
 http://47.242.38.45:9999/bfgd.php?id=151
+#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1303.png",发现之旅
+http://42.94.209.175:7788/624878970
 #EXTINF:-1 tvg-id="中学生" tvg-name="中学生" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1304.png",中学生
 http://mg.cttv.vip/708869532
 #EXTINF:-1 tvg-id="中学生" tvg-name="中学生" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1304.png",中学生
@@ -49006,6 +49012,8 @@ http://60.208.16.27:1505/gudou.php?id=364&id=4005
 http://3501776.xyz:35455/gaoma/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
 http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv4k/15000000/mnf.m3u8
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
+http://198.204.228.26/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1320.png",CETV-3
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226577/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EhE2Z89HKgsQOlN9opVn1iw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNN03yUnk4zBVk1bynPPL3hZ%2CEND
 #EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1320.png",CETV-3
