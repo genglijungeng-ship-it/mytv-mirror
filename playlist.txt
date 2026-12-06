@@ -35,7 +35,7 @@ HOY国际财经台,https://cdn11.163189.xyz/163189/hoy76
 HOY资讯台,http://api.mg.itv888.cn:8080/hls/5e12ccd9191/index.m3u8
 NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 Thrill,http://php.jdshipin.com:8880/smt.php?id=Thrill
-TvN,http://php.jdshipin.com:8880/smt.php?id=TVN
+TvN,http://caonima.898757.xyz/l/k3dcGjJlvW4jijfPhZbB15_yUgA8uTJGknICq5yDYtRGhIH4U4fWvs9Md7KQ0DPP/index.m3u8
 天映經典頻道,https://cdn3.indevs.in/stream/live/ccm/
 千禧經典台,https://cdn3.indevs.in/stream/live/tvbc/
 美亚电视C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/01.m3u8
@@ -57,7 +57,7 @@ TVB星河台,https://cdn.qd.je/163189/tvbxh
 澳門蓮花,https://cdn.qd.je/163189/amlh
 澳門資訊,https://globallive.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 无线新闻,http://8.138.7.223/so/tool/live/20261108183331_00001.m3u8
-极限电影台,http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855fdf/index.m3u8
+极限电影台,http://194.147.100.152/jsy/p3.php?id=VENERWww5kZhFaGcMvsQ1g&uid=l1.x0ATx0ncXS2N-aFPjOkzXzlMSvfFg_cjZu2eWD-0C1DeCdD2uDw
 凤凰电影,http://hdtv.haust.edu.cn/hls/fhdy.m3u8
 香港卫视,http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 星空卫视,http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
@@ -122,7 +122,7 @@ Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 BSTV,http://183.224.43.150:8007/TV/0/00000001000000050000000000000094/101.m3u8
 Celestial Movies,http://50.7.233.114:8278/Celestial/playlist.m3u8
 Mei Ah,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-NOW爆谷台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNEhgZBeqdFte
+NOW爆谷台,http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.x0ATx0ncXS2N-aFPjOkzXzlMSvfFg_cjZu2eWD-0C1DeCdD2uDw
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 TVB Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
@@ -485,7 +485,7 @@ Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
 有线财经信息台,https://epg.pw/stream/0fddc0600d3868b05ad741d46294410aebca0fdc4fada5028dc54e624b7b17ca.m3u8
 点掌财经,http://112.50.243.7/PLTV/88888888/224/3221226627/1.m3u8
 生命電視,http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
-美食星球,http://php.jdshipin.com:8880/smt.php?id=foodplanet_twn
+美食星球,http://167.88.62.43:64017/0.ts
 面包台,https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 HBO 2,http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 HBO 2 (Poland),http://185.227.34.179:8080/hbo-2-hd/index.m3u8
@@ -1604,6 +1604,12 @@ Bloomberg TV Europe,https://us261123.uber.space/s/9717.m3u8
 发现中国 Discovering China,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 运通财经,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV06.m3u8
 KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+Asianet,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
+MovieBox,https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
+CI,http://xsmt.ccwu.cc/xsmt/smt.php?id=1243
+Galaxy Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=2295
+Asia Travel,http://xsmt.ccwu.cc/xsmt/smt.php?id=479
+Rock Stream,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
 🇲🇾 马来西亚,#genre#
 TV2,http://php.jdshipin.com:8880/smt.php?id=TV2
 Prima,http://php.jdshipin.com:8880/smt.php?id=Prima-0
@@ -1714,6 +1720,7 @@ SUN TV,sop://br4.gmtv.net:80/21056
 天映經典CCM,sop://br4.gmtv.net:80/20396
 歡喜臺 HUA HEE DAI,sop://br4.gmtv.net:80/23411
 華麗臺 WAH LAI TOI,sop://br4.gmtv.net:80/20496
+K+,http://xsmt.ccwu.cc/xsmt/smt.php?id=2697
 🔴 新闻直播,#genre#
 CNA SG,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 Smart | 体育频道,#genre#
@@ -7500,6 +7507,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 龙游新闻综合,https://us261123.uber.space/s/7037.m3u8
 龙游生活娱乐,https://us261123.uber.space/s/7038.m3u8
 上虞新商都,https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+浙江影视,https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?
 福建组,#genre#
 福建新闻,http://8.138.7.223/tv/fjtv1.php?id=fjxw
 福建经济,http://8.138.7.223/tv/fjtv1.php?id=fjjj
@@ -8408,6 +8416,9 @@ Xtrema Terror,https://us261123.uber.space/s/6046.m3u8
 Z,https://us261123.uber.space/s/6054.m3u8
 ZillarBarta News,https://us261123.uber.space/s/6079.m3u8
 华数动作影院,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+Star Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2258
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+Studio Universal,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
 🎵 音乐频道,#genre#
 13 Festival,https://us261123.uber.space/s/4349.m3u8
 30A Music,https://us261123.uber.space/s/4358.m3u8
@@ -8850,6 +8861,7 @@ Viasat Nature,https://us261123.uber.space/s/6007.m3u8
 WaterBear,https://us261123.uber.space/s/6020.m3u8
 Wedo Big Stories,https://us261123.uber.space/s/6025.m3u8
 Wonder,https://us261123.uber.space/s/6034.m3u8
+Global Trekker,http://xsmt.ccwu.cc/xsmt/smt.php?id=2235
 安徽组,#genre#
 CCTV-4中文国际,https://us261123.uber.space/s/4618.m3u8
 上海东方财经,https://us261123.uber.space/s/6116.m3u8
@@ -9311,7 +9323,7 @@ NOW爆谷台·影视,https://test.946985.filegear-sg.me/proxy/9be13a85b8220ace
 星光影视·影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
 星卫HD电影台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/41e05f3849c21412aa8b347f18adb3f6.m3u8
 星空电影频道·影视,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
-极限电影台·影视,http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855fdf/index.m3u8
+极限电影台·影视,http://194.147.100.152/jsy/p3.php?id=VENERWww5kZhFaGcMvsQ1g&uid=l1.x0ATx0ncXS2N-aFPjOkzXzlMSvfFg_cjZu2eWD-0C1DeCdD2uDw
 民视影剧·影视,http://php.jdshipin.com:8880/smt.php?id=toptv_twn
 爱尔达影视·影视,http://php.jdshipin.com:8880/smt.php?id=eltayingju_twn
 經典電影台·影视,https://goodiptv.club/douyu/6091425
