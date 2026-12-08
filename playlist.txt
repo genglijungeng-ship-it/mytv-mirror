@@ -1689,6 +1689,10 @@ CI,http://xsmt.ccwu.cc/xsmt/smt.php?id=1243
 Galaxy Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=2295
 Asia Travel,http://xsmt.ccwu.cc/xsmt/smt.php?id=479
 Rock Stream,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Hope,http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+加拿大·Global新闻,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
+🇫🇮芬兰Alfa Ⓢ,https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
+🇲🇽墨西哥Alcarria TV,http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
 🇲🇾 马来西亚,#genre#
 TV2,http://php.jdshipin.com:8880/smt.php?id=TV2
 Prima,http://php.jdshipin.com:8880/smt.php?id=Prima-0
@@ -3841,6 +3845,58 @@ yoyo,https://goodiptv.club/huya/20985790
 黑眼侃片,https://goodiptv.club/huya/24609357
 齐鲁影视,https://goodiptv.club/huya/29807061
 龙珠经典放映厅,https://goodiptv.club/huya/29982688
+Slslsl,https://mursor.ottiptv.cc/huya/15482686
+TVB练习生,https://mursor.ottiptv.cc/huya/23865132
+Yuki,https://mursor.ottiptv.cc/huya/23663418
+三剑客陪你看,https://mursor.ottiptv.cc/huya/30080162
+乔我说动漫频道,https://mursor.ottiptv.cc/huya/17941367
+二十鯉,https://mursor.ottiptv.cc/huya/26355783
+動感de地带,https://mursor.ottiptv.cc/huya/29465878
+十五块五吴清鸥,https://mursor.ottiptv.cc/huya/30080237
+华视-高分好片,https://mursor.ottiptv.cc/huya/23352530
+同心孙楚楼,https://mursor.ottiptv.cc/huya/29982658
+君临剧靓,https://mursor.ottiptv.cc/huya/24844242
+喜剧大赏,https://mursor.ottiptv.cc/huya/30631713
+夏至搞笑女20,https://mursor.ottiptv.cc/huya/30080142
+外国人看世界,https://mursor.ottiptv.cc/huya/29982626
+大墨电影,https://mursor.ottiptv.cc/huya/29458834
+大神级现场,https://mursor.ottiptv.cc/huya/21241817
+大聪明和魏乐乐影院,https://mursor.ottiptv.cc/huya/23304691
+寞尛北,https://mursor.ottiptv.cc/huya/11602076
+小亮亮,https://mursor.ottiptv.cc/huya/11342432
+小安追剧,https://mursor.ottiptv.cc/huya/30439728
+小年夜,https://mursor.ottiptv.cc/huya/20432229
+尽是与君别,https://mursor.ottiptv.cc/huya/26355824
+屁总是多德,https://mursor.ottiptv.cc/huya/29982652
+弹一闪闪闪,https://mursor.ottiptv.cc/huya/21059570
+律动无限,https://mursor.ottiptv.cc/huya/21241797
+持枪者-土豆哥,https://mursor.ottiptv.cc/huya/11336578
+斷桥斯氏杯,https://mursor.ottiptv.cc/huya/26355786
+时光小偷,https://mursor.ottiptv.cc/huya/11352952
+村村就爱玩,https://mursor.ottiptv.cc/huya/21059605
+档案事件簿,https://mursor.ottiptv.cc/huya/20985834
+橘酱真甜,https://mursor.ottiptv.cc/huya/11602055
+泉上老见示,https://mursor.ottiptv.cc/huya/29982664
+海浪拍岸热情妹,https://mursor.ottiptv.cc/huya/30080239
+涵哥评电影,https://mursor.ottiptv.cc/huya/16865726
+猛志百般红,https://mursor.ottiptv.cc/huya/26355865
+甜美之声,https://mursor.ottiptv.cc/huya/21241784
+疯狂动物园园长,https://mursor.ottiptv.cc/huya/29465891
+粉娘,https://mursor.ottiptv.cc/huya/11601978
+糊辣壳-阿达,https://mursor.ottiptv.cc/huya/30080254
+老文的快乐生活,https://mursor.ottiptv.cc/huya/21267475
+老王诡事,https://mursor.ottiptv.cc/huya/20985847
+葱花,https://mursor.ottiptv.cc/huya/11352938
+蓬蓬带你看剧,https://mursor.ottiptv.cc/huya/30309986
+語之不顾細谨,https://mursor.ottiptv.cc/huya/26355785
+超能狗仔队,https://mursor.ottiptv.cc/huya/30080173
+身外桂鱼,https://mursor.ottiptv.cc/huya/29465869
+近藤喜彦,https://mursor.ottiptv.cc/huya/20985787
+追娘娘陪你看,https://mursor.ottiptv.cc/huya/30080182
+野外生存技巧,https://mursor.ottiptv.cc/huya/24609809
+阿斗归来了3,https://mursor.ottiptv.cc/huya/29982685
+阿森观影团,https://mursor.ottiptv.cc/huya/30292074
+飞天女警,https://mursor.ottiptv.cc/huya/11601958
 斗鱼一起看·国内直连,#genre#
 ─「 橙記 最人气港剧间 」─,https://douyu.445569.xyz/live/4549169
 悍匪技术学院,https://douyu.445569.xyz/live/8371123
@@ -5682,6 +5738,14 @@ z枫枫-排位渡劫局四出翻盘超激动,https://douyu.445569.xyz/live/12105
 龙大人不喷火zZ,https://douyu.445569.xyz/live/9437298
 龙视开心麻花街,https://douyu.445569.xyz/live/9374862
 龙馍馍UP,https://douyu.445569.xyz/live/1717648
+三七电影V,https://mursor.ottiptv.cc/douyu/9457792
+大大大橙子u,https://mursor.ottiptv.cc/douyu/7537881
+大米饭影视,https://mursor.ottiptv.cc/douyu/9824094
+大荒电影,https://mursor.ottiptv.cc/douyu/3508538
+奇光主播,https://mursor.ottiptv.cc/douyu/8009547
+武侠剧场,https://mursor.ottiptv.cc/douyu/9285904
+电影小班长,https://mursor.ottiptv.cc/douyu/549693
+鹏友说电影·斗鱼,https://mursor.ottiptv.cc/douyu/9445244
 YY一起看·国内直连,#genre#
 超精彩武打场景,https://www.goodiptv.club/yy/1354936131
 地下交通站,https://mursor.ottiptv.cc/yy/1353428972
