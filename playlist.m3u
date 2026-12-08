@@ -2038,6 +2038,8 @@ http://aktv_stream1.m16tv.cfd/stream/aktv3/zoomoo/AKTV.m3u8
 https://caonima.898757.xyz/l/iRlImdn-lF3ILSYKRRcGnSoNjT4PK3OMBhztd42iUFuJNu-UA5JMeoCsiA_-mI2z/index.m3u8
 #EXTINF:-1 tvg-id="ZooMoo" tvg-name="ZooMoo" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zoomoo.png" vpn="1",ZooMoo
 https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id=ZOO
+#EXTINF:-1 tvg-id="ZooMoo" tvg-name="ZooMoo" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zoomoo.png" vpn="1",ZooMoo
+http://caonima.898757.xyz/l/iRlImdn-lF3ILSYKRRcGnSoNjT4PK3OMBhztd42iUFuJNu-UA5JMeoCsiA_-mI2z/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nickelodeon.png" vpn="1",Nickelodeon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nickelodeon.png" vpn="1",Nickelodeon
@@ -39646,6 +39648,8 @@ https://caonima.898757.xyz/l/EnRxsaXLQXjkDL4S5WBL4HowkSzdAOfWr1lzXB8QgDSvgNHOLEJ
 https://smt.goiptv.us.ci/CGTN/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cgtn.png",CGTN
 http://0472.org/hls/cgtn.m3u8#http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cgtn.png",CGTN
+https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8
 #EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cgtnfayu.png",CGTN法语
 http://mg.cttv.vip/609006476
 #EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cgtnfayu.png",CGTN法语
@@ -61960,6 +61964,8 @@ http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199
 http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199b7657c8eb88f07-1.m3u8?shandd
 #EXTINF:-1 tvg-id="烟台新闻综合" tvg-name="烟台新闻综合" group-title="山东" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1791.png",烟台新闻综合
 http://144.255.31.42:6688/udp/239.21.1.116:5002
+#EXTINF:-1 tvg-id="烟台新闻综合" tvg-name="烟台新闻综合" group-title="山东" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1791.png",烟台新闻综合
+http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8
 #EXTINF:-1 tvg-id="烟台经济科技" tvg-name="烟台经济科技" group-title="山东" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1792.png",烟台经济科技
 http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8?shandd#http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8
 #EXTINF:-1 tvg-id="烟台经济科技" tvg-name="烟台经济科技" group-title="山东" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1792.png",烟台经济科技
@@ -63332,6 +63338,8 @@ https://live.lalifeier.eu.org/sztv/szse.m3u8?t=1744579346&key=cf3dd079e1cddbd18c
 http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" group-title="少儿" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2024.png",深圳少儿
 http://8.218.49.207:9999/yisz.php?id=szse
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" group-title="少儿" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2024.png",深圳少儿
+http://gmxw.7766.org:808/hls/157/index.m3u8
 #EXTINF:-1 tvg-id="卡酷卡通" tvg-name="卡酷卡通" group-title="少儿" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2026.png",卡酷卡通
 http://221.7.175.154:8445/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="卡酷卡通" tvg-name="卡酷卡通" group-title="少儿" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2026.png",卡酷卡通
@@ -68002,6 +68010,8 @@ https://live.lalifeier.eu.org/sztv/szdsj.m3u8?t=1744579346&key=04df111321beb5313
 http://183.11.239.36:808/hls/141/index.m3u8
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" group-title="🇨🇳 广东频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2934.png",深圳电视剧
 http://8.218.49.207:9999/yisz.php?id=szdsj
+#EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" group-title="🇨🇳 广东频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2934.png",深圳电视剧
+http://gmxw.7766.org:808/hls/141/index.m3u8
 #EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" group-title="🇨🇳 广东频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2935.png",第一剧场
 http://47.97.252.137:8088/daili/dyjc.m3u8?line=0
 #EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" group-title="🇨🇳 广东频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_2935.png",第一剧场
@@ -86176,8 +86186,6 @@ https://douyu.445569.xyz/live/4049310
 https://goodiptv.club/douyu/4049310
 #EXTINF:-1 tvg-id="ANJONI小玖-晚上好呀 90999" tvg-name="ANJONI小玖-晚上好呀 90999" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_6266000.jpg",ANJONI小玖-晚上好呀 90999
 https://douyu.445569.xyz/live/6266000
-#EXTINF:-1 tvg-id="ANJONI小玖-晚上好呀 90999" tvg-name="ANJONI小玖-晚上好呀 90999" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_6266000.jpg",ANJONI小玖-晚上好呀 90999
-https://baheyi.pages.dev/douyu/6266000
 #EXTINF:-1 tvg-id="Acer丶宏正" tvg-name="Acer丶宏正" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_10670244.jpg",Acer丶宏正
 https://douyu.445569.xyz/live/10670244
 #EXTINF:-1 tvg-id="Acer丶宏正" tvg-name="Acer丶宏正" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_10670244.jpg",Acer丶宏正
@@ -86612,6 +86620,8 @@ https://douyu.445569.xyz/live/3617935
 https://goodiptv.club/douyu/3617935
 #EXTINF:-1 tvg-id="YAQ一再遇佳人-初次相见，恰似久别重逢！" tvg-name="YAQ一再遇佳人-初次相见，恰似久别重逢！" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_7892580.jpg",YAQ一再遇佳人-初次相见，恰似久别重逢！
 https://douyu.445569.xyz/live/7892580
+#EXTINF:-1 tvg-id="YAQ一再遇佳人-初次相见，恰似久别重逢！" tvg-name="YAQ一再遇佳人-初次相见，恰似久别重逢！" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_7892580.jpg",YAQ一再遇佳人-初次相见，恰似久别重逢！
+https://baheyi.pages.dev/douyu/7892580
 #EXTINF:-1 tvg-id="YAQ一少女公式-距离0.01km点歌/歌厅互动" tvg-name="YAQ一少女公式-距离0.01km点歌/歌厅互动" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_10920047.jpg",YAQ一少女公式-距离0.01km点歌/歌厅互动
 https://douyu.445569.xyz/live/10920047
 #EXTINF:-1 tvg-id="YAQ一恰好心动-所有的好，都不如刚刚好！！！" tvg-name="YAQ一恰好心动-所有的好，都不如刚刚好！！！" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_4016775.jpg",YAQ一恰好心动-所有的好，都不如刚刚好！！！
@@ -87266,6 +87276,8 @@ https://goodiptv.club/huya/23728665
 https://huyazhibo.de5.net/?id=23728665
 #EXTINF:-1 tvg-id="主播帝王-帝帝的游戏时间" tvg-name="主播帝王-帝帝的游戏时间" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_731252.jpg",主播帝王-帝帝的游戏时间
 https://douyu.445569.xyz/live/731252
+#EXTINF:-1 tvg-id="主播帝王-帝帝的游戏时间" tvg-name="主播帝王-帝帝的游戏时间" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_731252.jpg",主播帝王-帝帝的游戏时间
+https://baheyi.pages.dev/douyu/731252
 #EXTINF:-1 tvg-id="主播拍个肚皮" tvg-name="主播拍个肚皮" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_9387499.jpg",主播拍个肚皮
 https://douyu.445569.xyz/live/9387499
 #EXTINF:-1 tvg-id="主播拍个肚皮" tvg-name="主播拍个肚皮" group-title="斗鱼一起看·国内直连" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/douyu_9387499.jpg",主播拍个肚皮
@@ -87746,6 +87758,8 @@ https://goodiptv.club/huya/20969112
 https://huyazhibo.de5.net/?id=20969112
 #EXTINF:-1 tvg-id="八卦象棋大师-2026年二代闭关锁☞布局开战。" tvg-name="八卦象棋大师-2026年二代闭关锁☞布局开战。" group-title="斗鱼一起看·国内直连",八卦象棋大师-2026年二代闭关锁☞布局开战。
 https://douyu.445569.xyz/live/851040
+#EXTINF:-1 tvg-id="八卦象棋大师-2026年二代闭关锁☞布局开战。" tvg-name="八卦象棋大师-2026年二代闭关锁☞布局开战。" group-title="斗鱼一起看·国内直连",八卦象棋大师-2026年二代闭关锁☞布局开战。
+https://baheyi.pages.dev/douyu/851040
 #EXTINF:-1 tvg-id="八幡老师1" tvg-name="八幡老师1" group-title="斗鱼一起看·国内直连",八幡老师1
 https://douyu.445569.xyz/live/9272043
 #EXTINF:-1 tvg-id="八幡老师1" tvg-name="八幡老师1" group-title="斗鱼一起看·国内直连",八幡老师1
@@ -87922,6 +87936,8 @@ https://goodiptv.club/douyu/9489079
 https://douyu.445569.xyz/live/1034713
 #EXTINF:-1 tvg-id="初一rr-你会不会突然出现 12593594" tvg-name="初一rr-你会不会突然出现 12593594" group-title="斗鱼一起看·国内直连",初一rr-你会不会突然出现 12593594
 https://douyu.445569.xyz/live/12593594
+#EXTINF:-1 tvg-id="初一rr-你会不会突然出现 12593594" tvg-name="初一rr-你会不会突然出现 12593594" group-title="斗鱼一起看·国内直连",初一rr-你会不会突然出现 12593594
+https://baheyi.pages.dev/douyu/12593594
 #EXTINF:-1 tvg-id="初心" tvg-name="初心" group-title="虎牙一起看·国内直连",初心
 https://goodiptv.club/huya/11352941
 #EXTINF:-1 tvg-id="初心" tvg-name="初心" group-title="虎牙一起看·国内直连",初心
@@ -87958,6 +87974,8 @@ https://douyu.445569.xyz/live/9550226
 https://goodiptv.club/douyu/9550226
 #EXTINF:-1 tvg-id="刷白-每日乱杀秀" tvg-name="刷白-每日乱杀秀" group-title="斗鱼一起看·国内直连",刷白-每日乱杀秀
 https://douyu.445569.xyz/live/474669
+#EXTINF:-1 tvg-id="刷白-每日乱杀秀" tvg-name="刷白-每日乱杀秀" group-title="斗鱼一起看·国内直连",刷白-每日乱杀秀
+https://baheyi.pages.dev/douyu/474669
 #EXTINF:-1 tvg-id="刺激！国外战争" tvg-name="刺激！国外战争" group-title="YY一起看·国内直连",刺激！国外战争
 https://live.metshop.top/yy/1354936142
 #EXTINF:-1 tvg-id="前沿旅行社" tvg-name="前沿旅行社" group-title="虎牙一起看·国内直连",前沿旅行社
@@ -88222,8 +88240,6 @@ https://huyazhibo.de5.net/?id=30296754
 https://douyu.445569.xyz/live/9768802
 #EXTINF:-1 tvg-id="南枫阿i-来这里起飞就好了" tvg-name="南枫阿i-来这里起飞就好了" group-title="斗鱼一起看·国内直连",南枫阿i-来这里起飞就好了
 https://douyu.445569.xyz/live/3436094
-#EXTINF:-1 tvg-id="南枫阿i-来这里起飞就好了" tvg-name="南枫阿i-来这里起飞就好了" group-title="斗鱼一起看·国内直连",南枫阿i-来这里起飞就好了
-https://baheyi.pages.dev/douyu/3436094
 #EXTINF:-1 tvg-id="南跃-俊轩" tvg-name="南跃-俊轩" group-title="虎牙一起看·国内直连",南跃-俊轩
 https://goodiptv.club/huya/10299733
 #EXTINF:-1 tvg-id="南跃-俊轩" tvg-name="南跃-俊轩" group-title="虎牙一起看·国内直连",南跃-俊轩
@@ -88238,6 +88254,8 @@ https://mursor.ottiptv.cc/douyu/9561992
 https://douyu.445569.xyz/live/10939764
 #EXTINF:-1 tvg-id="卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路" tvg-name="卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路" group-title="斗鱼一起看·国内直连",卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路
 https://douyu.445569.xyz/live/10799022
+#EXTINF:-1 tvg-id="卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路" tvg-name="卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路" group-title="斗鱼一起看·国内直连",卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路
+https://baheyi.pages.dev/douyu/10799022
 #EXTINF:-1 tvg-id="卡司一遇见-一个全是少女甜妹的直播间" tvg-name="卡司一遇见-一个全是少女甜妹的直播间" group-title="斗鱼一起看·国内直连",卡司一遇见-一个全是少女甜妹的直播间
 https://douyu.445569.xyz/live/7766407
 #EXTINF:-1 tvg-id="卡密密尼" tvg-name="卡密密尼" group-title="斗鱼一起看·国内直连",卡密密尼
@@ -89290,6 +89308,8 @@ https://goodiptv.club/yy/1382749912
 https://live.metshop.top/yy/1382749912
 #EXTINF:-1 tvg-id="奈斯六一-天青色.等烟雨" tvg-name="奈斯六一-天青色.等烟雨" group-title="斗鱼一起看·国内直连",奈斯六一-天青色.等烟雨
 https://douyu.445569.xyz/live/6795737
+#EXTINF:-1 tvg-id="奈斯六一-天青色.等烟雨" tvg-name="奈斯六一-天青色.等烟雨" group-title="斗鱼一起看·国内直连",奈斯六一-天青色.等烟雨
+https://baheyi.pages.dev/douyu/4822328
 #EXTINF:-1 tvg-id="奥莉很努力呀-夜游哥时代激情澎湃！！10665467" tvg-name="奥莉很努力呀-夜游哥时代激情澎湃！！10665467" group-title="斗鱼一起看·国内直连",奥莉很努力呀-夜游哥时代激情澎湃！！10665467
 https://douyu.445569.xyz/live/10665467
 #EXTINF:-1 tvg-id="女团社颜老师" tvg-name="女团社颜老师" group-title="斗鱼一起看·国内直连",女团社颜老师
@@ -89494,6 +89514,8 @@ https://goodiptv.club/huya/30580116
 https://huyazhibo.de5.net/?id=30580116
 #EXTINF:-1 tvg-id="宋77o-ˇ ❤可爱要加冰，爱7要走心yo" tvg-name="宋77o-ˇ ❤可爱要加冰，爱7要走心yo" group-title="斗鱼一起看·国内直连",宋77o-ˇ ❤可爱要加冰，爱7要走心yo
 https://douyu.445569.xyz/live/4822328
+#EXTINF:-1 tvg-id="宋77o-ˇ ❤可爱要加冰，爱7要走心yo" tvg-name="宋77o-ˇ ❤可爱要加冰，爱7要走心yo" group-title="斗鱼一起看·国内直连",宋77o-ˇ ❤可爱要加冰，爱7要走心yo
+https://baheyi.pages.dev/douyu/4822328
 #EXTINF:-1 tvg-id="宋丹是鸟人-鸟、带水友吃饭" tvg-name="宋丹是鸟人-鸟、带水友吃饭" group-title="斗鱼一起看·国内直连",宋丹是鸟人-鸟、带水友吃饭
 https://douyu.445569.xyz/live/535049
 #EXTINF:-1 tvg-id="宋小宝小品合集" tvg-name="宋小宝小品合集" group-title="YY一起看·国内直连" vpn="1",宋小宝小品合集
@@ -89514,6 +89536,8 @@ https://douyu.445569.xyz/live/3828157
 https://douyu.445569.xyz/live/8744910
 #EXTINF:-1 tvg-id="官派丨两情相悦-【斗鱼官方】24小时派单二厅" tvg-name="官派丨两情相悦-【斗鱼官方】24小时派单二厅" group-title="斗鱼一起看·国内直连",官派丨两情相悦-【斗鱼官方】24小时派单二厅
 https://douyu.445569.xyz/live/8514651
+#EXTINF:-1 tvg-id="官派丨两情相悦-【斗鱼官方】24小时派单二厅" tvg-name="官派丨两情相悦-【斗鱼官方】24小时派单二厅" group-title="斗鱼一起看·国内直连",官派丨两情相悦-【斗鱼官方】24小时派单二厅
+https://baheyi.pages.dev/douyu/8514651
 #EXTINF:-1 tvg-id="定海路老夫子" tvg-name="定海路老夫子" group-title="虎牙一起看·国内直连",定海路老夫子
 https://goodiptv.club/huya/26355770
 #EXTINF:-1 tvg-id="定海路老夫子" tvg-name="定海路老夫子" group-title="虎牙一起看·国内直连",定海路老夫子
@@ -89618,6 +89642,8 @@ https://douyu.445569.xyz/live/9368016
 https://goodiptv.club/douyu/9368016
 #EXTINF:-1 tvg-id="小乐碎片-钻石双倍嘻嘻哈哈" tvg-name="小乐碎片-钻石双倍嘻嘻哈哈" group-title="斗鱼一起看·国内直连",小乐碎片-钻石双倍嘻嘻哈哈
 https://douyu.445569.xyz/live/9680646
+#EXTINF:-1 tvg-id="小乐碎片-钻石双倍嘻嘻哈哈" tvg-name="小乐碎片-钻石双倍嘻嘻哈哈" group-title="斗鱼一起看·国内直连",小乐碎片-钻石双倍嘻嘻哈哈
+https://baheyi.pages.dev/douyu/9680646
 #EXTINF:-1 tvg-id="小乔观影" tvg-name="小乔观影" group-title="虎牙一起看·国内直连",小乔观影
 https://goodiptv.club/huya/31014063
 #EXTINF:-1 tvg-id="小乔观影" tvg-name="小乔观影" group-title="虎牙一起看·国内直连",小乔观影
@@ -89658,8 +89684,6 @@ https://www.goodiptv.club/yy/1354930225
 https://douyu.445569.xyz/live/12869858
 #EXTINF:-1 tvg-id="小冉冉y-祝5220和5220的哥哥们天天开心" tvg-name="小冉冉y-祝5220和5220的哥哥们天天开心" group-title="斗鱼一起看·国内直连",小冉冉y-祝5220和5220的哥哥们天天开心
 https://douyu.445569.xyz/live/10060909
-#EXTINF:-1 tvg-id="小冉冉y-祝5220和5220的哥哥们天天开心" tvg-name="小冉冉y-祝5220和5220的哥哥们天天开心" group-title="斗鱼一起看·国内直连",小冉冉y-祝5220和5220的哥哥们天天开心
-https://baheyi.pages.dev/douyu/10060909
 #EXTINF:-1 tvg-id="小刚学长o" tvg-name="小刚学长o" group-title="斗鱼一起看·国内直连",小刚学长o
 https://douyu.445569.xyz/live/9701497
 #EXTINF:-1 tvg-id="小刚学长o" tvg-name="小刚学长o" group-title="斗鱼一起看·国内直连",小刚学长o
@@ -89896,8 +89920,6 @@ https://huyazhibo.de5.net/?id=20985832
 https://mursor.ottiptv.cc/huya/20985832
 #EXTINF:-1 tvg-id="小美佳呀-大王你今天想我了吗" tvg-name="小美佳呀-大王你今天想我了吗" group-title="斗鱼一起看·国内直连",小美佳呀-大王你今天想我了吗
 https://douyu.445569.xyz/live/10106809
-#EXTINF:-1 tvg-id="小美佳呀-大王你今天想我了吗" tvg-name="小美佳呀-大王你今天想我了吗" group-title="斗鱼一起看·国内直连",小美佳呀-大王你今天想我了吗
-https://baheyi.pages.dev/douyu/10106809
 #EXTINF:-1 tvg-id="小羽毛Oo-南宁我来啦" tvg-name="小羽毛Oo-南宁我来啦" group-title="斗鱼一起看·国内直连",小羽毛Oo-南宁我来啦
 https://douyu.445569.xyz/live/12828810
 #EXTINF:-1 tvg-id="小胖子呀丶-那还说啥了 祝你天天开心呗" tvg-name="小胖子呀丶-那还说啥了 祝你天天开心呗" group-title="斗鱼一起看·国内直连",小胖子呀丶-那还说啥了 祝你天天开心呗
@@ -90224,6 +90246,8 @@ https://mursor.ottiptv.cc/huya/30438843
 https://douyu.445569.xyz/live/6717704
 #EXTINF:-1 tvg-id="崽崽zaizaiya-12月05生日啦~8821062" tvg-name="崽崽zaizaiya-12月05生日啦~8821062" group-title="斗鱼一起看·国内直连",崽崽zaizaiya-12月05生日啦~8821062
 https://douyu.445569.xyz/live/8821062
+#EXTINF:-1 tvg-id="崽崽zaizaiya-12月05生日啦~8821062" tvg-name="崽崽zaizaiya-12月05生日啦~8821062" group-title="斗鱼一起看·国内直连",崽崽zaizaiya-12月05生日啦~8821062
+https://baheyi.pages.dev/douyu/8821062
 #EXTINF:-1 tvg-id="崽崽撩电影" tvg-name="崽崽撩电影" group-title="斗鱼一起看·国内直连",崽崽撩电影
 https://douyu.445569.xyz/live/8325511
 #EXTINF:-1 tvg-id="崽崽撩电影" tvg-name="崽崽撩电影" group-title="斗鱼一起看·国内直连",崽崽撩电影
@@ -90410,8 +90434,6 @@ https://douyu.445569.xyz/live/9371308
 https://goodiptv.club/douyu/9371308
 #EXTINF:-1 tvg-id="徐不快乐-祝你天天开心7300160" tvg-name="徐不快乐-祝你天天开心7300160" group-title="斗鱼一起看·国内直连",徐不快乐-祝你天天开心7300160
 https://douyu.445569.xyz/live/7300160
-#EXTINF:-1 tvg-id="徐不快乐-祝你天天开心7300160" tvg-name="徐不快乐-祝你天天开心7300160" group-title="斗鱼一起看·国内直连",徐不快乐-祝你天天开心7300160
-https://baheyi.pages.dev/douyu/7300160
 #EXTINF:-1 tvg-id="徐大sao" tvg-name="徐大sao" group-title="斗鱼一起看·国内直连",徐大sao
 https://douyu.445569.xyz/live/7107176
 #EXTINF:-1 tvg-id="徐大sao" tvg-name="徐大sao" group-title="斗鱼一起看·国内直连",徐大sao
@@ -91180,6 +91202,8 @@ https://goodiptv.club/huya/23652238
 https://huyazhibo.de5.net/?id=23652238
 #EXTINF:-1 tvg-id="易惜文O-小事化面包 大事化蛋糕" tvg-name="易惜文O-小事化面包 大事化蛋糕" group-title="斗鱼一起看·国内直连",易惜文O-小事化面包 大事化蛋糕
 https://douyu.445569.xyz/live/11518380
+#EXTINF:-1 tvg-id="易惜文O-小事化面包 大事化蛋糕" tvg-name="易惜文O-小事化面包 大事化蛋糕" group-title="斗鱼一起看·国内直连",易惜文O-小事化面包 大事化蛋糕
+https://baheyi.pages.dev/douyu/11518380
 #EXTINF:-1 tvg-id="易说影视" tvg-name="易说影视" group-title="斗鱼一起看·国内直连",易说影视
 https://douyu.445569.xyz/live/10859591
 #EXTINF:-1 tvg-id="易说影视" tvg-name="易说影视" group-title="斗鱼一起看·国内直连",易说影视
@@ -91708,6 +91732,8 @@ https://douyu.445569.xyz/live/9568196
 https://goodiptv.club/douyu/9568196
 #EXTINF:-1 tvg-id="桐桐ove-我觉得这个时候你该想我了~" tvg-name="桐桐ove-我觉得这个时候你该想我了~" group-title="斗鱼一起看·国内直连",桐桐ove-我觉得这个时候你该想我了~
 https://douyu.445569.xyz/live/12897975
+#EXTINF:-1 tvg-id="桐桐ove-我觉得这个时候你该想我了~" tvg-name="桐桐ove-我觉得这个时候你该想我了~" group-title="斗鱼一起看·国内直连",桐桐ove-我觉得这个时候你该想我了~
+https://baheyi.pages.dev/douyu/12897975
 #EXTINF:-1 tvg-id="梁梦丶丶-竞技场最有办法的直播间" tvg-name="梁梦丶丶-竞技场最有办法的直播间" group-title="斗鱼一起看·国内直连",梁梦丶丶-竞技场最有办法的直播间
 https://douyu.445569.xyz/live/10325378
 #EXTINF:-1 tvg-id="梁糕糕-蓝色星原公测啦~" tvg-name="梁糕糕-蓝色星原公测啦~" group-title="斗鱼一起看·国内直连",梁糕糕-蓝色星原公测啦~
@@ -91788,8 +91814,6 @@ https://huyazhibo.de5.net/?id=30626082
 https://douyu.445569.xyz/live/5852816
 #EXTINF:-1 tvg-id="橘猫酱R-有没有心软的神宠我！" tvg-name="橘猫酱R-有没有心软的神宠我！" group-title="斗鱼一起看·国内直连",橘猫酱R-有没有心软的神宠我！
 https://douyu.445569.xyz/live/5516960
-#EXTINF:-1 tvg-id="橘猫酱R-有没有心软的神宠我！" tvg-name="橘猫酱R-有没有心软的神宠我！" group-title="斗鱼一起看·国内直连",橘猫酱R-有没有心软的神宠我！
-https://baheyi.pages.dev/douyu/5516960
 #EXTINF:-1 tvg-id="橘癫疯Oswald" tvg-name="橘癫疯Oswald" group-title="斗鱼一起看·国内直连",橘癫疯Oswald
 https://douyu.445569.xyz/live/8793544
 #EXTINF:-1 tvg-id="橘癫疯Oswald" tvg-name="橘癫疯Oswald" group-title="斗鱼一起看·国内直连",橘癫疯Oswald
@@ -92468,6 +92492,8 @@ https://goodiptv.club/huya/30995188
 https://huyazhibo.de5.net/?id=30995188
 #EXTINF:-1 tvg-id="爱吃鱼的石原-OB一下游戏之夜！！！" tvg-name="爱吃鱼的石原-OB一下游戏之夜！！！" group-title="斗鱼一起看·国内直连",爱吃鱼的石原-OB一下游戏之夜！！！
 https://douyu.445569.xyz/live/921393
+#EXTINF:-1 tvg-id="爱吃鱼的石原-OB一下游戏之夜！！！" tvg-name="爱吃鱼的石原-OB一下游戏之夜！！！" group-title="斗鱼一起看·国内直连",爱吃鱼的石原-OB一下游戏之夜！！！
+https://baheyi.pages.dev/douyu/921393
 #EXTINF:-1 tvg-id="爱在璀璨时" tvg-name="爱在璀璨时" group-title="YY一起看·国内直连" vpn="1",爱在璀璨时
 https://goodiptv.club/yy/1354926671
 #EXTINF:-1 tvg-id="爱在璀璨时" tvg-name="爱在璀璨时" group-title="YY一起看·国内直连" vpn="1",爱在璀璨时
@@ -92506,6 +92532,8 @@ https://douyu.445569.xyz/live/7560043
 https://douyu.445569.xyz/live/60619
 #EXTINF:-1 tvg-id="爱约一青花瓷-进入领取肤白貌美女友" tvg-name="爱约一青花瓷-进入领取肤白貌美女友" group-title="斗鱼一起看·国内直连",爱约一青花瓷-进入领取肤白貌美女友
 https://douyu.445569.xyz/live/171
+#EXTINF:-1 tvg-id="爱约一青花瓷-进入领取肤白貌美女友" tvg-name="爱约一青花瓷-进入领取肤白貌美女友" group-title="斗鱼一起看·国内直连",爱约一青花瓷-进入领取肤白貌美女友
+https://baheyi.pages.dev/douyu/171
 #EXTINF:-1 tvg-id="爱讲神话的小志" tvg-name="爱讲神话的小志" group-title="斗鱼一起看·国内直连",爱讲神话的小志
 https://douyu.445569.xyz/live/9495613
 #EXTINF:-1 tvg-id="爱讲神话的小志" tvg-name="爱讲神话的小志" group-title="斗鱼一起看·国内直连",爱讲神话的小志
@@ -93140,6 +93168,8 @@ https://mursor.ottiptv.cc/yy/1382736836
 https://douyu.445569.xyz/live/5888447
 #EXTINF:-1 tvg-id="祈风1v9-国服第一VN！一个打八百多个！" tvg-name="祈风1v9-国服第一VN！一个打八百多个！" group-title="斗鱼一起看·国内直连",祈风1v9-国服第一VN！一个打八百多个！
 https://douyu.445569.xyz/live/8302
+#EXTINF:-1 tvg-id="祈风1v9-国服第一VN！一个打八百多个！" tvg-name="祈风1v9-国服第一VN！一个打八百多个！" group-title="斗鱼一起看·国内直连",祈风1v9-国服第一VN！一个打八百多个！
+https://baheyi.pages.dev/douyu/8302
 #EXTINF:-1 tvg-id="祝晓晗" tvg-name="祝晓晗" group-title="斗鱼一起看·国内直连",祝晓晗
 https://douyu.445569.xyz/live/9575293
 #EXTINF:-1 tvg-id="祝晓晗" tvg-name="祝晓晗" group-title="斗鱼一起看·国内直连",祝晓晗
@@ -94016,6 +94046,8 @@ https://huyazhibo.de5.net/?id=29465872
 https://mursor.ottiptv.cc/huya/29465872
 #EXTINF:-1 tvg-id="菜刀三国杀-四个新武将！搞起！" tvg-name="菜刀三国杀-四个新武将！搞起！" group-title="斗鱼一起看·国内直连",菜刀三国杀-四个新武将！搞起！
 https://douyu.445569.xyz/live/160504
+#EXTINF:-1 tvg-id="菜刀三国杀-四个新武将！搞起！" tvg-name="菜刀三国杀-四个新武将！搞起！" group-title="斗鱼一起看·国内直连",菜刀三国杀-四个新武将！搞起！
+https://baheyi.pages.dev/douyu/160504
 #EXTINF:-1 tvg-id="菜团丶翘翘-终于可以原神启动了" tvg-name="菜团丶翘翘-终于可以原神启动了" group-title="斗鱼一起看·国内直连",菜团丶翘翘-终于可以原神启动了
 https://douyu.445569.xyz/live/12270500
 #EXTINF:-1 tvg-id="菟菟萌酱-菟菟萌酱原创技术治愈屋" tvg-name="菟菟萌酱-菟菟萌酱原创技术治愈屋" group-title="斗鱼一起看·国内直连",菟菟萌酱-菟菟萌酱原创技术治愈屋
@@ -94040,8 +94072,6 @@ https://goodiptv.club/huya/31254142
 https://huyazhibo.de5.net/?id=31254142
 #EXTINF:-1 tvg-id="萌主吖l-你会不会突然的出现吖" tvg-name="萌主吖l-你会不会突然的出现吖" group-title="斗鱼一起看·国内直连",萌主吖l-你会不会突然的出现吖
 https://douyu.445569.xyz/live/8775667
-#EXTINF:-1 tvg-id="萌主吖l-你会不会突然的出现吖" tvg-name="萌主吖l-你会不会突然的出现吖" group-title="斗鱼一起看·国内直连",萌主吖l-你会不会突然的出现吖
-https://baheyi.pages.dev/douyu/8775667
 #EXTINF:-1 tvg-id="萌宠妙妙屋" tvg-name="萌宠妙妙屋" group-title="斗鱼一起看·国内直连",萌宠妙妙屋
 https://douyu.445569.xyz/live/8653533
 #EXTINF:-1 tvg-id="萌宠妙妙屋" tvg-name="萌宠妙妙屋" group-title="斗鱼一起看·国内直连",萌宠妙妙屋
@@ -94094,6 +94124,8 @@ https://douyu.445569.xyz/live/9412287
 https://goodiptv.club/douyu/9412287
 #EXTINF:-1 tvg-id="蒙宝M-念念不忘必有回响~ ~" tvg-name="蒙宝M-念念不忘必有回响~ ~" group-title="斗鱼一起看·国内直连",蒙宝M-念念不忘必有回响~ ~
 https://douyu.445569.xyz/live/6629668
+#EXTINF:-1 tvg-id="蒙宝M-念念不忘必有回响~ ~" tvg-name="蒙宝M-念念不忘必有回响~ ~" group-title="斗鱼一起看·国内直连",蒙宝M-念念不忘必有回响~ ~
+https://baheyi.pages.dev/douyu/6629668
 #EXTINF:-1 tvg-id="蒲公英电影" tvg-name="蒲公英电影" group-title="虎牙一起看·国内直连",蒲公英电影
 https://goodiptv.club/huya/28806637
 #EXTINF:-1 tvg-id="蒲公英电影" tvg-name="蒲公英电影" group-title="虎牙一起看·国内直连",蒲公英电影
@@ -94336,6 +94368,8 @@ https://douyu.445569.xyz/live/9721338
 https://goodiptv.club/douyu/9721338
 #EXTINF:-1 tvg-id="诗礼礼y-主播只是想过个五星又有什么错呢~" tvg-name="诗礼礼y-主播只是想过个五星又有什么错呢~" group-title="斗鱼一起看·国内直连",诗礼礼y-主播只是想过个五星又有什么错呢~
 https://douyu.445569.xyz/live/12832629
+#EXTINF:-1 tvg-id="诗礼礼y-主播只是想过个五星又有什么错呢~" tvg-name="诗礼礼y-主播只是想过个五星又有什么错呢~" group-title="斗鱼一起看·国内直连",诗礼礼y-主播只是想过个五星又有什么错呢~
+https://baheyi.pages.dev/douyu/12832629
 #EXTINF:-1 tvg-id="诗语墨" tvg-name="诗语墨" group-title="虎牙一起看·国内直连",诗语墨
 https://goodiptv.club/huya/30312383
 #EXTINF:-1 tvg-id="诗语墨" tvg-name="诗语墨" group-title="虎牙一起看·国内直连",诗语墨
@@ -94560,6 +94594,8 @@ https://douyu.445569.xyz/live/11629234
 https://douyu.445569.xyz/live/12798406
 #EXTINF:-1 tvg-id="软萌宁宝-和平集市精英手册小店" tvg-name="软萌宁宝-和平集市精英手册小店" group-title="斗鱼一起看·国内直连",软萌宁宝-和平集市精英手册小店
 https://douyu.445569.xyz/live/5717917
+#EXTINF:-1 tvg-id="软萌宁宝-和平集市精英手册小店" tvg-name="软萌宁宝-和平集市精英手册小店" group-title="斗鱼一起看·国内直连",软萌宁宝-和平集市精英手册小店
+https://baheyi.pages.dev/douyu/5717917
 #EXTINF:-1 tvg-id="软软糯糯奶糖-粉丝牌免费帮肝" tvg-name="软软糯糯奶糖-粉丝牌免费帮肝" group-title="斗鱼一起看·国内直连",软软糯糯奶糖-粉丝牌免费帮肝
 https://douyu.445569.xyz/live/12647295
 #EXTINF:-1 tvg-id="软软糯糯暖暖" tvg-name="软软糯糯暖暖" group-title="虎牙一起看·国内直连",软软糯糯暖暖
@@ -95126,6 +95162,8 @@ https://goodiptv.club/douyu/9568700
 https://mursor.ottiptv.cc/douyu/9568700
 #EXTINF:-1 tvg-id="雨晨in-国服野射双区有位缺号打" tvg-name="雨晨in-国服野射双区有位缺号打" group-title="斗鱼一起看·国内直连",雨晨in-国服野射双区有位缺号打
 https://douyu.445569.xyz/live/7672810
+#EXTINF:-1 tvg-id="雨晨in-国服野射双区有位缺号打" tvg-name="雨晨in-国服野射双区有位缺号打" group-title="斗鱼一起看·国内直连",雨晨in-国服野射双区有位缺号打
+https://baheyi.pages.dev/douyu/7672810
 #EXTINF:-1 tvg-id="雨燕体育直播" tvg-name="雨燕体育直播" group-title="虎牙一起看·国内直连",雨燕体育直播
 https://goodiptv.club/huya/29982618
 #EXTINF:-1 tvg-id="雨燕体育直播" tvg-name="雨燕体育直播" group-title="虎牙一起看·国内直连",雨燕体育直播
@@ -95466,6 +95504,8 @@ https://huyazhibo.de5.net/?id=11352974
 https://mursor.ottiptv.cc/huya/11352974
 #EXTINF:-1 tvg-id="骚易丶-开心每一天..." tvg-name="骚易丶-开心每一天..." group-title="斗鱼一起看·国内直连",骚易丶-开心每一天...
 https://douyu.445569.xyz/live/2207607
+#EXTINF:-1 tvg-id="骚易丶-开心每一天..." tvg-name="骚易丶-开心每一天..." group-title="斗鱼一起看·国内直连",骚易丶-开心每一天...
+https://baheyi.pages.dev/douyu/2207607
 #EXTINF:-1 tvg-id="高攀了这人间1" tvg-name="高攀了这人间1" group-title="斗鱼一起看·国内直连",高攀了这人间1
 https://douyu.445569.xyz/live/9651506
 #EXTINF:-1 tvg-id="高攀了这人间1" tvg-name="高攀了这人间1" group-title="斗鱼一起看·国内直连",高攀了这人间1
@@ -95520,6 +95560,8 @@ https://douyu.445569.xyz/live/11076833
 https://douyu.445569.xyz/live/10238788
 #EXTINF:-1 tvg-id="鱼玥一初遇-这里好运常在！！！" tvg-name="鱼玥一初遇-这里好运常在！！！" group-title="斗鱼一起看·国内直连",鱼玥一初遇-这里好运常在！！！
 https://douyu.445569.xyz/live/12405960
+#EXTINF:-1 tvg-id="鱼玥一初遇-这里好运常在！！！" tvg-name="鱼玥一初遇-这里好运常在！！！" group-title="斗鱼一起看·国内直连",鱼玥一初遇-这里好运常在！！！
+https://baheyi.pages.dev/douyu/12405960
 #EXTINF:-1 tvg-id="鱼玥一心动讯号-全斗鱼最开心的直播间～" tvg-name="鱼玥一心动讯号-全斗鱼最开心的直播间～" group-title="斗鱼一起看·国内直连",鱼玥一心动讯号-全斗鱼最开心的直播间～
 https://douyu.445569.xyz/live/9509418
 #EXTINF:-1 tvg-id="鱼玥一樱花之恋-新厅新遇新恋～" tvg-name="鱼玥一樱花之恋-新厅新遇新恋～" group-title="斗鱼一起看·国内直连",鱼玥一樱花之恋-新厅新遇新恋～
