@@ -2798,6 +2798,8 @@ https://smt.giptv.indevs.in/TV2/playlist.m3u8
 https://caonima.898757.xyz/l/uYHOlE72gH8FOCjOUG0regzz_DbV04MaSmqxvgA1srohknoyv8TnzLxlsvSfSSdG/index.m3u8
 #EXTINF:-1 tvg-id="stream-ccc9906b-85fb-4ba3-aa2e-c5211ff37f93" tvg-name="TV2" group-title="🇲🇾 马来西亚" tvg-logo="https://i.imgur.com/LGEdeyJ.png" vpn="1",TV2
 https://smt.goiptv.us.ci/TV2/playlist.m3u8
+#EXTINF:-1 tvg-id="stream-ccc9906b-85fb-4ba3-aa2e-c5211ff37f93" tvg-name="TV2" group-title="🇲🇾 马来西亚" tvg-logo="https://i.imgur.com/LGEdeyJ.png" vpn="1",TV2
+https://live.mana2.my/Tv2/index.m3u8?auth_key=1745177833-e4f0090e3d3b4ed1b2b4f5df87a24d34-0-d43f8be1
 #EXTINF:-1 tvg-id="stream-800c2b34-dd49-4120-a7cb-0b6d7e3a6a2a" tvg-name="Prima" group-title="🇲🇾 马来西亚" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png" vpn="1",Prima
 http://php.jdshipin.com:8880/smt.php?id=Prima-0
 #EXTINF:-1 tvg-id="stream-800c2b34-dd49-4120-a7cb-0b6d7e3a6a2a" tvg-name="Prima" group-title="🇲🇾 马来西亚" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png" vpn="1",Prima
@@ -52180,6 +52182,8 @@ tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPuPhknnF63Gi
 https://smt.giptv.indevs.in/AEC/playlist.m3u8
 #EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/astroaec.png" vpn="1",Astro AEC
 https://smt.goiptv.us.ci/AEC/playlist.m3u8
+#EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/astroaec.png" vpn="1",Astro AEC
+https://lunerelay1.sylvester.heiyu.space/s/aec/playlist.m3u8
 #EXTINF:-1 tvg-id="欢喜台" tvg-name="欢喜台" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/huanxitai.png",欢喜台
 https://cdn3.indevs.in/stream/live/hxt/
 #EXTINF:-1 tvg-id="欢喜台" tvg-name="欢喜台" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/huanxitai.png",欢喜台
@@ -78004,6 +78008,8 @@ https://cdn3.indevs.in/stream/live/hxt/
 http://23.26.239.95:3599/xsj.php?id=astro-huaheedai
 #EXTINF:-1 tvg-id="tg3-3819" tvg-name="Astro欢喜台" group-title="🇲🇾 马来西亚" vpn="1",Astro欢喜台
 https://smt.1678520.xyz/smt3.2.3.php?id=Huahee
+#EXTINF:-1 tvg-id="tg3-3819" tvg-name="Astro欢喜台" group-title="🇲🇾 马来西亚" vpn="1",Astro欢喜台
+https://lunerelay1.sylvester.heiyu.space/s/hxt/playlist.m3u8
 #EXTINF:-1 tvg-id="tg3-3820" tvg-name="TVB生活台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbshenghuotai.png" vpn="1",TVB生活台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
 #EXTINF:-1 tvg-id="tg3-3820" tvg-name="TVB生活台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbshenghuotai.png" vpn="1",TVB生活台
@@ -79790,8 +79796,10 @@ sop://br4.gmtv.net:80/20865
 sop://br4.gmtv.net:80/23418
 #EXTINF:-1 tvg-id="AEC" tvg-name="AEC" group-title="🇲🇾 马来西亚",AEC
 http://caonima.898757.xyz/l/uU2cj9R4ud-LzKhaLu6jwqW-qg-x4SQnLV2e_8h0p0C24ZT_g1gOhcFEnyxaSnBG/index.m3u8
-#EXTINF:-1 tvg-id="AOD 311" tvg-name="AOD 311" group-title="🇲🇾 马来西亚",AOD 311
+#EXTINF:-1 tvg-id="AOD 311" tvg-name="AOD 311" group-title="🇲🇾 马来西亚" vpn="1",AOD 311
 sop://br4.gmtv.net:80/23419
+#EXTINF:-1 tvg-id="AOD 311" tvg-name="AOD 311" group-title="🇲🇾 马来西亚" vpn="1",AOD 311
+https://lunerelay1.sylvester.heiyu.space/s/aod/playlist.m3u8
 #EXTINF:-1 tvg-id="BADMINTON" tvg-name="BADMINTON" group-title="🇲🇾 马来西亚",BADMINTON
 sop://br4.gmtv.net:80/20561
 #EXTINF:-1 tvg-id="CERIA" tvg-name="CERIA" group-title="🇲🇾 马来西亚",CERIA
@@ -96324,6 +96332,8 @@ tvbus://3ptZLP5jkDTFVCWjkYv1Qg6NxUzgeGYNCutnz5gwdZjBfdLXgf
 http://caonima.898757.xyz/l/11cXOvV0RlscWXfsDHchdG6zT-NyEPmy0sj8RUNhXAWtDs1PsqaAK1QblJVGycla/index.m3u8
 #EXTINF:-1 tvg-id="8TV" tvg-name="8TV" group-title="🇲🇾 马来西亚频道" vpn="1",8TV
 https://cdn6.cc.cd/163189/8tv
+#EXTINF:-1 tvg-id="8TV" tvg-name="8TV" group-title="🇲🇾 马来西亚频道" vpn="1",8TV
+https://lunerelay1.sylvester.heiyu.space/s/8tv/playlist.m3u8
 #EXTINF:-1 tvg-id="新加坡U频道" tvg-name="新加坡U频道" group-title="🇸🇬 新加坡频道" vpn="1",新加坡U频道
 http://xsmt.ccwu.cc/xsmt/smt.php?id=286
 #EXTINF:-1 tvg-id="公视台语" tvg-name="公视台语" group-title="🇹🇼 台湾频道" vpn="1",公视台语
@@ -100576,6 +100586,8 @@ http://50.7.233.114:8278/Channel5HD/playlist.m3u8
 http://50.7.233.114:8278/Channel8HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Astro iQiyi" tvg-name="Astro iQiyi" group-title="🇲🇾 马来西亚频道" vpn="1",Astro iQiyi
 http://50.7.233.114:8278/Qiyi/playlist.m3u8
+#EXTINF:-1 tvg-id="Astro iQiyi" tvg-name="Astro iQiyi" group-title="🇲🇾 马来西亚频道" vpn="1",Astro iQiyi
+https://lunerelay1.sylvester.heiyu.space/s/iqiyi/playlist.m3u8
 #EXTINF:-1 tvg-id="tg4-9897" tvg-name="HBO台湾·影视" group-title="🎬 电影电视剧" vpn="1",HBO台湾·影视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 #EXTINF:-1 tvg-id="tg4-9897" tvg-name="HBO台湾·影视" group-title="🎬 电影电视剧" vpn="1",HBO台湾·影视
@@ -100848,6 +100860,8 @@ https://caonima.898757.xyz/l/P7E0dExX7NlgjfPhNgc_cDgS-Mqk-WdeD8gkp2R2RzBiJsFdCML
 https://caonima.898757.xyz/l/eGwHt0psG5Z6I9y6lk1YPK3yknh4VnFROM_2k8f7cOOJib99F8KcmN2bKapxPHEI/play
 #EXTINF:-1 tvg-id="stream-07287d26-36f7-4d6f-b141-dee2c6132b3d" tvg-name="CW Gold" group-title="🎬 电影频道" vpn="1",CW Gold
 https://caonima.898757.xyz/l/OiWYjd8molSqLAwLzl0KmALRaM71F04ZfHECtvE22vbYFUmpiTyc_VD3SaJ1xa80/play
+#EXTINF:-1 tvg-id="stream-07287d26-36f7-4d6f-b141-dee2c6132b3d" tvg-name="CW Gold" group-title="🎬 电影频道" vpn="1",CW Gold
+https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-5f159d1d-378b-4970-ad6e-1667a141b7c5" tvg-name="Channel Ginga" group-title="🇯🇵 日本频道" vpn="1",Channel Ginga
 https://caonima.898757.xyz/l/kjFnXgBJnm0BPgjZ3BQQ8er1fzuksPXE8VINn909Rmdcijgm9ZtyvAHnpKsXpC0_/play
 #EXTINF:-1 tvg-id="stream-3e9cf6fc-baba-4791-9886-50de30120397" tvg-name="Circle Country" group-title="🇺🇸 美国频道" vpn="1",Circle Country
