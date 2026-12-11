@@ -80198,22 +80198,12 @@ https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.qero4FKiKBll9vtRcbaab9wwqYfJ6BQ4mB_SzeJ7vgNb5N467N8
 #EXTINF:-1 tvg-id="NOW爆谷台" tvg-name="NOW爆谷台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowbaogutai.png" vpn="1",NOW爆谷台
 http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.QtSw8euwB-KLHgUn528vamPIFZSqChnPpV7BqCj50Zdkapm9IN4
-#EXTINF:-1 tvg-id="HBO Family Taiwan" tvg-name="HBO Family Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbofamilytaiwan.png",HBO Family Taiwan
-http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
-#EXTINF:-1 tvg-id="HBO Family Taiwan" tvg-name="HBO Family Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbofamilytaiwan.png",HBO Family Taiwan
-https://dookeela.live/live-tv/hbo-family
-#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
-http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
-#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
-https://liveorigin01.hbogoasia.com:8443/origin/live/main/HBO/index.m3u8
-#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
-https://dookeela.live/live-tv/hbo
-#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
-http://61.221.81.93:8078/hls/23/80/hbo.m3u8
-#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
-http://xsmt.ccwu.cc/xsmt/smt.php?id=898
-#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾頻道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
-http://45.38.60.54:21012/lr/dLQ2dLm7jWyrVWy9ZNSNVrfOVCsIVCel6iIMdN0h/playlist.m3u8?cu=881505fa&cd=b0bd86e1&cp=bfffa527&cn=0cf7213d&rp=nE04dlF4nLm4nP_&tid=m9c00d3e4b8fb&ct=20789&tsum=8875a950bf2f172ac64f64550675df6e
+#EXTINF:-1 tvg-id="HBO Family Taiwan" tvg-name="HBO Family Taiwan" group-title="🇹🇼 台湾频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbofamilytaiwan.png",HBO Family Taiwan
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+#EXTINF:-1 tvg-id="HBO HD Taiwan" tvg-name="HBO HD Taiwan" group-title="🇹🇼 台湾频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png" vpn="1",HBO HD Taiwan
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 #EXTINF:-1 tvg-id="Astro Ria" tvg-name="Astro Ria" group-title="🇲🇾 马来西亚" tvg-logo="https://astrocontent.s3.amazonaws.com/Images/ChannelLogo/Pos/104_300.png" vpn="1",Astro Ria
 http://php.jdshipin.com:8880/smt.php?id=Ria-0
 #EXTINF:-1 tvg-id="Astro Ria" tvg-name="Astro Ria" group-title="🇲🇾 马来西亚" tvg-logo="https://astrocontent.s3.amazonaws.com/Images/ChannelLogo/Pos/104_300.png" vpn="1",Astro Ria
