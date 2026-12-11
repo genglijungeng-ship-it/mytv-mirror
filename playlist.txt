@@ -145,7 +145,6 @@ now直播,https://us261123.uber.space/s/6099.m3u8
 无线华丽台,https://us261123.uber.space/s/6507.m3u8
 无线星河,https://us261123.uber.space/s/6508.m3u8
 香港翡翠,https://us261123.uber.space/s/7007.m3u8
-无线财经资讯台,http://45.38.60.54:21012/lr/dLQ2dLm7jWyuxUnyvUggVR6b6564jNt8QZe8vZnBjRBl6PF/playlist.m3u8?cu=881505fa&cd=b0bd86e1&cp=6663ce6a&cn=0cf7213d&rp=nE04dlF4nLm4nP_&tid=m9c00d3e4b8fb&ct=20789&tsum=6e2f5c307420401ba9ccaade9c9e10ba
 Bread TV面包台,https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 TVB Pearl Drama,https://amg01868-tvb-amg01868c1-plex-us-1579.playouts.now.amagi.tv/65ddf185-64b8-487e-98d0-6aa6a63ac76b/playlist.m3u8
 音乐欣赏1,http://61.221.215.25:8800/hls/49/index.m3u8
@@ -463,10 +462,10 @@ TVBS亚洲,https://us261123.uber.space/s/5814.m3u8
 三立戏剧,https://us261123.uber.space/s/6113.m3u8
 东森财经,https://us261123.uber.space/s/6137.m3u8
 中天綜合,https://us261123.uber.space/s/6151.m3u8
-中视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
-华视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
+中视新闻,https://stream1.freetv.fun/9d5ffec09ed08670ea7b11a469c8af857b3d6c49e3a22a74b0ebcae1731a3e55.ctv
+华视,tvbus://4i3QbB6NQ8F282GDrtNXiLsEvTffN1rBgjxLW8TvLAAXfz7eSo
 民视,http://183.239.108.37:1698/hls/133/index.m3u8
-民视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
+民视新闻,http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
 生命电视台,https://us261123.uber.space/s/6743.m3u8
 纬来体育,https://us261123.uber.space/s/6783.m3u8
 公视台语,http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
@@ -483,9 +482,6 @@ BBS佛教广播,http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w
 漢天卫视,http://38.64.72.148:80/hls/modn/list/4025/chunklist0.m3u8
 中旺电视,http://38.64.72.148:80/hls/modn/list/4010/playlist.m3u8
 大爱电视国际,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-大爱,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV30.m3u8
-大爱2,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV47.m3u8
-中天新闻「循环直播」,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV49.m3u8
 电影一台,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 HBO原创,p3p://focus169.org:35351/64137f700008f329a583c3344ddf5dfc
 HBO强档,p3p://focus169.org:35351/64137f970005246ea5845a9326ce6233
@@ -1002,7 +998,6 @@ CTN Court Feed,https://us261123.uber.space/s/4675.m3u8
 CTN Live Stream 2,https://us261123.uber.space/s/4676.m3u8
 CTN TV Conneticut,https://us261123.uber.space/s/4677.m3u8
 CTVN AKD Plus,https://us261123.uber.space/s/4678.m3u8
-CTi News,https://us261123.uber.space/s/4679.m3u8
 CVR English,https://us261123.uber.space/s/4680.m3u8
 Camera dei Deputati,https://us261123.uber.space/s/4682.m3u8
 Canal 13,https://us261123.uber.space/s/4684.m3u8
@@ -1073,7 +1068,6 @@ EAC News TV,https://us261123.uber.space/s/4833.m3u8
 EBS,https://us261123.uber.space/s/4834.m3u8
 EBS Plus,https://us261123.uber.space/s/4837.m3u8
 ERT News,https://us261123.uber.space/s/4841.m3u8
-ET Mall 60,https://us261123.uber.space/s/4843.m3u8
 ETV Andhra Pradesh,https://us261123.uber.space/s/4844.m3u8
 ETV News,https://us261123.uber.space/s/4848.m3u8
 ETV Telangana,https://us261123.uber.space/s/4849.m3u8
@@ -1124,7 +1118,6 @@ Fresh News,https://us261123.uber.space/s/4930.m3u8
 GS Shop,https://us261123.uber.space/s/4941.m3u8
 GS_My_Shop_(1080p),https://us261123.uber.space/s/4942.m3u8
 GTC News,https://us261123.uber.space/s/4943.m3u8
-Genius Go Go Go,https://us261123.uber.space/s/4948.m3u8
 Giornale Radio TV,https://us261123.uber.space/s/4952.m3u8
 Glendale 11 AZ,https://us261123.uber.space/s/4953.m3u8
 Global Punjab,https://us261123.uber.space/s/4954.m3u8
@@ -1180,7 +1173,6 @@ J3NEWS TV,https://us261123.uber.space/s/5053.m3u8
 JCTV,https://us261123.uber.space/s/5054.m3u8
 JK 24x7 News,https://us261123.uber.space/s/5055.m3u8
 JOB TV,https://us261123.uber.space/s/5056.m3u8
-JP1,https://us261123.uber.space/s/5057.m3u8
 Janta TV,https://us261123.uber.space/s/5058.m3u8
 Justicia TV,https://us261123.uber.space/s/5068.m3u8
 KBS_LiveCam_DokDo_(540p),https://us261123.uber.space/s/5069.m3u8
@@ -1253,8 +1245,6 @@ Minformo TV,https://us261123.uber.space/s/5234.m3u8
 Miracle TV,https://us261123.uber.space/s/5238.m3u8
 Mirror Now,https://us261123.uber.space/s/5240.m3u8
 Momento24,https://us261123.uber.space/s/5243.m3u8
-Momo 1,https://us261123.uber.space/s/5244.m3u8
-Momo 2,https://us261123.uber.space/s/5245.m3u8
 Monaco Info,https://us261123.uber.space/s/5246.m3u8
 Moon TV,https://us261123.uber.space/s/5250.m3u8
 NAN TV,https://us261123.uber.space/s/5272.m3u8
@@ -1279,8 +1269,6 @@ NTD TV,https://us261123.uber.space/s/5299.m3u8
 NTD TV AsiaPacific,https://us261123.uber.space/s/5300.m3u8
 NTN24,https://us261123.uber.space/s/5301.m3u8
 NTV Telugu,https://us261123.uber.space/s/5303.m3u8
-NU,https://us261123.uber.space/s/5304.m3u8
-NU2,https://us261123.uber.space/s/5305.m3u8
 NW Economie,https://us261123.uber.space/s/5306.m3u8
 Nachrichten 360,https://us261123.uber.space/s/5307.m3u8
 Naftemporiki TV,https://us261123.uber.space/s/5308.m3u8
@@ -1515,7 +1503,6 @@ TV_Prato_(1080p),https://us261123.uber.space/s/5859.m3u8
 TV_Syri_(720p),https://us261123.uber.space/s/5860.m3u8
 TVenLinea,https://us261123.uber.space/s/5861.m3u8
 Taiwan Indigenous TV,https://us261123.uber.space/s/5864.m3u8
-Taiwan Plus TV,https://us261123.uber.space/s/5865.m3u8
 Tamadon_TV_(720p),https://us261123.uber.space/s/5866.m3u8
 Tamil Janam,https://us261123.uber.space/s/5867.m3u8
 Tastemade,https://us261123.uber.space/s/5870.m3u8
@@ -1685,7 +1672,6 @@ MBC Chuncheon,https://us261123.uber.space/s/9715.m3u8
 Thai PBS,https://us261123.uber.space/s/9716.m3u8
 Bloomberg TV Europe,https://us261123.uber.space/s/9717.m3u8
 发现中国 Discovering China,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
-运通财经,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV06.m3u8
 KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 Asianet,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 MovieBox,https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
@@ -1798,6 +1784,7 @@ tvN1,https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b7
 印度9Bharatvarsh,https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_720p/chunks.m3u8
 哥斯达黎加Canal 8,http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 韩国KCTV 1,http://119.77.96.184:1935/chn21/chn21/chunklist_tvbox6.com.m3u8
+TVA,http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 🇲🇾 马来西亚,#genre#
 TV2,http://php.jdshipin.com:8880/smt.php?id=TV2
 Prima,http://php.jdshipin.com:8880/smt.php?id=Prima-0
@@ -9396,7 +9383,6 @@ Z农村频道,https://us261123.uber.space/s/6083.m3u8
 任城影视娱乐,https://us261123.uber.space/s/6199.m3u8
 任城新闻综合,https://us261123.uber.space/s/6200.m3u8
 优漫卡通频道,https://us261123.uber.space/s/6202.m3u8
-信大,https://us261123.uber.space/s/6212.m3u8
 儒釋道電視台,https://us261123.uber.space/s/6214.m3u8
 兰溪新闻综合,https://us261123.uber.space/s/6222.m3u8
 兵团卫,https://us261123.uber.space/s/6230.m3u8
