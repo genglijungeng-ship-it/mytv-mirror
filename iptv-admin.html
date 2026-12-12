@@ -125,6 +125,13 @@ table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px
 </section>
 
 <section id="page-settings" style="display:none">
+<div class="card"><h2>修改管理密码</h2>
+<div class="smalltxt">本后台独立密码（与直播源后台不同）。改完旧密码立刻失效，其他已登录设备也要用新密码重新登录。</div>
+<div class="row"><input id="oldpw" type="password" placeholder="旧密码">
+<input id="newpw" type="password" placeholder="新密码（至少 6 位）">
+<input id="newpw2" type="password" placeholder="再输一次新密码"
+ onkeydown="if(event.key==='Enter')submitChgPw()">
+<button onclick="submitChgPw()">确认修改</button><span id="pwerr" style="color:#ff6b6b"></span></div></div>
 <div class="card"><h2>订阅地址</h2><div id="subLinks"></div>
 <div class="row"><button class="gray" onclick="regenToken()">重置订阅令牌（旧链接失效）</button></div>
 <div class="smalltxt">标准=直链多源 M3U；兼容=TXT；全代理=每台一条经中继转发；EPG=现有节目单。主播单地址也在上面，纯直链不变。</div></div>
@@ -146,7 +153,7 @@ table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px
 <label class="smalltxt">导入：<input type="file" id="importConfigFile" accept=".json" onchange="importConfig(this)"></label></div>
 <div class="smalltxt">备份含隐藏/排序/屏蔽/别名/自动分组/优先级/配置档（不含密码；订阅令牌不随导入覆盖）。channels.json 每次改动自动备份在服务器上。</div></div>
 <div class="card"><h2>未接入项</h2>
-<div class="smalltxt">网络代理、推送通知、系统参数（抓取间隔等）、用户令牌管理：未接入。访问密码为本后台独立密码，改密码需在服务器上换 iptv-admin-auth.json。</div></div>
+<div class="smalltxt">网络代理、推送通知、系统参数（抓取间隔等）、用户令牌管理：未接入。访问密码为本后台独立密码，在上面「修改管理密码」里改。</div></div>
 </section>
 
 <section id="page-about" style="display:none">
@@ -182,6 +189,19 @@ async function login(){
   }catch(e){ $('lerr').textContent=e.message; }
 }
 function logout(){ token=''; localStorage.removeItem('iptvAdminToken'); showLogin(); }
+async function submitChgPw(){
+  const o=$('oldpw').value, n=$('newpw').value, n2=$('newpw2').value;
+  if(!o){ $('pwerr').textContent='先输旧密码'; return; }
+  if(n.length<6){ $('pwerr').textContent='新密码至少 6 位'; return; }
+  if(n!==n2){ $('pwerr').textContent='两次新密码不一致'; return; }
+  if(n===o){ $('pwerr').textContent='新密码不能和旧密码一样'; return; }
+  try{
+    const d=await post('/api/change-password',{old_password:o,new_password:n,confirm:n2});
+    token=d.token; localStorage.setItem('iptvAdminToken',token);
+    $('oldpw').value=$('newpw').value=$('newpw2').value=''; $('pwerr').textContent='';
+    toast('密码已改，下次用新密码登录');
+  }catch(e){ $('pwerr').textContent=e.message; }
+}
 function tab(name){
   for(const n of ['channels','sources','settings','about']){
     $('page-'+n).style.display = n===name?'block':'none';
