@@ -265,7 +265,13 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <div id="purl"></div>
   </div><button id="closePlayerBtn" class="danger" type="button">关闭</button></div>
   <div class="row" style="margin-top:14px">
-    <span class="muted">UA：</span>
+    <span class="muted">试播网络：</span>
+    <button class="small playmode on" type="button" data-mode="direct">直连（我家网/我翻墙的网）</button>
+    <button class="small playmode" type="button" data-mode="proxy">德国代理（可选 UA）</button>
+    <span class="muted" style="font-size:13px">默认直连走你浏览器网络；浏览器不让改 UA，直连用浏览器自己的 UA，选 UA 测请切德国代理</span>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <span class="muted">UA（德国代理时生效）：</span>
     <button class="small uapreset" type="button" data-ua="OKhttp/1.31">OKhttp/1.31</button>
     <button class="small uapreset" type="button" data-ua="Mozilla/5.0">Mozilla/5.0</button>
     <button class="small uapreset" type="button" data-ua="SYTV/1.6">SYTV/1.6</button>
@@ -276,7 +282,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   <div id="probeBox" style="display:none;margin-top:10px">
     <div class="row" style="align-items:center"><div id="probeMsg" class="muted" style="font-size:14px;flex:1"></div>
     <button id="probeRetryBtn" class="small" type="button" style="display:none">重新检测</button></div>
-    <img id="probeFrame" alt="服务端抽帧预览" style="display:none;max-width:100%;border-radius:10px;margin-top:8px">
+    <img id="probeFrame" alt="德国服务器抽帧预览（参考）" style="display:none;max-width:100%;border-radius:10px;margin-top:8px">
   </div>
   <div class="row">
     <button id="addPlayedBtn" class="success" type="button">好使，添加进台变首选（源+UA一起存）</button>
@@ -291,7 +297,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   <div class="sheet-head"><div class="grow">
     <h2>测 UA 哪个稳</h2>
     <p class="desc">源：<span id="uaurl"></span><br>
-    服务端逐个 UA 代测播放列表+分片（状态码/耗时排行）。注意：服务端出口与你家节点不同，个别源认 IP，结果作参考；浏览器试播不能改 UA。</p>
+    先点「国内直连测」走你浏览器网络测这个源通不通（不翻墙=家里网，翻墙=节点网；浏览器不让改 UA，用浏览器自己的 UA）。44 个 UA 排行只能德国服务器代测（浏览器禁止改 UA），结果作参考。</p>
   </div><button id="closeUaBtn" class="danger" type="button">关闭</button></div>
   <div class="row" style="margin-top:14px">
     <input id="uaq" placeholder="搜 UA" style="flex:1;min-width:140px">
@@ -305,9 +311,11 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   </div>
   <div id="ualist"></div>
   <div class="row">
-    <button id="runUaBtn" class="primary" type="button">逐个测勾选的 UA</button>
+    <button id="runDirectBtn" class="primary" type="button">国内直连测（我家网）</button>
+    <button id="runUaBtn" type="button">德国测勾选的 UA</button>
     <span id="uastatus" class="muted"></span>
   </div>
+  <div id="directresult" class="muted" style="margin:10px 0"></div>
   <div id="uaresults"></div>
 </div></div>
 
@@ -316,11 +324,12 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
 <div id="webModal" class="modal" role="dialog" aria-modal="true"><div class="sheet wide">
   <div class="sheet-head"><div class="grow">
     <h2>全网搜源</h2>
-    <p class="desc">输入台名，服务端搜 TG/库内已采集源 + GitHub 公开播单 + 公开 IPTV 列表 + 搜索引擎，不用翻墙。候选可试播、测 UA、添加进台。</p>
+    <p class="desc">输入台名，服务端搜 TG/库内已采集源 + GitHub 公开播单 + 公开 IPTV 列表 + 搜索引擎（找地址在服务端）；试播/直连测走你浏览器网络（不翻墙=家里网，翻墙=节点网）。候选可直连测、试播、测 UA、添加进台。</p>
   </div><button id="closeWebBtn" class="danger" type="button">关闭</button></div>
   <div class="row" style="margin-top:14px">
     <input id="webq" placeholder="输入台名，如 湖南卫视" style="flex:1;min-width:180px">
     <button id="runWebBtn" class="primary" type="button">搜源</button>
+    <button id="webDirectAllBtn" type="button">全部直连测（我家网）</button>
     <span id="webstatus" class="muted"></span>
   </div>
   <div id="webresults" style="margin-top:12px"></div>
@@ -1019,10 +1028,57 @@ $('dedupeBtn').addEventListener('click',async e=>{
   });
 });
 
-/* ---------- 试播播放器（UA 三预置 + 自定义） ---------- */
+
+/* ---------- 国内直连测试（走用户浏览器网络：不翻墙=家里网，翻墙=节点网） ---------- */
+async function directTest(url,timeoutMs){
+  timeoutMs=timeoutMs||8000;
+  const t0=Date.now();
+  if(location.protocol==='https:'&&/^http:\/\//i.test(url))
+    return {ok:false,kind:'mixed',ms:0,detail:'http 源被浏览器混合内容拦截（后台页是 https），浏览器直连测不了；盒子/My TV 不受此限，可添加后盒子试，或点德国代理试播看画面'};
+  const timedFetch=async(u,opts)=>{
+    const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),timeoutMs);
+    try{return await fetch(u,Object.assign({cache:'no-store',redirect:'follow',signal:ctl.signal},opts||{}))}
+    finally{clearTimeout(tm)}};
+  try{
+    const r=await timedFetch(url,{mode:'cors'});
+    const ms=Date.now()-t0;
+    if(!r.ok)return {ok:false,kind:'http',ms,status:r.status,detail:'你家网直连返回 HTTP '+r.status};
+    const txt=await r.text();
+    if(!/\.m3u8(\?|$)/i.test(url)&&txt.indexOf('#EXTM3U')<0)
+      return {ok:true,kind:'ok',ms,status:r.status,detail:'你家网直连通（HTTP '+r.status+'，'+ms+'ms）'};
+    const lines=txt.split(/\r?\n/).map(x=>x.trim()).filter(x=>x&&x[0]!=='#');
+    if(!lines.length)return {ok:false,kind:'empty',ms,status:r.status,detail:'列表能拉但没有分片，假源/空源'};
+    let seg=lines[lines.length-1];
+    try{seg=new URL(seg,r.url||url).href}catch(e){}
+    if(location.protocol==='https:'&&/^http:\/\//i.test(seg))
+      return {ok:false,kind:'mixed',ms,status:r.status,detail:'列表通但分片是 http，浏览器混合内容拦截；盒子可试'};
+    try{
+      const sr=await timedFetch(seg,{mode:'cors',headers:{Range:'bytes=0-8191'}});
+      const sms=Date.now()-t0;
+      if(sr.ok||sr.status===206)return {ok:true,kind:'ok',ms:sms,status:r.status,detail:'你家网直连能放：列表+分片都通（'+sms+'ms）'};
+      return {ok:false,kind:'http',ms:sms,status:sr.status,detail:'列表通，分片 HTTP '+sr.status};
+    }catch(e){
+      return {ok:false,kind:'cors',ms:Date.now()-t0,status:r.status,detail:'列表通，分片被跨域(CORS)拦或拉不动；浏览器播不了不等于盒子播不了'};
+    }
+  }catch(e){
+    if(e&&e.name==='AbortError')return {ok:false,kind:'timeout',ms:Date.now()-t0,detail:'你家网直连超时（'+timeoutMs/1000+'秒没响应），源慢/不通/需翻墙'};
+    try{
+      await timedFetch(url,{mode:'no-cors'});
+      return {ok:false,kind:'cors',ms:Date.now()-t0,detail:'你家网能连上源，但源没开跨域(CORS)，浏览器读不了也播不了；盒子/My TV 不受 CORS 限，可能能放，添加后盒子试'};
+    }catch(e2){
+      return {ok:false,kind:'net',ms:Date.now()-t0,detail:'你家网直连不通（连不上/被拦/需翻墙）'};
+    }
+  }
+}
+function directLabel(r){return (r.ok?'✅ 直连能放 · ':'❌ ')+r.detail}
+
+/* ---------- 试播播放器（直连默认 + 德国代理可选 UA） ---------- */
 let hls=null;
 let playTarget={idx:0,name:'',url:''};
 let returnToUa=false;
+let playMode='direct';
+function setPlayMode(m){playMode=m;document.querySelectorAll('.playmode').forEach(b=>b.classList.toggle('on',b.dataset.mode===m))}
+document.querySelectorAll('.playmode').forEach(b=>b.addEventListener('click',()=>{setPlayMode(b.dataset.mode);startPlay()}));
 function syncPreset(){
   const cur=$('playua').value.trim();
   document.querySelectorAll('.uapreset').forEach(b=>b.classList.toggle('on',b.dataset.ua===cur));
@@ -1056,7 +1112,7 @@ async function probePreview(url,ua,retry){
   btn.style.display='none';msg.className='muted';
   const t0=Date.now();
   const tick=()=>{if(seq===probeSeq)
-    msg.textContent='服务端检测编码并抽帧中…已等 '+Math.round((Date.now()-t0)/1000)+
+    msg.textContent='德国服务器抽帧参考（不是你家网）检测中…已等 '+Math.round((Date.now()-t0)/1000)+
       ' 秒（一般 15 秒内出图，超时会给结论）'};
   tick();const timer=setInterval(tick,1000);
   try{
@@ -1071,14 +1127,14 @@ async function probePreview(url,ua,retry){
       d.width?(d.width+'x'+d.height):'',
       d.audio_codec?('音频 '+d.audio_codec):'',
       d.elapsed_ms?('检测 '+(d.elapsed_ms/1000).toFixed(1)+' 秒'+(d.cached?'·缓存':'')):''].filter(Boolean).join(' · ');
-    msg.textContent=(d.message||'检测完成')+(meta?'（'+meta+'）':'');
+    msg.textContent='德国抽帧参考：'+(d.message||'检测完成')+(meta?'（'+meta+'）':'');
     msg.className=(d.verdict==='h264_ok'||d.verdict==='ok')?'muted':'err';
     if(d.frame_data_url){img.src=d.frame_data_url;img.style.display='block'}
     btn.style.display='';
   }catch(e){
     clearInterval(timer);
     if(seq!==probeSeq)return;
-    msg.textContent='编码检测超时/失败：'+e.message+'。点「重新检测」抓新分片再试。';
+    msg.textContent='德国抽帧参考超时/失败：'+e.message+'。点「重新检测」抓新分片再试。';
     msg.className='err';btn.style.display='';
   }
 }
@@ -1086,15 +1142,16 @@ function startPlay(){
   if(!playTarget.url){setPlayStatus('没有可播放的源地址',true);return}
   const ua=$('playua').value.trim()||'OKhttp/1.31';
   $('playua').value=ua;syncPreset();
-  const u=API+'/admin/api/proxy?token='+encodeURIComponent(token)+
+  const u=playMode==='direct'?playTarget.url:
+    API+'/admin/api/proxy?token='+encodeURIComponent(token)+
     '&ua='+encodeURIComponent(ua)+'&url='+encodeURIComponent(playTarget.url);
   const done=busy($('playBtn'),'加载中…');
-  setPlayStatus('用 UA「'+ua+'」加载中…');
+  setPlayStatus(playMode==='direct'?'直连加载中（走你浏览器网络，浏览器 UA）…':'德国代理加载中 · UA「'+ua+'」…');
   const v=$('video');closeHls();
   probePreview(playTarget.url,ua);
   let settled=false;
-  const ok=()=>{if(v.videoWidth>0&&!settled){settled=true;done();setPlayStatus('正在播放 · UA「'+ua+'」· '+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}};
-  const fail=m=>{if(!settled){settled=true;done();setPlayStatus('播不了：'+m+'。可换个 UA 再试，或关掉后点「测UA」看排行。',true)}};
+  const ok=()=>{if(v.videoWidth>0&&!settled){settled=true;done();setPlayStatus((playMode==='direct'?'直连正在播放（你家网）· ':'德国代理正在播放 · UA「'+ua+'」· ')+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}};
+  const fail=m=>{if(!settled){settled=true;done();setPlayStatus('播不了：'+m+(playMode==='direct'?'。直连失败可能是跨域(CORS)/http混合内容/需翻墙，盒子不一定播不了；可切上方「德国代理」看画面，或添加后盒子试。':'。可换个 UA 再试。'),true)}};
   v.onerror=()=>fail('浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）');
   v.onplaying=ok;
   if(window.Hls&&Hls.isSupported()){
@@ -1109,7 +1166,7 @@ function startPlay(){
   }
   setTimeout(()=>{if(!settled){done();
     if(v.videoWidth>0)ok();
-    else setPlayStatus('有时间没画面（黑屏）：看下方服务端编码/抽帧结论。HEVC 浏览器不支持、空包假源换源；H.264 有抽帧则等一会儿或换 UA。',true)}},12000);
+    else setPlayStatus('有时间没画面（黑屏）：看下方德国抽帧参考结论。HEVC 浏览器不支持、空包假源换源；直连还可能是 CORS/http 拦截，盒子不一定播不了。',true)}},12000);
 }
 $('addPlayedBtn').addEventListener('click',async e=>{
   if(!playTarget.idx){toast('当前没有对应台，用「新建台添加」',true);return}
@@ -1212,11 +1269,19 @@ function addCustomUa(){
 $('addCustomUaBtn').addEventListener('click',addCustomUa);
 $('uacustom').addEventListener('keydown',e=>{if(e.key==='Enter')addCustomUa()});
 
+$('runDirectBtn').addEventListener('click',async e=>{
+  const done=busy(e.currentTarget,'直连测中…');
+  $('directresult').textContent='走你浏览器网络直连测中…';
+  try{const r=await directTest(uaTarget.url);
+    $('directresult').textContent=directLabel(r);
+    $('directresult').className=r.ok?'muted':'err';}
+  finally{done()}
+});
 $('runUaBtn').addEventListener('click',async e=>{
   const uas=[...document.querySelectorAll('.uacheck:checked')].map(x=>x.value);
   if(!uas.length){toast('先勾选要测的 UA',true);return}
   const done=busy(e.currentTarget,'测 UA 中…');
-  $('uastatus').textContent='并发测 '+uas.length+' 个 UA 中，测完一个先出一个…';
+  $('uastatus').textContent='德国服务器并发测 '+uas.length+' 个 UA 中（不是你家网），测完一个先出一个…';
   $('uaresults').innerHTML='';uaResults=[];
   try{
     const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),20000);
@@ -1299,6 +1364,8 @@ async function runWeb(){
       '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+(r.in_relay?' · 已在库内':'')+'</span></div>'+
       '<code>'+esc(r.url)+'</code><div class="row">'+
       '<button class="small" data-web="copy" data-i="'+i+'">复制</button>'+
+      '<button class="small primary" data-web="direct" data-i="'+i+'">直连测</button>'+
+      '<span class="muted" style="font-size:13px" id="webdirect-'+i+'"></span>'+
       '<button class="small success" data-web="play" data-i="'+i+'">播放</button>'+
       '<button class="small" data-web="ua" data-i="'+i+'">测UA</button>'+
       '<button class="small primary" data-web="add" data-i="'+i+'">添加进台</button>'+
@@ -1313,6 +1380,9 @@ $('webresults').addEventListener('click',async e=>{
   const idx=(r.idx||(webExisting&&webExisting.idx)||0);
   const name=(webExisting&&webExisting.name)||r.name;
   if(btn.dataset.web==='copy'){copyText(r.url,btn);return}
+  if(btn.dataset.web==='direct'){
+    const el=$('webdirect-'+btn.dataset.i);el.textContent='直连测中…';
+    const d=await directTest(r.url);el.textContent=directLabel(d);return}
   if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
   if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
   if(btn.dataset.web==='add'){
@@ -1321,6 +1391,18 @@ $('webresults').addEventListener('click',async e=>{
   }
 });
 
+$('webDirectAllBtn').addEventListener('click',async e=>{
+  if(!webResults.length){toast('先搜源',true);return}
+  const done=busy(e.currentTarget,'直连测中…');
+  let next=0,okc=0;
+  const worker=async()=>{while(next<webResults.length){const i=next++;
+    const el=$('webdirect-'+i);if(el)el.textContent='直连测中…';
+    const d=await directTest(webResults[i].url,6000);
+    if(d.ok)okc++;if(el)el.textContent=directLabel(d);}};
+  try{await Promise.all([worker(),worker(),worker(),worker(),worker()]);
+    $('webstatus').textContent='直连测完（你家网）：'+okc+' / '+webResults.length+' 条能放';}
+  finally{done()}
+});
 /* ---------- 启动 ---------- */
 selInfo();syncPreset();
 if(token)show().catch(()=>{if(!token)return;logout('登录已失效，请重新登录')});
