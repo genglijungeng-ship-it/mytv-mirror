@@ -1144,9 +1144,11 @@ function restoreUaResults(){
   }
   renderUaResults();
 }
-function renderUaResults(){
+function renderUaResults(partial,total){
   if(!uaResults.length){$('uaresults').innerHTML='';return}
-  $('uastatus').textContent='测完 '+uaResults.length+' 个，按稳和快排行（能放的在前）· 结果已保存，试播返回还在';
+  $('uastatus').textContent=partial
+    ?('已测 '+uaResults.length+' / '+total+' 个，先出结果，能放的在前…')
+    :('测完 '+uaResults.length+' 个，按稳和快排行（能放的在前）· 结果已保存，试播返回还在');
   $('uaresults').innerHTML=uaResults.map((r,i)=>
       '<div class="ua-result"><div class="row">'+
         '<span class="rank '+(r.ok?'ok':'err')+'">'+(i+1)+'. '+(r.ok?'能放':'不能放')+'</span>'+
@@ -1214,12 +1216,30 @@ $('runUaBtn').addEventListener('click',async e=>{
   const uas=[...document.querySelectorAll('.uacheck:checked')].map(x=>x.value);
   if(!uas.length){toast('先勾选要测的 UA',true);return}
   const done=busy(e.currentTarget,'测 UA 中…');
-  $('uastatus').textContent='逐个测 '+uas.length+' 个 UA 中，UA 多时要等一会儿，别关页面…';
-  $('uaresults').innerHTML='';
+  $('uastatus').textContent='并发测 '+uas.length+' 个 UA 中，测完一个先出一个…';
+  $('uaresults').innerHTML='';uaResults=[];
   try{
-    const d=await api('/admin/api/ua-test',{method:'POST',
-      body:JSON.stringify({url:uaTarget.url,uas})},180000);
-    uaResults=d.results||[];
+    const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),20000);
+    let r;
+    try{r=await fetch(API+'/admin/api/ua-test',{method:'POST',signal:ctl.signal,
+      headers:{'Authorization':'Bearer '+token,'Content-Type':'application/json'},
+      body:JSON.stringify({url:uaTarget.url,uas,stream:true})});}
+    finally{clearTimeout(timer)}
+    if(r.status===401){logout('登录已失效，请重新登录');throw new Error('登录已失效，请重新登录')}
+    if(!r.ok)throw new Error('请求失败 HTTP '+r.status);
+    const sortUa=()=>uaResults.sort((a,b)=>(b.ok-a.ok)||((a.ms||999999)-(b.ms||999999)));
+    if((r.headers.get('content-type')||'').includes('application/json')){
+      const d=await r.json();uaResults=d.results||[];
+    }else if(r.body&&r.body.getReader){
+      const reader=r.body.getReader(),dec=new TextDecoder();let buf='';
+      for(;;){const{done:fin,value}=await reader.read();if(fin)break;
+        buf+=dec.decode(value,{stream:true});
+        let i;while((i=buf.indexOf('\n'))>=0){const line=buf.slice(0,i).trim();buf=buf.slice(i+1);
+          if(line){try{uaResults.push(JSON.parse(line))}catch(e){}}}
+        sortUa();renderUaResults(true,uas.length);}
+      if(buf.trim()){try{uaResults.push(JSON.parse(buf.trim()))}catch(e){}}
+    }else{throw new Error('浏览器不支持流式结果')}
+    sortUa();
     saveUaResults();
     if(uaResults.length)renderUaResults();
     else{$('uastatus').textContent='测完了，但服务器没返回结果';$('uaresults').innerHTML=''}
