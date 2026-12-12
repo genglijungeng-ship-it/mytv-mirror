@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPTV 管理后台</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f1115;color:#e8eaed}
+header{padding:12px 16px;background:#171a21;position:sticky;top:0;z-index:3;border-bottom:1px solid #262b36}
+h1{font-size:18px;margin:0 0 8px}h2{font-size:16px;margin:14px 0 8px}h3{font-size:14px;margin:12px 0 6px;color:#9fb3c8}
+input,select,button,textarea{font-size:14px;padding:7px 9px;border-radius:8px;border:1px solid #333a47;background:#1d212b;color:#e8eaed}
+button{cursor:pointer;background:#0a84ff;border:none;color:#fff}button.gray{background:#333a47}button.red{background:#c92a2a}
+button.small{padding:3px 9px;font-size:12px}button:disabled{opacity:.45;cursor:default}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav button{background:#262b36}nav button.on{background:#0a84ff}
+main{padding:12px 16px;max-width:1150px;margin:auto}
+.card{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:12px;margin-bottom:10px}
+.row{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.name{font-size:16px;font-weight:600}.meta{color:#8b95a7;font-size:12px;margin:2px 0 6px}
+.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;background:#333a47;color:#cfd8e3;margin-left:5px}
+.badge.warn{background:#7a4a00;color:#ffd60a}.badge.bad{background:#7a1f1f;color:#ffb3b3}
+.src{display:flex;gap:6px;align-items:center;margin:5px 0}.src code{flex:1;word-break:break-all;background:#000;padding:5px 8px;border-radius:6px;font-size:12px;color:#7ee787}
+.first{color:#ffd60a;font-size:11px;white-space:nowrap}
+#login{max-width:340px;margin:15vh auto;text-align:center;padding:0 16px}#login input{width:100%;margin:12px 0}
+.pager{display:flex;gap:8px;align-items:center;justify-content:center;padding:12px}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#30d158;color:#000;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw}
+textarea{width:100%;min-height:84px}code.link{word-break:break-all;color:#7ee787;font-size:12px}
+video{width:100%;max-height:52vh;background:#000;border-radius:10px}
+.smalltxt{color:#8b95a7;font-size:12px;line-height:1.55}.ok{color:#30d158}.fail{color:#ff6b6b}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #262b36;padding:5px 6px;text-align:left;word-break:break-all}
+</style></head><body>
+<div id="login" style="display:none"><h1>IPTV 管理后台</h1>
+<input id="pw" type="password" placeholder="输入管理密码（与直播源后台不同）">
+<button onclick="login()" style="width:100%">登录</button>
+<p id="lerr" style="color:#ff6b6b"></p></div>
+
+<div id="app" style="display:none">
+<header><h1>IPTV 管理后台</h1>
+<nav>
+<button id="tab-channels" class="on" onclick="tab('channels')">我的频道</button>
+<button id="tab-sources" onclick="tab('sources')">源管理</button>
+<button id="tab-settings" onclick="tab('settings')">设置</button>
+<button id="tab-about" onclick="tab('about')">关于</button>
+<button class="gray" onclick="logout()">退出</button>
+</nav><div id="stats" class="smalltxt" style="margin-top:7px"></div></header>
+<main>
+
+<section id="page-channels">
+<div class="card">
+<div class="row">
+<input id="q" placeholder="搜台名 / idx / 源地址" style="flex:1;min-width:170px" onkeydown="if(event.key==='Enter')load(1)">
+<select id="group"><option value="">全部分组</option></select>
+<select id="filter">
+<option value="all">全部</option><option value="visible">显示中</option>
+<option value="hidden">已隐藏</option><option value="blocked">被屏蔽规则命中</option>
+<option value="nologo">缺台标</option><option value="nosource">无源</option>
+</select>
+<select id="profileSel" onchange="profileChanged()"></select>
+<button onclick="load(1)">搜索</button>
+</div>
+<div class="row">
+<span class="smalltxt">订阅（当前配置档）：</span>
+<button class="small gray" onclick="copyLink('standard_m3u')">复制标准 M3U</button>
+<button class="small gray" onclick="copyLink('compat_txt')">复制兼容 TXT</button>
+<button class="small gray" onclick="copyLink('proxy_m3u')">复制全代理 M3U</button>
+<button class="small gray" onclick="copyLink('epg')">复制 EPG</button>
+</div>
+<div class="row">
+<button class="small gray" onclick="batch('batch_hide')">批量隐藏</button>
+<button class="small gray" onclick="batch('batch_unhide')">批量恢复</button>
+<button class="small red" onclick="batch('batch_delete')">批量删除</button>
+<button class="small gray" onclick="checkSelected()">测活选中（德国侧）</button>
+<button class="small gray" onclick="op({op:'clear_order'}).then(()=>load())">清除排序</button>
+<span id="selInfo" class="smalltxt"></span>
+</div>
+<div class="smalltxt">隐藏/屏蔽/排序/别名只影响本后台订阅输出，主播单（纯直链）不变；改名/分组/删台/源增删调序写回 channels.json（自动备份，·影视副本同步）。</div>
+</div>
+<div id="playerBox" class="card" style="display:none">
+<div class="row"><b id="playerTitle"></b><button class="small gray" onclick="stopPlay()">关闭预览</button>
+<span class="smalltxt">网页试播经本后台代理拉流，德国侧能播不等于家里能播</span></div>
+<video id="video" controls autoplay muted playsinline></video></div>
+<div id="list"></div>
+<div class="pager"><button class="gray" onclick="load(page-1)">上一页</button>
+<span id="pageInfo"></span><button class="gray" onclick="load(page+1)">下一页</button></div>
+<div class="card"><h2>按名屏蔽规则</h2>
+<div class="smalltxt">一行一条，台名包含即屏蔽（不进本后台订阅）；以 re: 开头按正则。保存后立即生效。</div>
+<textarea id="blockRules" placeholder="例如：购物&#10;re:^测试"></textarea>
+<div class="row"><button onclick="saveBlock()">保存屏蔽规则</button>
+<button class="gray" onclick="previewBlock()">预览命中</button><span id="blockInfo" class="smalltxt"></span></div></div>
+<div class="card"><h2>多配置档</h2>
+<div class="smalltxt">每个配置档有自己的隐藏/屏蔽/分组过滤和独立订阅链接。默认档用上面的全局隐藏与屏蔽规则。</div>
+<div class="row"><input id="newProfile" placeholder="新配置档名"><button onclick="createProfile()">新建配置档</button>
+<button class="gray" onclick="deleteProfile()">删除当前配置档</button></div>
+<div class="row"><span class="smalltxt">当前档只保留分组（逗号分隔，空=全部）：</span>
+<input id="profileGroups" style="flex:1;min-width:200px"><button class="gray" onclick="saveProfileGroups()">保存</button></div>
+<div id="profileLinks" class="smalltxt"></div></div>
+</section>
+
+<section id="page-sources" style="display:none">
+<div class="card"><h2>抓取模块</h2><div id="modules"></div>
+<div class="smalltxt">账号抓取（央视频/咪咕/B站等）未接入，不假装有；现有源靠订阅导入、手动直链和找源轮维护。</div></div>
+<div class="card"><h2>订阅导入（M3U / TXT）</h2>
+<div class="row"><input id="importUrl" placeholder="订阅 URL" style="flex:1;min-width:220px">
+<button onclick="importPreview()">拉取并预览</button></div>
+<textarea id="importText" placeholder="或直接粘贴 M3U / TXT 内容"></textarea>
+<div class="row"><button class="gray" onclick="importPreview(true)">粘贴内容预览</button></div>
+<div id="importInfo" class="smalltxt"></div>
+<div id="importActions" style="display:none">
+<div class="row"><label><input type="checkbox" id="impExisting" checked> 给已有台补源</label>
+<label><input type="checkbox" id="impNew" checked> 新建新台</label>
+<input id="impGroup" placeholder="新台分组覆盖（可空）">
+<button onclick="importMerge()">确认合并</button></div>
+<div id="importSample"></div></div></div>
+<div class="card"><h2>手动添加直链频道</h2>
+<div class="row"><input id="newName" placeholder="台名"><input id="newGroup" placeholder="分组（可空）">
+<input id="newUrl" placeholder="源地址 http(s)://…" style="flex:1;min-width:220px">
+<button onclick="createChannel()">添加</button></div></div>
+<div class="card"><h2>失效检测</h2>
+<div class="smalltxt">在「我的频道」勾选台后点「测活选中」，或对当前页全部台测活。德国侧结果：国内源测不通不等于盒子上播不了，删源前请确认。</div>
+<div class="row"><button onclick="checkPage()">测活当前页全部台</button><span id="checkInfo" class="smalltxt"></span></div>
+<div id="checkResults"></div></div>
+<div class="card"><h2>多源优先级</h2>
+<div class="smalltxt">一行一条关键字（域名/路径片段），越靠前优先级越高；应用后按规则重排每台的线路顺序（写回 channels.json，副本同步）。</div>
+<textarea id="priorityRules" placeholder="例如：cdn.example.com&#10;.m3u8"></textarea>
+<div class="row"><button onclick="savePriority()">保存规则</button>
+<button class="gray" onclick="applyPriority()">应用到全部台</button><span id="priorityInfo" class="smalltxt"></span></div></div>
+</section>
+
+<section id="page-settings" style="display:none">
+<div class="card"><h2>订阅地址</h2><div id="subLinks"></div>
+<div class="row"><button class="gray" onclick="regenToken()">重置订阅令牌（旧链接失效）</button></div>
+<div class="smalltxt">标准=直链多源 M3U；兼容=TXT；全代理=每台一条经中继转发；EPG=现有节目单。主播单地址也在上面，纯直链不变。</div></div>
+<div class="card"><h2>频道别名</h2>
+<div class="smalltxt">一行一条「原名=别名」，别名用于本后台订阅输出和搜索，不改 channels.json 台名。</div>
+<textarea id="aliases" placeholder="翡翠台=TVB 翡翠台"></textarea>
+<div class="row"><button onclick="saveAliases()">保存别名</button></div></div>
+<div class="card"><h2>自动分组规则</h2>
+<div class="smalltxt">一行一条「关键字=分组」，台名包含关键字即归入该分组；应用会写回 channels.json（自动备份）。</div>
+<textarea id="autogroup" placeholder="CCTV=央视&#10;卫视=卫视"></textarea>
+<div class="row"><button onclick="saveAutogroup()">保存规则</button>
+<button class="gray" onclick="applyAutogroup(true)">预览</button>
+<button class="gray" onclick="applyAutogroup(false)">应用</button>
+<span id="autogroupInfo" class="smalltxt"></span></div></div>
+<div class="card"><h2>EPG 聚合源（查看）</h2><div id="epgSources" class="smalltxt"></div>
+<div class="smalltxt">EPG 聚合由现有中继维护，本后台只查看、不改。</div></div>
+<div class="card"><h2>备份 / 恢复配置</h2>
+<div class="row"><button onclick="exportConfig()">导出配置备份</button>
+<label class="smalltxt">导入：<input type="file" id="importConfigFile" accept=".json" onchange="importConfig(this)"></label></div>
+<div class="smalltxt">备份含隐藏/排序/屏蔽/别名/自动分组/优先级/配置档（不含密码；订阅令牌不随导入覆盖）。channels.json 每次改动自动备份在服务器上。</div></div>
+<div class="card"><h2>未接入项</h2>
+<div class="smalltxt">网络代理、推送通知、系统参数（抓取间隔等）、用户令牌管理：未接入。访问密码为本后台独立密码，改密码需在服务器上换 iptv-admin-auth.json。</div></div>
+</section>
+
+<section id="page-about" style="display:none">
+<div class="card"><h2>关于</h2><div id="aboutInfo" class="smalltxt"></div>
+<div class="smalltxt" style="margin-top:8px">独立 IPTV 管理后台（参照 akiralereal/iptv 的功能面实现）：与现有直播源后台完全分开——独立进程、独立路径、独立密码、独立界面；数据源共用服务器 channels.json。主播单保持纯直链不变。</div></div>
+</section>
+</main></div>
+<div id="toast"></div>
+
+<script>
+const API = location.hostname.endsWith('uber.space')
+  ? (location.pathname.includes('iptv-admin') ? '/iptv-admin' : '')
+  : 'https://us261123.uber.space/iptv-admin';
+let token = localStorage.getItem('iptvAdminToken') || '';
+let page = 1, total = 0, size = 30, items = [], cfg = null, subLinks = {}, importId = '';
+let hls = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(msg, ok=true){ const t=$('toast'); t.textContent=msg; t.style.background=ok?'#30d158':'#ff6b6b'; t.style.display='block'; setTimeout(()=>t.style.display='none',2600); }
+async function api(path, opts={}){
+  const r = await fetch(API+path, {...opts, headers:{'Content-Type':'application/json',
+    ...(token?{Authorization:'Bearer '+token}:{}), ...(opts.headers||{})}});
+  if(r.status===401 && path!=='/api/login'){ showLogin(); throw new Error('未登录'); }
+  const d = await r.json().catch(()=>({}));
+  if(!r.ok) throw new Error(d.error || d.msg || ('HTTP '+r.status));
+  return d;
+}
+const post = (path, body) => api(path, {method:'POST', body:JSON.stringify(body)});
+function showLogin(){ $('login').style.display='block'; $('app').style.display='none'; }
+async function login(){
+  try{ const d = await post('/api/login', {password:$('pw').value});
+    token=d.token; localStorage.setItem('iptvAdminToken',token); init();
+  }catch(e){ $('lerr').textContent=e.message; }
+}
+function logout(){ token=''; localStorage.removeItem('iptvAdminToken'); showLogin(); }
+function tab(name){
+  for(const n of ['channels','sources','settings','about']){
+    $('page-'+n).style.display = n===name?'block':'none';
+    $('tab-'+n).classList.toggle('on', n===name);
+  }
+}
+async function init(){
+  $('login').style.display='none'; $('app').style.display='block';
+  await loadConfig(); await loadStats(); await load(1);
+}
+async function loadStats(){
+  const s = await api('/api/stats');
+  $('stats').textContent = `共 ${s.channels} 台 · ${s.sources} 条源 · 无源 ${s.sourceless} · 缺台标 ${s.nologo} · 已隐藏 ${s.hidden} · 屏蔽命中 ${s.blocked}`;
+  const g=$('group'), cur=g.value;
+  g.innerHTML='<option value="">全部分组</option>'+Object.entries(s.groups)
+    .map(([k,v])=>`<option value="${esc(k)}">${esc(k)} (${v})</option>`).join('');
+  g.value=cur;
+}
+async function loadConfig(){
+  const d = await api('/api/config');
+  cfg=d.config; subLinks=d.sub_links;
+  $('blockRules').value=(cfg.block_rules||[]).join('\n');
+  $('priorityRules').value=(cfg.priority||[]).join('\n');
+  $('aliases').value=Object.entries(cfg.aliases||{}).map(([k,v])=>k+'='+v).join('\n');
+  $('autogroup').value=(cfg.autogroup||[]).map(r=>r.keyword+'='+r.group).join('\n');
+  $('modules').innerHTML=d.modules.map(m=>
+    `<div class="row"><span>${esc(m.name)}</span><span class="badge warn">${esc(m.status)}</span>
+     <button class="small gray" disabled>开关（未接入）</button></div>`).join('');
+  $('epgSources').innerHTML=d.epg_sources.map(u=>`<div><code class="link">${esc(u)}</code></div>`).join('');
+  $('aboutInfo').textContent='版本 '+d.version+' · 数据源 channels.json（与现有后台共用）';
+  renderProfiles(); renderSubLinks();
+}
+function profileName(){ return $('profileSel').value || ''; }
+function renderProfiles(){
+  const names=Object.keys(cfg.profiles||{});
+  $('profileSel').innerHTML='<option value="">默认配置档</option>'+
+    names.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join('');
+  $('profileSel').value=cfg.active_profile||'';
+  const p=cfg.profiles[profileName()];
+  $('profileGroups').value=p?(p.groups||[]).join(','):'';
+  $('profileLinks').innerHTML='当前档订阅在上方「复制」按钮；切档后链接自动带配置档参数。';
+}
+async function profileChanged(){
+  cfg.active_profile=profileName();
+  const d=await post('/api/config',{active_profile:cfg.active_profile});
+  subLinks=d.sub_links; renderProfiles(); renderSubLinks(); load(1); loadStats();
+}
+function renderSubLinks(){
+  const labels={standard_m3u:'标准 M3U（直链多源）',compat_txt:'兼容 TXT',proxy_m3u:'全代理 M3U',
+    epg:'EPG 节目单',main_m3u:'主播单 M3U（纯直链，不变）',main_txt:'主播单 TXT'};
+  $('subLinks').innerHTML=Object.entries(labels).map(([k,label])=>
+    `<div class="row"><span style="min-width:170px">${label}</span>
+     <code class="link" style="flex:1">${esc(subLinks[k]||'')}</code>
+     <button class="small gray" onclick="copyLink('${k}')">复制</button></div>`).join('');
+}
+async function copyLink(k){
+  try{ await navigator.clipboard.writeText(subLinks[k]); toast('已复制'); }
+  catch(e){ prompt('复制这个地址', subLinks[k]); }
+}
+async function load(p){
+  if(p!==undefined) page=Math.max(1,p);
+  const qs=new URLSearchParams({q:$('q').value,group:$('group').value,page,size,
+    filter:$('filter').value,profile:profileName()});
+  const d=await api('/api/channels?'+qs);
+  total=d.total; items=d.items;
+  $('pageInfo').textContent=`第 ${page} 页 · 共 ${total} 台`;
+  $('list').innerHTML=items.map(c=>`
+  <div class="card">
+   <div class="row"><input type="checkbox" class="sel" value="${c.idx}" onchange="selInfo()">
+   ${c.logo?`<img src="${esc(c.logo)}" style="height:26px;max-width:52px;object-fit:contain" onerror="this.remove()">`:''}
+   <span class="name">${esc(c.name)}</span>${c.alias?`<span class="badge">别名 ${esc(c.alias)}</span>`:''}
+   ${c.hidden?'<span class="badge bad">已隐藏</span>':''}${c.blocked?'<span class="badge warn">屏蔽命中</span>':''}
+   ${!c.logo?'<span class="badge warn">缺台标</span>':''}${!c.count?'<span class="badge bad">无源</span>':''}
+   </div>
+   <div class="meta">idx ${c.idx} · ${esc(c.group)} · ${esc(c.region)} · tvg-id ${esc(c.tvg_id)} · ${c.count} 条源</div>
+   <div class="row">
+    <button class="small gray" onclick="op({op:'${c.hidden?'unhide':'hide'}',idx:${c.idx},profile:profileName()})">${c.hidden?'恢复':'隐藏'}</button>
+    <button class="small gray" onclick="renameCh(${c.idx})">重命名</button>
+    <button class="small gray" onclick="setGroup(${c.idx})">分组</button>
+    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'top'})">置顶</button>
+    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'up'})">上移</button>
+    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'down'})">下移</button>
+    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'bottom'})">置底</button>
+    <button class="small gray" onclick="addSource(${c.idx})">加源</button>
+    <button class="small gray" onclick="checkOne(${c.idx})">测活</button>
+    <button class="small red" onclick="delCh(${c.idx})">删除</button>
+   </div>
+   ${c.urls.map((u,i)=>`<div class="src">${i===0?'<span class="first">首选</span>':''}<code>${esc(u)}</code>
+     <button class="small gray" onclick="play(${c.idx},${i})">试播</button>
+     ${i>0?`<button class="small gray" onclick="moveSrc(${c.idx},${i},-1)">↑</button>`:''}
+     ${i<c.urls.length-1?`<button class="small gray" onclick="moveSrc(${c.idx},${i},1)">↓</button>`:''}
+     ${i>0?`<button class="small gray" onclick="srcOp('promote_source',${c.idx},${i})">设首选</button>`:''}
+     <button class="small red" onclick="srcOp('delete_source',${c.idx},${i})">删</button></div>`).join('')}
+  </div>`).join('') || '<div class="card">没有符合的台</div>';
+  selInfo();
+}
+function selInfo(){ $('selInfo').textContent='已勾选 '+document.querySelectorAll('.sel:checked').length+' 台'; }
+function selected(){ return [...document.querySelectorAll('.sel:checked')].map(x=>+x.value); }
+async function op(body){
+  try{ const d=await post('/api/op',body); toast('完成，影响 '+d.affected+' 条'); await load(); loadStats(); return d; }
+  catch(e){ toast(e.message,false); }
+}
+async function batch(opName){
+  const idxs=selected(); if(!idxs.length) return toast('先勾选台',false);
+  if(opName==='batch_delete' && !confirm('删除勾选的 '+idxs.length+' 台？（含·影视副本，写回 channels.json）')) return;
+  await op({op:opName,idxs,profile:profileName()});
+}
+function renameCh(idx){ const name=items.find(x=>x.idx===idx).name; const n=prompt('新台名',name); if(n&&n!==name) op({op:'rename',idx,name:n}); }
+function setGroup(idx){ const g=items.find(x=>x.idx===idx).group; const n=prompt('新分组',g); if(n&&n!==g) op({op:'set_group',idx,group:n}); }
+function addSource(idx){ const u=prompt('源地址'); if(u) op({op:'add_source',idx,url:u.trim()}); }
+function delCh(idx){ const name=items.find(x=>x.idx===idx).name; if(confirm('删除「'+name+'」？（含·影视副本）')) op({op:'delete_channel',idx}); }
+function srcOp(opName,idx,i){
+  const c=items.find(x=>x.idx===idx); const u=c.urls[i];
+  if(opName==='delete_source' && !confirm('删除这条源？')) return;
+  op({op:opName,idx,url:u});
+}
+function moveSrc(idx,i,dir){
+  const c=items.find(x=>x.idx===idx); const urls=[...c.urls];
+  [urls[i+dir],urls[i]]=[urls[i],urls[i+dir]];
+  op({op:'reorder_sources',idx,urls});
+}
+function play(idx,i){ const c=items.find(x=>x.idx===idx); const url=c.urls[i]; const title=c.name+' 线路'+(i+1);
+  $('playerBox').style.display='block'; $('playerTitle').textContent=title;
+  const v=$('video'); stopPlay(true);
+  const proxied=API+'/api/proxy?token='+encodeURIComponent(token)+'&url='+encodeURIComponent(url);
+  if(window.Hls && Hls.isSupported() && /\.m3u8(\?|$)/.test(url)){
+    hls=new Hls(); hls.loadSource(proxied); hls.attachMedia(v);
+    hls.on(Hls.Events.ERROR,(e,data)=>{ if(data.fatal) toast('试播失败：'+data.type,false); });
+  } else { v.src=proxied; }
+  v.play().catch(()=>{});
+  $('playerBox').scrollIntoView({behavior:'smooth'});
+}
+function stopPlay(keepBox){
+  if(hls){ hls.destroy(); hls=null; }
+  const v=$('video'); v.pause(); v.removeAttribute('src'); v.load();
+  if(!keepBox) $('playerBox').style.display='none';
+}
+async function saveBlock(){
+  const rules=$('blockRules').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  if(profileName()){ cfg.profiles[profileName()].block=rules;
+    await post('/api/config',{profiles:cfg.profiles}); }
+  else { cfg.block_rules=rules; await post('/api/config',{block_rules:rules}); }
+  toast('屏蔽规则已保存'); load(1); loadStats();
+}
+async function previewBlock(){
+  const rules=$('blockRules').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  const d=await post('/api/block-preview',{rules});
+  $('blockInfo').textContent='命中 '+d.total+' 台：'+d.sample.slice(0,12).join('、');
+}
+async function createProfile(){
+  const name=$('newProfile').value.trim(); if(!name) return toast('填配置档名',false);
+  cfg.profiles[name]={hidden:[],block:[],groups:[]};
+  await post('/api/config',{profiles:cfg.profiles,active_profile:name});
+  cfg.active_profile=name; await loadConfig(); $('profileSel').value=name; profileChanged();
+}
+async function deleteProfile(){
+  const name=profileName(); if(!name) return toast('默认档不能删',false);
+  if(!confirm('删除配置档「'+name+'」？')) return;
+  delete cfg.profiles[name];
+  await post('/api/config',{profiles:cfg.profiles,active_profile:''});
+  cfg.active_profile=''; await loadConfig(); load(1);
+}
+async function saveProfileGroups(){
+  const name=profileName(); if(!name) return toast('先选一个配置档',false);
+  cfg.profiles[name].groups=$('profileGroups').value.split(/[,，]/).map(s=>s.trim()).filter(Boolean);
+  await post('/api/config',{profiles:cfg.profiles}); toast('已保存'); load(1);
+}
+async function importPreview(fromText){
+  $('importInfo').textContent='拉取/解析中…';
+  try{
+    const d=await post('/api/import-preview', fromText?{text:$('importText').value}:{url:$('importUrl').value.trim()});
+    importId=d.id;
+    $('importInfo').textContent=`解析 ${d.entries} 条源 / ${d.channels} 台；已有台 ${d.matched_channels}，新台 ${d.new_channels}，新源 ${d.new_sources}。分组：`+
+      Object.entries(d.groups).slice(0,8).map(([k,v])=>k+' '+v).join('、');
+    $('importActions').style.display='block';
+    $('importSample').innerHTML='<table><tr><th>台名</th><th>分组</th><th>源</th></tr>'+
+      d.sample.map(i=>`<tr><td>${esc(i.name)}</td><td>${esc(i.group)}</td><td>${esc(i.url)}</td></tr>`).join('')+'</table>';
+  }catch(e){ $('importInfo').textContent=e.message; }
+}
+async function importMerge(){
+  try{
+    const d=await post('/api/import-merge',{id:importId,
+      add_to_existing:$('impExisting').checked,create_new:$('impNew').checked,
+      group:$('impGroup').value.trim()});
+    toast(d.msg); $('importActions').style.display='none'; loadStats(); load(1);
+  }catch(e){ toast(e.message,false); }
+}
+async function createChannel(){
+  try{
+    const d=await post('/api/op',{op:'create_channel',name:$('newName').value.trim(),
+      group:$('newGroup').value.trim(),url:$('newUrl').value.trim()});
+    toast('已添加'); loadStats();
+  }catch(e){ toast(e.message,false); }
+}
+async function runCheck(idxs){
+  if(!idxs.length) return toast('先勾选台',false);
+  tab('sources'); $('checkInfo').textContent='测活中（德国侧，最多 120 条源）…';
+  const d=await post('/api/check',{idxs}); window._check=d.results;
+  $('checkInfo').textContent=`测了 ${d.checked} 条源，通 ${d.ok} 条。${d.note}`;
+  $('checkResults').innerHTML='<table><tr><th>台</th><th>源</th><th>结果</th><th></th></tr>'+
+    d.results.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.url)}</td>
+    <td class="${r.ok?'ok':'fail'}">${r.ok?'通 '+r.ms+'ms':esc(r.error||('HTTP '+r.status))}</td>
+    <td>${r.ok?'':`<button class="small red" onclick="delDead(${d.results.indexOf(r)})">删此源</button>`}</td></tr>`).join('')+'</table>';
+}
+function checkSelected(){ runCheck(selected()); }
+function checkPage(){ runCheck(items.map(c=>c.idx)); }
+function checkOne(idx){ runCheck([idx]); }
+async function delDead(i){ const r=window._check[i]; const idx=r.idx, url=r.url;
+  if(!confirm('删除这条测不通的源？（德国侧结果，国内源可能只是德国够不着）')) return;
+  await op({op:'delete_source',idx,url}); tab('sources');
+}
+async function savePriority(){
+  const rules=$('priorityRules').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  await post('/api/config',{priority:rules}); toast('优先级规则已保存');
+}
+async function applyPriority(){
+  if(!confirm('按优先级规则重排全部台的线路顺序？（写回 channels.json，自动备份）')) return;
+  const d=await post('/api/priority-apply',{});
+  $('priorityInfo').textContent='调整了 '+d.affected+' 台'; load();
+}
+async function saveAliases(){
+  const aliases={};
+  for(const ln of $('aliases').value.split('\n')){
+    const i=ln.indexOf('='); if(i>0) aliases[ln.slice(0,i).trim()]=ln.slice(i+1).trim();
+  }
+  await post('/api/config',{aliases}); toast('别名已保存'); load();
+}
+async function saveAutogroup(){
+  const rules=[];
+  for(const ln of $('autogroup').value.split('\n')){
+    const i=ln.indexOf('='); if(i>0) rules.push({keyword:ln.slice(0,i).trim(),group:ln.slice(i+1).trim()});
+  }
+  await post('/api/config',{autogroup:rules}); toast('自动分组规则已保存');
+}
+async function applyAutogroup(dry){
+  if(!dry && !confirm('应用自动分组？（写回 channels.json，自动备份）')) return;
+  const d=await post('/api/autogroup-apply',{dry});
+  $('autogroupInfo').textContent=(dry?'预览：将调整 ':'已调整 ')+d.affected+' 台 '+
+    Object.entries(d.counts||{}).map(([k,v])=>k+' '+v).join('、');
+  if(!dry){ load(); loadStats(); }
+}
+async function exportConfig(){
+  const r=await fetch(API+'/api/export-config',{headers:{Authorization:'Bearer '+token}});
+  const blob=await r.blob(); const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download='iptv-admin-config-backup.json'; a.click();
+}
+async function importConfig(input){
+  const f=input.files[0]; if(!f) return;
+  try{
+    const config=JSON.parse(await f.text());
+    await post('/api/import-config',{config});
+    toast('配置已导入'); await loadConfig(); load(1); loadStats();
+  }catch(e){ toast('导入失败：'+e.message,false); }
+}
+async function regenToken(){
+  if(!confirm('重置订阅令牌？旧订阅链接立即失效')) return;
+  const d=await post('/api/sub-token-regen',{}); subLinks=d.sub_links; renderSubLinks(); toast('已重置');
+}
+if(token) init().catch(()=>showLogin()); else showLogin();
+</script></body></html>
