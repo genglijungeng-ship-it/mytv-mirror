@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IPTV 管理后台</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script>(function(){try{var t=localStorage.getItem('adminTheme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}})();function toggleTheme(){var t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;try{localStorage.setItem('adminTheme',t)}catch(e){}var b=document.getElementById('themeBtn');if(b)b.textContent=t==='light'?'黑夜':'白天'}</script>
 <style>
 *{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f1115;color:#e8eaed}
 header{padding:12px 16px;background:#171a21;position:sticky;top:0;z-index:3;border-bottom:1px solid #262b36}
@@ -26,7 +27,22 @@ textarea{width:100%;min-height:84px}code.link{word-break:break-all;color:#7ee787
 video{width:100%;max-height:52vh;background:#000;border-radius:10px}
 .smalltxt{color:#8b95a7;font-size:12px;line-height:1.55}.ok{color:#30d158}.fail{color:#ff6b6b}
 table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #262b36;padding:5px 6px;text-align:left;word-break:break-all}
-</style></head><body>
+
+html[data-theme="light"] body{background:#f4f6f8;color:#17202a}
+html[data-theme="light"] header{background:#fff;border-color:#dde3ea;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+html[data-theme="light"] h3{color:#315b83}
+html[data-theme="light"] input,html[data-theme="light"] select,html[data-theme="light"] textarea{background:#fff;color:#17202a;border-color:#c8d0d9}
+html[data-theme="light"] button.gray,html[data-theme="light"] nav button{background:#e7edf3;color:#17202a}
+html[data-theme="light"] nav button.on{background:#0a84ff;color:#fff}
+html[data-theme="light"] .card{background:#fff;border-color:#dde3ea;box-shadow:0 1px 5px rgba(0,0,0,.05)}
+html[data-theme="light"] .meta,html[data-theme="light"] .smalltxt{color:#5d6b7a}
+html[data-theme="light"] .badge{background:#e7edf3;color:#334155}
+html[data-theme="light"] .src code{background:#eef6ee;color:#116329}
+html[data-theme="light"] .first{color:#9a6700}
+html[data-theme="light"] code.link{color:#116329}
+html[data-theme="light"] td,html[data-theme="light"] th{border-color:#dde3ea}
+</style></head><body><button id="themeBtn" class="gray" onclick="toggleTheme()" style="position:fixed;right:14px;top:12px;z-index:99">白天</button><script>document.getElementById('themeBtn').textContent=document.documentElement.dataset.theme==='light'?'黑夜':'白天'</script>
+
 <div id="login" style="display:none"><h1>IPTV 管理后台</h1>
 <input id="pw" type="password" placeholder="输入管理密码（与直播源后台不同）">
 <button onclick="login()" style="width:100%">登录</button>
