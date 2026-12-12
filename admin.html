@@ -212,9 +212,10 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
       <button id="createBtn" type="button">＋新建台</button>
       <button id="webSearchBtn" class="primary" type="button">全网搜源</button>
       <button id="mergeBtn" type="button">合并勾选台</button>
+      <button id="dedupeBtn" class="primary" type="button">一键识别重复台</button>
       <button id="moveBtn" type="button">勾选台移分组</button>
     </div>
-    <div class="merge-hint">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份<br>
+    <div class="merge-hint">一键识别重复台：勾选台（或选一个分组）→ 点「一键识别重复台」→ 自动按台名识别重复台、预览保留/合并哪些 → 一键合并，源去重、·影视副本同步，改动前自动备份。手动合并：勾选重复台（第一个为保留台）点「合并勾选台」<br>
     把整组合并到别的分组：①上方分组下拉选一个分组（如「央视付费频道」）②点「合并到别的分组」③选目标分组确认 → 整组台移入目标分组、源保留，目标组已有同名台自动合并源。只移几个台：勾选台后点「勾选台移分组」选目标分组（·影视副本跟着一起移）</div>
     <div class="row" style="margin-top:10px">
       <span id="selinfo">未勾选台</span>
@@ -944,6 +945,42 @@ $('mergeBtn').addEventListener('click',()=>{
           await Promise.all([loadStats(),load()]);
         }
       }),0);
+    }
+  });
+});
+
+/* 一键识别重复台：勾选台全库找同名 / 当前分组组内找，先预览再合并 */
+$('dedupeBtn').addEventListener('click',async e=>{
+  const idxs=selection.map(s=>s.idx);
+  const group=$('groupSel').value;
+  if(!idxs.length&&!group)return toast('先勾选台，或先选一个分组',true);
+  const done=busy(e.currentTarget,'识别中…');
+  let d;
+  try{
+    d=await api('/admin/api/dedupe-preview',{method:'POST',
+      body:JSON.stringify({idxs,group})});
+  }catch(err){toast('识别失败：'+err.message,true);return}
+  finally{done()}
+  if(d.error)return toast(d.error,true);
+  if(!d.clusters||!d.clusters.length)
+    return toast('没识别到重复台（'+(d.scope||'')+'）');
+  const lines=d.clusters.slice(0,50).map(c=>
+    '保留「'+c.keep.name+'」'+(c.keep.group?'（'+c.keep.group+'）':'')+
+    ' ← 合并 '+c.drop.map(x=>'「'+x.name+'」'+(x.group?'（'+x.group+'）':'')).join('、')+
+    '，源 '+c.sources_before+'→'+c.sources_after);
+  if(d.clusters.length>50)lines.push('…还有 '+(d.clusters.length-50)+' 组');
+  openConfirm({
+    title:'一键合并 '+d.total_clusters+' 组重复台？',
+    desc:'范围：'+d.scope+'\n'+lines.join('\n')+
+      '\n共删 '+d.total_drop+' 条重复台，源去重并入保留台，·影视副本同步。改动前自动备份，播单立刻生效。',
+    okLabel:'一键合并',danger:false,
+    onOk:async cerr=>{
+      const r=await api('/admin/api/dedupe-merge',{method:'POST',
+        body:JSON.stringify({idxs,group})});
+      if(!opOk(r)){cerr('失败：'+(r.msg||'未知错误'));return true}
+      selection=[];selInfo();
+      toast('已合并 '+r.total_clusters+' 组重复台，删 '+r.total_drop+' 条，播单生效');
+      await Promise.all([loadStats(),load()]);
     }
   });
 });
