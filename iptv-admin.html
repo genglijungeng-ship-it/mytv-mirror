@@ -39,6 +39,9 @@ textarea{width:100%;min-height:92px;resize:vertical;line-height:1.55}
 .badge{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;background:var(--panel2);color:var(--muted);font-size:11px;white-space:nowrap}
 .badge.green{background:var(--greenbg);color:var(--green)} .badge.red{background:var(--redbg);color:var(--red)}
 .badge.amber{background:var(--amberbg);color:var(--amber)}
+.badge.vpn{background:#fef3c7;color:#b45309;font-weight:800;border:1px solid #f59e0b}
+.badge.direct{background:#d1fae5;color:#047857;font-weight:700}
+.badge.unknown{background:var(--panel2);color:var(--muted)}
 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .spacer{flex:1}
 .topbar{height:76px;padding:0 48px;display:flex;align-items:center;border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);z-index:20}
@@ -476,6 +479,8 @@ let moduleStateFilter = 'all', moduleCategory = 'all', hls = null;
 let playerState = {title:'', url:'', proxied:''}, groupModalMode = 'add';
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vpnBadge=c=>c&&c.vpn?'<span class="badge vpn" title="需要挂节点看（梯）">梯</span>':'';
+const accessBadge=r=>r.access==='vpn'||r.vpn===true?'<span class="badge vpn" title="需要挂节点看">梯</span>':(r.access==='direct'||r.vpn===false?'<span class="badge direct" title="国内直连，不用翻墙">直连</span>':'<span class="badge unknown" title="判不准，试播/盒子实测为准">待判</span>');
 function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('iptvReplicaTheme',t)}catch(e){}document.querySelectorAll('.theme-btn').forEach(b=>b.textContent=t==='light'?'☾':'☀')}
 function toggleTheme(){setTheme(document.documentElement.dataset.theme==='light'?'dark':'light')}
 setTheme(document.documentElement.dataset.theme||'light');
@@ -611,7 +616,7 @@ function renderChannels(){
       <span class="drag">⠿</span>
       <span class="channel-dots"><span class="dot ${c.tvg_id?'':'red'}" title="节目单"></span><span class="dot ${c.logo?'':'red'}" title="台标"></span></span>
       ${c.logo?`<img class="channel-logo" src="${esc(c.logo)}" onerror="this.outerHTML='<span class=info-icon>ⓘ</span>'">`:'<span class="info-icon">ⓘ</span>'}
-      <span class="channel-name" title="${esc(c.name)}">${esc(c.alias||c.name)}</span>
+      <span class="channel-name" title="${esc(c.name)}">${esc(c.alias||c.name)}</span>${vpnBadge(c)}
       <span class="badge">${esc(c.group||'未分组')}</span>
       ${c.hidden?'<span class="badge red">已隐藏</span>':''}${c.blocked?'<span class="badge amber">屏蔽</span>':''}${!c.count?'<span class="badge red">无源</span>':''}
       <button class="play-btn" onclick="event.stopPropagation();playChannel(${c.idx},0)">▶ 播放</button>
@@ -620,7 +625,7 @@ function renderChannels(){
 async function loadHidden(){
   try{const d=await api('/api/channels?'+new URLSearchParams({page:1,size:100,filter:'hidden',profile:profileName()}));
     hiddenItems=d.items;
-    $('hiddenList').innerHTML=hiddenItems.length?hiddenItems.map(c=>`<div class="hidden-item"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${esc(c.name)}">${esc(c.name)}</span><button class="btn small" onclick="restoreHidden(${c.idx})">恢复</button></div>`).join('')+(d.total>hiddenItems.length?`<div class="small">另有 ${d.total-hiddenItems.length} 台已隐藏</div>`:''):'<div class="empty">无隐藏内容</div>';
+    $('hiddenList').innerHTML=hiddenItems.length?hiddenItems.map(c=>`<div class="hidden-item"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${esc(c.name)}">${esc(c.name)}</span>${vpnBadge(c)}<button class="btn small" onclick="restoreHidden(${c.idx})">恢复</button></div>`).join('')+(d.total>hiddenItems.length?`<div class="small">另有 ${d.total-hiddenItems.length} 台已隐藏</div>`:''):'<div class="empty">无隐藏内容</div>';
   }catch(e){$('hiddenList').innerHTML='<div class="empty">隐藏列表加载失败</div>'}
 }
 async function restoreHidden(idx){await op({op:'unhide',idx,profile:profileName()})}
@@ -677,7 +682,7 @@ function findItem(idx){return items.find(c=>c.idx===idx)||hiddenItems.find(c=>c.
 function openDetail(idx){
   detail=findItem(idx);if(!detail)return;
   $('detailTitle').textContent=detail.name;
-  $('detailBadges').innerHTML=`<span class="badge">${esc(detail.group||'未分组')}</span> ${detail.hidden?'<span class="badge red">已隐藏</span>':''} ${detail.blocked?'<span class="badge amber">屏蔽命中</span>':''} ${!detail.logo?'<span class="badge amber">缺台标</span>':''}`;
+  $('detailBadges').innerHTML=`${vpnBadge(detail)}<span class="badge">${esc(detail.group||'未分组')}</span> ${detail.hidden?'<span class="badge red">已隐藏</span>':''} ${detail.blocked?'<span class="badge amber">屏蔽命中</span>':''} ${!detail.logo?'<span class="badge amber">缺台标</span>':''}`;
   $('detailMeta').textContent=`idx ${detail.idx} · ${detail.region||''} · tvg-id ${detail.tvg_id||''} · ${detail.count} 条线路`;
   $('detailName').value=detail.name;$('detailGroup').value=detail.group||'';$('detailLogo').value=detail.logo||'';$('detailAlias').value=detail.alias||'';
   $('detailHideBtn').textContent=detail.hidden?'恢复显示':'隐藏';
@@ -1049,7 +1054,7 @@ async function runWebSearch(){
 }
 function renderSearchResults(){
   $('searchResults').innerHTML=searchResults.map((r,i)=>`<div class="source-row">
-    <span class="badge">${esc(r.origin)}</span>
+    <span class="badge">${esc(r.origin)}</span>${accessBadge(r)}
     <span style="min-width:90px">${esc(r.name)}</span><code>${esc(r.url)}</code>
     ${r.in_library?'<span class="badge green">已在库</span>':''}
     <button class="btn small" onclick="copyText(searchResults[${i}].url)">复制</button>
