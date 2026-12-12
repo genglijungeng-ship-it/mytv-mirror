@@ -939,7 +939,7 @@ function startPlayback(){
     hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});$('playerError').textContent='正在播放 · UA「'+ua+'」，好使就点下面「好使，添加进台」。'});
     hls.on(Hls.Events.ERROR,(e,d)=>{
       if(!d.fatal)return;
-      if(d.type===Hls.ErrorTypes.NETWORK_ERROR){$('playerError').textContent='网络慢/源拉取失败（'+d.details+'），自动重试中…';hls.startLoad()}
+      if(d.type===Hls.ErrorTypes.NETWORK_ERROR){$('playerError').textContent='网络慢/源拉取失败（'+d.details+'），自动重试中… B站/虎牙/央视PLTV等国内源德国代理可能拉不动，盒子直连不一定坏，可测 UA 或换源';hls.startLoad()}
       else if(d.type===Hls.ErrorTypes.MEDIA_ERROR){$('playerError').textContent='解码问题（'+d.details+'），尝试恢复…';hls.recoverMediaError()}
       else $('playerError').textContent='播不了：'+d.type+' / '+d.details+'，可换个 UA 试试';
     });
