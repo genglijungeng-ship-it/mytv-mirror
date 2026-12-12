@@ -506,7 +506,7 @@ async function loadConfig(){
   $('aliases').value=Object.entries(cfg.aliases||{}).map(([k,v])=>k+'='+v).join('\n');
   $('autogroup').value=(cfg.autogroup||[]).map(r=>r.keyword+'='+r.group).join('\n');
   $('epgSources').innerHTML=epgSources.map(u=>`<div class="link-row"><code>${esc(u)}</code><button class="btn small" onclick="copyText('${esc(u)}')">复制</button></div>`).join('');
-  $('aboutInfo').innerHTML=`版本 ${esc(d.version)}<br>数据源：channels.json（与直播源后台共用）<br>国内入口：GitHub Pages 静态页跨域调 API<br>直达入口：us261123.uber.space/iptv-admin/`;
+  $('aboutInfo').innerHTML=`版本 ${esc(d.version)}<br>数据源：akiralereal/iptv 原版内置源（精选/海外精选/网络分享）<br>国内入口：GitHub Pages 静态页跨域调 API<br>直达入口：us261123.uber.space/iptv-admin/`;
   renderProfiles();renderSubLinks();renderModules();
 }
 async function loadStats(){
