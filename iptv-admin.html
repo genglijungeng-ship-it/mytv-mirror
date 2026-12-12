@@ -271,12 +271,12 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
     </div>
 
     <div id="source-panel-modules">
-      <p class="source-intro">平台自带的抓取模块。每个模块一个开关，点了立刻生效、无需保存；关掉即不联网、不出现在播放列表，配置原样保留、开回来即恢复。关掉的模块显示为灰色，可按开关筛选。<br><b>免账号模块已接入（B站/虎牙/斗鱼/原版内置清单），开关可直接启停、每6小时自动刷新；央视频/咪咕/抖音/YY/4GTV/LiTV 需账号或签名，未接入如实标注。</b></p>
+      <p class="source-intro">平台自带的抓取模块。每个模块一个开关，点了立刻生效、无需保存；关掉即不联网、不出现在播放列表，配置原样保留、开回来即恢复。关掉的模块显示为灰色，可按开关筛选。<br><b>本复刻后台未接入账号抓取模块，开关如实禁用；现有频道由自定义源、订阅导入和直链维护。</b></p>
       <div class="filter-row">
         <button class="filter-pill module-filter on" data-filter="all" onclick="moduleFilter('all')">全部 <span class="badge" id="moduleAllCount">0</span></button>
         <button class="filter-pill module-filter" data-filter="enabled" onclick="moduleFilter('enabled')">已启用 <span class="badge" id="moduleEnabledCount">0</span></button>
         <button class="filter-pill module-filter" data-filter="disabled" onclick="moduleFilter('disabled')">已关闭 <span class="badge" id="moduleDisabledCount">0</span></button>
-        <span class="spacer"></span><button class="btn green" onclick="moduleRefreshAll()">立即抓取已启用模块</button>
+        <span class="spacer"></span><button class="btn green" onclick="toast('抓取模块未接入，不能批量开启',false)">批量开关</button>
       </div>
       <div class="filter-row" id="moduleCategories"></div>
       <p class="muted" id="moduleCategoryNote"></p>
@@ -359,7 +359,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
       <div class="row" style="margin-top:16px"><button class="btn black" onclick="exportConfig()">导出配置备份</button>
       <label class="btn">导入配置<input type="file" accept=".json" hidden onchange="importConfig(this)"></label></div>
     </div>
-    <div class="panel-card wide"><h2>未接入项</h2><div class="small">央视频/咪咕/抖音/YY/4GTV/LiTV 需账号或签名未接入；B站/虎牙/斗鱼/原版内置清单已动态抓取。</div></div>
+    <div class="panel-card wide"><h2>未接入项</h2><div class="small">账号抓取、网络代理、推送通知和系统抓取参数未接入，界面如实标注，不假装可用。现有源靠订阅导入、手动直链和找源维护。</div></div>
   </div>
 </section>
 
@@ -454,7 +454,7 @@ function toast(msg, ok=true){const t=$('toast');t.textContent=msg;t.style.backgr
 function loading(on){$('loading').classList.toggle('show',!!on)}
 async function busy(btn, fn){if(!btn)return fn();const old=btn.textContent;btn.disabled=true;btn.textContent='处理中…';try{return await fn()}finally{btn.disabled=false;btn.textContent=old}}
 async function api(path, opts={}){
-  const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),opts.timeout||30000);
+  const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),30000);
   try{
     const r=await fetch(API+path,{...opts,signal:ctl.signal,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...(opts.headers||{})}});
     if(r.status===401&&path!=='/api/login'){showLogin();throw new Error('登录已失效，请重新登录')}
@@ -745,7 +745,7 @@ function renderModules(){
   $('moduleAllCount').textContent=modules.length;$('moduleEnabledCount').textContent=enabled;$('moduleDisabledCount').textContent=modules.length-enabled;
   const cats=[['all','全部类别'],['account','账号与授权'],['network','网络直播平台'],['noaccount','免账号模块'],['overseas','海外'],['campus','高校与场馆']];
   $('moduleCategories').innerHTML=cats.map(([k,label])=>`<button class="filter-pill ${moduleCategory===k?'on':''}" onclick="moduleCategorySelect('${k}')">${label} <span class="badge">${k==='all'?modules.length:modules.filter(m=>m.category===k).length}</span></button>`).join('');
-  $('moduleCategoryNote').textContent=moduleCategory==='account'?'需要本人账号授权，未接入。':moduleCategory==='network'?'B站/虎牙/斗鱼已接入动态抓取；抖音需签名未接入。':moduleCategory==='overseas'?'海外账号模块未接入。':'免账号，启用后自动抓取，每6小时刷新。';
+  $('moduleCategoryNote').textContent=moduleCategory==='account'?'需要本人账号授权的模块，本后台未接入。':moduleCategory==='network'?'网络直播平台模块，本后台未接入抓取。':moduleCategory==='overseas'?'海外模块，本后台未接入抓取。':'无需填写账号凭据，启用后即可自动抓取官方公开频道。';
   const filtered=modules.filter(m=>(moduleCategory==='all'||m.category===moduleCategory)&&(moduleStateFilter==='all'||(moduleStateFilter==='enabled')===!!m.enabled));
   const regions={};filtered.forEach(m=>{(regions[m.region]=regions[m.region]||[]).push(m)});
   $('regionGrid').innerHTML=Object.entries(regions).map(([r,list])=>`<button class="region-card" onclick="document.getElementById('module-region-${esc(r)}').scrollIntoView({behavior:'smooth'})"><b>› ${esc(r)}</b><div>${list.length} 个模块 · 已开 ${list.filter(m=>m.enabled).length}</div></button>`).join('');
@@ -753,26 +753,12 @@ function renderModules(){
     <div class="module-section" id="module-region-${esc(r)}"><b>⌄ ${esc(r)}</b> <span class="muted">${list.length} 个模块 · 已开 ${list.filter(m=>m.enabled).length}</span>
       <div class="module-grid">${list.map(m=>`<div class="module-card ${m.enabled?'':'disabled'}">
         <div class="module-head"><b>${esc(m.name)}</b><span class="badge">${m.category==='account'?'账号':'免账号'}</span><span class="small">启用</span>
-        <button class="switch ${m.enabled?'on':''}" onclick="toggleModule('${esc(m.id)}',${m.enabled?'false':'true'})" aria-label="启用 ${esc(m.name)}"></button></div>
+        <button class="switch ${m.enabled?'on':''}" onclick="toast('${esc(m.name)} 未接入，不能开启',false)" aria-label="启用 ${esc(m.name)}"></button></div>
         <div class="module-desc">${esc(m.description||'')}</div>
         <div class="module-foot"><span class="dot ${m.enabled?'':'gray'}"></span><span>${esc(m.status)} · ${m.channels||0} 频道</span><span class="spacer"></span>
-        ${m.status.startsWith('已接入')?`<button class="btn small" onclick="moduleRefresh('${esc(m.id)}')">立即抓取</button>`:''}<button class="btn small" onclick="moduleDetail('${esc(m.id)}')">详情 ›</button></div>
+        <button class="btn small" onclick="moduleDetail('${esc(m.id)}')">详情 ›</button></div>
       </div>`).join('')}</div>
     </div>`).join('')||'<div class="empty">没有符合筛选的模块</div>';
-}
-async function toggleModule(id,enabled){
-  try{const r=await post('/api/module-toggle',{id,enabled});modules=r.modules;renderModules();toast(enabled?'已开启，正在抓取':'已关闭')}
-  catch(e){toast(e.message,false)}
-}
-async function moduleRefresh(id){
-  toast('抓取中…');
-  try{const r=await api('/api/module-refresh',{method:'POST',body:JSON.stringify({id}),timeout:180000});toast(r.ok?`抓到 ${r.channels} 台`:(r.error||'抓取失败'),!!r.ok);await loadConfig();await loadStats()}
-  catch(e){toast(e.message,false)}
-}
-async function moduleRefreshAll(){
-  toast('抓取中，稍等…');
-  try{const r=await api('/api/module-refresh',{method:'POST',body:'{}',timeout:300000});const n=(r.results||[]).reduce((a,x)=>a+(x.channels||0),0);toast(`抓取完成，共 ${n} 台`);await loadConfig();await loadStats()}
-  catch(e){toast(e.message,false)}
 }
 function moduleDetail(id){
   const m=modules.find(x=>x.id===id);if(!m)return;
