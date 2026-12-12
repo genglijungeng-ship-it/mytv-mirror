@@ -279,7 +279,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <img id="probeFrame" alt="服务端抽帧预览" style="display:none;max-width:100%;border-radius:10px;margin-top:8px">
   </div>
   <div class="row">
-    <button id="addPlayedBtn" class="success" type="button">好使，添加进台（源+UA一起存）</button>
+    <button id="addPlayedBtn" class="success" type="button">好使，添加进台变首选（源+UA一起存）</button>
     <button id="createPlayedBtn" type="button">新建台添加</button>
     <span id="playtarget" class="muted" style="font-size:14px"></span>
   </div>
@@ -887,8 +887,8 @@ function renameCh(c){
 }
 function addSrc(c){
   openForm({
-    title:'给「'+c.name+'」加源',desc:'填试播能放的直链，可选填这个源要用的 UA，一起存。',
-    submitLabel:'添加源',
+    title:'给「'+c.name+'」加源',desc:'填试播能放的直链，可选填这个源要用的 UA，一起存。添加后自动变首选源。',
+    submitLabel:'添加源变首选',
     fields:[
       {key:'url',label:'源地址（直链）',type:'textarea',placeholder:'粘贴 m3u8 / 直播直链'},
       {key:'ua',label:'UA（可选）',placeholder:'如 OKhttp/1.31，不填留空'}
@@ -899,7 +899,7 @@ function addSrc(c){
       if(v.ua)payload.ua=v.ua;
       const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify(payload)});
       if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
-      toast('已加源，播单生效');
+      toast('已加源并变首选，播单生效');
       await Promise.all([loadStats(),load()]);
     }
   });
@@ -1115,7 +1115,7 @@ $('addPlayedBtn').addEventListener('click',async e=>{
   if(!playTarget.idx){toast('当前没有对应台，用「新建台添加」',true);return}
   const ua=$('playua').value.trim();
   await doOp({op:'add_source',idx:playTarget.idx,url:playTarget.url,ua},
-    e.currentTarget,'已添加进「'+playTarget.name+'」，源+UA 已存，播单生效');
+    e.currentTarget,'已添加进「'+playTarget.name+'」并变首选，源+UA 已存，播单生效');
 });
 $('createPlayedBtn').addEventListener('click',()=>{
   createChannelForm({url:playTarget.url,ua:$('playua').value.trim()});
@@ -1296,7 +1296,7 @@ $('webresults').addEventListener('click',async e=>{
   if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
   if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
   if(btn.dataset.web==='add'){
-    if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」，播单生效');
+    if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
     else createChannelForm({name:r.name,url:r.url});
   }
 });
