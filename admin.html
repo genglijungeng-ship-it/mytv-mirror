@@ -270,7 +270,8 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   </div>
   <video id="video" controls autoplay playsinline></video>
   <div id="probeBox" style="display:none;margin-top:10px">
-    <div id="probeMsg" class="muted" style="font-size:14px"></div>
+    <div class="row" style="align-items:center"><div id="probeMsg" class="muted" style="font-size:14px;flex:1"></div>
+    <button id="probeRetryBtn" class="small" type="button" style="display:none">重新检测</button></div>
     <img id="probeFrame" alt="服务端抽帧预览" style="display:none;max-width:100%;border-radius:10px;margin-top:8px">
   </div>
   <div class="row">
@@ -975,25 +976,39 @@ function setPlayStatus(msg,bad){
   const el=$('pstatus');el.textContent=msg;el.className=bad?'err':'muted';
 }
 let probeSeq=0;
-async function probePreview(url,ua){
+$('probeRetryBtn').addEventListener('click',()=>{
+  probePreview(playTarget.url,$('playua').value.trim()||'OKhttp/1.31')});
+async function probePreview(url,ua,retry){
   const seq=++probeSeq;
-  const box=$('probeBox'),msg=$('probeMsg'),img=$('probeFrame');
+  const box=$('probeBox'),msg=$('probeMsg'),img=$('probeFrame'),btn=$('probeRetryBtn');
   box.style.display='block';img.style.display='none';img.removeAttribute('src');
-  msg.textContent='服务端检测编码并抽帧中…（黑屏时看这里结论）';
+  btn.style.display='none';msg.className='muted';
+  const t0=Date.now();
+  const tick=()=>{if(seq===probeSeq)
+    msg.textContent='服务端检测编码并抽帧中…已等 '+Math.round((Date.now()-t0)/1000)+
+      ' 秒（一般 10 秒内出图，超时会给结论）'};
+  tick();const timer=setInterval(tick,1000);
   try{
     const d=await api('/admin/api/probe-preview',{method:'POST',
-      body:JSON.stringify({url,ua})},60000);
+      body:JSON.stringify({url,ua})},40000);
+    clearInterval(timer);
     if(seq!==probeSeq)return;
+    if(d.verdict==='busy'&&!retry){
+      msg.textContent='检测忙，3 秒后自动重试…';
+      setTimeout(()=>{if(seq===probeSeq)probePreview(url,ua,1)},3000);return}
     const meta=[d.video_codec?('视频 '+d.video_codec):'',
       d.width?(d.width+'x'+d.height):'',
       d.audio_codec?('音频 '+d.audio_codec):'',
-      d.segment_sizes?('分片 '+d.segment_sizes.join('/')+' 字节'):''].filter(Boolean).join(' · ');
+      d.elapsed_ms?('检测 '+(d.elapsed_ms/1000).toFixed(1)+' 秒'+(d.cached?'·缓存':'')):''].filter(Boolean).join(' · ');
     msg.textContent=(d.message||'检测完成')+(meta?'（'+meta+'）':'');
     msg.className=(d.verdict==='h264_ok'||d.verdict==='ok')?'muted':'err';
     if(d.frame_data_url){img.src=d.frame_data_url;img.style.display='block'}
+    btn.style.display='';
   }catch(e){
+    clearInterval(timer);
     if(seq!==probeSeq)return;
-    msg.textContent='编码检测失败：'+e.message;msg.className='err';
+    msg.textContent='编码检测超时/失败：'+e.message+'。点「重新检测」抓新分片再试。';
+    msg.className='err';btn.style.display='';
   }
 }
 function startPlay(){
