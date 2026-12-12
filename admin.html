@@ -986,7 +986,7 @@ async function probePreview(url,ua,retry){
   const t0=Date.now();
   const tick=()=>{if(seq===probeSeq)
     msg.textContent='服务端检测编码并抽帧中…已等 '+Math.round((Date.now()-t0)/1000)+
-      ' 秒（一般 10 秒内出图，超时会给结论）'};
+      ' 秒（一般 15 秒内出图，超时会给结论）'};
   tick();const timer=setInterval(tick,1000);
   try{
     const d=await api('/admin/api/probe-preview',{method:'POST',
