@@ -1,229 +1,997 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="zh-CN" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>直播源管理后台</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
-<script>(function(){try{var t=localStorage.getItem('adminTheme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}})();function toggleTheme(){var t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;try{localStorage.setItem('adminTheme',t)}catch(e){}var b=document.getElementById('themeBtn');if(b)b.textContent=t==='light'?'黑夜':'白天'}</script>
+<script>(function(){try{var t=localStorage.getItem('adminTheme');if(t!=='light'&&t!=='dark')t='light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();</script>
 <style>
-body{font-family:system-ui,sans-serif;margin:0;background:#111;color:#eee}
-header{padding:12px 16px;background:#1c1c1e;position:sticky;top:0;z-index:2}
-h1{font-size:18px;margin:0 0 8px}
-input,select,button{font-size:15px;padding:8px;border-radius:8px;border:1px solid #444;background:#222;color:#eee}
-button{cursor:pointer;background:#0a84ff;border:none;color:#fff}
-button.gray{background:#3a3a3c}button.red{background:#ff453a}button.small{padding:4px 10px;font-size:13px}
-#stats{color:#aaa;font-size:14px;margin-top:6px}
+:root{
+  --bg:#faf7f1;--surface:#fffdf8;--surface2:#f3ede2;--ink:#1b1712;--muted:#7d7365;
+  --border:#e7ddcd;--accent:#16130f;--on-accent:#faf7f1;
+  --code-bg:#f1ead9;--code-ink:#5c4a1f;--ok:#1e7d46;--ok-bg:#e3f2e7;--bad:#c0392b;--bad-bg:#fbe9e6;
+  --amber:#9a6700;--amber-bg:#fdf0d3;--shadow:0 1px 3px rgba(60,45,20,.07),0 6px 20px rgba(60,45,20,.05);
+  --header-bg:rgba(250,247,241,.88);--overlay:rgba(30,24,16,.55);
+}
+html[data-theme="dark"]{
+  --bg:#0e0d0b;--surface:#1a1815;--surface2:#24211c;--ink:#f3eee4;--muted:#a39887;
+  --border:#332e26;--accent:#f3eee4;--on-accent:#16130f;--code-bg:#100e0b;--code-ink:#d8c690;
+  --ok:#4cc38a;--ok-bg:#14301f;--bad:#ff7a6b;--bad-bg:#3a1a15;--amber:#e8b93e;--amber-bg:#38300f;
+  --shadow:0 1px 3px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.3);
+  --header-bg:rgba(14,13,11,.88);--overlay:rgba(0,0,0,.7);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.5}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--border);background:var(--surface);color:var(--ink);
+  border-radius:10px;padding:8px 14px;font-size:14px;font-weight:550;
+  transition:transform .06s ease,background .15s ease,opacity .15s ease,border-color .15s ease;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+button:hover:not(:disabled){border-color:var(--muted)}
+button:active:not(:disabled){transform:scale(.96)}
+button:disabled{opacity:.55;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+button.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+button.primary:hover:not(:disabled){opacity:.85}
+button.danger{background:var(--bad-bg);color:var(--bad);border-color:transparent}
+button.success{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+button.small{padding:5px 11px;font-size:13px;border-radius:8px}
+button.busy::before{content:"";width:13px;height:13px;flex:none;border-radius:50%;
+  border:2px solid currentColor;border-top-color:transparent;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+input,select,textarea{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:9px 12px;font-size:15px}
+input::placeholder,textarea::placeholder{color:var(--muted)}
+textarea{width:100%;resize:vertical;word-break:break-all}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-main{padding:12px 16px;max-width:1100px;margin:auto}
-.card{background:#1c1c1e;border-radius:12px;padding:12px;margin-bottom:10px}
-.name{font-size:17px;font-weight:600}.meta{color:#999;font-size:13px;margin:2px 0 8px}
-.src{display:flex;gap:6px;align-items:center;margin:6px 0}
-.src code{flex:1;word-break:break-all;background:#000;padding:6px 8px;border-radius:6px;font-size:13px;color:#7ee787}
-.first{color:#ffd60a;font-size:12px;white-space:nowrap}
-#login{max-width:340px;margin:15vh auto;text-align:center}
-#login input{width:100%;box-sizing:border-box;margin:12px 0}
-.pager{display:flex;gap:8px;align-items:center;justify-content:center;padding:14px}
-#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#30d158;color:#000;padding:10px 18px;border-radius:10px;display:none}
+.muted{color:var(--muted)} .err{color:var(--bad)} .ok{color:var(--ok)}
 
-html[data-theme="light"] body{background:#f4f6f8;color:#17202a}
-html[data-theme="light"] header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08)}
-html[data-theme="light"] input,html[data-theme="light"] select{background:#fff;color:#17202a;border-color:#c8d0d9}
-html[data-theme="light"] button.gray{background:#e7edf3;color:#17202a}
-html[data-theme="light"] .card{background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.06)}
-html[data-theme="light"] #stats,html[data-theme="light"] .meta,html[data-theme="light"] #selinfo{color:#5d6b7a!important}
-html[data-theme="light"] .src code{background:#eef6ee;color:#116329}
-html[data-theme="light"] .first{color:#9a6700}
-html[data-theme="light"] #player,html[data-theme="light"] #uapanel,html[data-theme="light"] #chgpw{background:rgba(244,246,248,.97)!important;color:#17202a}
-html[data-theme="light"] #chgpw>div{background:#fff!important}
-html[data-theme="light"] #purl,html[data-theme="light"] #uaurl{color:#116329!important}
-</style></head><body><button id="themeBtn" class="gray" onclick="toggleTheme()" style="position:fixed;right:14px;top:12px;z-index:99">白天</button><script>document.getElementById('themeBtn').textContent=document.documentElement.dataset.theme==='light'?'黑夜':'白天'</script>
+/* 顶栏 */
+header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border)}
+.header-in{max-width:1120px;margin:auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px;flex:none;border-radius:11px;background:var(--accent);color:var(--on-accent);
+  display:flex;align-items:center;justify-content:center}
+.logo svg{width:20px;height:20px}
+h1{font-size:18px;margin:0;line-height:1.25}
+.subtitle{font-size:12.5px;color:var(--muted)}
+.header-actions{margin-left:auto;display:flex;gap:8px;align-items:center}
+main{max-width:1120px;margin:auto;padding:18px 16px 40px}
 
-<div id="login" style="display:none"><h1>直播源管理后台</h1>
-<input id="pw" type="password" placeholder="输入管理密码">
-<button id="loginbtn" onclick="login()" style="width:100%">登录</button>
-<p id="lerr" style="color:#ff453a"></p></div>
-<div id="app" style="display:none">
-<header><h1>直播源管理后台</h1>
-<div class="row"><input id="q" placeholder="搜台名、编号或源地址" style="flex:1;min-width:160px"
- onkeydown="if(event.key==='Enter'){page=1;load()}">
-<select id="group" onchange="page=1;load()"><option value="">全部分组</option></select>
-<button onclick="page=1;load()">搜索</button>
-<button onclick="createCh()">＋新建台</button>
-<button class="gray" onclick="openChgPw()">修改密码</button>
-<button class="gray" onclick="logout()">退出</button></div>
-<div id="stats"></div>
-<div style="color:#ffd60a;font-size:14px;margin-top:6px">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份</div>
-<div class="row" style="margin-top:6px"><button onclick="mergeSel()">合并勾选台</button><span id="selinfo" style="color:#aaa;font-size:14px"></span></div></header>
-<main><div id="list"></div>
-<div class="pager"><button class="gray" onclick="if(page>1){page--;load()}">上一页</button>
-<span id="pinfo"></span>
-<button class="gray" onclick="page++;load()">下一页</button></div></main></div>
-<div id="player" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9;padding:16px">
-<div class="row" style="max-width:960px;margin:auto"><span id="purl" style="flex:1;word-break:break-all;font-size:13px;color:#7ee787"></span>
-<button class="red" onclick="closePlayer()">关闭</button></div>
-<div class="row" style="max-width:960px;margin:10px auto">
-<span style="color:#aaa">UA：</span>
-<button class="gray small uapreset" onclick="setPlayUa('OKhttp/1.31')">OKhttp/1.31</button>
-<button class="gray small uapreset" onclick="setPlayUa('Mozilla/5.0')">Mozilla/5.0</button>
-<button class="gray small uapreset" onclick="setPlayUa('SYTV/1.6')">SYTV/1.6</button>
-<input id="playua" value="OKhttp/1.31" placeholder="粘贴自定义 UA" style="flex:1;min-width:180px">
-<button onclick="startPlay()">用这个 UA 播放</button></div>
-<video id="video" controls autoplay style="display:block;width:min(960px,100%);margin:12px auto;background:#000"></video>
-<div class="row" style="max-width:960px;margin:auto">
-<button onclick="addPlayedToChannel()" style="background:#30d158;color:#000">好使，添加进台（源+UA一起存）</button>
-<button class="gray" onclick="createFromPlayed()">新建台添加</button>
-<span id="playtarget" style="color:#aaa;font-size:14px"></span></div>
-<p id="perr" style="color:#ff453a;text-align:center;max-width:960px;margin:auto"></p></div>
-<div id="uapanel" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:10;padding:16px;overflow:auto">
-<div style="max-width:960px;margin:auto"><div class="row"><h2 style="flex:1;margin:0">测 UA 哪个稳</h2>
-<button class="red" onclick="$('uapanel').style.display='none'">关闭</button></div>
-<p style="color:#aaa;font-size:14px">源：<code id="uaurl" style="color:#7ee787;word-break:break-all"></code><br>
-服务端逐个 UA 代测播放列表+分片（状态码/耗时排行）。注意：服务端出口与你家节点不同，个别源认 IP，结果作参考；浏览器试播不能改 UA。</p>
-<div class="row"><input id="uaq" placeholder="搜 UA" style="flex:1" oninput="renderUaList()">
-<input id="uacustom" placeholder="自定义 UA" style="flex:1"><button class="gray" onclick="addCustomUa()">添加</button></div>
-<div id="ualist" style="margin:10px 0;max-height:32vh;overflow:auto"></div>
-<div class="row"><button onclick="runUaTest()">逐个测勾选的 UA</button><span id="uastatus" style="color:#aaa"></span></div>
-<div id="uaresults" style="margin-top:12px"></div></div></div>
-<div id="chgpw" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:11;padding:16px">
-<div style="max-width:380px;margin:12vh auto;background:#1c1c1e;border-radius:12px;padding:20px">
-<h2 style="margin:0 0 6px">设置 · 修改管理密码</h2>
-<p style="color:#aaa;font-size:14px;margin:0 0 12px">改完旧密码立刻失效，其他已登录设备也要用新密码重新登录。</p>
-<input id="oldpw" type="password" placeholder="旧密码" style="width:100%;box-sizing:border-box;margin:6px 0">
-<input id="newpw" type="password" placeholder="新密码（至少 6 位）" style="width:100%;box-sizing:border-box;margin:6px 0">
-<input id="newpw2" type="password" placeholder="再输一次新密码" style="width:100%;box-sizing:border-box;margin:6px 0"
- onkeydown="if(event.key==='Enter')submitChgPw()">
-<p id="pwerr" style="color:#ff453a;min-height:20px;margin:6px 0"></p>
-<div class="row"><button onclick="submitChgPw()" style="flex:1">确认修改</button>
-<button class="gray" onclick="$('chgpw').style.display='none'">取消</button></div>
+/* 登录 */
+#loginView{max-width:380px;margin:10vh auto 0;padding:0 16px}
+.login-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;
+  box-shadow:var(--shadow);padding:30px 26px;text-align:center}
+.login-card .logo{width:56px;height:56px;border-radius:16px;margin:0 auto 14px}
+.login-card .logo svg{width:28px;height:28px}
+.login-card h2{margin:0 0 4px;font-size:20px}
+.login-card input{width:100%;margin:16px 0 10px;text-align:center}
+.login-card button{width:100%;padding:11px}
+#lerr{min-height:22px;margin:10px 0 0;font-size:14px}
+
+/* 统计卡片 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;
+  box-shadow:var(--shadow);padding:16px 18px;min-width:0}
+.stat .num{font-size:28px;font-weight:750;line-height:1.15;font-variant-numeric:tabular-nums}
+.stat .lbl{font-size:13px;color:var(--muted);margin-top:2px}
+.stat .num.ua{font-size:15px;font-weight:650;word-break:break-all;padding-top:7px}
+
+/* 工具栏 */
+.toolbar{background:var(--surface);border:1px solid var(--border);border-radius:16px;
+  box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px}
+.toolbar .search{flex:1;min-width:180px}
+.merge-hint{font-size:13.5px;color:var(--amber);background:var(--amber-bg);
+  border-radius:10px;padding:8px 12px;margin-top:12px}
+#selinfo{font-size:13.5px;color:var(--muted)}
+
+/* 频道卡片 */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;
+  box-shadow:var(--shadow);padding:14px 16px;margin-bottom:12px}
+.card-head{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.card-head input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--ink);cursor:pointer}
+.name{font-size:17px;font-weight:700;word-break:break-all}
+.card-head .spacer{flex:1}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0 4px}
+.badge{font-size:12px;color:var(--muted);background:var(--surface2);border-radius:99px;padding:2px 9px}
+.badge.first{color:var(--amber);background:var(--amber-bg);font-weight:700}
+.src{display:flex;gap:7px;align-items:flex-start;margin:9px 0 0;padding-top:9px;border-top:1px dashed var(--border)}
+.src .badge{margin-top:5px;flex:none}
+.src code{flex:1;min-width:0;word-break:break-all;background:var(--code-bg);color:var(--code-ink);
+  padding:7px 10px;border-radius:9px;font-size:13px;line-height:1.55;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.src-actions{display:flex;gap:6px;flex-wrap:wrap;flex:none}
+.no-src{color:var(--muted);font-size:14px;padding:8px 0 2px}
+.list-status{text-align:center;color:var(--muted);padding:36px 0;font-size:15px}
+.list-status .spinner{display:inline-block;width:18px;height:18px;border-radius:50%;vertical-align:-4px;margin-right:8px;
+  border:2.5px solid var(--border);border-top-color:var(--ink);animation:spin .7s linear infinite}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;padding:16px 0 4px}
+#pinfo{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+
+/* 弹窗 */
+.modal{display:none;position:fixed;inset:0;z-index:50;background:var(--overlay);
+  padding:16px;overflow:auto;-webkit-overflow-scrolling:touch}
+.modal.open{display:block}
+#formModal,#confirmModal,#chgpwModal{z-index:60}
+.sheet{background:var(--surface);border:1px solid var(--border);border-radius:20px;
+  box-shadow:var(--shadow);max-width:440px;margin:8vh auto;padding:24px}
+.sheet.wide{max-width:980px;margin:3vh auto}
+.sheet h2{margin:0;font-size:19px}
+.sheet .desc{color:var(--muted);font-size:14px;margin:8px 0 0;word-break:break-all;white-space:pre-line}
+.field{margin-top:14px}
+.field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px}
+.field input{width:100%}
+.form-err{color:var(--bad);font-size:14px;min-height:21px;margin:10px 0 0}
+.sheet-actions{display:flex;gap:9px;margin-top:14px}
+.sheet-actions button{flex:1;padding:11px}
+.sheet-head{display:flex;gap:10px;align-items:flex-start}
+.sheet-head .grow{flex:1;min-width:0}
+
+/* 播放器 */
+#purl{word-break:break-all;font-size:13px;color:var(--code-ink);background:var(--code-bg);
+  border-radius:9px;padding:7px 10px;margin-top:10px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000;border-radius:14px;margin:14px 0}
+.uapreset.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+#pstatus{font-size:14px;min-height:22px;margin:10px 0 0;word-break:break-all}
+
+/* UA 面板 */
+#ualist{margin:12px 0;max-height:34vh;overflow:auto;border:1px solid var(--border);
+  border-radius:12px;padding:6px 12px;background:var(--bg)}
+#ualist label{display:flex;gap:9px;align-items:flex-start;padding:7px 0;font-size:14px;
+  border-bottom:1px dashed var(--border);cursor:pointer;word-break:break-all}
+#ualist label:last-child{border-bottom:none}
+#ualist input[type=checkbox]{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--ink)}
+.ua-result{background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:13px 15px;margin-top:10px}
+.ua-result code{word-break:break-all;font-size:13px;color:var(--code-ink);display:block;margin:6px 0;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.rank{font-weight:750}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(16px);z-index:99;
+  background:var(--accent);color:var(--on-accent);padding:11px 20px;border-radius:12px;font-size:14.5px;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;
+  max-width:min(92vw,560px);text-align:center;word-break:break-all}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toast.bad{background:var(--bad);color:#fff}
+
+@media (max-width:720px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .subtitle{display:none}
+  h1{font-size:16px}
+  .header-actions button{padding:7px 10px;font-size:13px}
+  main{padding:14px 12px 36px}
+  .src{flex-wrap:wrap}
+  .src code{flex-basis:calc(100% - 60px)}
+  .src-actions{width:100%}
+  .src-actions button{flex:1;padding:8px 4px}
+  .sheet{margin:4vh auto;padding:20px 16px}
+  .sheet.wide{margin:1vh auto}
+  .toolbar .search{flex-basis:100%}
+  .toolbar select{flex:1}
+}
+</style></head><body>
+
+<header><div class="header-in">
+  <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></div>
+  <div><h1>直播源管理后台</h1><div class="subtitle">频道与源 · 试播 · UA 优选</div></div>
+  <div class="header-actions">
+    <button id="themeBtn" type="button">黑夜</button>
+    <button id="chgPwBtn" type="button" style="display:none">改密码</button>
+    <button id="logoutBtn" type="button" style="display:none">退出</button>
+  </div>
+</div></header>
+
+<div id="loginView" style="display:none">
+  <div class="login-card">
+    <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></div>
+    <h2>直播源管理后台</h2>
+    <div class="muted" style="font-size:14px">输入管理密码登录</div>
+    <input id="pw" type="password" placeholder="管理密码" autocomplete="current-password">
+    <button id="loginBtn" class="primary" type="button">登录</button>
+    <p id="lerr" class="err"></p>
+  </div>
+</div>
+
+<div id="appView" style="display:none"><main>
+  <section class="stats" aria-label="统计">
+    <div class="stat"><div class="num" id="statChannels">–</div><div class="lbl">频道总数</div></div>
+    <div class="stat"><div class="num" id="statSources">–</div><div class="lbl">源总数</div></div>
+    <div class="stat"><div class="num" id="statSourceless">–</div><div class="lbl">无源台</div></div>
+    <div class="stat"><div class="num ua" id="statGlobalUa">–</div><div class="lbl">全局推荐 UA</div></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="row">
+      <input id="q" class="search" placeholder="搜台名、编号或源地址，回车搜索">
+      <select id="groupSel"><option value="">全部分组</option></select>
+      <button id="searchBtn" class="primary" type="button">搜索</button>
+      <button id="createBtn" type="button">＋新建台</button>
+      <button id="mergeBtn" type="button">合并勾选台</button>
+    </div>
+    <div class="merge-hint">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份</div>
+    <div class="row" style="margin-top:10px">
+      <span id="selinfo">未勾选台</span>
+      <button id="clearSelBtn" class="small" type="button" style="display:none">清空勾选</button>
+      <span id="listMeta" class="muted" style="margin-left:auto;font-size:13.5px"></span>
+    </div>
+  </section>
+
+  <div id="list"></div>
+  <div class="pager">
+    <button id="prevBtn" type="button">上一页</button>
+    <span id="pinfo"></span>
+    <button id="nextBtn" type="button">下一页</button>
+  </div>
+</main></div>
+
+<!-- 通用表单弹窗（新建 / 加源 / 改名 / 合并） -->
+<div id="formModal" class="modal" role="dialog" aria-modal="true"><div class="sheet">
+  <h2 id="formTitle"></h2>
+  <p class="desc" id="formDesc"></p>
+  <div id="formFields"></div>
+  <p class="form-err" id="formErr"></p>
+  <div class="sheet-actions">
+    <button id="formSubmit" class="primary" type="button">确认</button>
+    <button id="formCancel" type="button">取消</button>
+  </div>
 </div></div>
-<div id="toast"></div>
+
+<!-- 确认弹窗（删除 / 合并） -->
+<div id="confirmModal" class="modal" role="dialog" aria-modal="true"><div class="sheet">
+  <h2 id="confirmTitle"></h2>
+  <p class="desc" id="confirmDesc"></p>
+  <p class="form-err" id="confirmErr"></p>
+  <div class="sheet-actions">
+    <button id="confirmOk" class="danger" type="button">确认</button>
+    <button id="confirmCancel" type="button">取消</button>
+  </div>
+</div></div>
+
+<!-- 播放器弹窗 -->
+<div id="playerModal" class="modal" role="dialog" aria-modal="true"><div class="sheet wide">
+  <div class="sheet-head"><div class="grow">
+    <h2 id="pTitle">试播</h2>
+    <div id="purl"></div>
+  </div><button id="closePlayerBtn" class="danger" type="button">关闭</button></div>
+  <div class="row" style="margin-top:14px">
+    <span class="muted">UA：</span>
+    <button class="small uapreset" type="button" data-ua="OKhttp/1.31">OKhttp/1.31</button>
+    <button class="small uapreset" type="button" data-ua="Mozilla/5.0">Mozilla/5.0</button>
+    <button class="small uapreset" type="button" data-ua="SYTV/1.6">SYTV/1.6</button>
+    <input id="playua" value="OKhttp/1.31" placeholder="粘贴自定义 UA" style="flex:1;min-width:180px">
+    <button id="playBtn" class="primary" type="button">用这个 UA 播放</button>
+  </div>
+  <video id="video" controls autoplay playsinline></video>
+  <div class="row">
+    <button id="addPlayedBtn" class="success" type="button">好使，添加进台（源+UA一起存）</button>
+    <button id="createPlayedBtn" type="button">新建台添加</button>
+    <span id="playtarget" class="muted" style="font-size:14px"></span>
+  </div>
+  <p id="pstatus"></p>
+</div></div>
+
+<!-- UA 面板 -->
+<div id="uaModal" class="modal" role="dialog" aria-modal="true"><div class="sheet wide">
+  <div class="sheet-head"><div class="grow">
+    <h2>测 UA 哪个稳</h2>
+    <p class="desc">源：<span id="uaurl"></span><br>
+    服务端逐个 UA 代测播放列表+分片（状态码/耗时排行）。注意：服务端出口与你家节点不同，个别源认 IP，结果作参考；浏览器试播不能改 UA。</p>
+  </div><button id="closeUaBtn" class="danger" type="button">关闭</button></div>
+  <div class="row" style="margin-top:14px">
+    <input id="uaq" placeholder="搜 UA" style="flex:1;min-width:140px">
+    <input id="uacustom" placeholder="自定义 UA，粘贴后点添加" style="flex:1;min-width:160px">
+    <button id="addCustomUaBtn" type="button">添加</button>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <button id="uaAllBtn" class="small" type="button">全选</button>
+    <button id="uaNoneBtn" class="small" type="button">全不选</button>
+    <span id="uaCount" class="muted" style="font-size:13.5px"></span>
+  </div>
+  <div id="ualist"></div>
+  <div class="row">
+    <button id="runUaBtn" class="primary" type="button">逐个测勾选的 UA</button>
+    <span id="uastatus" class="muted"></span>
+  </div>
+  <div id="uaresults"></div>
+</div></div>
+
+<!-- 改密码弹窗 -->
+<div id="chgpwModal" class="modal" role="dialog" aria-modal="true"><div class="sheet">
+  <h2>设置 · 修改管理密码</h2>
+  <p class="desc">改完旧密码立刻失效，其他已登录设备也要用新密码重新登录。</p>
+  <div class="field"><label for="oldpw">旧密码</label>
+    <input id="oldpw" type="password" placeholder="旧密码" autocomplete="current-password"></div>
+  <div class="field"><label for="newpw">新密码（至少 6 位）</label>
+    <input id="newpw" type="password" placeholder="新密码（至少 6 位）" autocomplete="new-password"></div>
+  <div class="field"><label for="newpw2">再输一次新密码</label>
+    <input id="newpw2" type="password" placeholder="再输一次新密码" autocomplete="new-password"></div>
+  <p class="form-err" id="pwerr"></p>
+  <div class="sheet-actions">
+    <button id="chgPwSubmit" class="primary" type="button">确认修改</button>
+    <button id="chgPwCancel" type="button">取消</button>
+  </div>
+</div></div>
+
+<div id="toast" role="status"></div>
 <script>
+'use strict';
 const API=(location.hostname.includes('uber.space')?'':'https://us261123.uber.space');
-let token=localStorage.getItem('relayAdminToken')||'',page=1;
+const PAGE_SIZE=30;
+let token=localStorage.getItem('relayAdminToken')||'';
+let page=1,totalPages=1,totalCount=0,loadingList=false;
+let itemsByIdx=new Map();
+let selection=[]; /* [{idx,name}] 按勾选先后，第一个为合并保留台 */
 const $=id=>document.getElementById(id);
-function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2000)}
-async function api(path,opt={}){opt.headers={...(opt.headers||{}),'Authorization':'Bearer '+token,'Content-Type':'application/json'};
- const r=await fetch(API+path,opt);if(r.status===401){logout();throw new Error('未登录')}return r.json()}
-async function login(){const b=$('loginbtn');b.disabled=true;b.textContent='登录中…';$('lerr').textContent='';
- const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),20000);
- try{const r=await fetch(API+'/admin/api/login',{method:'POST',headers:{'Content-Type':'application/json'},signal:ctl.signal,
-  body:JSON.stringify({password:$('pw').value.trim()})});const d=await r.json().catch(()=>({}));
-  if(d.token){token=d.token;localStorage.setItem('relayAdminToken',token);show()}
-  else $('lerr').textContent=d.error||('登录失败 HTTP '+r.status)}
- catch(e){$('lerr').textContent='连不上服务器（网络慢或服务重启中），等几秒再点登录；还不行用直达地址 us261123.uber.space/admin'}
- finally{clearTimeout(timer);b.disabled=false;b.textContent='登录'}}
-function logout(){token='';localStorage.removeItem('relayAdminToken');$('app').style.display='none';$('login').style.display='block'}
-function openChgPw(){$('oldpw').value=$('newpw').value=$('newpw2').value='';$('pwerr').textContent='';
- $('chgpw').style.display='block';$('oldpw').focus()}
-async function submitChgPw(){const o=$('oldpw').value,n=$('newpw').value,n2=$('newpw2').value;
- if(!o){$('pwerr').textContent='先输旧密码';return}
- if(n.length<6){$('pwerr').textContent='新密码至少 6 位';return}
- if(n!==n2){$('pwerr').textContent='两次新密码不一致';return}
- if(n===o){$('pwerr').textContent='新密码不能和旧密码一样';return}
- const r=await fetch(API+'/admin/api/change-password',{method:'POST',
-  headers:{'Authorization':'Bearer '+token,'Content-Type':'application/json'},
-  body:JSON.stringify({old_password:o,new_password:n,confirm:n2})});
- const d=await r.json().catch(()=>({}));
- if(r.ok&&d.token){token=d.token;localStorage.setItem('relayAdminToken',token);
-  $('chgpw').style.display='none';toast('密码已改，下次用新密码登录')}
- else $('pwerr').textContent=d.error||'修改失败'}
-async function show(){$('login').style.display='none';$('app').style.display='block';
- const s=await api('/admin/api/stats');
- $('stats').textContent=`共 ${s.channels} 台 · ${s.sources} 个源 · 无源 ${s.sourceless} 台`+(s.global_ua?' · 全局推荐 UA：'+s.global_ua:'');
- const g=$('group');if(g.options.length===1)for(const k in s.groups){const o=document.createElement('option');o.value=k;o.textContent=k+' ('+s.groups[k]+')';g.appendChild(o)}
- load()}
-function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function load(){const d=await api(`/admin/api/channels?q=${encodeURIComponent($('q').value)}&group=${encodeURIComponent($('group').value)}&page=${page}&size=30`);
- $('pinfo').textContent=`第 ${d.page} 页 / 共 ${d.total} 台`;
- $('list').innerHTML=d.items.map(c=>`<div class="card">
- <div class="row"><input type="checkbox" class="sel" value="${c.idx}" data-name="${esc(c.name)}" onchange="selInfo()" style="width:20px;height:20px"><span class="name">${esc(c.name)}</span>
- <button class="gray small" onclick="renameCh(${c.idx},'${esc(c.name)}')">改名</button>
- <button class="red small" onclick="delCh(${c.idx},'${esc(c.name)}')">删台</button>
- <button class="small" onclick="addSrc(${c.idx},'${esc(c.name)}')">＋加源</button></div>
- <div class="meta">#${c.idx} · ${esc(c.group)} · ${esc(c.region)} · ${c.count} 个源</div>
- ${c.urls.map((u,i)=>`<div class="src">${i===0?'<span class="first">首源</span>':''}<code>${esc(u)}</code>
- <button class="small" onclick="copyUrl(this)">复制</button>
- <button class="small" style="background:#30d158;color:#000" onclick="playUrl(this,${c.idx},'${esc(c.name)}')">播放</button>
- <button class="gray small" onclick="openUa(this,${c.idx},'${esc(c.name)}')">测UA</button>
- ${i>0?`<button class="gray small" onclick="op('promote_source',${c.idx},'${esc(u)}')">提首源</button>`:''}
- <button class="red small" onclick="op('delete_source',${c.idx},'${esc(u)}')">删源</button></div>`).join('')||'<div class="meta">无源</div>'}
- </div>`).join('')||'<p>没找到</p>'}
-function copyUrl(b){const u=b.parentElement.querySelector('code').textContent;
- navigator.clipboard.writeText(u).then(()=>toast('直链已复制'),()=>{prompt('复制直链',u)})}
-async function op(o,idx,url){if(o.startsWith('delete')&&!confirm('确定删除？'))return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:o,idx,url})});
- toast(d.msg==='ok'?'已生效':'失败:'+d.msg);load()}
-async function delCh(idx,n){if(!confirm('删台「'+n+'」？·影视副本一起删'))return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'delete_channel',idx})});
- toast(d.msg==='ok'?'已删':'失败:'+d.msg);load()}
-async function renameCh(idx,n){const v=prompt('新台名',n);if(!v||v===n)return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'rename',idx,name:v})});
- toast(d.msg==='ok'?'已改名':'失败:'+d.msg);load()}
-function selInfo(){const s=[...document.querySelectorAll('.sel:checked')];
- $('selinfo').textContent=s.length?('已勾 '+s.length+' 台，保留：'+s[0].dataset.name):''}
-async function mergeSel(){const s=[...document.querySelectorAll('.sel:checked')];
- if(s.length<2){alert('先勾选至少 2 个重复台，第一个勾的是保留台');return}
- const keep=+s[0].value,rest=s.slice(1).map(x=>+x.value);
- const name=prompt('保留台名（源去重并入这个台，其余台删除）',s[0].dataset.name);if(!name)return;
- if(!confirm('把 '+rest.length+' 个台合并进「'+name+'」？'))return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'merge_channels',idx:keep,merge_idxs:rest,name:name.trim()})});
- toast(d.msg==='ok'?'合并完成，播单生效':'失败:'+d.msg);load()}
-async function addSrc(idx,n){const u=prompt('给「'+n+'」加源地址（试播能放的直链）');if(!u)return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'add_source',idx,url:u.trim()})});
- toast(d.msg==='ok'?'已加源，播单生效':'失败:'+d.msg);load()}
-async function createCh(){const n=prompt('新台名');if(!n)return;
- const g=prompt('分组（如 🇭🇰 香港频道）','手动添加');if(g===null)return;
- const u=prompt('源地址（直链）');if(!u)return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'create_channel',name:n.trim(),group:g.trim(),url:u.trim()})});
- toast(d.msg==='ok'?'已新建，播单生效':'失败:'+d.msg);$('q').value=n.trim();page=1;load()}
-let uaLib=[],uaTarget={idx:0,name:'',url:''};
-async function openUa(b,idx,name){uaTarget={idx,name,url:b.parentElement.querySelector('code').textContent};
- $('uaurl').textContent=name+' · '+uaTarget.url;$('uaresults').innerHTML='';
- if(!uaLib.length){const d=await api('/admin/api/ua-library');uaLib=d.uas;
-  uaLib=uaLib.concat(JSON.parse(localStorage.getItem('customUas')||'[]'))}
- renderUaList();$('uapanel').style.display='block'}
-function renderUaList(){const q=$('uaq').value.toLowerCase();
- $('ualist').innerHTML=uaLib.filter(u=>u.toLowerCase().includes(q)).map(u=>
- `<label style="display:block;padding:5px 0;font-size:14px"><input type="checkbox" class="uacheck" value="${esc(u)}" checked style="width:18px;height:18px"> ${esc(u)}</label>`).join('')}
-function addCustomUa(){const v=$('uacustom').value.trim();if(!v)return;uaLib.unshift(v);
- const c=JSON.parse(localStorage.getItem('customUas')||'[]');c.unshift(v);localStorage.setItem('customUas',JSON.stringify(c));
- $('uacustom').value='';renderUaList();toast('UA 已添加')}
-async function runUaTest(){const uas=[...document.querySelectorAll('.uacheck:checked')].map(x=>x.value);
- if(!uas.length){alert('先勾 UA');return}
- $('uastatus').textContent='测 '+uas.length+' 个 UA 中，稍等…';
- const d=await api('/admin/api/ua-test',{method:'POST',body:JSON.stringify({url:uaTarget.url,uas})});
- $('uastatus').textContent='测完，按稳和快排行';
- $('uaresults').innerHTML=d.results.map((r,i)=>`<div class="card"><div class="row">
- <b style="color:${r.ok?'#30d158':'#ff453a'}">${i+1}. ${r.ok?'能放':'不能放'}</b>
- <span style="color:#aaa;font-size:13px">列表 ${r.status||r.error} · 分片 ${r.seg_status||'-'} · ${r.ms}ms</span></div>
- <code style="word-break:break-all;font-size:13px;color:#7ee787">${esc(r.ua)}</code>
- <div class="row" style="margin-top:6px">
- <button class="small" onclick="setUa(${uaTarget.idx},this)" data-ua="${esc(r.ua)}">设为本台推荐</button>
- <button class="gray small" onclick="setUa(0,this)" data-ua="${esc(r.ua)}">设为全局推荐</button></div></div>`).join('')}
-async function setUa(idx,b){const d=await api('/admin/api/set-ua',{method:'POST',body:JSON.stringify({idx,ua:b.dataset.ua})});
- toast(d.msg==='ok'?(idx?'已设本台推荐 UA':'已设全局推荐 UA'):'失败:'+d.msg)}
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- 主题（白天暖白默认，黑白切换并记住） ---------- */
+function syncThemeBtn(){$('themeBtn').textContent=document.documentElement.dataset.theme==='light'?'黑夜':'白天'}
+$('themeBtn').addEventListener('click',()=>{
+  const t=document.documentElement.dataset.theme==='light'?'dark':'light';
+  document.documentElement.dataset.theme=t;
+  try{localStorage.setItem('adminTheme',t)}catch(e){}
+  syncThemeBtn();
+});
+syncThemeBtn();
+
+/* ---------- toast / 按钮忙碌态 ---------- */
+let toastTimer=null;
+function toast(msg,bad){
+  const t=$('toast');t.textContent=msg;t.className='show'+(bad?' bad':'');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>{t.className=''},bad?3600:2200);
+}
+function busy(btn,label){
+  if(!btn)return()=>{};
+  const orig=btn.innerHTML,wasDisabled=btn.disabled;
+  btn.disabled=true;btn.classList.add('busy');
+  if(label)btn.textContent=label;
+  return()=>{btn.disabled=wasDisabled;btn.classList.remove('busy');btn.innerHTML=orig};
+}
+
+/* ---------- API（超时 + 失败提示 + 401 退登录） ---------- */
+async function api(path,opt,timeoutMs){
+  opt=opt||{};timeoutMs=timeoutMs||25000;
+  const ctl=new AbortController();
+  const timer=setTimeout(()=>ctl.abort(),timeoutMs);
+  let r;
+  try{
+    r=await fetch(API+path,Object.assign({},opt,{
+      signal:ctl.signal,
+      headers:Object.assign({},opt.headers||{},{
+        'Authorization':'Bearer '+token,'Content-Type':'application/json'})
+    }));
+  }catch(e){
+    if(e&&e.name==='AbortError')throw new Error('请求超时（'+Math.round(timeoutMs/1000)+' 秒没响应），网络慢或服务重启中，等几秒再试');
+    throw new Error('连不上服务器（网络慢或服务重启中），等几秒再试；还不行用直达地址 us261123.uber.space/admin');
+  }finally{clearTimeout(timer)}
+  const d=await r.json().catch(()=>({}));
+  if(r.status===401){logout('登录已失效，请重新登录');throw new Error('登录已失效，请重新登录')}
+  if(!r.ok)throw new Error(d.error||d.msg||('请求失败 HTTP '+r.status));
+  return d;
+}
+function opOk(d){return d&&d.msg==='ok'}
+async function doOp(payload,btn,okMsg){
+  const done=busy(btn,'处理中…');
+  try{
+    const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify(payload)});
+    if(!opOk(d))throw new Error(d.msg||'操作失败');
+    toast(okMsg||'已生效，播单更新');
+    await Promise.all([loadStats(),load()]);
+    return true;
+  }catch(e){toast('失败：'+e.message,true);return false}
+  finally{done()}
+}
+
+/* ---------- 登录 / 退出 / 改密码 ---------- */
+async function login(){
+  const pw=$('pw').value.trim();
+  $('lerr').textContent='';
+  if(!pw){$('lerr').textContent='先输入管理密码';$('pw').focus();return}
+  const done=busy($('loginBtn'),'登录中…');
+  const ctl=new AbortController();
+  const timer=setTimeout(()=>ctl.abort(),20000);
+  try{
+    const r=await fetch(API+'/admin/api/login',{method:'POST',
+      headers:{'Content-Type':'application/json'},signal:ctl.signal,
+      body:JSON.stringify({password:pw})});
+    const d=await r.json().catch(()=>({}));
+    if(d.token){
+      token=d.token;localStorage.setItem('relayAdminToken',token);
+      $('pw').value='';toast('登录成功');
+      await show();
+    }else{
+      $('lerr').textContent=d.error||(r.status===401?'密码不对，再检查一下':'登录失败 HTTP '+r.status);
+    }
+  }catch(e){
+    $('lerr').textContent=(e&&e.name==='AbortError')
+      ?'登录超时（20 秒没响应），网络慢或服务重启中，等几秒再点登录'
+      :'连不上服务器（网络慢或服务重启中），等几秒再点登录；还不行用直达地址 us261123.uber.space/admin';
+  }finally{clearTimeout(timer);done()}
+}
+$('loginBtn').addEventListener('click',login);
+$('pw').addEventListener('keydown',e=>{if(e.key==='Enter')login()});
+
+function logout(msg){
+  token='';localStorage.removeItem('relayAdminToken');
+  selection=[];closePlayer();closeModal('uaModal');
+  $('appView').style.display='none';$('loginView').style.display='block';
+  $('chgPwBtn').style.display='none';$('logoutBtn').style.display='none';
+  if(msg)$('lerr').textContent=msg;
+  $('pw').focus();
+}
+$('logoutBtn').addEventListener('click',()=>{logout();toast('已退出登录')});
+
+function openChgPw(){
+  $('oldpw').value=$('newpw').value=$('newpw2').value='';
+  $('pwerr').textContent='';
+  openModal('chgpwModal');$('oldpw').focus();
+}
+$('chgPwBtn').addEventListener('click',openChgPw);
+$('chgPwCancel').addEventListener('click',()=>closeModal('chgpwModal'));
+async function submitChgPw(){
+  const o=$('oldpw').value,n=$('newpw').value,n2=$('newpw2').value;
+  const err=m=>{$('pwerr').textContent=m};
+  if(!o)return err('先输旧密码');
+  if(n.length<6)return err('新密码至少 6 位');
+  if(n!==n2)return err('两次新密码不一致');
+  if(n===o)return err('新密码不能和旧密码一样');
+  err('');
+  const done=busy($('chgPwSubmit'),'修改中…');
+  try{
+    const d=await api('/admin/api/change-password',{method:'POST',
+      body:JSON.stringify({old_password:o,new_password:n,confirm:n2})});
+    if(d.token){
+      token=d.token;localStorage.setItem('relayAdminToken',token);
+      closeModal('chgpwModal');toast('密码已改，下次用新密码登录');
+    }else err(d.error||'修改失败，服务器没返回新登录凭证');
+  }catch(e){err(e.message)}
+  finally{done()}
+}
+$('chgPwSubmit').addEventListener('click',submitChgPw);
+$('newpw2').addEventListener('keydown',e=>{if(e.key==='Enter')submitChgPw()});
+
+/* ---------- 弹窗开关 ---------- */
+function openModal(id){$(id).classList.add('open')}
+function closeModal(id){$(id).classList.remove('open')}
+document.querySelectorAll('.modal').forEach(m=>{
+  m.addEventListener('click',e=>{
+    if(e.target!==m)return;
+    if(m.id==='playerModal')closePlayer();else m.classList.remove('open');
+  });
+});
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return;
+  if($('playerModal').classList.contains('open'))closePlayer();
+  document.querySelectorAll('.modal.open').forEach(m=>m.classList.remove('open'));
+});
+
+/* ---------- 通用表单弹窗 ---------- */
+let formSubmitFn=null;
+function openForm(cfg){
+  $('formTitle').textContent=cfg.title;
+  $('formDesc').textContent=cfg.desc||'';
+  $('formErr').textContent='';
+  $('formSubmit').textContent=cfg.submitLabel||'确认';
+  $('formFields').innerHTML=cfg.fields.map(f=>
+    '<div class="field"><label for="ff-'+esc(f.key)+'">'+esc(f.label)+'</label>'+
+    (f.type==='textarea'
+      ?'<textarea id="ff-'+esc(f.key)+'" rows="3" placeholder="'+esc(f.placeholder||'')+'">'+esc(f.value||'')+'</textarea>'
+      :'<input id="ff-'+esc(f.key)+'" type="text" value="'+esc(f.value||'')+'" placeholder="'+esc(f.placeholder||'')+'">')+
+    '</div>').join('');
+  formSubmitFn=cfg.onSubmit;
+  openModal('formModal');
+  const first=$('formFields').querySelector('input,textarea');
+  if(first){first.focus();if(first.select)first.select()}
+}
+function formValues(){
+  const v={};
+  $('formFields').querySelectorAll('input,textarea').forEach(el=>{v[el.id.slice(3)]=el.value.trim()});
+  return v;
+}
+$('formCancel').addEventListener('click',()=>closeModal('formModal'));
+$('formFields').addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.tagName==='INPUT')$('formSubmit').click();
+});
+$('formSubmit').addEventListener('click',async()=>{
+  if(!formSubmitFn)return;
+  $('formErr').textContent='';
+  const done=busy($('formSubmit'),'处理中…');
+  try{
+    const keepOpen=await formSubmitFn(formValues(),m=>{$('formErr').textContent=m});
+    if(!keepOpen)closeModal('formModal');
+  }catch(e){$('formErr').textContent=e.message}
+  finally{done()}
+});
+
+/* ---------- 确认弹窗 ---------- */
+let confirmFn=null;
+function openConfirm(cfg){
+  $('confirmTitle').textContent=cfg.title;
+  $('confirmDesc').textContent=cfg.desc||'';
+  $('confirmErr').textContent='';
+  const ok=$('confirmOk');
+  ok.textContent=cfg.okLabel||'确认删除';
+  ok.className=cfg.danger===false?'primary':'danger';
+  confirmFn=cfg.onOk;
+  openModal('confirmModal');
+}
+$('confirmCancel').addEventListener('click',()=>closeModal('confirmModal'));
+$('confirmOk').addEventListener('click',async()=>{
+  if(!confirmFn)return;
+  $('confirmErr').textContent='';
+  const done=busy($('confirmOk'),'处理中…');
+  try{
+    const keepOpen=await confirmFn(m=>{$('confirmErr').textContent=m});
+    if(!keepOpen)closeModal('confirmModal');
+  }catch(e){$('confirmErr').textContent=e.message}
+  finally{done()}
+});
+
+/* ---------- 统计 / 分组 ---------- */
+async function loadStats(){
+  const s=await api('/admin/api/stats');
+  $('statChannels').textContent=s.channels;
+  $('statSources').textContent=s.sources;
+  $('statSourceless').textContent=s.sourceless;
+  $('statGlobalUa').textContent=s.global_ua||'未设置';
+  const g=$('groupSel'),cur=g.value;
+  g.innerHTML='<option value="">全部分组</option>';
+  for(const k in (s.groups||{})){
+    const o=document.createElement('option');
+    o.value=k;o.textContent=k+' ('+s.groups[k]+')';g.appendChild(o);
+  }
+  g.value=cur;
+}
+async function show(){
+  $('loginView').style.display='none';$('appView').style.display='block';
+  $('chgPwBtn').style.display='';$('logoutBtn').style.display='';
+  try{await loadStats()}catch(e){if(token)toast('统计加载失败：'+e.message,true)}
+  await load();
+}
+
+/* ---------- 频道列表 ---------- */
+function syncPager(){
+  $('pinfo').textContent=totalCount?('第 '+page+' / '+totalPages+' 页 · 共 '+totalCount+' 台'):'';
+  $('prevBtn').disabled=loadingList||page<=1;
+  $('nextBtn').disabled=loadingList||page>=totalPages;
+}
+async function load(){
+  if(loadingList)return;
+  loadingList=true;syncPager();
+  $('list').innerHTML='<div class="list-status"><span class="spinner"></span>加载频道中…</div>';
+  try{
+    const d=await api('/admin/api/channels?q='+encodeURIComponent($('q').value.trim())+
+      '&group='+encodeURIComponent($('groupSel').value)+'&page='+page+'&size='+PAGE_SIZE);
+    totalCount=d.total||0;
+    totalPages=Math.max(1,Math.ceil(totalCount/PAGE_SIZE));
+    if(page>totalPages){page=totalPages;loadingList=false;return load()}
+    itemsByIdx=new Map((d.items||[]).map(c=>[c.idx,c]));
+    $('listMeta').textContent=totalCount?('共 '+totalCount+' 台'):'';
+    renderList(d.items||[]);
+  }catch(e){
+    if(token){
+      $('list').innerHTML='<div class="list-status err">加载失败：'+esc(e.message)+
+        '<br><button class="primary" style="margin-top:14px" onclick="load()">重试</button></div>';
+      toast('加载失败：'+e.message,true);
+    }
+  }finally{loadingList=false;syncPager()}
+}
+function renderList(items){
+  if(!items.length){
+    $('list').innerHTML='<div class="list-status">没找到符合的台，换个关键词或分组试试</div>';
+    return;
+  }
+  const selSet=new Set(selection.map(s=>s.idx));
+  $('list').innerHTML=items.map(c=>{
+    const urls=c.urls||[];
+    return '<div class="card" data-idx="'+c.idx+'">'+
+      '<div class="card-head">'+
+        '<input type="checkbox" class="sel" data-idx="'+c.idx+'" '+(selSet.has(c.idx)?'checked ':'')+
+          'aria-label="勾选合并 '+esc(c.name)+'">'+
+        '<span class="name">'+esc(c.name)+'</span><span class="spacer"></span>'+
+        '<button class="small" data-act="rename">改名</button>'+
+        '<button class="small" data-act="addsrc">＋加源</button>'+
+        '<button class="small danger" data-act="delch">删台</button>'+
+      '</div>'+
+      '<div class="meta"><span class="badge">#'+c.idx+'</span>'+
+        (c.group?'<span class="badge">'+esc(c.group)+'</span>':'')+
+        (c.region?'<span class="badge">'+esc(c.region)+'</span>':'')+
+        '<span class="badge">'+(c.count!=null?c.count:urls.length)+' 个源</span></div>'+
+      (urls.length?urls.map((u,i)=>
+        '<div class="src" data-srci="'+i+'">'+
+          (i===0?'<span class="badge first">首源</span>':'')+
+          '<code>'+esc(u)+'</code>'+
+          '<span class="src-actions">'+
+            '<button class="small" data-act="copy">复制</button>'+
+            '<button class="small success" data-act="play">播放</button>'+
+            '<button class="small" data-act="ua">测UA</button>'+
+            (i>0?'<button class="small" data-act="promote">提首源</button>':'')+
+            '<button class="small danger" data-act="delsrc">删源</button>'+
+          '</span></div>').join('')
+        :'<div class="no-src">无源，点「＋加源」添加直链</div>')+
+    '</div>';
+  }).join('');
+}
+
+/* 工具栏：搜索 / 分组 / 分页 */
+let searchTimer=null;
+function searchNow(){page=1;load()}
+$('searchBtn').addEventListener('click',searchNow);
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){clearTimeout(searchTimer);searchNow()}});
+$('q').addEventListener('input',()=>{
+  clearTimeout(searchTimer);searchTimer=setTimeout(searchNow,450);
+});
+$('groupSel').addEventListener('change',searchNow);
+$('prevBtn').addEventListener('click',()=>{if(page>1){page--;load();scrollTo({top:0,behavior:'smooth'})}});
+$('nextBtn').addEventListener('click',()=>{if(page<totalPages){page++;load();scrollTo({top:0,behavior:'smooth'})}});
+
+/* 勾选合并（按勾选先后，第一个为保留台） */
+function selInfo(){
+  $('selinfo').textContent=selection.length
+    ?('已勾 '+selection.length+' 台，保留台：'+selection[0].name+
+      (selection.length<2?'（再勾至少 1 个重复台才能合并）':''))
+    :'未勾选台';
+  $('clearSelBtn').style.display=selection.length?'':'none';
+  $('mergeBtn').textContent=selection.length>=2?('合并勾选台（'+selection.length+'）'):'合并勾选台';
+}
+$('clearSelBtn').addEventListener('click',()=>{
+  selection=[];selInfo();
+  document.querySelectorAll('.sel:checked').forEach(x=>{x.checked=false});
+  toast('已清空勾选');
+});
+$('list').addEventListener('change',e=>{
+  if(!e.target.classList.contains('sel'))return;
+  const idx=+e.target.dataset.idx;
+  const c=itemsByIdx.get(idx);
+  if(e.target.checked){
+    if(!selection.some(s=>s.idx===idx))selection.push({idx,name:c?c.name:('#'+idx)});
+  }else selection=selection.filter(s=>s.idx!==idx);
+  selInfo();
+});
+
+/* 复制直链（完整显示，可复制；无 prompt） */
+async function copyText(text,btn){
+  const done=busy(btn,'复制中…');
+  try{
+    if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(text);
+    else{
+      const ta=document.createElement('textarea');
+      ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      const ok=document.execCommand('copy');ta.remove();
+      if(!ok)throw new Error('浏览器不允许自动复制');
+    }
+    toast('直链已复制');
+  }catch(e){toast('复制失败：'+e.message+'，可长按直链手动复制',true)}
+  finally{done()}
+}
+
+/* 频道 / 源操作（事件委托，名称与地址不进内联脚本） */
+$('list').addEventListener('click',e=>{
+  const btn=e.target.closest('button[data-act]');
+  if(!btn)return;
+  const card=btn.closest('.card');
+  const idx=+card.dataset.idx;
+  const c=itemsByIdx.get(idx);
+  if(!c)return;
+  const srcEl=btn.closest('.src');
+  const url=srcEl?(c.urls||[])[+srcEl.dataset.srci]:'';
+  const act=btn.dataset.act;
+  if(act==='copy')copyText(url,btn);
+  else if(act==='play')playUrl(idx,c.name,url);
+  else if(act==='ua')openUa(idx,c.name,url,btn);
+  else if(act==='rename')renameCh(c);
+  else if(act==='addsrc')addSrc(c);
+  else if(act==='delch')delCh(c,btn);
+  else if(act==='promote'){
+    doOp({op:'promote_source',idx,url},btn,'已提为首源，播单生效');
+  }
+  else if(act==='delsrc'){
+    openConfirm({
+      title:'删除这个源？',
+      desc:'台「'+c.name+'」的源：'+url+'\n删后播单立刻生效，改动前自动备份。',
+      okLabel:'确认删源',
+      onOk:async err=>{
+        const d=await api('/admin/api/op',{method:'POST',
+          body:JSON.stringify({op:'delete_source',idx,url})});
+        if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+        toast('源已删除，播单生效');
+        await Promise.all([loadStats(),load()]);
+      }
+    });
+  }
+});
+
+function renameCh(c){
+  openForm({
+    title:'改台名',desc:'当前台名：'+c.name,submitLabel:'确认改名',
+    fields:[{key:'name',label:'新台名',value:c.name,placeholder:'输入新台名'}],
+    onSubmit:async(v,err)=>{
+      if(!v.name){err('台名不能为空');return true}
+      if(v.name===c.name){err('新台名和原来一样');return true}
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'rename',idx:c.idx,name:v.name})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      selection=selection.map(s=>s.idx===c.idx?{idx:s.idx,name:v.name}:s);selInfo();
+      toast('已改名，播单生效');
+      await Promise.all([loadStats(),load()]);
+    }
+  });
+}
+function addSrc(c){
+  openForm({
+    title:'给「'+c.name+'」加源',desc:'填试播能放的直链，可选填这个源要用的 UA，一起存。',
+    submitLabel:'添加源',
+    fields:[
+      {key:'url',label:'源地址（直链）',type:'textarea',placeholder:'粘贴 m3u8 / 直播直链'},
+      {key:'ua',label:'UA（可选）',placeholder:'如 OKhttp/1.31，不填留空'}
+    ],
+    onSubmit:async(v,err)=>{
+      if(!v.url){err('先粘贴源地址');return true}
+      const payload={op:'add_source',idx:c.idx,url:v.url};
+      if(v.ua)payload.ua=v.ua;
+      const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify(payload)});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      toast('已加源，播单生效');
+      await Promise.all([loadStats(),load()]);
+    }
+  });
+}
+function delCh(c){
+  openConfirm({
+    title:'删除台「'+c.name+'」？',
+    desc:'这个台和它的 '+(c.count!=null?c.count:(c.urls||[]).length)+' 个源一起删，·影视副本也一起删。改动前自动备份。',
+    okLabel:'确认删台',
+    onOk:async err=>{
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'delete_channel',idx:c.idx})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      selection=selection.filter(s=>s.idx!==c.idx);selInfo();
+      toast('台已删除，播单生效');
+      await Promise.all([loadStats(),load()]);
+    }
+  });
+}
+
+/* 新建台（弹窗表单） */
+function createChannelForm(prefill){
+  prefill=prefill||{};
+  openForm({
+    title:'新建台',
+    desc:prefill.url?('源：'+prefill.url+(prefill.ua?('　UA：'+prefill.ua):'')):'填台名、分组和源直链。',
+    submitLabel:'新建台',
+    fields:[
+      {key:'name',label:'台名',value:prefill.name||'',placeholder:'如 翡翠台'},
+      {key:'group',label:'分组',value:prefill.group||'手动添加',placeholder:'如 🇭🇰 香港频道'},
+      {key:'url',label:'源地址（直链）',type:'textarea',value:prefill.url||'',placeholder:'粘贴 m3u8 / 直播直链'},
+      {key:'ua',label:'UA（可选）',value:prefill.ua||'',placeholder:'如 OKhttp/1.31，不填留空'}
+    ],
+    onSubmit:async(v,err)=>{
+      if(!v.name){err('先填台名');return true}
+      if(!v.url){err('先粘贴源地址');return true}
+      const payload={op:'create_channel',name:v.name,group:v.group||'手动添加',url:v.url};
+      if(v.ua)payload.ua=v.ua;
+      const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify(payload)});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      toast('已新建台，播单生效');
+      $('q').value=v.name;page=1;
+      await Promise.all([loadStats(),load()]);
+    }
+  });
+}
+$('createBtn').addEventListener('click',()=>createChannelForm());
+
+/* 合并勾选台（表单定保留台名 → 再确认） */
+$('mergeBtn').addEventListener('click',()=>{
+  if(selection.length<2){
+    toast('先勾选至少 2 个重复台，第一个勾的是保留台',true);
+    return;
+  }
+  const keep=selection[0],rest=selection.slice(1);
+  openForm({
+    title:'合并勾选台',
+    desc:'保留台：'+keep.name+'；并入并删除：'+rest.map(s=>s.name).join('、')+
+      '。源去重并入保留台，改动前自动备份。',
+    submitLabel:'下一步确认',
+    fields:[{key:'name',label:'保留台名',value:keep.name,placeholder:'合并后显示的台名'}],
+    onSubmit:async(v,err)=>{
+      if(!v.name){err('保留台名不能为空');return true}
+      const name=v.name;
+      setTimeout(()=>openConfirm({
+        title:'确认合并 '+selection.length+' 个台？',
+        desc:'把 '+rest.length+' 个台（'+rest.map(s=>s.name).join('、')+
+          '）的源去重并入「'+name+'」，其余台删除。改动前自动备份。',
+        okLabel:'确认合并',danger:false,
+        onOk:async cerr=>{
+          const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({
+            op:'merge_channels',idx:keep.idx,
+            merge_idxs:rest.map(s=>s.idx),name})});
+          if(!opOk(d)){cerr('失败：'+(d.msg||'未知错误'));return true}
+          selection=[];selInfo();
+          toast('合并完成，播单生效');
+          await Promise.all([loadStats(),load()]);
+        }
+      }),0);
+    }
+  });
+});
+
+/* ---------- 试播播放器（UA 三预置 + 自定义） ---------- */
 let hls=null;
 let playTarget={idx:0,name:'',url:''};
-function setPlayUa(u){$('playua').value=u;startPlay()}
-function playUrl(b,idx,name){playTarget={idx,name,url:b.parentElement.querySelector('code').textContent};
- $('player').style.display='block';$('purl').textContent=playTarget.url;
- $('playtarget').textContent='当前台：'+name;startPlay()}
-function startPlay(){const ua=$('playua').value.trim()||'OKhttp/1.31';
- const u=API+'/admin/api/proxy?token='+encodeURIComponent(token)+'&ua='+encodeURIComponent(ua)+'&url='+encodeURIComponent(playTarget.url);
- $('perr').textContent='用 UA「'+ua+'」加载中…';
- const v=$('video');closeHls();
- v.onerror=()=>$('perr').textContent='播不了：浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）';
- if(window.Hls&&Hls.isSupported()){hls=new Hls();hls.loadSource(u);hls.attachMedia(v);
-  hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play();$('perr').textContent=''});
-  hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)$('perr').textContent='播不了：'+d.type+' / '+d.details})}
- else{v.src=u;v.play().then(()=>$('perr').textContent='').catch(e=>$('perr').textContent='播不了：'+e.message)}}
-async function addPlayedToChannel(){const ua=$('playua').value.trim();
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'add_source',idx:playTarget.idx,url:playTarget.url,ua})});
- toast(d.msg==='ok'?'已添加进「'+playTarget.name+'」，源+UA 已存，播单生效':'失败:'+d.msg);load()}
-async function createFromPlayed(){const n=prompt('新台名');if(!n)return;
- const g=prompt('分组','手动添加');if(g===null)return;
- const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'create_channel',name:n.trim(),group:g.trim(),url:playTarget.url,ua:$('playua').value.trim()})});
- toast(d.msg==='ok'?'已新建台，源+UA 已存':'失败:'+d.msg);load()}
-function closeHls(){if(hls){hls.destroy();hls=null}const v=$('video');v.pause();v.removeAttribute('src');v.load()}
-function closePlayer(){closeHls();$('player').style.display='none'}
-if(token)show().catch(()=>logout());else $('login').style.display='block';
+function syncPreset(){
+  const cur=$('playua').value.trim();
+  document.querySelectorAll('.uapreset').forEach(b=>b.classList.toggle('on',b.dataset.ua===cur));
+}
+document.querySelectorAll('.uapreset').forEach(b=>{
+  b.addEventListener('click',()=>{$('playua').value=b.dataset.ua;syncPreset();startPlay()});
+});
+$('playua').addEventListener('input',syncPreset);
+$('playua').addEventListener('keydown',e=>{if(e.key==='Enter')startPlay()});
+$('playBtn').addEventListener('click',startPlay);
+
+function playUrl(idx,name,url){
+  playTarget={idx,name,url};
+  $('pTitle').textContent='试播 · '+name;
+  $('purl').textContent=url;
+  $('playtarget').textContent='当前台：'+name;
+  openModal('playerModal');
+  syncPreset();
+  startPlay();
+}
+function setPlayStatus(msg,bad){
+  const el=$('pstatus');el.textContent=msg;el.className=bad?'err':'muted';
+}
+function startPlay(){
+  if(!playTarget.url){setPlayStatus('没有可播放的源地址',true);return}
+  const ua=$('playua').value.trim()||'OKhttp/1.31';
+  $('playua').value=ua;syncPreset();
+  const u=API+'/admin/api/proxy?token='+encodeURIComponent(token)+
+    '&ua='+encodeURIComponent(ua)+'&url='+encodeURIComponent(playTarget.url);
+  const done=busy($('playBtn'),'加载中…');
+  setPlayStatus('用 UA「'+ua+'」加载中…');
+  const v=$('video');closeHls();
+  let settled=false;
+  const ok=()=>{if(!settled){settled=true;done();setPlayStatus('正在播放 · UA「'+ua+'」。好使就点下面「好使，添加进台」。')}};
+  const fail=m=>{if(!settled){settled=true;done();setPlayStatus('播不了：'+m+'。可换个 UA 再试，或关掉后点「测UA」看排行。',true)}};
+  v.onerror=()=>fail('浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）');
+  v.onplaying=ok;
+  if(window.Hls&&Hls.isSupported()){
+    hls=new Hls();
+    hls.loadSource(u);hls.attachMedia(v);
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});ok()});
+    hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)fail(d.type+' / '+d.details)});
+  }else{
+    v.src=u;
+    const p=v.play();
+    if(p&&p.then)p.then(ok).catch(e=>fail(e.message));
+  }
+  setTimeout(()=>{if(!settled){done();setPlayStatus('还在加载（已等 15 秒）…源可能很慢，可换个 UA 再试，或先点「测UA」。',true)}},15000);
+}
+$('addPlayedBtn').addEventListener('click',async e=>{
+  if(!playTarget.idx){toast('当前没有对应台，用「新建台添加」',true);return}
+  const ua=$('playua').value.trim();
+  await doOp({op:'add_source',idx:playTarget.idx,url:playTarget.url,ua},
+    e.currentTarget,'已添加进「'+playTarget.name+'」，源+UA 已存，播单生效');
+});
+$('createPlayedBtn').addEventListener('click',()=>{
+  createChannelForm({url:playTarget.url,ua:$('playua').value.trim()});
+});
+function closeHls(){
+  if(hls){hls.destroy();hls=null}
+  const v=$('video');
+  v.onplaying=null;v.onerror=null;
+  try{v.pause()}catch(e){}
+  v.removeAttribute('src');v.load();
+}
+function closePlayer(){closeHls();closeModal('playerModal')}
+$('closePlayerBtn').addEventListener('click',closePlayer);
+
+/* ---------- UA 面板（搜 / 自定义 / 勾选测 / 排行 / 设本台或全局） ---------- */
+let uaLib=[],uaTarget={idx:0,name:'',url:''};
+async function openUa(idx,name,url,btn){
+  uaTarget={idx,name,url};
+  $('uaurl').textContent=name+' · '+url;
+  $('uaresults').innerHTML='';$('uastatus').textContent='';
+  const done=busy(btn,'加载中…');
+  try{
+    if(!uaLib.length){
+      const d=await api('/admin/api/ua-library');
+      uaLib=(d.uas||[]).concat(JSON.parse(localStorage.getItem('customUas')||'[]'));
+    }
+    renderUaList();
+    openModal('uaModal');
+  }catch(e){toast('UA 库加载失败：'+e.message,true)}
+  finally{done()}
+}
+$('closeUaBtn').addEventListener('click',()=>closeModal('uaModal'));
+function renderUaList(){
+  const q=$('uaq').value.toLowerCase();
+  const list=uaLib.filter(u=>u.toLowerCase().includes(q));
+  $('ualist').innerHTML=list.length?list.map(u=>
+    '<label><input type="checkbox" class="uacheck" value="'+esc(u)+'" checked><span>'+esc(u)+'</span></label>'
+  ).join(''):'<div class="muted" style="padding:10px 0">没搜到这个 UA，可在上面自定义添加</div>';
+  syncUaCount();
+}
+function syncUaCount(){
+  const n=document.querySelectorAll('.uacheck:checked').length;
+  const total=document.querySelectorAll('.uacheck').length;
+  $('uaCount').textContent='已勾 '+n+' / '+total+' 个';
+}
+$('uaq').addEventListener('input',renderUaList);
+$('ualist').addEventListener('change',syncUaCount);
+$('uaAllBtn').addEventListener('click',()=>{
+  document.querySelectorAll('.uacheck').forEach(x=>{x.checked=true});syncUaCount();
+});
+$('uaNoneBtn').addEventListener('click',()=>{
+  document.querySelectorAll('.uacheck').forEach(x=>{x.checked=false});syncUaCount();
+});
+function addCustomUa(){
+  const v=$('uacustom').value.trim();
+  if(!v){toast('先粘贴自定义 UA',true);$('uacustom').focus();return}
+  if(uaLib.includes(v)){toast('这个 UA 已经在列表里了',true);return}
+  uaLib.unshift(v);
+  const c=JSON.parse(localStorage.getItem('customUas')||'[]');
+  c.unshift(v);localStorage.setItem('customUas',JSON.stringify(c));
+  $('uacustom').value='';$('uaq').value='';
+  renderUaList();toast('UA 已添加并勾选');
+}
+$('addCustomUaBtn').addEventListener('click',addCustomUa);
+$('uacustom').addEventListener('keydown',e=>{if(e.key==='Enter')addCustomUa()});
+
+$('runUaBtn').addEventListener('click',async e=>{
+  const uas=[...document.querySelectorAll('.uacheck:checked')].map(x=>x.value);
+  if(!uas.length){toast('先勾选要测的 UA',true);return}
+  const done=busy(e.currentTarget,'测 UA 中…');
+  $('uastatus').textContent='逐个测 '+uas.length+' 个 UA 中，UA 多时要等一会儿，别关页面…';
+  $('uaresults').innerHTML='';
+  try{
+    const d=await api('/admin/api/ua-test',{method:'POST',
+      body:JSON.stringify({url:uaTarget.url,uas})},180000);
+    const results=d.results||[];
+    $('uastatus').textContent=results.length
+      ?('测完 '+results.length+' 个，按稳和快排行（能放的在前）'):'测完了，但服务器没返回结果';
+    $('uaresults').innerHTML=results.map((r,i)=>
+      '<div class="ua-result"><div class="row">'+
+        '<span class="rank '+(r.ok?'ok':'err')+'">'+(i+1)+'. '+(r.ok?'能放':'不能放')+'</span>'+
+        '<span class="muted" style="font-size:13px">列表 '+esc(r.status||r.error||'-')+
+          ' · 分片 '+esc(r.seg_status||'-')+' · '+esc(r.ms)+'ms</span></div>'+
+        '<code>'+esc(r.ua)+'</code>'+
+        '<div class="row">'+
+          '<button class="small primary" data-setua="channel" data-ua="'+esc(r.ua)+'">设为本台推荐</button>'+
+          '<button class="small" data-setua="global" data-ua="'+esc(r.ua)+'">设为全局推荐</button>'+
+          '<button class="small" data-setua="play" data-ua="'+esc(r.ua)+'">用这个 UA 试播</button>'+
+        '</div></div>').join('');
+  }catch(err){
+    $('uastatus').textContent='';
+    toast('测 UA 失败：'+err.message,true);
+    $('uaresults').innerHTML='<div class="list-status err">测 UA 失败：'+esc(err.message)+'</div>';
+  }finally{done()}
+});
+$('uaresults').addEventListener('click',async e=>{
+  const btn=e.target.closest('button[data-setua]');
+  if(!btn)return;
+  const ua=btn.dataset.ua;
+  if(btn.dataset.setua==='play'){
+    closeModal('uaModal');
+    $('playua').value=ua;
+    playUrl(uaTarget.idx,uaTarget.name,uaTarget.url);
+    return;
+  }
+  const idx=btn.dataset.setua==='channel'?uaTarget.idx:0;
+  const done=busy(btn,'设置中…');
+  try{
+    const d=await api('/admin/api/set-ua',{method:'POST',body:JSON.stringify({idx,ua})});
+    if(!opOk(d))throw new Error(d.msg||'设置失败');
+    toast(idx?'已设为本台推荐 UA':'已设为全局推荐 UA');
+    if(!idx)loadStats().catch(()=>{});
+  }catch(err){toast('失败：'+err.message,true)}
+  finally{done()}
+});
+
+/* ---------- 启动 ---------- */
+selInfo();syncPreset();
+if(token)show().catch(()=>{if(!token)return;logout('登录已失效，请重新登录')});
+else{$('loginView').style.display='block';$('pw').focus()}
 </script></body></html>
