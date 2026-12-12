@@ -401,7 +401,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
     <button class="btn red" onclick="deleteDetail()">删除频道</button>
   </div>
   <h3>线路</h3><div id="detailSources"></div>
-  <div class="row" style="margin-top:16px"><input id="detailNewUrl" placeholder="添加直链源地址" style="flex:1;min-width:240px"><button class="btn black" onclick="addDetailSource()">添加线路</button></div>
+  <div class="row" style="margin-top:16px"><input id="detailNewUrl" placeholder="添加直链源地址" style="flex:1;min-width:240px"><button class="btn black" onclick="addDetailSource()">添加线路变首选</button></div>
 </div></div>
 
 <div id="blockModal" class="modal-backdrop"><div class="modal">
@@ -458,7 +458,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
   <div class="row" style="margin-top:14px"><span id="playerUrl" class="small" style="flex:1;word-break:break-all"></span><button class="btn small" onclick="copyText(playerState.url)">复制直链</button></div>
   <p id="playerError" class="error"></p>
   <div class="row" style="margin-top:8px">
-    <button class="btn green" onclick="addPlayerSource(false)">好使，添加进台（源+UA 一起存）</button>
+    <button class="btn green" onclick="addPlayerSource(false)">好使，添加进台变首选（源+UA 一起存）</button>
     <button class="btn" onclick="addPlayerSource(true)">新建台添加</button>
     <span id="playerCtx" class="small"></span></div>
   <div id="uaStatus" class="small" style="margin-top:14px"></div>
@@ -1021,7 +1021,7 @@ async function addPlayerSource(newChannel){
   try{
     if(!newChannel&&playerState.idx){
       await post('/api/op',{op:'add_source',idx:playerState.idx,url,ua});
-      toast('已添加进台（源+UA 一起存）');
+      toast('已添加进台并变首选（源+UA 一起存）');
     }else{
       const name=prompt('新建台名',playerState.title||'');
       if(!name)return;
@@ -1073,7 +1073,7 @@ async function addSearch(i){
   try{
     if(searchExisting){
       await post('/api/op',{op:'add_source',idx:searchExisting.idx,url:r.url,ua:globalUa()});
-      toast('已添加进「'+searchExisting.name+'」');
+      toast('已添加进「'+searchExisting.name+'」并变首选');
     }else{
       await post('/api/op',{op:'create_channel',name:r.name,url:r.url,ua:globalUa(),group:''});
       toast('已新建台「'+r.name+'」');
