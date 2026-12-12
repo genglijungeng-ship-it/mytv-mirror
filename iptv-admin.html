@@ -232,6 +232,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
             <button class="btn small" onclick="renameGroup()">重命名</button>
             <button class="btn small" onclick="onlyGroup()">只保留此分组</button>
             <button class="btn small red" onclick="hideGroup()">隐藏分组</button>
+            <button class="btn small red" onclick="deleteGroup()">删除分组</button>
             <button class="btn small" onclick="moveGroup('top')">⤒ 置顶</button>
             <button class="btn small" onclick="moveGroup('up')">↑ 上移</button>
             <button class="btn small" onclick="moveGroup('down')">↓ 下移</button>
@@ -615,6 +616,14 @@ async function submitGroupModal(){
 }
 async function onlyGroup(){if(requireGroup()&&confirm('只保留「'+currentGroup+'」？其他分组频道会隐藏，可在已隐藏里恢复。'))await op({op:'only_group',group:currentGroup,profile:profileName()})}
 async function hideGroup(){if(requireGroup()&&confirm('隐藏整个「'+currentGroup+'」分组？'))await op({op:'hide_group',group:currentGroup,profile:profileName()})}
+async function deleteGroup(){
+  if(!requireGroup())return;
+  const n=(statsData&&statsData.groups&&statsData.groups[currentGroup])||0;
+  if(!confirm('删除整个「'+currentGroup+'」分组？组内 '+n+' 个频道一起删除。\n改动前自动备份，可恢复。只想暂时不看请用「隐藏分组」。'))return;
+  const g=currentGroup;currentGroup='';
+  try{await op({op:'delete_group',group:g});renderGroups();loadChannels(1)}
+  catch(e){currentGroup=g;renderGroups()}
+}
 async function moveGroup(dir){if(requireGroup())await op({op:'move_group',group:currentGroup,dir})}
 function openModal(id){$(id).classList.add('show')}
 function closeModal(id){$(id).classList.remove('show')}
