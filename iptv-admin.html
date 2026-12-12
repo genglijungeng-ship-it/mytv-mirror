@@ -1,480 +1,857 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="zh-CN" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IPTV 管理后台</title>
+<title>iPTV 管理后台</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
-<script>(function(){try{var t=localStorage.getItem('adminTheme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}})();function toggleTheme(){var t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;try{localStorage.setItem('adminTheme',t)}catch(e){}var b=document.getElementById('themeBtn');if(b)b.textContent=t==='light'?'黑夜':'白天'}</script>
+<script>(function(){try{var t=localStorage.getItem('iptvReplicaTheme');if(t!=='light'&&t!=='dark')t='light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();</script>
 <style>
-*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f1115;color:#e8eaed}
-header{padding:12px 16px;background:#171a21;position:sticky;top:0;z-index:3;border-bottom:1px solid #262b36}
-h1{font-size:18px;margin:0 0 8px}h2{font-size:16px;margin:14px 0 8px}h3{font-size:14px;margin:12px 0 6px;color:#9fb3c8}
-input,select,button,textarea{font-size:14px;padding:7px 9px;border-radius:8px;border:1px solid #333a47;background:#1d212b;color:#e8eaed}
-button{cursor:pointer;background:#0a84ff;border:none;color:#fff}button.gray{background:#333a47}button.red{background:#c92a2a}
-button.small{padding:3px 9px;font-size:12px}button:disabled{opacity:.45;cursor:default}
-nav{display:flex;gap:6px;flex-wrap:wrap}nav button{background:#262b36}nav button.on{background:#0a84ff}
-main{padding:12px 16px;max-width:1150px;margin:auto}
-.card{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:12px;margin-bottom:10px}
-.row{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:6px 0}
-.name{font-size:16px;font-weight:600}.meta{color:#8b95a7;font-size:12px;margin:2px 0 6px}
-.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;background:#333a47;color:#cfd8e3;margin-left:5px}
-.badge.warn{background:#7a4a00;color:#ffd60a}.badge.bad{background:#7a1f1f;color:#ffb3b3}
-.src{display:flex;gap:6px;align-items:center;margin:5px 0}.src code{flex:1;word-break:break-all;background:#000;padding:5px 8px;border-radius:6px;font-size:12px;color:#7ee787}
-.first{color:#ffd60a;font-size:11px;white-space:nowrap}
-#login{max-width:340px;margin:15vh auto;text-align:center;padding:0 16px}#login input{width:100%;margin:12px 0}
-.pager{display:flex;gap:8px;align-items:center;justify-content:center;padding:12px}
-#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#30d158;color:#000;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw}
-textarea{width:100%;min-height:84px}code.link{word-break:break-all;color:#7ee787;font-size:12px}
-video{width:100%;max-height:52vh;background:#000;border-radius:10px}
-.smalltxt{color:#8b95a7;font-size:12px;line-height:1.55}.ok{color:#30d158}.fail{color:#ff6b6b}
-table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #262b36;padding:5px 6px;text-align:left;word-break:break-all}
-
-html[data-theme="light"] body{background:#f4f6f8;color:#17202a}
-html[data-theme="light"] header{background:#fff;border-color:#dde3ea;box-shadow:0 1px 8px rgba(0,0,0,.06)}
-html[data-theme="light"] h3{color:#315b83}
-html[data-theme="light"] input,html[data-theme="light"] select,html[data-theme="light"] textarea{background:#fff;color:#17202a;border-color:#c8d0d9}
-html[data-theme="light"] button.gray,html[data-theme="light"] nav button{background:#e7edf3;color:#17202a}
-html[data-theme="light"] nav button.on{background:#0a84ff;color:#fff}
-html[data-theme="light"] .card{background:#fff;border-color:#dde3ea;box-shadow:0 1px 5px rgba(0,0,0,.05)}
-html[data-theme="light"] .meta,html[data-theme="light"] .smalltxt{color:#5d6b7a}
-html[data-theme="light"] .badge{background:#e7edf3;color:#334155}
-html[data-theme="light"] .src code{background:#eef6ee;color:#116329}
-html[data-theme="light"] .first{color:#9a6700}
-html[data-theme="light"] code.link{color:#116329}
-html[data-theme="light"] td,html[data-theme="light"] th{border-color:#dde3ea}
-</style></head><body><button id="themeBtn" class="gray" onclick="toggleTheme()" style="position:fixed;right:14px;top:12px;z-index:99">白天</button><script>document.getElementById('themeBtn').textContent=document.documentElement.dataset.theme==='light'?'黑夜':'白天'</script>
-
-<div id="login" style="display:none"><h1>IPTV 管理后台</h1>
-<input id="pw" type="password" placeholder="输入管理密码（与直播源后台不同）">
-<button onclick="login()" style="width:100%">登录</button>
-<p id="lerr" style="color:#ff6b6b"></p></div>
+:root{
+  --bg:#fbfbf8;--panel:#f5f5f1;--panel2:#efefea;--card:#fff;--card2:#f7f7f4;
+  --text:#20211f;--muted:#777a74;--faint:#a3a69f;--line:#e5e5df;--line2:#d9dbd4;
+  --black:#20211f;--onblack:#fff;--green:#147a5b;--greenbg:#e4f2ec;--red:#c7433c;
+  --redbg:#fbe9e7;--amber:#9a6a00;--amberbg:#fff3d6;--shadow:0 18px 55px rgba(35,38,32,.16);
+  --input:#fff;--hover:#f0f0eb;--selected:#20211f;--selected-text:#fff;
+}
+html[data-theme="dark"]{
+  --bg:#111312;--panel:#191c1b;--panel2:#202422;--card:#1d201f;--card2:#242826;
+  --text:#f0f1ed;--muted:#a7aba4;--faint:#747a73;--line:#303531;--line2:#3b403d;
+  --black:#f0f1ed;--onblack:#171918;--green:#55c69a;--greenbg:#17362b;--red:#ff7b72;
+  --redbg:#40211f;--amber:#f2c14e;--amberbg:#3d3217;--shadow:0 18px 55px rgba(0,0,0,.45);
+  --input:#171a19;--hover:#282c2a;--selected:#f0f1ed;--selected-text:#171918;
+}
+*{box-sizing:border-box}
+html{scrollbar-color:var(--line2) transparent}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px}
+button,input,select,textarea{font:inherit;color:var(--text)}
+button{cursor:pointer}
+button:disabled{cursor:wait;opacity:.55}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+input,select,textarea{background:var(--input);border:1px solid var(--line2);border-radius:9px;padding:9px 11px;min-width:0}
+textarea{width:100%;min-height:92px;resize:vertical;line-height:1.55}
+.btn{border:1px solid var(--line2);background:var(--card);border-radius:9px;padding:8px 13px;white-space:nowrap;transition:.15s}
+.btn:hover{background:var(--hover)}
+.btn.black{background:var(--black);border-color:var(--black);color:var(--onblack);font-weight:650}
+.btn.green{background:var(--greenbg);border-color:transparent;color:var(--green)}
+.btn.red{background:var(--redbg);border-color:transparent;color:var(--red)}
+.btn.small{padding:5px 9px;font-size:12px;border-radius:8px}
+.btn.icon{width:38px;height:38px;padding:0;display:inline-grid;place-items:center;border-radius:50%}
+.muted{color:var(--muted)} .small{font-size:12px;color:var(--muted);line-height:1.55}
+.badge{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;background:var(--panel2);color:var(--muted);font-size:11px;white-space:nowrap}
+.badge.green{background:var(--greenbg);color:var(--green)} .badge.red{background:var(--redbg);color:var(--red)}
+.badge.amber{background:var(--amberbg);color:var(--amber)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.spacer{flex:1}
+.topbar{height:76px;padding:0 48px;display:flex;align-items:center;border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);z-index:20}
+.logo{width:42px;height:42px;border-radius:10px;background:#20211f;color:#fff;display:grid;place-items:center;font-size:25px;font-weight:800;letter-spacing:-2px}
+html[data-theme="dark"] .logo{background:#f0f1ed;color:#171918}
+.topnav{margin:auto;display:flex;gap:28px;align-items:center}
+.topnav button{border:0;background:transparent;padding:10px 18px;border-radius:9px;color:var(--muted);font-size:15px}
+.topnav button.on{background:var(--selected);color:var(--selected-text);font-weight:650}
+.top-actions{display:flex;gap:9px;align-items:center}
+.restart{border:0;background:var(--black);color:var(--onblack);border-radius:999px;padding:12px 20px;font-weight:700}
+main{max-width:1820px;margin:auto;padding:28px 48px 52px}
+.channels-layout{display:grid;grid-template-columns:220px minmax(0,1fr) 184px;gap:24px;align-items:start}
+.sidebar{background:var(--panel);border-radius:16px;padding:20px 14px;position:sticky;top:104px;max-height:calc(100vh - 128px);overflow:auto}
+.side-head{display:flex;align-items:center;justify-content:space-between;padding:0 8px 14px}
+.side-head b{font-size:15px}
+.side-search{width:100%;margin-bottom:12px;background:var(--card)}
+.group-item{width:100%;border:0;background:transparent;display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-radius:9px;color:var(--muted);text-align:left}
+.group-item:hover{background:var(--hover);color:var(--text)}
+.group-item.on{background:var(--selected);color:var(--selected-text);font-weight:650}
+.group-item span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.page-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:2px 0 20px}
+.page-head h1{font-size:25px;margin:0;letter-spacing:-.4px}
+.page-head .count{color:var(--muted)}
+.profile-wrap{margin-left:auto;display:flex;align-items:center;gap:9px;color:var(--muted)}
+.profile-wrap select{max-width:170px;padding:8px 10px}
+.subscription{background:var(--panel);border-radius:13px;padding:12px 14px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:24px}
+.subscription label{color:var(--muted);white-space:nowrap}
+.subscription input{flex:1;min-width:220px;background:var(--card);color:var(--muted);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px}
+.group-title-row{display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.group-title-row h2{font-size:18px;margin:0 0 7px}
+.match-note{color:var(--muted);font-size:12px;display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--green)}
+.dot.red{background:var(--red)} .dot.gray{background:var(--faint)}
+.group-tools{margin-left:auto;display:grid;gap:7px;justify-items:end}
+.group-tools .row{justify-content:flex-end}
+.tool-label{color:var(--muted);font-size:12px;margin-right:2px}
+.batchbar{display:none;background:var(--panel);border-radius:12px;padding:10px 12px;margin:14px 0;align-items:center;gap:8px;flex-wrap:wrap}
+.batchbar.show{display:flex}
+.channel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px;padding:16px 0 8px}
+.channel-card{min-height:64px;background:var(--card2);border:1px solid transparent;border-radius:11px;padding:12px 14px;display:flex;align-items:center;gap:9px;cursor:pointer;transition:.15s;min-width:0}
+.channel-card:hover{background:var(--hover);transform:translateY(-1px)}
+.channel-card.dragging{opacity:.45}
+.drag{color:var(--faint);letter-spacing:-3px;cursor:grab;user-select:none}
+.channel-dots{display:flex;gap:5px;align-items:center}
+.channel-logo{width:28px;height:28px;object-fit:contain;border-radius:6px;background:var(--card);flex:0 0 auto}
+.info-icon{width:20px;height:20px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center;color:var(--muted);font-size:12px;flex:0 0 auto}
+.channel-name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.play-btn{margin-left:auto;border:1px solid var(--line2);background:var(--card);color:var(--green);border-radius:8px;padding:6px 10px;white-space:nowrap}
+.play-btn:hover{background:var(--greenbg)}
+.selbox{width:18px;height:18px;accent-color:var(--green);display:none;flex:0 0 auto}
+.editing .selbox{display:block}
+.hidden-panel{background:var(--panel);border-radius:16px;padding:20px 14px;position:sticky;top:104px;max-height:calc(100vh - 128px);overflow:auto}
+.hidden-panel h3{margin:0 4px 16px;font-size:15px}
+.hidden-item{display:flex;align-items:center;gap:7px;padding:9px 6px;border-bottom:1px solid var(--line)}
+.hidden-item button{margin-left:auto}
+.empty{color:var(--faint);text-align:center;padding:34px 12px}
+.pager{display:flex;justify-content:center;align-items:center;gap:12px;padding:20px}
+.sources-shell{background:var(--panel);border-radius:18px;padding:24px}
+.source-tabs{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.source-tab{border:1px solid var(--line2);background:var(--card);border-radius:10px;padding:11px 18px}
+.source-tab.on{background:var(--selected);color:var(--selected-text);border-color:var(--selected);font-weight:650}
+.source-tab .badge{margin-left:8px}
+.source-intro{color:var(--muted);line-height:1.75;max-width:1050px;margin:22px 0}
+.filter-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.filter-pill{border:1px solid var(--line2);background:var(--card);border-radius:9px;padding:9px 14px}
+.filter-pill.on{background:var(--selected);color:var(--selected-text);border-color:var(--selected)}
+.region-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:18px 0}
+.region-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:left;min-height:86px}
+.region-card b{font-size:16px}.region-card div{color:var(--muted);margin-top:9px}
+.module-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.module-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:16px}
+.module-card{border:1px solid var(--line);border-radius:12px;padding:17px;min-height:210px;display:flex;flex-direction:column;background:var(--card)}
+.module-card.disabled{color:var(--muted)}
+.module-head{display:flex;align-items:center;gap:8px}
+.module-head b{font-size:16px;color:var(--text)}
+.switch{margin-left:auto;width:42px;height:24px;border-radius:999px;border:0;background:#c9ccc5;position:relative;flex:0 0 auto}
+.switch:after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;left:3px;top:3px;transition:.15s;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.switch.on{background:var(--green)} .switch.on:after{left:21px}
+.module-desc{color:var(--muted);line-height:1.65;margin:16px 0;flex:1}
+.module-foot{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px}
+.custom-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.panel-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.panel-card h2{font-size:18px;margin:0 0 8px}
+.panel-card h3{margin:0 0 8px}
+.form-grid{display:grid;gap:10px;margin-top:14px}
+.form-grid.two{grid-template-columns:1fr 1fr}
+.table-wrap{overflow:auto;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top;word-break:break-all}
+.settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.settings-grid .wide{grid-column:1/-1}
+.link-row{display:flex;gap:9px;align-items:center;margin:10px 0}
+.link-row code{flex:1;word-break:break-all;color:var(--green);background:var(--panel);padding:9px;border-radius:8px}
+.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(25,27,25,.48);z-index:50;padding:24px;overflow:auto}
+.modal-backdrop.show{display:block}
+.modal{max-width:860px;margin:4vh auto;background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:24px}
+.modal.wide{max-width:1120px}
+.modal-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.modal-head h2{margin:0;font-size:21px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.source-row{display:flex;align-items:center;gap:7px;padding:9px 0;border-bottom:1px solid var(--line)}
+.source-row code{flex:1;word-break:break-all;color:var(--green);background:var(--panel);padding:8px 10px;border-radius:8px;font-size:12px}
+.player-modal{max-width:1500px;margin:1vh auto;background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:22px}
+.player-modal video{width:100%;max-height:76vh;background:#000;border-radius:14px;display:block}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 20%,var(--panel2),var(--bg) 58%)}
+.login-card{width:min(420px,100%);background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:34px}
+.login-card .logo{margin-bottom:22px}
+.login-card h1{margin:0 0 8px;font-size:27px}
+.login-card input{width:100%;margin:18px 0 12px;padding:13px}
+.login-card .black{width:100%;padding:13px;border-radius:10px}
+.error{color:var(--red);min-height:21px;margin:10px 0 0}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:var(--black);color:var(--onblack);padding:12px 18px;border-radius:999px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s;z-index:100;max-width:92vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%)}
+#loading{display:none;position:fixed;inset:0;background:color-mix(in srgb,var(--bg) 55%,transparent);z-index:90;place-items:center}
+#loading.show{display:grid}
+.spinner{width:42px;height:42px;border:4px solid var(--line2);border-top-color:var(--green);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:1450px){.channel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.region-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1120px){
+  .topbar{padding:0 20px}.topnav{gap:4px}.topnav button{padding:9px 11px}main{padding:22px 20px 42px}
+  .channels-layout{grid-template-columns:190px minmax(0,1fr)}.hidden-panel{grid-column:2;position:static;max-height:none}
+  .custom-grid,.settings-grid{grid-template-columns:1fr}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .topbar{height:auto;min-height:68px;flex-wrap:wrap;padding:12px 14px;gap:10px}.topnav{order:3;width:100%;justify-content:space-between}.topnav button{padding:8px 9px}.restart{padding:9px 13px}
+  main{padding:18px 12px 36px}.channels-layout{display:block}.sidebar{position:static;max-height:250px;margin-bottom:18px}.hidden-panel{margin-top:18px}
+  .channel-grid{grid-template-columns:1fr}.profile-wrap{margin-left:0}.group-tools{margin-left:0;justify-items:start}.group-tools .row{justify-content:flex-start}
+  .sources-shell{padding:16px}.region-grid,.module-grid{grid-template-columns:1fr}.form-grid.two{grid-template-columns:1fr}.modal-backdrop{padding:10px}.modal,.player-modal{padding:16px}
+}
+</style></head>
+<body>
+<div id="login" class="login-wrap" style="display:none">
+  <div class="login-card">
+    <div class="row"><div class="logo">▷</div><span class="spacer"></span><button class="btn icon theme-btn" onclick="toggleTheme()" title="白天 / 黑夜">☾</button></div>
+    <h1>iPTV 管理后台</h1>
+    <div class="muted">输入管理密码进入频道与源管理</div>
+    <input id="pw" type="password" placeholder="管理密码" autocomplete="current-password" onkeydown="if(event.key==='Enter')login()">
+    <button id="loginBtn" class="btn black" onclick="login()">登录</button>
+    <p id="lerr" class="error"></p>
+    <div class="small">国内入口与直达入口使用同一套数据；登录后可改密码。</div>
+  </div>
+</div>
 
 <div id="app" style="display:none">
-<header><h1>IPTV 管理后台</h1>
-<nav>
-<button id="tab-channels" class="on" onclick="tab('channels')">我的频道</button>
-<button id="tab-sources" onclick="tab('sources')">源管理</button>
-<button id="tab-settings" onclick="tab('settings')">设置</button>
-<button id="tab-about" onclick="tab('about')">关于</button>
-<button class="gray" onclick="logout()">退出</button>
-</nav><div id="stats" class="smalltxt" style="margin-top:7px"></div></header>
+<header class="topbar">
+  <div class="logo" title="iPTV">▷</div>
+  <nav class="topnav">
+    <button id="tab-channels" class="on" onclick="tab('channels')">我的频道</button>
+    <button id="tab-sources" onclick="tab('sources')">源管理</button>
+    <button id="tab-settings" onclick="tab('settings')">设置</button>
+    <button id="tab-about" onclick="tab('about')">关于我们</button>
+  </nav>
+  <div class="top-actions">
+    <button class="btn icon theme-btn" onclick="toggleTheme()" title="白天 / 黑夜">☾</button>
+    <button class="btn icon" onclick="logout()" title="退出登录">↪</button>
+    <button id="restartBtn" class="restart" onclick="restartService()">重启服务</button>
+  </div>
+</header>
 <main>
-
 <section id="page-channels">
-<div class="card">
-<div class="row">
-<input id="q" placeholder="搜台名 / idx / 源地址" style="flex:1;min-width:170px" onkeydown="if(event.key==='Enter')load(1)">
-<select id="group"><option value="">全部分组</option></select>
-<select id="filter">
-<option value="all">全部</option><option value="visible">显示中</option>
-<option value="hidden">已隐藏</option><option value="blocked">被屏蔽规则命中</option>
-<option value="nologo">缺台标</option><option value="nosource">无源</option>
-</select>
-<select id="profileSel" onchange="profileChanged()"></select>
-<button onclick="load(1)">搜索</button>
-</div>
-<div class="row">
-<span class="smalltxt">订阅（当前配置档）：</span>
-<button class="small gray" onclick="copyLink('standard_m3u')">复制标准 M3U</button>
-<button class="small gray" onclick="copyLink('compat_txt')">复制兼容 TXT</button>
-<button class="small gray" onclick="copyLink('proxy_m3u')">复制全代理 M3U</button>
-<button class="small gray" onclick="copyLink('epg')">复制 EPG</button>
-</div>
-<div class="row">
-<button class="small gray" onclick="batch('batch_hide')">批量隐藏</button>
-<button class="small gray" onclick="batch('batch_unhide')">批量恢复</button>
-<button class="small red" onclick="batch('batch_delete')">批量删除</button>
-<button class="small gray" onclick="checkSelected()">测活选中（德国侧）</button>
-<button class="small gray" onclick="op({op:'clear_order'}).then(()=>load())">清除排序</button>
-<span id="selInfo" class="smalltxt"></span>
-</div>
-<div class="smalltxt">隐藏/屏蔽/排序/别名只影响本后台订阅输出，主播单（纯直链）不变；改名/分组/删台/源增删调序写回 channels.json（自动备份，·影视副本同步）。</div>
-</div>
-<div id="playerBox" class="card" style="display:none">
-<div class="row"><b id="playerTitle"></b><button class="small gray" onclick="stopPlay()">关闭预览</button>
-<span class="smalltxt">网页试播经本后台代理拉流，德国侧能播不等于家里能播</span></div>
-<video id="video" controls autoplay muted playsinline></video></div>
-<div id="list"></div>
-<div class="pager"><button class="gray" onclick="load(page-1)">上一页</button>
-<span id="pageInfo"></span><button class="gray" onclick="load(page+1)">下一页</button></div>
-<div class="card"><h2>按名屏蔽规则</h2>
-<div class="smalltxt">一行一条，台名包含即屏蔽（不进本后台订阅）；以 re: 开头按正则。保存后立即生效。</div>
-<textarea id="blockRules" placeholder="例如：购物&#10;re:^测试"></textarea>
-<div class="row"><button onclick="saveBlock()">保存屏蔽规则</button>
-<button class="gray" onclick="previewBlock()">预览命中</button><span id="blockInfo" class="smalltxt"></span></div></div>
-<div class="card"><h2>多配置档</h2>
-<div class="smalltxt">每个配置档有自己的隐藏/屏蔽/分组过滤和独立订阅链接。默认档用上面的全局隐藏与屏蔽规则。</div>
-<div class="row"><input id="newProfile" placeholder="新配置档名"><button onclick="createProfile()">新建配置档</button>
-<button class="gray" onclick="deleteProfile()">删除当前配置档</button></div>
-<div class="row"><span class="smalltxt">当前档只保留分组（逗号分隔，空=全部）：</span>
-<input id="profileGroups" style="flex:1;min-width:200px"><button class="gray" onclick="saveProfileGroups()">保存</button></div>
-<div id="profileLinks" class="smalltxt"></div></div>
+  <div class="channels-layout">
+    <aside class="sidebar">
+      <div class="side-head"><b>频道分组</b><button class="btn small" onclick="openAddGroup()">＋添加分组</button></div>
+      <input id="groupSearch" class="side-search" placeholder="搜索频道名" oninput="renderGroups()" onkeydown="if(event.key==='Enter')searchChannels()">
+      <div id="groupList"></div>
+    </aside>
+    <div>
+      <div class="page-head">
+        <h1>我的频道</h1><span id="channelCount" class="count"></span>
+        <div class="profile-wrap"><span>当前档：</span><select id="profileSel" onchange="profileChanged()"></select>
+          <button class="btn" onclick="openProfile()">配置档</button>
+          <button id="editBtn" class="btn black" onclick="toggleEdit()">编辑</button>
+          <button class="btn" onclick="openBlock()">⦸ 屏蔽规则</button>
+          <button class="btn" onclick="showMissingLogo()">缺台标</button>
+        </div>
+      </div>
+      <div class="subscription">
+        <label>订阅地址</label><input id="subStandard" readonly>
+        <button class="btn" onclick="copyLink('standard_m3u')">复制</button>
+        <button class="btn" onclick="copyLink('compat_txt')">兼容版</button>
+        <button class="btn" onclick="copyLink('proxy_m3u')">全代理版</button>
+        <label>节目单 EPG</label><input id="subEpg" readonly>
+        <button class="btn" onclick="copyLink('epg')">复制</button>
+      </div>
+      <div class="group-title-row">
+        <div>
+          <h2 id="groupTitle">全部频道</h2>
+          <div class="match-note"><span>配对状态</span><span class="dot"></span><span class="dot"></span><span>左=节目单　右=台标</span><span class="dot"></span><span>绿 已匹配</span><span class="dot red"></span><span>红 未匹配（点开频道详情可设别名修正）</span></div>
+        </div>
+        <div class="group-tools">
+          <div class="row"><span class="tool-label">分组</span>
+            <button class="btn small" onclick="renameGroup()">重命名</button>
+            <button class="btn small" onclick="onlyGroup()">只保留此分组</button>
+            <button class="btn small red" onclick="hideGroup()">隐藏分组</button>
+            <button class="btn small" onclick="moveGroup('top')">⤒ 置顶</button>
+            <button class="btn small" onclick="moveGroup('up')">↑ 上移</button>
+            <button class="btn small" onclick="moveGroup('down')">↓ 下移</button>
+            <button class="btn small" onclick="moveGroup('bottom')">⤓ 置底</button>
+          </div>
+          <div class="row"><span class="tool-label">组内频道</span><span class="small">排序：手动</span>
+            <button id="batchBtn" class="btn small black" onclick="toggleBatch()">批量管理</button>
+            <button class="btn small" onclick="clearOrder()">恢复默认排序</button>
+          </div>
+        </div>
+      </div>
+      <div id="batchbar" class="batchbar">
+        <b id="selInfo">已选 0 台</b>
+        <button class="btn small" onclick="batch('batch_hide')">批量隐藏</button>
+        <button class="btn small" onclick="batch('batch_unhide')">批量恢复</button>
+        <button class="btn small red" onclick="batch('batch_delete')">批量删除</button>
+        <button class="btn small" onclick="checkSelected()">测活选中</button>
+        <button class="btn small" onclick="clearSelection()">清除选择</button>
+      </div>
+      <div id="channelGrid" class="channel-grid"></div>
+      <div class="pager"><button class="btn" onclick="loadChannels(page-1)">上一页</button><span id="pageInfo" class="muted"></span><button class="btn" onclick="loadChannels(page+1)">下一页</button></div>
+    </div>
+    <aside class="hidden-panel">
+      <h3>⦸ 已隐藏</h3>
+      <div id="hiddenList"><div class="empty">无隐藏内容</div></div>
+    </aside>
+  </div>
 </section>
 
 <section id="page-sources" style="display:none">
-<div class="card"><h2>抓取模块</h2><div id="modules"></div>
-<div class="smalltxt">账号抓取（央视频/咪咕/B站等）未接入，不假装有；现有源靠订阅导入、手动直链和找源轮维护。</div></div>
-<div class="card"><h2>订阅导入（M3U / TXT）</h2>
-<div class="row"><input id="importUrl" placeholder="订阅 URL" style="flex:1;min-width:220px">
-<button onclick="importPreview()">拉取并预览</button></div>
-<textarea id="importText" placeholder="或直接粘贴 M3U / TXT 内容"></textarea>
-<div class="row"><button class="gray" onclick="importPreview(true)">粘贴内容预览</button></div>
-<div id="importInfo" class="smalltxt"></div>
-<div id="importActions" style="display:none">
-<div class="row"><label><input type="checkbox" id="impExisting" checked> 给已有台补源</label>
-<label><input type="checkbox" id="impNew" checked> 新建新台</label>
-<input id="impGroup" placeholder="新台分组覆盖（可空）">
-<button onclick="importMerge()">确认合并</button></div>
-<div id="importSample"></div></div></div>
-<div class="card"><h2>手动添加直链频道</h2>
-<div class="row"><input id="newName" placeholder="台名"><input id="newGroup" placeholder="分组（可空）">
-<input id="newUrl" placeholder="源地址 http(s)://…" style="flex:1;min-width:220px">
-<button onclick="createChannel()">添加</button></div></div>
-<div class="card"><h2>失效检测</h2>
-<div class="smalltxt">在「我的频道」勾选台后点「测活选中」，或对当前页全部台测活。德国侧结果：国内源测不通不等于盒子上播不了，删源前请确认。</div>
-<div class="row"><button onclick="checkPage()">测活当前页全部台</button><span id="checkInfo" class="smalltxt"></span></div>
-<div id="checkResults"></div></div>
-<div class="card"><h2>多源优先级</h2>
-<div class="smalltxt">一行一条关键字（域名/路径片段），越靠前优先级越高；应用后按规则重排每台的线路顺序（写回 channels.json，副本同步）。</div>
-<textarea id="priorityRules" placeholder="例如：cdn.example.com&#10;.m3u8"></textarea>
-<div class="row"><button onclick="savePriority()">保存规则</button>
-<button class="gray" onclick="applyPriority()">应用到全部台</button><span id="priorityInfo" class="smalltxt"></span></div></div>
+  <div class="sources-shell">
+    <div class="source-tabs">
+      <button id="source-tab-custom" class="source-tab" onclick="sourceTab('custom')">自定义源<span class="badge" id="customCount">0/0</span></button>
+      <button id="source-tab-modules" class="source-tab on" onclick="sourceTab('modules')">内置抓取模块<span class="badge" id="moduleCount">0/0</span></button>
+      <button id="source-tab-builtin" class="source-tab" onclick="sourceTab('builtin')">内置源<span class="badge" id="builtinCount">0/0</span></button>
+    </div>
+
+    <div id="source-panel-modules">
+      <p class="source-intro">平台自带的抓取模块。每个模块一个开关，点了立刻生效、无需保存；关掉即不联网、不出现在播放列表，配置原样保留、开回来即恢复。关掉的模块显示为灰色，可按开关筛选。<br><b>本复刻后台未接入账号抓取模块，开关如实禁用；现有频道由自定义源、订阅导入和直链维护。</b></p>
+      <div class="filter-row">
+        <button class="filter-pill module-filter on" data-filter="all" onclick="moduleFilter('all')">全部 <span class="badge" id="moduleAllCount">0</span></button>
+        <button class="filter-pill module-filter" data-filter="enabled" onclick="moduleFilter('enabled')">已启用 <span class="badge" id="moduleEnabledCount">0</span></button>
+        <button class="filter-pill module-filter" data-filter="disabled" onclick="moduleFilter('disabled')">已关闭 <span class="badge" id="moduleDisabledCount">0</span></button>
+        <span class="spacer"></span><button class="btn green" onclick="toast('抓取模块未接入，不能批量开启',false)">批量开关</button>
+      </div>
+      <div class="filter-row" id="moduleCategories"></div>
+      <p class="muted" id="moduleCategoryNote"></p>
+      <div id="regionGrid" class="region-grid"></div>
+      <div id="moduleSections"></div>
+    </div>
+
+    <div id="source-panel-custom" style="display:none">
+      <p class="source-intro">添加网页提取结果、手动直链或 M3U/TXT 订阅。导入前先预览，确认后再合并；改动会同步到播放列表。</p>
+      <div class="custom-grid">
+        <div class="panel-card"><h2>订阅导入</h2><div class="small">支持订阅 URL 或直接粘贴 M3U / TXT 内容。</div>
+          <div class="form-grid">
+            <input id="importUrl" placeholder="订阅 URL">
+            <textarea id="importText" placeholder="或粘贴 M3U / TXT 内容"></textarea>
+            <div class="row"><button class="btn black" onclick="importPreview(false)">拉取并预览</button><button class="btn" onclick="importPreview(true)">粘贴内容预览</button></div>
+            <div id="importInfo" class="small"></div>
+            <div id="importActions" style="display:none">
+              <div class="row"><label><input type="checkbox" id="impExisting" checked> 给已有台补源</label><label><input type="checkbox" id="impNew" checked> 新建新台</label></div>
+              <div class="row"><input id="impGroup" placeholder="新台分组覆盖（可空）" style="flex:1"><button class="btn black" onclick="importMerge()">确认合并</button></div>
+              <div id="importSample" class="table-wrap"></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-card"><h2>手动添加直链频道</h2><div class="small">试播能放的直链可以直接填进来。</div>
+          <div class="form-grid">
+            <div class="form-grid two"><input id="newName" placeholder="台名"><input id="newGroup" placeholder="分组（可空）"></div>
+            <input id="newUrl" placeholder="源地址 http(s)://…">
+            <div class="row"><button class="btn black" onclick="createChannel()">添加频道</button><button class="btn" onclick="playManual()">先试播</button></div>
+          </div>
+          <h3 style="margin-top:24px">失效检测</h3>
+          <div class="small">德国服务器侧测活；国内源测不通不等于盒子上播不了。</div>
+          <div class="row" style="margin-top:12px"><button class="btn" onclick="checkPage()">测活当前频道页</button><span id="checkInfo" class="small"></span></div>
+          <div id="checkResults" class="table-wrap"></div>
+        </div>
+        <div class="panel-card"><h2>多源优先级</h2><div class="small">一行一条域名或路径关键字，越靠前优先级越高。</div>
+          <div class="form-grid"><textarea id="priorityRules" placeholder="例如：cdn.example.com&#10;.m3u8"></textarea>
+          <div class="row"><button class="btn black" onclick="savePriority()">保存规则</button><button class="btn" onclick="applyPriority()">应用到全部台</button><span id="priorityInfo" class="small"></span></div></div>
+        </div>
+        <div class="panel-card"><h2>当前源概况</h2><div id="customSummary" class="small">加载中…</div></div>
+      </div>
+    </div>
+
+    <div id="source-panel-builtin" style="display:none">
+      <p class="source-intro">现有频道库按分组、协议和域名汇总。点分组可跳回「我的频道」查看和试播。</p>
+      <div id="builtinSummary"></div>
+      <div id="builtinGroups" class="region-grid"></div>
+      <div class="panel-card"><h2>主要源域名</h2><div id="domainTable" class="table-wrap"></div></div>
+    </div>
+  </div>
 </section>
 
 <section id="page-settings" style="display:none">
-<div class="card"><h2>修改管理密码</h2>
-<div class="smalltxt">本后台独立密码（与直播源后台不同）。改完旧密码立刻失效，其他已登录设备也要用新密码重新登录。</div>
-<div class="row"><input id="oldpw" type="password" placeholder="旧密码">
-<input id="newpw" type="password" placeholder="新密码（至少 6 位）">
-<input id="newpw2" type="password" placeholder="再输一次新密码"
- onkeydown="if(event.key==='Enter')submitChgPw()">
-<button onclick="submitChgPw()">确认修改</button><span id="pwerr" style="color:#ff6b6b"></span></div></div>
-<div class="card"><h2>订阅地址</h2><div id="subLinks"></div>
-<div class="row"><button class="gray" onclick="regenToken()">重置订阅令牌（旧链接失效）</button></div>
-<div class="smalltxt">标准=直链多源 M3U；兼容=TXT；全代理=每台一条经中继转发；EPG=现有节目单。主播单地址也在上面，纯直链不变。</div></div>
-<div class="card"><h2>频道别名</h2>
-<div class="smalltxt">一行一条「原名=别名」，别名用于本后台订阅输出和搜索，不改 channels.json 台名。</div>
-<textarea id="aliases" placeholder="翡翠台=TVB 翡翠台"></textarea>
-<div class="row"><button onclick="saveAliases()">保存别名</button></div></div>
-<div class="card"><h2>自动分组规则</h2>
-<div class="smalltxt">一行一条「关键字=分组」，台名包含关键字即归入该分组；应用会写回 channels.json（自动备份）。</div>
-<textarea id="autogroup" placeholder="CCTV=央视&#10;卫视=卫视"></textarea>
-<div class="row"><button onclick="saveAutogroup()">保存规则</button>
-<button class="gray" onclick="applyAutogroup(true)">预览</button>
-<button class="gray" onclick="applyAutogroup(false)">应用</button>
-<span id="autogroupInfo" class="smalltxt"></span></div></div>
-<div class="card"><h2>EPG 聚合源（查看）</h2><div id="epgSources" class="smalltxt"></div>
-<div class="smalltxt">EPG 聚合由现有中继维护，本后台只查看、不改。</div></div>
-<div class="card"><h2>备份 / 恢复配置</h2>
-<div class="row"><button onclick="exportConfig()">导出配置备份</button>
-<label class="smalltxt">导入：<input type="file" id="importConfigFile" accept=".json" onchange="importConfig(this)"></label></div>
-<div class="smalltxt">备份含隐藏/排序/屏蔽/别名/自动分组/优先级/配置档（不含密码；订阅令牌不随导入覆盖）。channels.json 每次改动自动备份在服务器上。</div></div>
-<div class="card"><h2>未接入项</h2>
-<div class="smalltxt">网络代理、推送通知、系统参数（抓取间隔等）、用户令牌管理：未接入。访问密码为本后台独立密码，在上面「修改管理密码」里改。</div></div>
+  <div class="page-head"><h1>设置</h1><span class="count">系统、订阅、别名、EPG 与备份</span></div>
+  <div class="settings-grid">
+    <div class="panel-card"><h2>修改管理密码</h2><div class="small">本后台独立密码。改完旧密码立刻失效，其他设备需重新登录。</div>
+      <div class="form-grid">
+        <input id="oldpw" type="password" placeholder="旧密码" autocomplete="current-password">
+        <input id="newpw" type="password" placeholder="新密码（至少 6 位）" autocomplete="new-password">
+        <input id="newpw2" type="password" placeholder="再输一次新密码" autocomplete="new-password" onkeydown="if(event.key==='Enter')submitChgPw()">
+        <div class="row"><button class="btn black" onclick="submitChgPw()">确认修改</button><span id="pwerr" class="error"></span></div>
+      </div>
+    </div>
+    <div class="panel-card"><h2>外观</h2><div class="small">白天为原版浅色界面；黑夜适合晚上管理。选择会保存在本机浏览器。</div>
+      <div class="row" style="margin-top:16px"><button class="btn" onclick="setTheme('light')">☀ 白天</button><button class="btn black" onclick="setTheme('dark')">☾ 黑夜</button></div>
+      <h3 style="margin-top:24px">服务</h3><div class="small">重启只重启 IPTV 后台进程，看门狗会自动拉起，不影响主播单。</div>
+      <div class="row" style="margin-top:12px"><button class="btn" onclick="restartService()">重启服务</button><button class="btn" onclick="logout()">退出登录</button></div>
+    </div>
+    <div class="panel-card wide"><h2>订阅地址</h2><div id="subLinks"></div>
+      <div class="row"><button class="btn" onclick="regenToken()">重置订阅令牌</button><span class="small">重置后旧订阅链接失效。</span></div>
+    </div>
+    <div class="panel-card"><h2>频道别名</h2><div class="small">一行一条「原名=别名」，用于订阅输出和搜索。</div>
+      <div class="form-grid"><textarea id="aliases" placeholder="翡翠台=TVB 翡翠台"></textarea><button class="btn black" onclick="saveAliases()">保存别名</button></div>
+    </div>
+    <div class="panel-card"><h2>自动分组规则</h2><div class="small">一行一条「关键字=分组」，应用会写回频道库并自动备份。</div>
+      <div class="form-grid"><textarea id="autogroup" placeholder="CCTV=央视&#10;卫视=卫视"></textarea>
+      <div class="row"><button class="btn black" onclick="saveAutogroup()">保存规则</button><button class="btn" onclick="applyAutogroup(true)">预览</button><button class="btn" onclick="applyAutogroup(false)">应用</button><span id="autogroupInfo" class="small"></span></div></div>
+    </div>
+    <div class="panel-card"><h2>EPG 聚合源</h2><div class="small">现有节目单聚合源，本后台查看并提供订阅链接。</div><div id="epgSources" style="margin-top:12px"></div></div>
+    <div class="panel-card"><h2>备份 / 恢复</h2><div class="small">备份隐藏、排序、屏蔽、别名、自动分组、优先级和配置档，不含密码。</div>
+      <div class="row" style="margin-top:16px"><button class="btn black" onclick="exportConfig()">导出配置备份</button>
+      <label class="btn">导入配置<input type="file" accept=".json" hidden onchange="importConfig(this)"></label></div>
+    </div>
+    <div class="panel-card wide"><h2>未接入项</h2><div class="small">账号抓取、网络代理、推送通知和系统抓取参数未接入，界面如实标注，不假装可用。现有源靠订阅导入、手动直链和找源维护。</div></div>
+  </div>
 </section>
 
 <section id="page-about" style="display:none">
-<div class="card"><h2>关于</h2><div id="aboutInfo" class="smalltxt"></div>
-<div class="smalltxt" style="margin-top:8px">独立 IPTV 管理后台（参照 akiralereal/iptv 的功能面实现）：与现有直播源后台完全分开——独立进程、独立路径、独立密码、独立界面；数据源共用服务器 channels.json。主播单保持纯直链不变。</div></div>
+  <div class="page-head"><h1>关于我们</h1><span class="count">iPTV 管理后台</span></div>
+  <div class="settings-grid">
+    <div class="panel-card"><h2>版本与数据</h2><div id="aboutInfo" class="small">加载中…</div>
+      <div class="row" style="margin-top:16px"><button class="btn" onclick="loadAll()">刷新数据</button><button class="btn black" onclick="restartService()">重启服务</button></div>
+    </div>
+    <div class="panel-card"><h2>说明</h2><div class="small">按 akiralereal/iptv 原版界面与功能面复刻的自有代码实现，不部署原版代码。数据源与现有直播源后台共用，主播单保持纯直链；隐藏、屏蔽、排序和配置档只影响本后台订阅。</div></div>
+  </div>
 </section>
 </main></div>
-<div id="toast"></div>
 
+<div id="detailModal" class="modal-backdrop"><div class="modal wide">
+  <div class="modal-head"><h2 id="detailTitle"></h2><span id="detailBadges"></span><span class="spacer"></span><button class="btn" onclick="closeModal('detailModal')">关闭</button></div>
+  <div id="detailMeta" class="small"></div>
+  <div class="form-grid two" style="margin-top:16px">
+    <label class="small">台名<input id="detailName" style="width:100%;margin-top:6px"></label>
+    <label class="small">分组<input id="detailGroup" style="width:100%;margin-top:6px"></label>
+    <label class="small">台标地址<input id="detailLogo" style="width:100%;margin-top:6px" placeholder="https://…"></label>
+    <label class="small">别名<input id="detailAlias" style="width:100%;margin-top:6px" placeholder="用于节目单配对修正"></label>
+  </div>
+  <div class="row" style="margin:16px 0">
+    <button class="btn black" onclick="saveDetail()">保存台名 / 分组 / 台标 / 别名</button>
+    <button id="detailHideBtn" class="btn" onclick="toggleDetailHidden()">隐藏</button>
+    <button class="btn" onclick="moveDetail('top')">置顶</button><button class="btn" onclick="moveDetail('up')">上移</button>
+    <button class="btn" onclick="moveDetail('down')">下移</button><button class="btn" onclick="moveDetail('bottom')">置底</button>
+    <button class="btn" onclick="checkDetail()">测活</button>
+    <button class="btn red" onclick="deleteDetail()">删除频道</button>
+  </div>
+  <h3>线路</h3><div id="detailSources"></div>
+  <div class="row" style="margin-top:16px"><input id="detailNewUrl" placeholder="添加直链源地址" style="flex:1;min-width:240px"><button class="btn black" onclick="addDetailSource()">添加线路</button></div>
+</div></div>
+
+<div id="blockModal" class="modal-backdrop"><div class="modal">
+  <div class="modal-head"><h2>屏蔽规则</h2><span class="spacer"></span><button class="btn" onclick="closeModal('blockModal')">关闭</button></div>
+  <div class="small">一行一条，台名包含即屏蔽；以 re: 开头按正则。保存后立即生效。</div>
+  <div class="form-grid"><textarea id="blockRules" placeholder="例如：购物&#10;re:^测试"></textarea>
+  <div class="row"><button class="btn black" onclick="saveBlock()">保存</button><button class="btn" onclick="previewBlock()">预览命中</button><span id="blockInfo" class="small"></span></div></div>
+</div></div>
+
+<div id="profileModal" class="modal-backdrop"><div class="modal">
+  <div class="modal-head"><h2>配置档</h2><span class="spacer"></span><button class="btn" onclick="closeModal('profileModal')">关闭</button></div>
+  <div class="small">每个配置档有自己的隐藏、屏蔽和分组过滤及独立订阅链接。</div>
+  <div class="form-grid">
+    <div class="row"><input id="newProfile" placeholder="新配置档名" style="flex:1"><button class="btn black" onclick="createProfile()">新建</button><button class="btn red" onclick="deleteProfile()">删除当前档</button></div>
+    <label class="small">当前档只保留分组（逗号分隔，空=全部）<input id="profileGroups" style="width:100%;margin-top:6px"></label>
+    <button class="btn" onclick="saveProfileGroups()">保存分组过滤</button>
+    <div id="profileLinks" class="small"></div>
+  </div>
+</div></div>
+
+<div id="groupModal" class="modal-backdrop"><div class="modal">
+  <div class="modal-head"><h2 id="groupModalTitle">添加分组</h2><span class="spacer"></span><button class="btn" onclick="closeModal('groupModal')">关闭</button></div>
+  <div class="form-grid"><input id="groupNameInput" placeholder="分组名" onkeydown="if(event.key==='Enter')submitGroupModal()">
+  <div class="row"><button class="btn black" onclick="submitGroupModal()">确认</button><button class="btn" onclick="closeModal('groupModal')">取消</button></div></div>
+</div></div>
+
+<div id="moduleModal" class="modal-backdrop"><div class="modal">
+  <div class="modal-head"><h2 id="moduleTitle"></h2><span class="spacer"></span><button class="btn" onclick="closeModal('moduleModal')">关闭</button></div>
+  <div id="moduleDetail" class="small"></div>
+</div></div>
+
+<div id="playerModal" class="modal-backdrop"><div class="player-modal">
+  <div class="modal-head"><h2 id="playerTitle"></h2><span class="spacer"></span>
+    <button class="btn" onclick="openPlayerWindow()">新窗口打开</button><button class="btn" onclick="closePlayer()">关闭</button></div>
+  <video id="video" controls autoplay muted playsinline></video>
+  <div class="row" style="margin-top:14px"><span id="playerUrl" class="small" style="flex:1;word-break:break-all"></span><button class="btn small" onclick="copyText(playerState.url)">复制直链</button></div>
+  <p id="playerError" class="error"></p>
+</div></div>
+
+<div id="loading"><div class="spinner"></div></div><div id="toast"></div>
 <script>
 const API = location.hostname.endsWith('uber.space')
   ? (location.pathname.includes('iptv-admin') ? '/iptv-admin' : '')
   : 'https://us261123.uber.space/iptv-admin';
 let token = localStorage.getItem('iptvAdminToken') || '';
-let page = 1, total = 0, size = 30, items = [], cfg = null, subLinks = {}, importId = '';
-let hls = null;
+let statsData = null, cfg = null, subLinks = {}, modules = [], epgSources = [];
+let items = [], hiddenItems = [], page = 1, total = 0; const size = 90;
+let currentGroup = '', currentFilter = 'visible', editMode = false, batchMode = false;
+let selected = new Set(), detail = null, importId = '', sourceSummaryData = null;
+let moduleStateFilter = 'all', moduleCategory = 'all', hls = null;
+let playerState = {title:'', url:'', proxied:''}, groupModalMode = 'add';
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function toast(msg, ok=true){ const t=$('toast'); t.textContent=msg; t.style.background=ok?'#30d158':'#ff6b6b'; t.style.display='block'; setTimeout(()=>t.style.display='none',2600); }
+function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('iptvReplicaTheme',t)}catch(e){}document.querySelectorAll('.theme-btn').forEach(b=>b.textContent=t==='light'?'☾':'☀')}
+function toggleTheme(){setTheme(document.documentElement.dataset.theme==='light'?'dark':'light')}
+setTheme(document.documentElement.dataset.theme||'light');
+let toastTimer=null;
+function toast(msg, ok=true){const t=$('toast');t.textContent=msg;t.style.background=ok?'var(--black)':'var(--red)';t.style.color=ok?'var(--onblack)':'#fff';t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2800)}
+function loading(on){$('loading').classList.toggle('show',!!on)}
+async function busy(btn, fn){if(!btn)return fn();const old=btn.textContent;btn.disabled=true;btn.textContent='处理中…';try{return await fn()}finally{btn.disabled=false;btn.textContent=old}}
 async function api(path, opts={}){
-  const r = await fetch(API+path, {...opts, headers:{'Content-Type':'application/json',
-    ...(token?{Authorization:'Bearer '+token}:{}), ...(opts.headers||{})}});
-  if(r.status===401 && path!=='/api/login'){ showLogin(); throw new Error('未登录'); }
-  const d = await r.json().catch(()=>({}));
-  if(!r.ok) throw new Error(d.error || d.msg || ('HTTP '+r.status));
-  return d;
-}
-const post = (path, body) => api(path, {method:'POST', body:JSON.stringify(body)});
-function showLogin(){ $('login').style.display='block'; $('app').style.display='none'; }
-async function login(){
-  try{ const d = await post('/api/login', {password:$('pw').value});
-    token=d.token; localStorage.setItem('iptvAdminToken',token); init();
-  }catch(e){ $('lerr').textContent=e.message; }
-}
-function logout(){ token=''; localStorage.removeItem('iptvAdminToken'); showLogin(); }
-async function submitChgPw(){
-  const o=$('oldpw').value, n=$('newpw').value, n2=$('newpw2').value;
-  if(!o){ $('pwerr').textContent='先输旧密码'; return; }
-  if(n.length<6){ $('pwerr').textContent='新密码至少 6 位'; return; }
-  if(n!==n2){ $('pwerr').textContent='两次新密码不一致'; return; }
-  if(n===o){ $('pwerr').textContent='新密码不能和旧密码一样'; return; }
+  const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),30000);
   try{
-    const d=await post('/api/change-password',{old_password:o,new_password:n,confirm:n2});
-    token=d.token; localStorage.setItem('iptvAdminToken',token);
-    $('oldpw').value=$('newpw').value=$('newpw2').value=''; $('pwerr').textContent='';
-    toast('密码已改，下次用新密码登录');
-  }catch(e){ $('pwerr').textContent=e.message; }
+    const r=await fetch(API+path,{...opts,signal:ctl.signal,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...(opts.headers||{})}});
+    if(r.status===401&&path!=='/api/login'){showLogin();throw new Error('登录已失效，请重新登录')}
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(d.error||d.msg||('HTTP '+r.status));
+    return d;
+  }catch(e){throw new Error(e.name==='AbortError'?'请求超时，服务器可能正在重启':e.message)}
+  finally{clearTimeout(timer)}
+}
+const post=(path,body)=>api(path,{method:'POST',body:JSON.stringify(body)});
+function showLogin(){$('login').style.display='grid';$('app').style.display='none';setTimeout(()=>$('pw').focus(),50)}
+async function login(){
+  const btn=$('loginBtn');$('lerr').textContent='';
+  await busy(btn,async()=>{try{
+    const d=await post('/api/login',{password:$('pw').value});
+    token=d.token;localStorage.setItem('iptvAdminToken',token);$('pw').value='';await init();toast('登录成功');
+  }catch(e){$('lerr').textContent=e.message==='未登录'?'密码不对':e.message}});
+}
+function logout(){token='';localStorage.removeItem('iptvAdminToken');closePlayer();showLogin()}
+async function submitChgPw(){
+  const o=$('oldpw').value,n=$('newpw').value,n2=$('newpw2').value;$('pwerr').textContent='';
+  if(!o)return $('pwerr').textContent='先输旧密码';
+  if(n.length<6)return $('pwerr').textContent='新密码至少 6 位';
+  if(n!==n2)return $('pwerr').textContent='两次新密码不一致';
+  if(n===o)return $('pwerr').textContent='新密码不能和旧密码一样';
+  try{const d=await post('/api/change-password',{old_password:o,new_password:n,confirm:n2});
+    token=d.token;localStorage.setItem('iptvAdminToken',token);
+    $('oldpw').value=$('newpw').value=$('newpw2').value='';toast('密码已改，下次用新密码登录');
+  }catch(e){$('pwerr').textContent=e.message}
 }
 function tab(name){
   for(const n of ['channels','sources','settings','about']){
-    $('page-'+n).style.display = n===name?'block':'none';
-    $('tab-'+n).classList.toggle('on', n===name);
+    $('page-'+n).style.display=n===name?'block':'none';
+    $('tab-'+n).classList.toggle('on',n===name);
   }
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(name==='sources')loadSourceSummary().catch(e=>toast(e.message,false));
 }
 async function init(){
-  $('login').style.display='none'; $('app').style.display='block';
-  await loadConfig(); await loadStats(); await load(1);
+  $('login').style.display='none';$('app').style.display='block';
+  loading(true);
+  try{await loadConfig();await loadStats();await loadChannels(1);await loadHidden()}
+  finally{loading(false)}
 }
-async function loadStats(){
-  const s = await api('/api/stats');
-  $('stats').textContent = `共 ${s.channels} 台 · ${s.sources} 条源 · 无源 ${s.sourceless} · 缺台标 ${s.nologo} · 已隐藏 ${s.hidden} · 屏蔽命中 ${s.blocked}`;
-  const g=$('group'), cur=g.value;
-  g.innerHTML='<option value="">全部分组</option>'+Object.entries(s.groups)
-    .map(([k,v])=>`<option value="${esc(k)}">${esc(k)} (${v})</option>`).join('');
-  g.value=cur;
-}
+async function loadAll(){loading(true);try{await loadConfig();await loadStats();await loadChannels(page);await loadHidden();toast('数据已刷新')}catch(e){toast(e.message,false)}finally{loading(false)}}
 async function loadConfig(){
-  const d = await api('/api/config');
-  cfg=d.config; subLinks=d.sub_links;
+  const d=await api('/api/config');cfg=d.config;subLinks=d.sub_links;modules=d.modules||[];epgSources=d.epg_sources||[];
   $('blockRules').value=(cfg.block_rules||[]).join('\n');
   $('priorityRules').value=(cfg.priority||[]).join('\n');
   $('aliases').value=Object.entries(cfg.aliases||{}).map(([k,v])=>k+'='+v).join('\n');
   $('autogroup').value=(cfg.autogroup||[]).map(r=>r.keyword+'='+r.group).join('\n');
-  $('modules').innerHTML=d.modules.map(m=>
-    `<div class="row"><span>${esc(m.name)}</span><span class="badge warn">${esc(m.status)}</span>
-     <button class="small gray" disabled>开关（未接入）</button></div>`).join('');
-  $('epgSources').innerHTML=d.epg_sources.map(u=>`<div><code class="link">${esc(u)}</code></div>`).join('');
-  $('aboutInfo').textContent='版本 '+d.version+' · 数据源 channels.json（与现有后台共用）';
-  renderProfiles(); renderSubLinks();
+  $('epgSources').innerHTML=epgSources.map(u=>`<div class="link-row"><code>${esc(u)}</code><button class="btn small" onclick="copyText('${esc(u)}')">复制</button></div>`).join('');
+  $('aboutInfo').innerHTML=`版本 ${esc(d.version)}<br>数据源：channels.json（与直播源后台共用）<br>国内入口：GitHub Pages 静态页跨域调 API<br>直达入口：us261123.uber.space/iptv-admin/`;
+  renderProfiles();renderSubLinks();renderModules();
 }
-function profileName(){ return $('profileSel').value || ''; }
+async function loadStats(){
+  statsData=await api('/api/stats');
+  $('channelCount').textContent=`（共 ${statsData.visible_channels} 个频道）`;
+  $('customCount').textContent=`${statsData.sources}/${statsData.sources}`;
+  $('builtinCount').textContent=`${Object.keys(statsData.groups||{}).length}/${Object.keys(statsData.groups||{}).length}`;
+  renderGroups();
+}
+function renderGroups(){
+  if(!statsData)return;
+  const q=($('groupSearch').value||'').trim().toLowerCase();
+  const groups=Object.entries(statsData.groups||{}).filter(([g])=>!q||g.toLowerCase().includes(q));
+  $('groupList').innerHTML=`<button class="group-item ${currentGroup===''?'on':''}" onclick="selectGroup('')"><span>全部频道</span><span>${statsData.channels}</span></button>`+
+    groups.map(([g,n])=>`<button class="group-item ${currentGroup===g?'on':''}" onclick="selectGroup(decodeURIComponent('${encodeURIComponent(g)}'))"><span>${esc(g||'（无分组）')}</span><span>${n}</span></button>`).join('');
+}
+function selectGroup(g){currentGroup=g;currentFilter='visible';$('groupSearch').value='';renderGroups();loadChannels(1)}
+function searchChannels(){currentGroup='';currentFilter='all';renderGroups();loadChannels(1)}
+function profileName(){return $('profileSel').value||''}
 function renderProfiles(){
   const names=Object.keys(cfg.profiles||{});
-  $('profileSel').innerHTML='<option value="">默认配置档</option>'+
-    names.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join('');
+  $('profileSel').innerHTML='<option value="">默认</option>'+names.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join('');
   $('profileSel').value=cfg.active_profile||'';
   const p=cfg.profiles[profileName()];
   $('profileGroups').value=p?(p.groups||[]).join(','):'';
-  $('profileLinks').innerHTML='当前档订阅在上方「复制」按钮；切档后链接自动带配置档参数。';
+  $('profileLinks').textContent='当前档：'+(profileName()||'默认')+'；订阅链接已按当前档生成。';
 }
 async function profileChanged(){
-  cfg.active_profile=profileName();
-  const d=await post('/api/config',{active_profile:cfg.active_profile});
-  subLinks=d.sub_links; renderProfiles(); renderSubLinks(); load(1); loadStats();
+  try{cfg.active_profile=profileName();const d=await post('/api/config',{active_profile:cfg.active_profile});
+    subLinks=d.sub_links;renderProfiles();renderSubLinks();await loadStats();await loadChannels(1);await loadHidden();
+  }catch(e){toast(e.message,false)}
 }
 function renderSubLinks(){
-  const labels={standard_m3u:'标准 M3U（直链多源）',compat_txt:'兼容 TXT',proxy_m3u:'全代理 M3U',
-    epg:'EPG 节目单',main_m3u:'主播单 M3U（纯直链，不变）',main_txt:'主播单 TXT'};
-  $('subLinks').innerHTML=Object.entries(labels).map(([k,label])=>
-    `<div class="row"><span style="min-width:170px">${label}</span>
-     <code class="link" style="flex:1">${esc(subLinks[k]||'')}</code>
-     <button class="small gray" onclick="copyLink('${k}')">复制</button></div>`).join('');
+  $('subStandard').value=subLinks.standard_m3u||'';$('subEpg').value=subLinks.epg||'';
+  const labels={standard_m3u:'标准 M3U',compat_txt:'兼容 TXT',proxy_m3u:'全代理 M3U',epg:'EPG 节目单',main_m3u:'主播单 M3U（纯直链）',main_txt:'主播单 TXT'};
+  $('subLinks').innerHTML=Object.entries(labels).map(([k,label])=>`<div class="link-row"><span style="min-width:150px">${label}</span><code>${esc(subLinks[k]||'')}</code><button class="btn small" onclick="copyLink('${k}')">复制</button></div>`).join('');
 }
-async function copyLink(k){
-  try{ await navigator.clipboard.writeText(subLinks[k]); toast('已复制'); }
-  catch(e){ prompt('复制这个地址', subLinks[k]); }
-}
-async function load(p){
-  if(p!==undefined) page=Math.max(1,p);
-  const qs=new URLSearchParams({q:$('q').value,group:$('group').value,page,size,
-    filter:$('filter').value,profile:profileName()});
-  const d=await api('/api/channels?'+qs);
-  total=d.total; items=d.items;
+async function copyText(text){try{await navigator.clipboard.writeText(text);toast('已复制')}catch(e){prompt('复制这个地址',text)}}
+function copyLink(k){copyText(subLinks[k]||'')}
+async function loadChannels(p){
+  if(p!==undefined)page=Math.max(1,p);
+  const q=$('groupSearch').value.trim();
+  const qs=new URLSearchParams({q:currentGroup?'':q,group:currentGroup,page,size,filter:currentFilter,profile:profileName()});
+  const d=await api('/api/channels?'+qs);total=d.total;items=d.items;
+  if(page>1&&!items.length&&total>0)return loadChannels(page-1);
+  $('groupTitle').textContent=currentFilter==='nologo'?'缺台标频道':(currentGroup?`${currentGroup} (${total}个频道)`:(q?`搜索“${q}” (${total}个频道)`:`全部频道 (${total}个频道)`));
   $('pageInfo').textContent=`第 ${page} 页 · 共 ${total} 台`;
-  $('list').innerHTML=items.map(c=>`
-  <div class="card">
-   <div class="row"><input type="checkbox" class="sel" value="${c.idx}" onchange="selInfo()">
-   ${c.logo?`<img src="${esc(c.logo)}" style="height:26px;max-width:52px;object-fit:contain" onerror="this.remove()">`:''}
-   <span class="name">${esc(c.name)}</span>${c.alias?`<span class="badge">别名 ${esc(c.alias)}</span>`:''}
-   ${c.hidden?'<span class="badge bad">已隐藏</span>':''}${c.blocked?'<span class="badge warn">屏蔽命中</span>':''}
-   ${!c.logo?'<span class="badge warn">缺台标</span>':''}${!c.count?'<span class="badge bad">无源</span>':''}
-   </div>
-   <div class="meta">idx ${c.idx} · ${esc(c.group)} · ${esc(c.region)} · tvg-id ${esc(c.tvg_id)} · ${c.count} 条源</div>
-   <div class="row">
-    <button class="small gray" onclick="op({op:'${c.hidden?'unhide':'hide'}',idx:${c.idx},profile:profileName()})">${c.hidden?'恢复':'隐藏'}</button>
-    <button class="small gray" onclick="renameCh(${c.idx})">重命名</button>
-    <button class="small gray" onclick="setGroup(${c.idx})">分组</button>
-    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'top'})">置顶</button>
-    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'up'})">上移</button>
-    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'down'})">下移</button>
-    <button class="small gray" onclick="op({op:'move',idx:${c.idx},dir:'bottom'})">置底</button>
-    <button class="small gray" onclick="addSource(${c.idx})">加源</button>
-    <button class="small gray" onclick="checkOne(${c.idx})">测活</button>
-    <button class="small red" onclick="delCh(${c.idx})">删除</button>
-   </div>
-   ${c.urls.map((u,i)=>`<div class="src">${i===0?'<span class="first">首选</span>':''}<code>${esc(u)}</code>
-     <button class="small gray" onclick="play(${c.idx},${i})">试播</button>
-     ${i>0?`<button class="small gray" onclick="moveSrc(${c.idx},${i},-1)">↑</button>`:''}
-     ${i<c.urls.length-1?`<button class="small gray" onclick="moveSrc(${c.idx},${i},1)">↓</button>`:''}
-     ${i>0?`<button class="small gray" onclick="srcOp('promote_source',${c.idx},${i})">设首选</button>`:''}
-     <button class="small red" onclick="srcOp('delete_source',${c.idx},${i})">删</button></div>`).join('')}
-  </div>`).join('') || '<div class="card">没有符合的台</div>';
-  selInfo();
+  renderChannels();updateSelection();
 }
-function selInfo(){ $('selInfo').textContent='已勾选 '+document.querySelectorAll('.sel:checked').length+' 台'; }
-function selected(){ return [...document.querySelectorAll('.sel:checked')].map(x=>+x.value); }
-async function op(body){
-  try{ const d=await post('/api/op',body); toast('完成，影响 '+d.affected+' 条'); await load(); loadStats(); return d; }
-  catch(e){ toast(e.message,false); }
+function renderChannels(){
+  $('channelGrid').className='channel-grid'+((editMode||batchMode)?' editing':'');
+  $('channelGrid').innerHTML=items.map(c=>`
+    <div class="channel-card" draggable="${editMode}" data-idx="${c.idx}" onclick="openDetail(${c.idx})"
+      ondragstart="dragStart(event,${c.idx})" ondragover="event.preventDefault()" ondrop="dropChannel(event,${c.idx})">
+      <input class="selbox" type="checkbox" value="${c.idx}" ${selected.has(c.idx)?'checked':''} onclick="event.stopPropagation();toggleSelect(${c.idx},this.checked)">
+      <span class="drag">⠿</span>
+      <span class="channel-dots"><span class="dot ${c.tvg_id?'':'red'}" title="节目单"></span><span class="dot ${c.logo?'':'red'}" title="台标"></span></span>
+      ${c.logo?`<img class="channel-logo" src="${esc(c.logo)}" onerror="this.outerHTML='<span class=info-icon>ⓘ</span>'">`:'<span class="info-icon">ⓘ</span>'}
+      <span class="channel-name" title="${esc(c.name)}">${esc(c.alias||c.name)}</span>
+      <span class="badge">${esc(c.group||'未分组')}</span>
+      ${c.hidden?'<span class="badge red">已隐藏</span>':''}${c.blocked?'<span class="badge amber">屏蔽</span>':''}${!c.count?'<span class="badge red">无源</span>':''}
+      <button class="play-btn" onclick="event.stopPropagation();playChannel(${c.idx},0)">▶ 播放</button>
+    </div>`).join('')||'<div class="empty">没有符合的频道</div>';
+}
+async function loadHidden(){
+  try{const d=await api('/api/channels?'+new URLSearchParams({page:1,size:100,filter:'hidden',profile:profileName()}));
+    hiddenItems=d.items;
+    $('hiddenList').innerHTML=hiddenItems.length?hiddenItems.map(c=>`<div class="hidden-item"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${esc(c.name)}">${esc(c.name)}</span><button class="btn small" onclick="restoreHidden(${c.idx})">恢复</button></div>`).join('')+(d.total>hiddenItems.length?`<div class="small">另有 ${d.total-hiddenItems.length} 台已隐藏</div>`:''):'<div class="empty">无隐藏内容</div>';
+  }catch(e){$('hiddenList').innerHTML='<div class="empty">隐藏列表加载失败</div>'}
+}
+async function restoreHidden(idx){await op({op:'unhide',idx,profile:profileName()})}
+function toggleEdit(){editMode=!editMode;$('editBtn').textContent=editMode?'完成':'编辑';if(!editMode){batchMode=false;$('batchbar').classList.remove('show');$('batchBtn').textContent='批量管理'}renderChannels()}
+function toggleBatch(){batchMode=!batchMode;if(batchMode)editMode=true;$('editBtn').textContent='完成';$('batchBtn').textContent=batchMode?'退出批量':'批量管理';$('batchbar').classList.toggle('show',batchMode);renderChannels();updateSelection()}
+function toggleSelect(idx,on){on?selected.add(idx):selected.delete(idx);updateSelection()}
+function updateSelection(){$('selInfo').textContent='已选 '+selected.size+' 台'}
+function clearSelection(){selected.clear();renderChannels();updateSelection()}
+async function op(body,reload=true){
+  try{const d=await post('/api/op',body);toast('完成，影响 '+d.affected+' 条');
+    if(reload){await loadStats();await loadChannels(page);await loadHidden()}
+    return d;
+  }catch(e){toast(e.message,false);throw e}
 }
 async function batch(opName){
-  const idxs=selected(); if(!idxs.length) return toast('先勾选台',false);
-  if(opName==='batch_delete' && !confirm('删除勾选的 '+idxs.length+' 台？（含·影视副本，写回 channels.json）')) return;
-  await op({op:opName,idxs,profile:profileName()});
+  const idxs=[...selected];if(!idxs.length)return toast('先勾选频道',false);
+  if(opName==='batch_delete'&&!confirm('删除勾选的 '+idxs.length+' 台？'))return;
+  await op({op:opName,idxs,profile:profileName()});selected.clear();updateSelection();
 }
-function renameCh(idx){ const name=items.find(x=>x.idx===idx).name; const n=prompt('新台名',name); if(n&&n!==name) op({op:'rename',idx,name:n}); }
-function setGroup(idx){ const g=items.find(x=>x.idx===idx).group; const n=prompt('新分组',g); if(n&&n!==g) op({op:'set_group',idx,group:n}); }
-function addSource(idx){ const u=prompt('源地址'); if(u) op({op:'add_source',idx,url:u.trim()}); }
-function delCh(idx){ const name=items.find(x=>x.idx===idx).name; if(confirm('删除「'+name+'」？（含·影视副本）')) op({op:'delete_channel',idx}); }
-function srcOp(opName,idx,i){
-  const c=items.find(x=>x.idx===idx); const u=c.urls[i];
-  if(opName==='delete_source' && !confirm('删除这条源？')) return;
-  op({op:opName,idx,url:u});
+function showMissingLogo(){currentGroup='';currentFilter='nologo';renderGroups();loadChannels(1)}
+async function clearOrder(){if(confirm('恢复默认频道排序？'))await op({op:'clear_order'})}
+let dragIdx=null;
+function dragStart(e,idx){dragIdx=idx;e.currentTarget.classList.add('dragging')}
+async function dropChannel(e,targetIdx){
+  e.preventDefault();if(dragIdx===null||dragIdx===targetIdx)return;
+  const idxs=items.map(c=>c.idx);const from=idxs.indexOf(dragIdx),to=idxs.indexOf(targetIdx);
+  idxs.splice(to,0,idxs.splice(from,1)[0]);dragIdx=null;
+  await op({op:'set_order',idxs});
 }
-function moveSrc(idx,i,dir){
-  const c=items.find(x=>x.idx===idx); const urls=[...c.urls];
-  [urls[i+dir],urls[i]]=[urls[i],urls[i+dir]];
-  op({op:'reorder_sources',idx,urls});
+function requireGroup(){if(!currentGroup){toast('先在左侧选一个分组',false);return false}return true}
+function openAddGroup(){groupModalMode='add';$('groupModalTitle').textContent='添加分组';$('groupNameInput').value='';openModal('groupModal')}
+function renameGroup(){if(!requireGroup())return;groupModalMode='rename';$('groupModalTitle').textContent='重命名分组';$('groupNameInput').value=currentGroup;openModal('groupModal')}
+async function submitGroupModal(){
+  const name=$('groupNameInput').value.trim();if(!name)return toast('填分组名',false);
+  if(groupModalMode==='add'){await op({op:'add_group',group:name});currentGroup=name}
+  else{const old=currentGroup;await op({op:'rename_group',group:old,name});currentGroup=name}
+  closeModal('groupModal');renderGroups();loadChannels(1);
 }
-function play(idx,i){ const c=items.find(x=>x.idx===idx); const url=c.urls[i]; const title=c.name+' 线路'+(i+1);
-  $('playerBox').style.display='block'; $('playerTitle').textContent=title;
-  const v=$('video'); stopPlay(true);
-  const proxied=API+'/api/proxy?token='+encodeURIComponent(token)+'&url='+encodeURIComponent(url);
-  if(window.Hls && Hls.isSupported() && /\.m3u8(\?|$)/.test(url)){
-    hls=new Hls(); hls.loadSource(proxied); hls.attachMedia(v);
-    hls.on(Hls.Events.ERROR,(e,data)=>{ if(data.fatal) toast('试播失败：'+data.type,false); });
-  } else { v.src=proxied; }
-  v.play().catch(()=>{});
-  $('playerBox').scrollIntoView({behavior:'smooth'});
+async function onlyGroup(){if(requireGroup()&&confirm('只保留「'+currentGroup+'」？其他分组频道会隐藏，可在已隐藏里恢复。'))await op({op:'only_group',group:currentGroup,profile:profileName()})}
+async function hideGroup(){if(requireGroup()&&confirm('隐藏整个「'+currentGroup+'」分组？'))await op({op:'hide_group',group:currentGroup,profile:profileName()})}
+async function moveGroup(dir){if(requireGroup())await op({op:'move_group',group:currentGroup,dir})}
+function openModal(id){$(id).classList.add('show')}
+function closeModal(id){$(id).classList.remove('show')}
+document.addEventListener('click',e=>{if(e.target.classList&&e.target.classList.contains('modal-backdrop')){if(e.target.id==='playerModal')closePlayer();else e.target.classList.remove('show')}});
+function findItem(idx){return items.find(c=>c.idx===idx)||hiddenItems.find(c=>c.idx===idx)}
+function openDetail(idx){
+  detail=findItem(idx);if(!detail)return;
+  $('detailTitle').textContent=detail.name;
+  $('detailBadges').innerHTML=`<span class="badge">${esc(detail.group||'未分组')}</span> ${detail.hidden?'<span class="badge red">已隐藏</span>':''} ${detail.blocked?'<span class="badge amber">屏蔽命中</span>':''} ${!detail.logo?'<span class="badge amber">缺台标</span>':''}`;
+  $('detailMeta').textContent=`idx ${detail.idx} · ${detail.region||''} · tvg-id ${detail.tvg_id||''} · ${detail.count} 条线路`;
+  $('detailName').value=detail.name;$('detailGroup').value=detail.group||'';$('detailLogo').value=detail.logo||'';$('detailAlias').value=detail.alias||'';
+  $('detailHideBtn').textContent=detail.hidden?'恢复显示':'隐藏';
+  renderDetailSources();openModal('detailModal');
 }
-function stopPlay(keepBox){
-  if(hls){ hls.destroy(); hls=null; }
-  const v=$('video'); v.pause(); v.removeAttribute('src'); v.load();
-  if(!keepBox) $('playerBox').style.display='none';
+function renderDetailSources(){
+  $('detailSources').innerHTML=detail.urls.map((u,i)=>`<div class="source-row">
+    ${i===0?'<span class="badge green">首选</span>':`<span class="badge">线路${i+1}</span>`}<code>${esc(u)}</code>
+    <button class="btn small" onclick="copyText(decodeURIComponent('${encodeURIComponent(u)}'))">复制</button>
+    <button class="btn small green" onclick="playChannel(${detail.idx},${i})">▶ 播放</button>
+    ${i>0?`<button class="btn small" onclick="sourceOp('promote_source',${i})">设首选</button><button class="btn small" onclick="moveSource(${i},-1)">↑</button>`:''}
+    ${i<detail.urls.length-1?`<button class="btn small" onclick="moveSource(${i},1)">↓</button>`:''}
+    <button class="btn small red" onclick="sourceOp('delete_source',${i})">删除</button></div>`).join('')||'<div class="empty">无源</div>';
 }
+async function refreshDetail(){
+  await loadStats();await loadChannels(page);await loadHidden();
+  const fresh=findItem(detail.idx);if(fresh){detail=fresh;openDetail(detail.idx)}
+}
+async function saveDetail(){
+  const name=$('detailName').value.trim(),group=$('detailGroup').value.trim(),logo=$('detailLogo').value.trim(),alias=$('detailAlias').value.trim();
+  try{
+    if(name&&name!==detail.name)await post('/api/op',{op:'rename',idx:detail.idx,name});
+    if(group&&group!==detail.group)await post('/api/op',{op:'set_group',idx:detail.idx,group});
+    if(logo!==(detail.logo||''))await post('/api/op',{op:'set_logo',idx:detail.idx,logo});
+    cfg.aliases=cfg.aliases||{};
+    if(alias)cfg.aliases[name||detail.name]=alias;else delete cfg.aliases[detail.name];
+    await post('/api/config',{aliases:cfg.aliases});
+    toast('已保存');await refreshDetail();
+  }catch(e){toast(e.message,false)}
+}
+async function toggleDetailHidden(){await op({op:detail.hidden?'unhide':'hide',idx:detail.idx,profile:profileName()},false);await refreshDetail()}
+async function moveDetail(dir){await op({op:'move',idx:detail.idx,dir},false);await refreshDetail()}
+async function deleteDetail(){if(confirm('删除「'+detail.name+'」？')){closeModal('detailModal');await op({op:'delete_channel',idx:detail.idx})}}
+async function sourceOp(opName,i){
+  const url=detail.urls[i];
+  if(opName==='delete_source'&&!confirm('删除这条线路？'))return;
+  await op({op:opName,idx:detail.idx,url},false);await refreshDetail();
+}
+async function moveSource(i,dir){
+  const urls=[...detail.urls];[urls[i+dir],urls[i]]=[urls[i],urls[i+dir]];
+  await op({op:'reorder_sources',idx:detail.idx,urls},false);await refreshDetail();
+}
+async function addDetailSource(){
+  const url=$('detailNewUrl').value.trim();if(!url)return toast('填源地址',false);
+  await op({op:'add_source',idx:detail.idx,url},false);$('detailNewUrl').value='';await refreshDetail();
+}
+function playChannel(idx,i){const c=findItem(idx)||detail;if(!c||!c.urls[i])return toast('这台没有可播线路',false);playUrl(c.name,c.urls[i])}
+function playManual(){const url=$('newUrl').value.trim();if(!url)return toast('先填源地址',false);playUrl($('newName').value.trim()||'手动直链',url)}
+function playUrl(title,url){
+  playerState={title,url,proxied:API+'/api/proxy?token='+encodeURIComponent(token)+'&url='+encodeURIComponent(url)};
+  $('playerTitle').textContent=title;$('playerUrl').textContent=url;$('playerError').textContent='加载中…';
+  openModal('playerModal');
+  const v=$('video');stopHls();
+  v.onerror=()=>$('playerError').textContent='播不了：浏览器加载失败，源可能失效或格式不支持';
+  if(window.Hls&&Hls.isSupported()&&/\.m3u8(\?|$)/i.test(url)){
+    hls=new Hls();hls.loadSource(playerState.proxied);hls.attachMedia(v);
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});$('playerError').textContent=''});
+    hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)$('playerError').textContent='播不了：'+d.type+' / '+d.details});
+  }else{v.src=playerState.proxied;v.play().then(()=>$('playerError').textContent='').catch(e=>$('playerError').textContent='播不了：'+e.message)}
+}
+function openPlayerWindow(){window.open(playerState.proxied,'_blank')}
+function stopHls(){if(hls){hls.destroy();hls=null}const v=$('video');v.pause();v.removeAttribute('src');v.load()}
+function closePlayer(){stopHls();closeModal('playerModal')}
+function openBlock(){$('blockInfo').textContent='';openModal('blockModal')}
 async function saveBlock(){
   const rules=$('blockRules').value.split('\n').map(s=>s.trim()).filter(Boolean);
-  if(profileName()){ cfg.profiles[profileName()].block=rules;
-    await post('/api/config',{profiles:cfg.profiles}); }
-  else { cfg.block_rules=rules; await post('/api/config',{block_rules:rules}); }
-  toast('屏蔽规则已保存'); load(1); loadStats();
+  try{
+    if(profileName()){cfg.profiles[profileName()].block=rules;await post('/api/config',{profiles:cfg.profiles})}
+    else{cfg.block_rules=rules;await post('/api/config',{block_rules:rules})}
+    toast('屏蔽规则已保存');closeModal('blockModal');await loadStats();await loadChannels(1);await loadHidden();
+  }catch(e){toast(e.message,false)}
 }
 async function previewBlock(){
   const rules=$('blockRules').value.split('\n').map(s=>s.trim()).filter(Boolean);
-  const d=await post('/api/block-preview',{rules});
-  $('blockInfo').textContent='命中 '+d.total+' 台：'+d.sample.slice(0,12).join('、');
+  try{const d=await post('/api/block-preview',{rules});$('blockInfo').textContent='命中 '+d.total+' 台：'+d.sample.slice(0,12).join('、')}
+  catch(e){toast(e.message,false)}
 }
+function openProfile(){renderProfiles();openModal('profileModal')}
 async function createProfile(){
-  const name=$('newProfile').value.trim(); if(!name) return toast('填配置档名',false);
+  const name=$('newProfile').value.trim();if(!name)return toast('填配置档名',false);
   cfg.profiles[name]={hidden:[],block:[],groups:[]};
-  await post('/api/config',{profiles:cfg.profiles,active_profile:name});
-  cfg.active_profile=name; await loadConfig(); $('profileSel').value=name; profileChanged();
+  try{await post('/api/config',{profiles:cfg.profiles,active_profile:name});cfg.active_profile=name;await loadConfig();await profileChanged();toast('配置档已新建')}
+  catch(e){toast(e.message,false)}
 }
 async function deleteProfile(){
-  const name=profileName(); if(!name) return toast('默认档不能删',false);
-  if(!confirm('删除配置档「'+name+'」？')) return;
+  const name=profileName();if(!name)return toast('默认档不能删',false);
+  if(!confirm('删除配置档「'+name+'」？'))return;
   delete cfg.profiles[name];
-  await post('/api/config',{profiles:cfg.profiles,active_profile:''});
-  cfg.active_profile=''; await loadConfig(); load(1);
+  try{await post('/api/config',{profiles:cfg.profiles,active_profile:''});cfg.active_profile='';await loadConfig();await loadStats();await loadChannels(1);await loadHidden();toast('配置档已删除')}
+  catch(e){toast(e.message,false)}
 }
 async function saveProfileGroups(){
-  const name=profileName(); if(!name) return toast('先选一个配置档',false);
+  const name=profileName();if(!name)return toast('先选一个配置档',false);
   cfg.profiles[name].groups=$('profileGroups').value.split(/[,，]/).map(s=>s.trim()).filter(Boolean);
-  await post('/api/config',{profiles:cfg.profiles}); toast('已保存'); load(1);
+  try{await post('/api/config',{profiles:cfg.profiles});toast('已保存');await loadStats();await loadChannels(1)}
+  catch(e){toast(e.message,false)}
+}
+function sourceTab(name){
+  for(const n of ['custom','modules','builtin']){
+    $('source-panel-'+n).style.display=n===name?'block':'none';
+    $('source-tab-'+n).classList.toggle('on',n===name);
+  }
+  if(name!=='modules')loadSourceSummary().catch(e=>toast(e.message,false));
+}
+function moduleFilter(f){moduleStateFilter=f;document.querySelectorAll('.module-filter').forEach(b=>b.classList.toggle('on',b.dataset.filter===f));renderModules()}
+function moduleCategorySelect(c){moduleCategory=c;renderModules()}
+function renderModules(){
+  const enabled=modules.filter(m=>m.enabled).length;
+  $('moduleCount').textContent=`${enabled}/${modules.length}`;
+  $('moduleAllCount').textContent=modules.length;$('moduleEnabledCount').textContent=enabled;$('moduleDisabledCount').textContent=modules.length-enabled;
+  const cats=[['all','全部类别'],['account','账号与授权'],['network','网络直播平台'],['noaccount','免账号模块'],['overseas','海外'],['campus','高校与场馆']];
+  $('moduleCategories').innerHTML=cats.map(([k,label])=>`<button class="filter-pill ${moduleCategory===k?'on':''}" onclick="moduleCategorySelect('${k}')">${label} <span class="badge">${k==='all'?modules.length:modules.filter(m=>m.category===k).length}</span></button>`).join('');
+  $('moduleCategoryNote').textContent=moduleCategory==='account'?'需要本人账号授权的模块，本后台未接入。':moduleCategory==='network'?'网络直播平台模块，本后台未接入抓取。':moduleCategory==='overseas'?'海外模块，本后台未接入抓取。':'无需填写账号凭据，启用后即可自动抓取官方公开频道。';
+  const filtered=modules.filter(m=>(moduleCategory==='all'||m.category===moduleCategory)&&(moduleStateFilter==='all'||(moduleStateFilter==='enabled')===!!m.enabled));
+  const regions={};filtered.forEach(m=>{(regions[m.region]=regions[m.region]||[]).push(m)});
+  $('regionGrid').innerHTML=Object.entries(regions).map(([r,list])=>`<button class="region-card" onclick="document.getElementById('module-region-${esc(r)}').scrollIntoView({behavior:'smooth'})"><b>› ${esc(r)}</b><div>${list.length} 个模块 · 已开 ${list.filter(m=>m.enabled).length}</div></button>`).join('');
+  $('moduleSections').innerHTML=Object.entries(regions).map(([r,list])=>`
+    <div class="module-section" id="module-region-${esc(r)}"><b>⌄ ${esc(r)}</b> <span class="muted">${list.length} 个模块 · 已开 ${list.filter(m=>m.enabled).length}</span>
+      <div class="module-grid">${list.map(m=>`<div class="module-card ${m.enabled?'':'disabled'}">
+        <div class="module-head"><b>${esc(m.name)}</b><span class="badge">${m.category==='account'?'账号':'免账号'}</span><span class="small">启用</span>
+        <button class="switch ${m.enabled?'on':''}" onclick="toast('${esc(m.name)} 未接入，不能开启',false)" aria-label="启用 ${esc(m.name)}"></button></div>
+        <div class="module-desc">${esc(m.description||'')}</div>
+        <div class="module-foot"><span class="dot ${m.enabled?'':'gray'}"></span><span>${esc(m.status)} · ${m.channels||0} 频道</span><span class="spacer"></span>
+        <button class="btn small" onclick="moduleDetail('${esc(m.id)}')">详情 ›</button></div>
+      </div>`).join('')}</div>
+    </div>`).join('')||'<div class="empty">没有符合筛选的模块</div>';
+}
+function moduleDetail(id){
+  const m=modules.find(x=>x.id===id);if(!m)return;
+  $('moduleTitle').textContent=m.name;
+  $('moduleDetail').innerHTML=`状态：${esc(m.status)}<br>类别：${esc(m.region)}<br><br>${esc(m.description||'')}<br><br>现有频道可在「自定义源」导入订阅、手动添加直链，或在「我的频道」逐台维护线路。`;
+  openModal('moduleModal');
+}
+async function loadSourceSummary(){
+  if(sourceSummaryData){renderSourceSummary();return}
+  sourceSummaryData=await api('/api/source-summary');renderSourceSummary();
+}
+function renderSourceSummary(){
+  const d=sourceSummaryData;if(!d)return;
+  $('customSummary').innerHTML=`共 ${d.channels} 台 · ${d.sources} 条源<br>协议：${Object.entries(d.protocols).map(([k,v])=>esc(k)+' '+v).join('、')}`;
+  $('builtinSummary').innerHTML=`<div class="row"><span class="badge green">${d.channels} 台</span><span class="badge">${d.sources} 条源</span><span class="badge">${d.groups.length} 个分组</span></div>`;
+  $('builtinGroups').innerHTML=d.groups.slice(0,40).map(g=>`<button class="region-card" onclick="tab('channels');selectGroup(decodeURIComponent('${encodeURIComponent(g.name)}'))"><b>› ${esc(g.name)}</b><div>${g.channels} 台 · ${g.sources} 条源${g.sourceless?' · 无源 '+g.sourceless:''}</div></button>`).join('');
+  $('domainTable').innerHTML='<table><tr><th>域名</th><th>源数</th></tr>'+d.domains.map(x=>`<tr><td>${esc(x.name)}</td><td>${x.sources}</td></tr>`).join('')+'</table>';
 }
 async function importPreview(fromText){
   $('importInfo').textContent='拉取/解析中…';
   try{
-    const d=await post('/api/import-preview', fromText?{text:$('importText').value}:{url:$('importUrl').value.trim()});
+    const d=await post('/api/import-preview',fromText?{text:$('importText').value}:{url:$('importUrl').value.trim()});
     importId=d.id;
-    $('importInfo').textContent=`解析 ${d.entries} 条源 / ${d.channels} 台；已有台 ${d.matched_channels}，新台 ${d.new_channels}，新源 ${d.new_sources}。分组：`+
-      Object.entries(d.groups).slice(0,8).map(([k,v])=>k+' '+v).join('、');
+    $('importInfo').textContent=`解析 ${d.entries} 条源 / ${d.channels} 台；已有台 ${d.matched_channels}，新台 ${d.new_channels}，新源 ${d.new_sources}。分组：`+Object.entries(d.groups).slice(0,8).map(([k,v])=>k+' '+v).join('、');
     $('importActions').style.display='block';
-    $('importSample').innerHTML='<table><tr><th>台名</th><th>分组</th><th>源</th></tr>'+
-      d.sample.map(i=>`<tr><td>${esc(i.name)}</td><td>${esc(i.group)}</td><td>${esc(i.url)}</td></tr>`).join('')+'</table>';
-  }catch(e){ $('importInfo').textContent=e.message; }
+    $('importSample').innerHTML='<table><tr><th>台名</th><th>分组</th><th>源</th></tr>'+d.sample.map(i=>`<tr><td>${esc(i.name)}</td><td>${esc(i.group)}</td><td>${esc(i.url)}</td></tr>`).join('')+'</table>';
+  }catch(e){$('importInfo').textContent=e.message}
 }
 async function importMerge(){
-  try{
-    const d=await post('/api/import-merge',{id:importId,
-      add_to_existing:$('impExisting').checked,create_new:$('impNew').checked,
-      group:$('impGroup').value.trim()});
-    toast(d.msg); $('importActions').style.display='none'; loadStats(); load(1);
-  }catch(e){ toast(e.message,false); }
+  try{const d=await post('/api/import-merge',{id:importId,add_to_existing:$('impExisting').checked,create_new:$('impNew').checked,group:$('impGroup').value.trim()});
+    toast(d.msg||'合并完成');$('importActions').style.display='none';sourceSummaryData=null;await loadStats();await loadChannels(1);
+  }catch(e){toast(e.message,false)}
 }
 async function createChannel(){
-  try{
-    const d=await post('/api/op',{op:'create_channel',name:$('newName').value.trim(),
-      group:$('newGroup').value.trim(),url:$('newUrl').value.trim()});
-    toast('已添加'); loadStats();
-  }catch(e){ toast(e.message,false); }
+  try{await post('/api/op',{op:'create_channel',name:$('newName').value.trim(),group:$('newGroup').value.trim(),url:$('newUrl').value.trim()});
+    toast('频道已添加');sourceSummaryData=null;await loadStats();
+  }catch(e){toast(e.message,false)}
 }
 async function runCheck(idxs){
-  if(!idxs.length) return toast('先勾选台',false);
-  tab('sources'); $('checkInfo').textContent='测活中（德国侧，最多 120 条源）…';
-  const d=await post('/api/check',{idxs}); window._check=d.results;
-  $('checkInfo').textContent=`测了 ${d.checked} 条源，通 ${d.ok} 条。${d.note}`;
-  $('checkResults').innerHTML='<table><tr><th>台</th><th>源</th><th>结果</th><th></th></tr>'+
-    d.results.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.url)}</td>
-    <td class="${r.ok?'ok':'fail'}">${r.ok?'通 '+r.ms+'ms':esc(r.error||('HTTP '+r.status))}</td>
-    <td>${r.ok?'':`<button class="small red" onclick="delDead(${d.results.indexOf(r)})">删此源</button>`}</td></tr>`).join('')+'</table>';
+  if(!idxs.length)return toast('先勾选频道',false);
+  tab('sources');sourceTab('custom');$('checkInfo').textContent='测活中（德国侧）…';
+  try{const d=await post('/api/check',{idxs});window._check=d.results;
+    $('checkInfo').textContent=`测了 ${d.checked} 条源，通 ${d.ok} 条。${d.note}`;
+    $('checkResults').innerHTML='<table><tr><th>台</th><th>源</th><th>结果</th><th></th></tr>'+d.results.map((r,i)=>`<tr><td>${esc(r.name)}</td><td>${esc(r.url)}</td><td style="color:${r.ok?'var(--green)':'var(--red)'}">${r.ok?'通 '+r.ms+'ms':esc(r.error||('HTTP '+r.status))}</td><td>${r.ok?'':`<button class="btn small red" onclick="deleteCheckedSource(${i})">删此源</button>`}</td></tr>`).join('')+'</table>';
+  }catch(e){$('checkInfo').textContent=e.message}
 }
-function checkSelected(){ runCheck(selected()); }
-function checkPage(){ runCheck(items.map(c=>c.idx)); }
-function checkOne(idx){ runCheck([idx]); }
-async function delDead(i){ const r=window._check[i]; const idx=r.idx, url=r.url;
-  if(!confirm('删除这条测不通的源？（德国侧结果，国内源可能只是德国够不着）')) return;
-  await op({op:'delete_source',idx,url}); tab('sources');
+function checkSelected(){runCheck([...selected])}
+function checkPage(){runCheck(items.map(c=>c.idx))}
+function checkDetail(){closeModal('detailModal');runCheck([detail.idx])}
+async function deleteCheckedSource(i){
+  const r=window._check[i];if(!confirm('删除这条测不通的源？'))return;
+  await op({op:'delete_source',idx:r.idx,url:r.url},false);toast('源已删除');
 }
 async function savePriority(){
   const rules=$('priorityRules').value.split('\n').map(s=>s.trim()).filter(Boolean);
-  await post('/api/config',{priority:rules}); toast('优先级规则已保存');
+  try{await post('/api/config',{priority:rules});toast('优先级规则已保存')}catch(e){toast(e.message,false)}
 }
 async function applyPriority(){
-  if(!confirm('按优先级规则重排全部台的线路顺序？（写回 channels.json，自动备份）')) return;
-  const d=await post('/api/priority-apply',{});
-  $('priorityInfo').textContent='调整了 '+d.affected+' 台'; load();
+  if(!confirm('按优先级规则重排全部台的线路顺序？'))return;
+  try{const d=await post('/api/priority-apply',{});$('priorityInfo').textContent='调整了 '+d.affected+' 台';await loadChannels(page)}
+  catch(e){toast(e.message,false)}
 }
 async function saveAliases(){
   const aliases={};
-  for(const ln of $('aliases').value.split('\n')){
-    const i=ln.indexOf('='); if(i>0) aliases[ln.slice(0,i).trim()]=ln.slice(i+1).trim();
-  }
-  await post('/api/config',{aliases}); toast('别名已保存'); load();
+  for(const ln of $('aliases').value.split('\n')){const i=ln.indexOf('=');if(i>0)aliases[ln.slice(0,i).trim()]=ln.slice(i+1).trim()}
+  try{await post('/api/config',{aliases});cfg.aliases=aliases;toast('别名已保存');await loadChannels(page)}catch(e){toast(e.message,false)}
 }
 async function saveAutogroup(){
   const rules=[];
-  for(const ln of $('autogroup').value.split('\n')){
-    const i=ln.indexOf('='); if(i>0) rules.push({keyword:ln.slice(0,i).trim(),group:ln.slice(i+1).trim()});
-  }
-  await post('/api/config',{autogroup:rules}); toast('自动分组规则已保存');
+  for(const ln of $('autogroup').value.split('\n')){const i=ln.indexOf('=');if(i>0)rules.push({keyword:ln.slice(0,i).trim(),group:ln.slice(i+1).trim()})}
+  try{await post('/api/config',{autogroup:rules});toast('自动分组规则已保存')}catch(e){toast(e.message,false)}
 }
 async function applyAutogroup(dry){
-  if(!dry && !confirm('应用自动分组？（写回 channels.json，自动备份）')) return;
-  const d=await post('/api/autogroup-apply',{dry});
-  $('autogroupInfo').textContent=(dry?'预览：将调整 ':'已调整 ')+d.affected+' 台 '+
-    Object.entries(d.counts||{}).map(([k,v])=>k+' '+v).join('、');
-  if(!dry){ load(); loadStats(); }
+  if(!dry&&!confirm('应用自动分组？'))return;
+  try{const d=await post('/api/autogroup-apply',{dry});
+    $('autogroupInfo').textContent=(dry?'预览：将调整 ':'已调整 ')+d.affected+' 台 '+Object.entries(d.counts||{}).map(([k,v])=>k+' '+v).join('、');
+    if(!dry){await loadStats();await loadChannels(1)}
+  }catch(e){toast(e.message,false)}
 }
 async function exportConfig(){
-  const r=await fetch(API+'/api/export-config',{headers:{Authorization:'Bearer '+token}});
-  const blob=await r.blob(); const a=document.createElement('a');
-  a.href=URL.createObjectURL(blob); a.download='iptv-admin-config-backup.json'; a.click();
+  try{const r=await fetch(API+'/api/export-config',{headers:{Authorization:'Bearer '+token}});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const blob=await r.blob();const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='iptv-admin-config-backup.json';a.click();toast('备份已导出');
+  }catch(e){toast(e.message,false)}
 }
 async function importConfig(input){
-  const f=input.files[0]; if(!f) return;
-  try{
-    const config=JSON.parse(await f.text());
-    await post('/api/import-config',{config});
-    toast('配置已导入'); await loadConfig(); load(1); loadStats();
-  }catch(e){ toast('导入失败：'+e.message,false); }
+  const f=input.files[0];if(!f)return;
+  try{const config=JSON.parse(await f.text());await post('/api/import-config',{config});toast('配置已导入');await loadAll()}
+  catch(e){toast('导入失败：'+e.message,false)}
+  input.value='';
 }
 async function regenToken(){
-  if(!confirm('重置订阅令牌？旧订阅链接立即失效')) return;
-  const d=await post('/api/sub-token-regen',{}); subLinks=d.sub_links; renderSubLinks(); toast('已重置');
+  if(!confirm('重置订阅令牌？旧订阅链接立即失效'))return;
+  try{const d=await post('/api/sub-token-regen',{});subLinks=d.sub_links;renderSubLinks();toast('订阅令牌已重置')}
+  catch(e){toast(e.message,false)}
 }
-if(token) init().catch(()=>showLogin()); else showLogin();
+async function restartService(){
+  if(!confirm('重启 IPTV 后台服务？几秒后自动恢复。'))return;
+  const btn=$('restartBtn');btn.disabled=true;btn.textContent='重启中…';
+  try{await post('/api/restart',{});toast('服务正在重启，稍等几秒');
+    setTimeout(async()=>{try{await api('/api/stats');toast('服务已恢复');await loadAll()}catch(e){toast('还在重启，等几秒再刷新',false)}btn.disabled=false;btn.textContent='重启服务'},4500);
+  }catch(e){btn.disabled=false;btn.textContent='重启服务';toast(e.message,false)}
+}
+if(token)init().catch(()=>showLogin());else showLogin();
 </script></body></html>
