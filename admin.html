@@ -284,6 +284,13 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <button id="probeRetryBtn" class="small" type="button" style="display:none">重新检测</button></div>
     <img id="probeFrame" alt="德国服务器抽帧预览（参考）" style="display:none;max-width:100%;border-radius:10px;margin-top:8px">
   </div>
+  <div class="row" style="margin-top:10px">
+    <span class="muted">实际台（看画面台标）：</span>
+    <input id="actualQ" placeholder="台标是哪个台就搜哪个，如 HBO Family" style="flex:1;min-width:200px">
+    <button id="actualSearchBtn" class="small" type="button">搜实际台</button>
+    <span id="actualInfo" class="muted" style="font-size:13px"></span>
+  </div>
+  <div id="actualResults" class="row" style="margin-top:6px"></div>
   <div class="row">
     <button id="addPlayedBtn" class="success" type="button">好使，添加进台变首选（源+UA一起存）</button>
     <button id="createPlayedBtn" type="button">新建台添加</button>
@@ -1075,6 +1082,51 @@ function directLabel(r){return (r.ok?'✅ 直连能放 · ':'❌ ')+r.detail}
 /* ---------- 试播播放器（直连默认 + 德国代理可选 UA） ---------- */
 let hls=null;
 let playTarget={idx:0,name:'',url:''};
+let actualTarget=null;
+function setActualTarget(idx,name,note){
+  actualTarget=idx?{idx,name}:null;
+  $('playtarget').textContent=actualTarget?('添加进：'+name):'库内无对应台';
+  if(note!==undefined)$('actualInfo').textContent=note;
+}
+async function identifyActualChannel(){
+  const url=playTarget.url,curIdx=playTarget.idx,curName=playTarget.name;
+  $('actualInfo').textContent='按源地址认实际台中…';
+  try{
+    const d=await api('/admin/api/channels?q='+encodeURIComponent(url)+'&page=1&size=30');
+    if(playTarget.url!==url)return;
+    const exact=(d.items||[]).filter(c=>(c.urls||[]).includes(url)&&!c.name.endsWith('·影视'));
+    const other=exact.find(c=>c.idx!==curIdx);
+    if(other){
+      setActualTarget(other.idx,other.name,
+        '这个源库里已在「'+other.name+'」，按画面台标加到这个台，不进「'+curName+'」');
+      $('actualQ').value=other.name;
+    }else if(exact.length){
+      setActualTarget(exact[0].idx,exact[0].name,'源已在当前台，画面台标对不上就搜实际台改选');
+    }else{
+      $('actualInfo').textContent='看画面台标：台标不是「'+curName+'」就搜实际台选上，再点添加';
+    }
+  }catch(e){
+    if(playTarget.url===url)$('actualInfo').textContent='看画面台标：台标不是当前台就搜实际台选上，再点添加';
+  }
+}
+async function searchActualChannel(){
+  const q=$('actualQ').value.trim();
+  if(!q){toast('先输入画面台标的台名',true);return}
+  $('actualInfo').textContent='搜台中…';
+  try{
+    const d=await api('/admin/api/channels?q='+encodeURIComponent(q)+'&page=1&size=20');
+    const items=(d.items||[]).filter(c=>!c.name.endsWith('·影视'));
+    $('actualResults').innerHTML=items.map(c=>
+      '<button class="small" type="button" data-actual-idx="'+c.idx+'" data-actual-name="'+esc(c.name)+'">'+
+      esc(c.name)+(c.group?'（'+esc(c.group)+'）':'')+'</button>').join('')
+      ||'<span class="muted">没搜到这个台，可用「新建台添加」</span>';
+    $('actualResults').querySelectorAll('[data-actual-idx]').forEach(b=>
+      b.addEventListener('click',()=>setActualTarget(
+        parseInt(b.dataset.actualIdx,10),b.dataset.actualName,
+        '已选实际台「'+b.dataset.actualName+'」，点添加进这个台')));
+    $('actualInfo').textContent=items.length?'点台名选实际台':'';
+  }catch(e){$('actualInfo').textContent='搜台失败：'+e.message}
+}
 let returnToUa=false;
 let playMode='direct';
 function setPlayMode(m){playMode=m;document.querySelectorAll('.playmode').forEach(b=>b.classList.toggle('on',b.dataset.mode===m))}
@@ -1094,11 +1146,15 @@ function playUrl(idx,name,url){
   playTarget={idx,name,url};
   $('pTitle').textContent='试播 · '+name;
   $('purl').textContent=url;
-  $('playtarget').textContent='当前台：'+name;
+  $('actualQ').value='';$('actualResults').innerHTML='';
+  setActualTarget(idx,name,'');
   openModal('playerModal');
   syncPreset();
   startPlay();
+  identifyActualChannel();
 }
+$('actualSearchBtn').addEventListener('click',searchActualChannel);
+$('actualQ').addEventListener('keydown',e=>{if(e.key==='Enter')searchActualChannel()});
 function setPlayStatus(msg,bad){
   const el=$('pstatus');el.textContent=msg;el.className=bad?'err':'muted';
 }
@@ -1189,13 +1245,14 @@ function startPlay(){
     else setPlayStatus('有时间没画面（黑屏）：看下方德国抽帧参考结论。HEVC 浏览器不支持、空包假源换源；直连还可能是 CORS/http 拦截，盒子不一定播不了。',true)}},12000);
 }
 $('addPlayedBtn').addEventListener('click',async e=>{
-  if(!playTarget.idx){toast('当前没有对应台，用「新建台添加」',true);return}
+  const target=actualTarget||playTarget;
+  if(!target.idx){toast('先按画面台标搜实际台选上，或用「新建台添加」',true);return}
   const ua=$('playua').value.trim();
-  await doOp({op:'add_source',idx:playTarget.idx,url:playTarget.url,ua},
-    e.currentTarget,'已添加进「'+playTarget.name+'」并变首选，源+UA 已存，播单生效');
+  await doOp({op:'add_source',idx:target.idx,url:playTarget.url,ua},
+    e.currentTarget,'已添加进实际台「'+target.name+'」并变首选，源+UA 已存，播单生效');
 });
 $('createPlayedBtn').addEventListener('click',()=>{
-  createChannelForm({url:playTarget.url,ua:$('playua').value.trim()});
+  createChannelForm({name:$('actualQ').value.trim(),url:playTarget.url,ua:$('playua').value.trim()});
 });
 function closeHls(){
   if(hls){hls.destroy();hls=null}
