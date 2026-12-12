@@ -463,6 +463,12 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
   <video id="video" controls autoplay muted playsinline></video>
   <div class="row" style="margin-top:14px"><span id="playerUrl" class="small" style="flex:1;word-break:break-all"></span><button class="btn small" onclick="copyText(playerState.url)">复制直链</button></div>
   <p id="playerError" class="error"></p>
+  <div class="row" style="margin-top:8px"><span class="small">实际台（看画面台标）：</span>
+    <input id="actualQ" placeholder="台标是哪个台就搜哪个，如 HBO Family" style="flex:1;min-width:200px"
+      onkeydown="if(event.key==='Enter')searchActualChannel()">
+    <button class="btn small" onclick="searchActualChannel()">搜实际台</button>
+    <span id="actualInfo" class="small"></span></div>
+  <div id="actualResults" class="row" style="margin-top:6px"></div>
   <div class="row" style="margin-top:8px">
     <button class="btn green" onclick="addPlayerSource(false)">好使，添加进台变首选（源+UA 一起存）</button>
     <button class="btn" onclick="addPlayerSource(true)">新建台添加</button>
@@ -738,15 +744,59 @@ async function addDetailSource(){
 }
 function playChannel(idx,i){const c=findItem(idx)||detail;if(!c||!c.urls[i])return toast('这台没有可播线路',false);playUrl(c.name,c.urls[i],{idx:c.idx,title:c.name,ua:c.ua||''})}
 function playManual(){const url=$('newUrl').value.trim();if(!url)return toast('先填源地址',false);playUrl($('newName').value.trim()||'手动直链',url,{idx:0,title:$('newName').value.trim()})}
+let actualTarget=null;
+function setActualTarget(idx,name,note){
+  actualTarget=idx?{idx,name}:null;
+  $('playerCtx').textContent=actualTarget?('添加进：'+name):'库内无对应台';
+  if(note!==undefined)$('actualInfo').textContent=note;
+}
+async function identifyActualChannel(){
+  const url=playerState.url,curIdx=playerState.idx,curName=playerState.title;
+  $('actualInfo').textContent='按源地址认实际台中…';
+  try{
+    const d=await api('/api/channels?'+new URLSearchParams(
+      {q:url,page:1,size:30,filter:'all',profile:profileName()}));
+    if(playerState.url!==url)return;
+    const exact=(d.items||[]).filter(c=>(c.urls||[]).includes(url)&&!c.name.endsWith('·影视'));
+    const other=exact.find(c=>c.idx!==curIdx);
+    if(other){
+      setActualTarget(other.idx,other.name,
+        '这个源库里已在「'+other.name+'」，按画面台标加到这个台，不进「'+curName+'」');
+      $('actualQ').value=other.name;
+    }else if(exact.length){
+      setActualTarget(exact[0].idx,exact[0].name,'源已在当前台，画面台标对不上就搜实际台改选');
+    }else{
+      $('actualInfo').textContent='看画面台标：台标不是「'+curName+'」就搜实际台选上，再点添加';
+    }
+  }catch(e){
+    if(playerState.url===url)$('actualInfo').textContent='看画面台标：台标不是当前台就搜实际台选上，再点添加';
+  }
+}
+async function searchActualChannel(){
+  const q=$('actualQ').value.trim();
+  if(!q)return toast('先输入画面台标的台名',false);
+  $('actualInfo').textContent='搜台中…';
+  try{
+    const d=await api('/api/channels?'+new URLSearchParams(
+      {q,page:1,size:20,filter:'all',profile:profileName()}));
+    const items=(d.items||[]).filter(c=>!c.name.endsWith('·影视'));
+    $('actualResults').innerHTML=items.map(c=>
+      `<button class="btn small" onclick="setActualTarget(${c.idx},'${esc(c.name).replace(/'/g,"\\'")}','已选实际台，点添加进这个台')">${esc(c.name)}${c.group?'（'+esc(c.group)+'）':''}</button>`).join('')
+      ||'<span class="small">没搜到这个台，可用「新建台添加」</span>';
+    $('actualInfo').textContent=items.length?'点台名选实际台':'';
+  }catch(e){$('actualInfo').textContent='搜台失败：'+e.message}
+}
 function playUrl(title,url,ctx){
   ctx=ctx||{};
   playerState={title,url,idx:ctx.idx||0,ua:ctx.ua||globalUa(),proxied:''};
   $('playerTitle').textContent='试播 · '+title;$('playerUrl').textContent=url;
-  $('playerCtx').textContent=playerState.idx?'当前台：'+title:'库内无此台，好使就新建台添加';
+  $('actualQ').value='';$('actualResults').innerHTML='';
+  setActualTarget(playerState.idx,title,'');
   openModal('playerModal');loadUaLib();
   setPlayerUa(playerState.ua);
   restoreUaResults();
   startPlayback();
+  identifyActualChannel();
 }
 function openPlayerWindow(){window.open(playerState.proxied,'_blank')}
 function stopHls(){if(hls){hls.destroy();hls=null}const v=$('video');v.pause();v.removeAttribute('src');v.load()}
@@ -1104,11 +1154,12 @@ function addCustomUa(){
 async function addPlayerSource(newChannel){
   const url=playerState.url, ua=($('playerUa').value||'').trim()||globalUa();
   try{
-    if(!newChannel&&playerState.idx){
-      await post('/api/op',{op:'add_source',idx:playerState.idx,url,ua});
-      toast('已添加进台并变首选（源+UA 一起存）');
+    const target=actualTarget||{idx:playerState.idx,name:playerState.title};
+    if(!newChannel&&target.idx){
+      await post('/api/op',{op:'add_source',idx:target.idx,url,ua});
+      toast('已添加进实际台「'+target.name+'」并变首选（源+UA 一起存）');
     }else{
-      const name=prompt('新建台名',playerState.title||'');
+      const name=prompt('新建台名（按画面台标）',$('actualQ').value.trim()||playerState.title||'');
       if(!name)return;
       await post('/api/op',{op:'create_channel',name:name.trim(),url,ua,group:''});
       toast('已新建台并添加源+UA');
