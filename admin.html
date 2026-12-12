@@ -205,8 +205,10 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <div class="row">
       <input id="q" class="search" placeholder="搜台名、编号或源地址，回车搜索">
       <select id="groupSel"><option value="">全部分组</option></select>
+      <button id="delGroupBtn" class="small danger" type="button" style="display:none">删除此分组</button>
       <button id="searchBtn" class="primary" type="button">搜索</button>
       <button id="createBtn" type="button">＋新建台</button>
+      <button id="webSearchBtn" class="primary" type="button">全网搜源</button>
       <button id="mergeBtn" type="button">合并勾选台</button>
     </div>
     <div class="merge-hint">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份</div>
@@ -294,6 +296,21 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <span id="uastatus" class="muted"></span>
   </div>
   <div id="uaresults"></div>
+</div></div>
+
+
+<!-- 全网搜源弹窗 -->
+<div id="webModal" class="modal" role="dialog" aria-modal="true"><div class="sheet wide">
+  <div class="sheet-head"><div class="grow">
+    <h2>全网搜源</h2>
+    <p class="desc">输入台名，服务端搜 TG/库内已采集源 + GitHub 公开播单 + 公开 IPTV 列表 + 搜索引擎，不用翻墙。候选可试播、测 UA、添加进台。</p>
+  </div><button id="closeWebBtn" class="danger" type="button">关闭</button></div>
+  <div class="row" style="margin-top:14px">
+    <input id="webq" placeholder="输入台名，如 湖南卫视" style="flex:1;min-width:180px">
+    <button id="runWebBtn" class="primary" type="button">搜源</button>
+    <span id="webstatus" class="muted"></span>
+  </div>
+  <div id="webresults" style="margin-top:12px"></div>
 </div></div>
 
 <!-- 改密码弹窗 -->
@@ -529,8 +546,10 @@ $('confirmOk').addEventListener('click',async()=>{
 });
 
 /* ---------- 统计 / 分组 ---------- */
+let groupCounts={};
 async function loadStats(){
   const s=await api('/admin/api/stats');
+  groupCounts=s.groups||{};
   $('statChannels').textContent=s.channels;
   $('statSources').textContent=s.sources;
   $('statSourceless').textContent=s.sourceless;
@@ -542,7 +561,28 @@ async function loadStats(){
     o.value=k;o.textContent=k+' ('+s.groups[k]+')';g.appendChild(o);
   }
   g.value=cur;
+  $('delGroupBtn').style.display=g.value?'':'none';
 }
+function delGroup(){
+  const g=$('groupSel').value;
+  if(!g)return toast('先选一个分组',true);
+  const n=groupCounts[g]||0;
+  openConfirm({
+    title:'删除整个分组「'+g+'」？',
+    desc:'组内 '+n+' 个台（含·影视副本）和它们的源一起删，播单立刻生效。改动前自动备份，可恢复。',
+    okLabel:'确认删分组',
+    onOk:async err=>{
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'delete_group',group:g})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      selection=[];selInfo();
+      $('groupSel').value='';page=1;
+      toast('分组已删除 '+d.affected+' 条，播单生效');
+      await Promise.all([loadStats(),load()]);
+    }
+  });
+}
+$('delGroupBtn').addEventListener('click',delGroup);
 async function show(){
   $('loginView').style.display='none';$('appView').style.display='block';
   $('chgPwBtn').style.display='';$('logoutBtn').style.display='';
@@ -622,7 +662,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){clearTimeout(searchTim
 $('q').addEventListener('input',()=>{
   clearTimeout(searchTimer);searchTimer=setTimeout(searchNow,450);
 });
-$('groupSel').addEventListener('change',searchNow);
+$('groupSel').addEventListener('change',()=>{$('delGroupBtn').style.display=$('groupSel').value?'':'none';searchNow()});
 $('prevBtn').addEventListener('click',()=>{if(page>1){page--;load();scrollTo({top:0,behavior:'smooth'})}});
 $('nextBtn').addEventListener('click',()=>{if(page<totalPages){page++;load();scrollTo({top:0,behavior:'smooth'})}});
 
@@ -886,7 +926,7 @@ function closeHls(){
   try{v.pause()}catch(e){}
   v.removeAttribute('src');v.load();
 }
-function closePlayer(){closeHls();closeModal('playerModal');if(returnToUa){returnToUa=false;openModal('uaModal');restoreUaResults()}}
+function closePlayer(){closeHls();closeModal('playerModal');if(returnToUa){returnToUa=false;openModal('uaModal');restoreUaResults()}else if(returnToWeb){returnToWeb=false;openModal('webModal')}}
 $('closePlayerBtn').addEventListener('click',closePlayer);
 
 /* ---------- UA 面板（搜 / 自定义 / 勾选测 / 排行 / 设本台或全局） ---------- */
@@ -934,7 +974,7 @@ async function openUa(idx,name,url,btn){
   }catch(e){toast('UA 库加载失败：'+e.message,true)}
   finally{done()}
 }
-$('closeUaBtn').addEventListener('click',()=>closeModal('uaModal'));
+$('closeUaBtn').addEventListener('click',()=>{closeModal('uaModal');if(returnToWeb){returnToWeb=false;openModal('webModal')}});
 function renderUaList(){
   const q=$('uaq').value.toLowerCase();
   const list=uaLib.filter(u=>u.toLowerCase().includes(q));
@@ -1008,6 +1048,56 @@ $('uaresults').addEventListener('click',async e=>{
     if(!idx)loadStats().catch(()=>{});
   }catch(err){toast('失败：'+err.message,true)}
   finally{done()}
+});
+
+
+/* ---------- 全网搜源 ---------- */
+let webExisting=null,returnToWeb=false,webResults=[];
+function openWeb(){
+  $('webq').value=$('q').value.trim();
+  openModal('webModal');$('webq').focus();
+}
+$('webSearchBtn').addEventListener('click',openWeb);
+$('closeWebBtn').addEventListener('click',()=>closeModal('webModal'));
+$('webq').addEventListener('keydown',e=>{if(e.key==='Enter')runWeb()});
+$('runWebBtn').addEventListener('click',runWeb);
+async function runWeb(){
+  const q=$('webq').value.trim();
+  if(!q){toast('先输入台名',true);return}
+  const done=busy($('runWebBtn'),'搜源中…');
+  $('webstatus').textContent='服务端搜 TG/库内 + 全网中，等一会儿…';
+  $('webresults').innerHTML='';
+  try{
+    const d=await api('/admin/api/web-search',{method:'POST',body:JSON.stringify({q})},180000);
+    webExisting=d.existing;webResults=d.results||[];
+    $('webstatus').textContent='搜到 '+webResults.length+' 条候选'+
+      (webExisting?(' · 库内已有台「'+webExisting.name+'」'):' · 库内无此台，添加时新建')+
+      ((d.notes&&d.notes.length)?(' · '+d.notes.join('；')):'');
+    $('webresults').innerHTML=webResults.length?webResults.map((r,i)=>
+      '<div class="ua-result"><div class="row"><b>'+esc(r.name)+'</b>'+
+      '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+(r.in_relay?' · 已在库内':'')+'</span></div>'+
+      '<code>'+esc(r.url)+'</code><div class="row">'+
+      '<button class="small" data-web="copy" data-i="'+i+'">复制</button>'+
+      '<button class="small success" data-web="play" data-i="'+i+'">播放</button>'+
+      '<button class="small" data-web="ua" data-i="'+i+'">测UA</button>'+
+      '<button class="small primary" data-web="add" data-i="'+i+'">添加进台</button>'+
+      '</div></div>').join('')
+      :'<div class="list-status">没搜到候选源，换个台名写法试试</div>';
+  }catch(e){$('webstatus').textContent='';toast('搜源失败：'+e.message,true)}
+  finally{done()}
+}
+$('webresults').addEventListener('click',async e=>{
+  const btn=e.target.closest('button[data-web]');if(!btn)return;
+  const r=webResults[+btn.dataset.i];if(!r)return;
+  const idx=(r.idx||(webExisting&&webExisting.idx)||0);
+  const name=(webExisting&&webExisting.name)||r.name;
+  if(btn.dataset.web==='copy'){copyText(r.url,btn);return}
+  if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
+  if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
+  if(btn.dataset.web==='add'){
+    if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」，播单生效');
+    else createChannelForm({name:r.name,url:r.url});
+  }
 });
 
 /* ---------- 启动 ---------- */
