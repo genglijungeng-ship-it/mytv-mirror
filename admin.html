@@ -45,7 +45,18 @@ main{padding:12px 16px;max-width:1100px;margin:auto}
 <div id="player" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9;padding:16px">
 <div class="row" style="max-width:960px;margin:auto"><span id="purl" style="flex:1;word-break:break-all;font-size:13px;color:#7ee787"></span>
 <button class="red" onclick="closePlayer()">关闭</button></div>
+<div class="row" style="max-width:960px;margin:10px auto">
+<span style="color:#aaa">UA：</span>
+<button class="gray small uapreset" onclick="setPlayUa('OKhttp/1.31')">OKhttp/1.31</button>
+<button class="gray small uapreset" onclick="setPlayUa('Mozilla/5.0')">Mozilla/5.0</button>
+<button class="gray small uapreset" onclick="setPlayUa('SYTV/1.6')">SYTV/1.6</button>
+<input id="playua" value="OKhttp/1.31" placeholder="粘贴自定义 UA" style="flex:1;min-width:180px">
+<button onclick="startPlay()">用这个 UA 播放</button></div>
 <video id="video" controls autoplay style="display:block;width:min(960px,100%);margin:12px auto;background:#000"></video>
+<div class="row" style="max-width:960px;margin:auto">
+<button onclick="addPlayedToChannel()" style="background:#30d158;color:#000">好使，添加进台（源+UA一起存）</button>
+<button class="gray" onclick="createFromPlayed()">新建台添加</button>
+<span id="playtarget" style="color:#aaa;font-size:14px"></span></div>
 <p id="perr" style="color:#ff453a;text-align:center;max-width:960px;margin:auto"></p></div>
 <div id="uapanel" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:10;padding:16px;overflow:auto">
 <div style="max-width:960px;margin:auto"><div class="row"><h2 style="flex:1;margin:0">测 UA 哪个稳</h2>
@@ -85,7 +96,7 @@ async function load(){const d=await api(`/admin/api/channels?q=${encodeURICompon
  <div class="meta">#${c.idx} · ${esc(c.group)} · ${esc(c.region)} · ${c.count} 个源</div>
  ${c.urls.map((u,i)=>`<div class="src">${i===0?'<span class="first">首源</span>':''}<code>${esc(u)}</code>
  <button class="small" onclick="copyUrl(this)">复制</button>
- <button class="small" style="background:#30d158;color:#000" onclick="playUrl(this)">试播</button>
+ <button class="small" style="background:#30d158;color:#000" onclick="playUrl(this,${c.idx},'${esc(c.name)}')">播放</button>
  <button class="gray small" onclick="openUa(this,${c.idx},'${esc(c.name)}')">测UA</button>
  ${i>0?`<button class="gray small" onclick="op('promote_source',${c.idx},'${esc(u)}')">提首源</button>`:''}
  <button class="red small" onclick="op('delete_source',${c.idx},'${esc(u)}')">删源</button></div>`).join('')||'<div class="meta">无源</div>'}
@@ -145,14 +156,27 @@ async function runUaTest(){const uas=[...document.querySelectorAll('.uacheck:che
 async function setUa(idx,b){const d=await api('/admin/api/set-ua',{method:'POST',body:JSON.stringify({idx,ua:b.dataset.ua})});
  toast(d.msg==='ok'?(idx?'已设本台推荐 UA':'已设全局推荐 UA'):'失败:'+d.msg)}
 let hls=null;
-function playUrl(b){const u=b.parentElement.querySelector('code').textContent;
- $('player').style.display='block';$('purl').textContent=u;$('perr').textContent='加载中…';
+let playTarget={idx:0,name:'',url:''};
+function setPlayUa(u){$('playua').value=u;startPlay()}
+function playUrl(b,idx,name){playTarget={idx,name,url:b.parentElement.querySelector('code').textContent};
+ $('player').style.display='block';$('purl').textContent=playTarget.url;
+ $('playtarget').textContent='当前台：'+name;startPlay()}
+function startPlay(){const ua=$('playua').value.trim()||'OKhttp/1.31';
+ const u=API+'/admin/api/proxy?token='+encodeURIComponent(token)+'&ua='+encodeURIComponent(ua)+'&url='+encodeURIComponent(playTarget.url);
+ $('perr').textContent='用 UA「'+ua+'」加载中…';
  const v=$('video');closeHls();
  v.onerror=()=>$('perr').textContent='播不了：浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）';
- if(window.Hls&&Hls.isSupported()&&/\.m3u8(\?|$)/i.test(u)){hls=new Hls();hls.loadSource(u);hls.attachMedia(v);
+ if(window.Hls&&Hls.isSupported()){hls=new Hls();hls.loadSource(u);hls.attachMedia(v);
   hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play();$('perr').textContent=''});
   hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)$('perr').textContent='播不了：'+d.type+' / '+d.details})}
  else{v.src=u;v.play().then(()=>$('perr').textContent='').catch(e=>$('perr').textContent='播不了：'+e.message)}}
+async function addPlayedToChannel(){const ua=$('playua').value.trim();
+ const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'add_source',idx:playTarget.idx,url:playTarget.url,ua})});
+ toast(d.msg==='ok'?'已添加进「'+playTarget.name+'」，源+UA 已存，播单生效':'失败:'+d.msg);load()}
+async function createFromPlayed(){const n=prompt('新台名');if(!n)return;
+ const g=prompt('分组','手动添加');if(g===null)return;
+ const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify({op:'create_channel',name:n.trim(),group:g.trim(),url:playTarget.url,ua:$('playua').value.trim()})});
+ toast(d.msg==='ok'?'已新建台，源+UA 已存':'失败:'+d.msg);load()}
 function closeHls(){if(hls){hls.destroy();hls=null}const v=$('video');v.pause();v.removeAttribute('src');v.load()}
 function closePlayer(){closeHls();$('player').style.display='none'}
 if(token)show().catch(()=>logout());else $('login').style.display='block';
