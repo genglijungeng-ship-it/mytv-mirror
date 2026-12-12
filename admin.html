@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>直播源管理后台</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script>(function(){try{var t=localStorage.getItem('adminTheme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}})();function toggleTheme(){var t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;try{localStorage.setItem('adminTheme',t)}catch(e){}var b=document.getElementById('themeBtn');if(b)b.textContent=t==='light'?'黑夜':'白天'}</script>
 <style>
 body{font-family:system-ui,sans-serif;margin:0;background:#111;color:#eee}
 header{padding:12px 16px;background:#1c1c1e;position:sticky;top:0;z-index:2}
@@ -22,7 +23,20 @@ main{padding:12px 16px;max-width:1100px;margin:auto}
 #login input{width:100%;box-sizing:border-box;margin:12px 0}
 .pager{display:flex;gap:8px;align-items:center;justify-content:center;padding:14px}
 #toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#30d158;color:#000;padding:10px 18px;border-radius:10px;display:none}
-</style></head><body>
+
+html[data-theme="light"] body{background:#f4f6f8;color:#17202a}
+html[data-theme="light"] header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08)}
+html[data-theme="light"] input,html[data-theme="light"] select{background:#fff;color:#17202a;border-color:#c8d0d9}
+html[data-theme="light"] button.gray{background:#e7edf3;color:#17202a}
+html[data-theme="light"] .card{background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.06)}
+html[data-theme="light"] #stats,html[data-theme="light"] .meta,html[data-theme="light"] #selinfo{color:#5d6b7a!important}
+html[data-theme="light"] .src code{background:#eef6ee;color:#116329}
+html[data-theme="light"] .first{color:#9a6700}
+html[data-theme="light"] #player,html[data-theme="light"] #uapanel,html[data-theme="light"] #chgpw{background:rgba(244,246,248,.97)!important;color:#17202a}
+html[data-theme="light"] #chgpw>div{background:#fff!important}
+html[data-theme="light"] #purl,html[data-theme="light"] #uaurl{color:#116329!important}
+</style></head><body><button id="themeBtn" class="gray" onclick="toggleTheme()" style="position:fixed;right:14px;top:12px;z-index:99">白天</button><script>document.getElementById('themeBtn').textContent=document.documentElement.dataset.theme==='light'?'黑夜':'白天'</script>
+
 <div id="login" style="display:none"><h1>直播源管理后台</h1>
 <input id="pw" type="password" placeholder="输入管理密码">
 <button id="loginbtn" onclick="login()" style="width:100%">登录</button>
