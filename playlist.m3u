@@ -68,22 +68,16 @@ http://php.jdshipin.com/TVOD/iptv.php?id=fhzx2
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
+#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
-https://cc.123.rr.kg/163189/fct
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
-#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 http://113.64.147.131:808/hls/67/index.m3u8
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
-#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
-http://113.64.147.138:808/hls/67/index.m3u8
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
-#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
-http://113.64.147.176:808/hls/67/index.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 http://183.239.108.37:1698/hls/92/index.m3u8
@@ -521,17 +515,13 @@ http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="Sony HD" tvg-name="Sony HD" group-title="🇲🇾 马来西亚" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" vpn="1",Sony HD
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
-https://php.946985.filegear-sg.me/mytv265.php?id=JUHD
-#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
-https://cdn6.163189.xyz/163189/hlt
-#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
-https://drums-compliant-geo-cup.trycloudflare.com/tvbjade
-#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
-http://aktv-stream.m16tv.cfd/stream/astro_a1/tvbjade/AKTV.m3u8
-#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
-https://cdn.qd.je/163189/hlt
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
+https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" vpn="1",Dmax
 https://s6.hopslan.com/dmaxX/index.m3u8
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" vpn="1",Dmax
@@ -1227,10 +1217,6 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbj1
 https://cdn6.cc.cd/163189/tvbd
 #EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集
 https://cdn3.indevs.in/stream/live/hlt/
-#EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集
-https://cc.123.rr.kg/163189/tvbd
-#EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集
-http://cc.123.rr.kg/163189/tvbd
 #EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集
 http://cdn5.163189.xyz/163189/tvbd
 #EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集
@@ -8302,17 +8288,17 @@ http://[2409:8087:5e08:24::11]:6610/000000001000/2000000002000000007/index.m3u8?
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" group-title="体育频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxingtiyu.png",五星体育
 http://yc.myds.me:35455/itv/5000000010000017540.m3u8?cdn=bestzb
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
+http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
+https://cdn6.cc.cd/163189/hlfct
+#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
 https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
-http://cc.123.rr.kg/163189/hlfct
+https://cdn.qd.je/163189/hlt
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
 http://cdn5.163189.xyz/163189/hlfct
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
-https://cc.123.rr.kg/163189/hlfct
-#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
-https://cc.123.rr.kg/163189/jade
-#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台
-https://cdn3.indevs.in/stream/live/hlt/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
+https://cdn.qd.je/163189/hlfct
 #EXTINF:-1 tvg-id="博斯無限台" tvg-name="博斯無限台" group-title="🇹🇼 台湾频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/bosiwuxiantai.png" vpn="1",博斯無限台
 http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="博斯無限台" tvg-name="博斯無限台" group-title="🇹🇼 台湾频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/bosiwuxiantai.png" vpn="1",博斯無限台
@@ -13556,13 +13542,13 @@ https://cdn6.cc.cd/163189/hlfct
 #EXTINF:-1 tvg-id="华丽翡翠台「新加坡」" tvg-name="华丽翡翠台「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitaix300cxinjiapox300d.png",华丽翡翠台「新加坡」
 https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 tvg-id="华丽翡翠台「新加坡」" tvg-name="华丽翡翠台「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitaix300cxinjiapox300d.png",华丽翡翠台「新加坡」
-https://cdn3.123.rr.kg/stream/live/hlt/
+http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 #EXTINF:-1 tvg-id="华丽翡翠台「新加坡」" tvg-name="华丽翡翠台「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitaix300cxinjiapox300d.png",华丽翡翠台「新加坡」
 https://cdn.qd.je/163189/hlt
 #EXTINF:-1 tvg-id="华丽翡翠台「新加坡」" tvg-name="华丽翡翠台「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitaix300cxinjiapox300d.png",华丽翡翠台「新加坡」
-https://cdn.qd.je/163189/jade
+https://cdn.qd.je/163189/hlfct
 #EXTINF:-1 tvg-id="华丽翡翠台「新加坡」" tvg-name="华丽翡翠台「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitaix300cxinjiapox300d.png",华丽翡翠台「新加坡」
-http://r.jdshipin.com/thuYX
+http://cdn5.163189.xyz/163189/hlfct
 #EXTINF:-1 tvg-id="天映經典「新加坡」" tvg-name="天映經典「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingjingdianx300cxinjiapox300d.png",天映經典「新加坡」
 https://cdn3.indevs.in/stream/live/ccm/
 #EXTINF:-1 tvg-id="天映經典「新加坡」" tvg-name="天映經典「新加坡」" group-title="🇭🇰 香港频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingjingdianx300cxinjiapox300d.png",天映經典「新加坡」
@@ -39391,22 +39377,16 @@ http://www.zzrs888.top/tw5.php?id=?來戲劇
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
+#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
-https://cc.123.rr.kg/163189/fct
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
-#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 http://113.64.147.131:808/hls/67/index.m3u8
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
-#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
-http://113.64.147.138:808/hls/67/index.m3u8
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
-#EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
-http://113.64.147.176:808/hls/67/index.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台·影视
 #EXTVLCOPT:http-user-agent=Kodi/20.5 (Linux; Android 11) Android/11 Sys_CPU/armv7l App_Bitness/32 Version/20.5
 http://183.239.108.37:1698/hls/92/index.m3u8
@@ -39982,10 +39962,6 @@ https://cdn6.cc.cd/163189/tvbd
 #EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集·影视
 https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集·影视
-https://cc.123.rr.kg/163189/tvbd
-#EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集·影视
-http://cc.123.rr.kg/163189/tvbd
-#EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集·影视
 http://cdn5.163189.xyz/163189/tvbd
 #EXTINF:-1 tvg-id="TVB翡翠剧集" tvg-name="TVB翡翠剧集·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbfeicuijuji.png" vpn="1",TVB翡翠剧集·影视
 https://cdn.qd.je/163189/tvbd
@@ -40004,17 +39980,17 @@ http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="华数动作影院" tvg-name="华数动作影院·影视" group-title="🎬 电影电视剧",华数动作影院·影视
 http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
+http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
+https://cdn6.cc.cd/163189/hlfct
+#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
 https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
-http://cc.123.rr.kg/163189/hlfct
+https://cdn.qd.je/163189/hlt
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
 http://cdn5.163189.xyz/163189/hlfct
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
-https://cc.123.rr.kg/163189/hlfct
-#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
-https://cc.123.rr.kg/163189/jade
-#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hualifeicuitai.png" vpn="1",华丽翡翠台·影视
-https://cdn.qd.je/163189/hlt
+https://cdn.qd.je/163189/hlfct
 #EXTINF:-1 tvg-id="TVBS欢乐台" tvg-name="TVBS欢乐台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbshuanletai.png" vpn="1",TVBS欢乐台·影视
 http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
 #EXTINF:-1 tvg-id="TVBS欢乐台" tvg-name="TVBS欢乐台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbshuanletai.png" vpn="1",TVBS欢乐台·影视
