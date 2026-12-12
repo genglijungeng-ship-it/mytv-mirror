@@ -39,7 +39,7 @@ TvN,http://91.226.96.110:5555/tvnturbo/index.m3u8
 千禧經典台,https://cdn3.indevs.in/stream/live/tvbc/
 美亚电视C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 TVB亚洲武侠,https://cdn6.cc.cd/163189/yzwx
-华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
+华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 天映新加坡,https://cdn3.indevs.in/stream/live/typd/
 天映频道,https://cdn3.indevs.in/stream/live/typd/
 娛樂新聞台,https://cdn6.cc.cd/163189/ylxw
@@ -1768,7 +1768,7 @@ HBO HD,https://streaming.onnethn.com/HBO/playlist.m3u8
 Cartoon Network,http://149.100.11.252:8000/play/a056/index.m3u8
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
 Sony HD,https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-TVB Jade,https://php.946985.filegear-sg.me/mytv265.php?id=JUHD
+TVB Jade,http://r.jdshipin.com/qClQf
 Dmax,https://s6.hopslan.com/dmaxX/index.m3u8
 Arena,http://88.212.15.50/live/test_arenasport/playlist.m3u8
 AOD,https://cdn6.163189.xyz/163189/aod
@@ -9643,7 +9643,7 @@ CHC影迷电影·影视,http://8.135.27.147:1234/952383261
 TVB翡翠剧集·影视,https://cdn6.cc.cd/163189/tvbd
 TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-华丽翡翠台·影视,https://cdn3.indevs.in/stream/live/hlt/
+华丽翡翠台·影视,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 TVBS欢乐台·影视,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
 TVBS精采台·影视,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 KIX动作电影·影视,http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
