@@ -977,9 +977,11 @@ function restoreUaResults(){
     if(d&&d.url===playerState.url&&Array.isArray(d.results))uaResults=d.results;}catch(e){}
   renderUaResults();
 }
-function renderUaResults(){
-  if(!uaResults.length){$('uaResults').innerHTML='';$('uaStatus').textContent='';return}
-  $('uaStatus').textContent='测完 '+uaResults.length+' 个，能放的在前、快的在前 · 结果已保存，试播返回还在';
+function renderUaResults(partial,total){
+  if(!uaResults.length){$('uaResults').innerHTML='';if(!partial)$('uaStatus').textContent='';return}
+  $('uaStatus').textContent=partial
+    ?('已测 '+uaResults.length+' / '+total+' 个，先出结果，能放的在前…')
+    :('测完 '+uaResults.length+' 个，能放的在前、快的在前 · 结果已保存，试播返回还在');
   $('uaResults').innerHTML=uaResults.map((r,i)=>`<div class="source-row">
     <span class="badge ${r.ok?'green':'red'}">${r.ok?'能放':'不通'}</span>
     <code>${esc(r.ua)}</code><span class="small">${r.ok?r.ms+'ms':esc(r.error||('HTTP '+r.status))}</span>
@@ -999,12 +1001,31 @@ async function runUaTest(){
   await loadUaLib();
   const custom=JSON.parse(localStorage.getItem('iptvCustomUas')||'[]');
   const uas=[...new Set([...(uaLib.length?uaLib:UA_PRESETS),...custom])].slice(0,50);
-  $('uaStatus').textContent='测 UA 中（'+uas.length+' 个，逐个拉流+分片）…';
-  $('uaResults').innerHTML='';
+  $('uaStatus').textContent='并发测 UA 中（'+uas.length+' 个，测完一个先出一个）…';
+  $('uaResults').innerHTML='';uaResults=[];
   try{
-    const d=await api('/api/ua-test',{method:'POST',
-      body:JSON.stringify({url:playerState.url,uas}),timeout:180000});
-    uaResults=d.results||[];saveUaResults();renderUaResults();
+    const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),20000);
+    let r;
+    try{r=await fetch(API+'/api/ua-test',{method:'POST',signal:ctl.signal,
+      headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},
+      body:JSON.stringify({url:playerState.url,uas,stream:true})});}
+    finally{clearTimeout(timer)}
+    if(r.status===401){showLogin();throw new Error('登录已失效，请重新登录')}
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const sortUa=()=>uaResults.sort((a,b)=>(b.ok-a.ok)||((a.ms||999999)-(b.ms||999999)));
+    if((r.headers.get('content-type')||'').includes('application/json')){
+      const d=await r.json();uaResults=d.results||[];
+    }else if(r.body&&r.body.getReader){
+      const reader=r.body.getReader(),dec=new TextDecoder();let buf='';
+      for(;;){const{done:fin,value}=await reader.read();if(fin)break;
+        buf+=dec.decode(value,{stream:true});
+        let i;while((i=buf.indexOf('\n'))>=0){const line=buf.slice(0,i).trim();buf=buf.slice(i+1);
+          if(line){try{uaResults.push(JSON.parse(line))}catch(e){}}}
+        sortUa();renderUaResults(true,uas.length);}
+      if(buf.trim()){try{uaResults.push(JSON.parse(buf.trim()))}catch(e){}}
+    }else{throw new Error('浏览器不支持流式结果')}
+    sortUa();
+    saveUaResults();renderUaResults();
     const best=uaResults.find(r=>r.ok);
     if(best)toast('最稳 UA：'+best.ua+'（'+best.ms+'ms）');
     else toast('这些 UA 都不通，源可能失效',false);
