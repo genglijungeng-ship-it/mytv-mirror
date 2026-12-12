@@ -484,15 +484,30 @@ function toast(msg, ok=true){const t=$('toast');t.textContent=msg;t.style.backgr
 function loading(on){$('loading').classList.toggle('show',!!on)}
 async function busy(btn, fn){if(!btn)return fn();const old=btn.textContent;btn.disabled=true;btn.textContent='处理中…';try{return await fn()}finally{btn.disabled=false;btn.textContent=old}}
 async function api(path, opts={}){
-  const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),opts.timeout||30000);
-  try{
-    const r=await fetch(API+path,{...opts,signal:ctl.signal,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...(opts.headers||{})}});
-    if(r.status===401&&path!=='/api/login'){showLogin();throw new Error('登录已失效，请重新登录')}
-    const d=await r.json().catch(()=>({}));
-    if(!r.ok)throw new Error(d.error||d.msg||('HTTP '+r.status));
-    return d;
-  }catch(e){throw new Error(e.name==='AbortError'?'请求超时，服务器可能正在重启':e.message)}
-  finally{clearTimeout(timer)}
+  const isGet=!opts.method||opts.method==='GET';
+  const tries=isGet?3:1;
+  let lastErr=null;
+  for(let attempt=0;attempt<tries;attempt++){
+    if(attempt)await new Promise(r=>setTimeout(r,attempt*900));
+    const ctl=new AbortController();
+    const timer=setTimeout(()=>ctl.abort(),opts.timeout||(isGet?12000:30000));
+    try{
+      const r=await fetch(API+path,{...opts,signal:ctl.signal,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...(opts.headers||{})}});
+      if(r.status===401&&path!=='/api/login'){showLogin();throw new Error('登录已失效，请重新登录')}
+      const d=await r.json().catch(()=>({}));
+      if(!r.ok){
+        lastErr=new Error(d.error||d.msg||('HTTP '+r.status));
+        if([502,503,504].includes(r.status))continue;
+        throw lastErr;
+      }
+      return d;
+    }catch(e){
+      if(e.message==='登录已失效，请重新登录')throw e;
+      lastErr=new Error(e.name==='AbortError'?'请求超时，服务器可能正在重启，正在重试…':e.message);
+      if(!isGet)throw lastErr;
+    }finally{clearTimeout(timer)}
+  }
+  throw lastErr||new Error('连不上服务器');
 }
 const post=(path,body)=>api(path,{method:'POST',body:JSON.stringify(body)});
 function showLogin(){$('login').style.display='grid';$('app').style.display='none';setTimeout(()=>$('pw').focus(),50)}
@@ -526,10 +541,10 @@ function tab(name){
 async function init(){
   $('login').style.display='none';$('app').style.display='block';
   loading(true);
-  try{await loadConfig();await loadStats();await loadChannels(1);await loadHidden()}
+  try{await loadConfig();await Promise.all([loadStats(),loadChannels(1),loadHidden()])}
   finally{loading(false)}
 }
-async function loadAll(){loading(true);try{await loadConfig();await loadStats();await loadChannels(page);await loadHidden();toast('数据已刷新')}catch(e){toast(e.message,false)}finally{loading(false)}}
+async function loadAll(){loading(true);try{await loadConfig();await Promise.all([loadStats(),loadChannels(page),loadHidden()]);toast('数据已刷新')}catch(e){toast(e.message,false)}finally{loading(false)}}
 async function loadConfig(){
   const d=await api('/api/config');cfg=d.config;subLinks=d.sub_links;modules=d.modules||[];epgSources=d.epg_sources||[];
   $('blockRules').value=(cfg.block_rules||[]).join('\n');
@@ -616,7 +631,7 @@ function updateSelection(){$('selInfo').textContent='已选 '+selected.size+' �
 function clearSelection(){selected.clear();renderChannels();updateSelection()}
 async function op(body,reload=true){
   try{const d=await post('/api/op',body);toast('完成，影响 '+d.affected+' 条');
-    if(reload){await loadStats();await loadChannels(page);await loadHidden()}
+    if(reload){await Promise.all([loadStats(),loadChannels(page),loadHidden()])}
     return d;
   }catch(e){toast(e.message,false);throw e}
 }
