@@ -820,6 +820,7 @@ $('mergeBtn').addEventListener('click',()=>{
 /* ---------- 试播播放器（UA 三预置 + 自定义） ---------- */
 let hls=null;
 let playTarget={idx:0,name:'',url:''};
+let returnToUa=false;
 function syncPreset(){
   const cur=$('playua').value.trim();
   document.querySelectorAll('.uapreset').forEach(b=>b.classList.toggle('on',b.dataset.ua===cur));
@@ -885,15 +886,43 @@ function closeHls(){
   try{v.pause()}catch(e){}
   v.removeAttribute('src');v.load();
 }
-function closePlayer(){closeHls();closeModal('playerModal')}
+function closePlayer(){closeHls();closeModal('playerModal');if(returnToUa){returnToUa=false;openModal('uaModal');restoreUaResults()}}
 $('closePlayerBtn').addEventListener('click',closePlayer);
 
 /* ---------- UA 面板（搜 / 自定义 / 勾选测 / 排行 / 设本台或全局） ---------- */
 let uaLib=[],uaTarget={idx:0,name:'',url:''};
+
+let uaResults=[];
+function saveUaResults(){
+  try{localStorage.setItem('uaTest:'+uaTarget.url,JSON.stringify({idx:uaTarget.idx,name:uaTarget.name,url:uaTarget.url,results:uaResults,at:Date.now()}))}catch(e){}
+}
+function restoreUaResults(){
+  if(!uaResults.length){
+    try{const d=JSON.parse(localStorage.getItem('uaTest:'+uaTarget.url)||'null');
+      if(d&&d.url===uaTarget.url&&Array.isArray(d.results))uaResults=d.results;}catch(e){}
+  }
+  renderUaResults();
+}
+function renderUaResults(){
+  if(!uaResults.length){$('uaresults').innerHTML='';return}
+  $('uastatus').textContent='测完 '+uaResults.length+' 个，按稳和快排行（能放的在前）· 结果已保存，试播返回还在';
+  $('uaresults').innerHTML=uaResults.map((r,i)=>
+      '<div class="ua-result"><div class="row">'+
+        '<span class="rank '+(r.ok?'ok':'err')+'">'+(i+1)+'. '+(r.ok?'能放':'不能放')+'</span>'+
+        '<span class="muted" style="font-size:13px">列表 '+esc(r.status||r.error||'-')+
+          ' · 分片 '+esc(r.seg_status||'-')+' · '+esc(r.ms)+'ms</span></div>'+
+        '<code>'+esc(r.ua)+'</code>'+
+        '<div class="row">'+
+          '<button class="small primary" data-setua="channel" data-ua="'+esc(r.ua)+'">设为本台推荐</button>'+
+          '<button class="small" data-setua="global" data-ua="'+esc(r.ua)+'">设为全局推荐</button>'+
+          '<button class="small" data-setua="play" data-ua="'+esc(r.ua)+'">用这个 UA 试播</button>'+
+        '</div></div>').join('');
+}
 async function openUa(idx,name,url,btn){
+  if(uaTarget.url!==url)uaResults=[];
   uaTarget={idx,name,url};
   $('uaurl').textContent=name+' · '+url;
-  $('uaresults').innerHTML='';$('uastatus').textContent='';
+  restoreUaResults();
   const done=busy(btn,'加载中…');
   try{
     if(!uaLib.length){
@@ -949,20 +978,10 @@ $('runUaBtn').addEventListener('click',async e=>{
   try{
     const d=await api('/admin/api/ua-test',{method:'POST',
       body:JSON.stringify({url:uaTarget.url,uas})},180000);
-    const results=d.results||[];
-    $('uastatus').textContent=results.length
-      ?('测完 '+results.length+' 个，按稳和快排行（能放的在前）'):'测完了，但服务器没返回结果';
-    $('uaresults').innerHTML=results.map((r,i)=>
-      '<div class="ua-result"><div class="row">'+
-        '<span class="rank '+(r.ok?'ok':'err')+'">'+(i+1)+'. '+(r.ok?'能放':'不能放')+'</span>'+
-        '<span class="muted" style="font-size:13px">列表 '+esc(r.status||r.error||'-')+
-          ' · 分片 '+esc(r.seg_status||'-')+' · '+esc(r.ms)+'ms</span></div>'+
-        '<code>'+esc(r.ua)+'</code>'+
-        '<div class="row">'+
-          '<button class="small primary" data-setua="channel" data-ua="'+esc(r.ua)+'">设为本台推荐</button>'+
-          '<button class="small" data-setua="global" data-ua="'+esc(r.ua)+'">设为全局推荐</button>'+
-          '<button class="small" data-setua="play" data-ua="'+esc(r.ua)+'">用这个 UA 试播</button>'+
-        '</div></div>').join('');
+    uaResults=d.results||[];
+    saveUaResults();
+    if(uaResults.length)renderUaResults();
+    else{$('uastatus').textContent='测完了，但服务器没返回结果';$('uaresults').innerHTML=''}
   }catch(err){
     $('uastatus').textContent='';
     toast('测 UA 失败：'+err.message,true);
@@ -974,6 +993,7 @@ $('uaresults').addEventListener('click',async e=>{
   if(!btn)return;
   const ua=btn.dataset.ua;
   if(btn.dataset.setua==='play'){
+    returnToUa=true;
     closeModal('uaModal');
     $('playua').value=ua;
     playUrl(uaTarget.idx,uaTarget.name,uaTarget.url);
