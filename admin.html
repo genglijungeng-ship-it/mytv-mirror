@@ -120,7 +120,7 @@ main{max-width:1120px;margin:auto;padding:18px 16px 40px}
 .sheet .desc{color:var(--muted);font-size:14px;margin:8px 0 0;word-break:break-all;white-space:pre-line}
 .field{margin-top:14px}
 .field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px}
-.field input{width:100%}
+.field input,.field select{width:100%}
 .form-err{color:var(--bad);font-size:14px;min-height:21px;margin:10px 0 0}
 .sheet-actions{display:flex;gap:9px;margin-top:14px}
 .sheet-actions button{flex:1;padding:11px}
@@ -206,13 +206,16 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
       <input id="q" class="search" placeholder="搜台名、编号或源地址，回车搜索">
       <select id="groupSel"><option value="">全部分组</option></select>
       <button id="renameGroupBtn" class="small" type="button" style="display:none">改分组名</button>
+      <button id="mergeGroupBtn" class="small" type="button" style="display:none">合并到别的分组</button>
       <button id="delGroupBtn" class="small danger" type="button" style="display:none">删除此分组</button>
       <button id="searchBtn" class="primary" type="button">搜索</button>
       <button id="createBtn" type="button">＋新建台</button>
       <button id="webSearchBtn" class="primary" type="button">全网搜源</button>
       <button id="mergeBtn" type="button">合并勾选台</button>
+      <button id="moveBtn" type="button">勾选台移分组</button>
     </div>
-    <div class="merge-hint">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份</div>
+    <div class="merge-hint">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份<br>
+    把整组合并到别的分组：①上方分组下拉选一个分组（如「央视付费频道」）②点「合并到别的分组」③选目标分组确认 → 整组台移入目标分组、源保留，目标组已有同名台自动合并源。只移几个台：勾选台后点「勾选台移分组」选目标分组（·影视副本跟着一起移）</div>
     <div class="row" style="margin-top:10px">
       <span id="selinfo">未勾选台</span>
       <button id="clearSelBtn" class="small" type="button" style="display:none">清空勾选</button>
@@ -266,6 +269,10 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <button id="playBtn" class="primary" type="button">用这个 UA 播放</button>
   </div>
   <video id="video" controls autoplay playsinline></video>
+  <div id="probeBox" style="display:none;margin-top:10px">
+    <div id="probeMsg" class="muted" style="font-size:14px"></div>
+    <img id="probeFrame" alt="服务端抽帧预览" style="display:none;max-width:100%;border-radius:10px;margin-top:8px">
+  </div>
   <div class="row">
     <button id="addPlayedBtn" class="success" type="button">好使，添加进台（源+UA一起存）</button>
     <button id="createPlayedBtn" type="button">新建台添加</button>
@@ -495,16 +502,19 @@ function openForm(cfg){
     '<div class="field"><label for="ff-'+esc(f.key)+'">'+esc(f.label)+'</label>'+
     (f.type==='textarea'
       ?'<textarea id="ff-'+esc(f.key)+'" rows="3" placeholder="'+esc(f.placeholder||'')+'">'+esc(f.value||'')+'</textarea>'
+      :f.type==='select'
+      ?'<select id="ff-'+esc(f.key)+'">'+(f.options||[]).map(o=>
+          '<option value="'+esc(o.value)+'"'+(o.value===f.value?' selected':'')+'>'+esc(o.label)+'</option>').join('')+'</select>'
       :'<input id="ff-'+esc(f.key)+'" type="text" value="'+esc(f.value||'')+'" placeholder="'+esc(f.placeholder||'')+'">')+
     '</div>').join('');
   formSubmitFn=cfg.onSubmit;
   openModal('formModal');
-  const first=$('formFields').querySelector('input,textarea');
+  const first=$('formFields').querySelector('input,textarea,select');
   if(first){first.focus();if(first.select)first.select()}
 }
 function formValues(){
   const v={};
-  $('formFields').querySelectorAll('input,textarea').forEach(el=>{v[el.id.slice(3)]=el.value.trim()});
+  $('formFields').querySelectorAll('input,textarea,select').forEach(el=>{v[el.id.slice(3)]=el.value.trim()});
   return v;
 }
 $('formCancel').addEventListener('click',()=>closeModal('formModal'));
@@ -562,7 +572,7 @@ async function loadStats(){
     o.value=k;o.textContent=k+' ('+s.groups[k]+')';g.appendChild(o);
   }
   g.value=cur;
-  $('delGroupBtn').style.display=g.value?'':'none';$('renameGroupBtn').style.display=g.value?'':'none';
+  $('delGroupBtn').style.display=g.value?'':'none';$('renameGroupBtn').style.display=g.value?'':'none';$('mergeGroupBtn').style.display=g.value?'':'none';
 }
 function delGroup(){
   const g=$('groupSel').value;
@@ -598,12 +608,69 @@ function renameGroup(){
       if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
       toast('分组已改名，播单生效');
       await loadStats();$('groupSel').value=v.name;
-      $('delGroupBtn').style.display='';$('renameGroupBtn').style.display='';
+      $('delGroupBtn').style.display='';$('renameGroupBtn').style.display='';$('mergeGroupBtn').style.display='';
       page=1;await load();
     }
   });
 }
 $('renameGroupBtn').addEventListener('click',renameGroup);
+
+/* 整组合并到别的分组 / 勾选台批量移分组 */
+function targetGroupFields(exclude){
+  const opts=Object.keys(groupCounts).filter(k=>k&&k!==exclude)
+    .map(k=>({value:k,label:k+' ('+groupCounts[k]+' 个台)'}));
+  return [
+    {key:'target',label:'目标分组（选已有分组）',type:'select',options:opts},
+    {key:'newGroup',label:'或新建分组（填了就用这个名，不用上面的）',placeholder:'输入新分组名，可留空'}
+  ];
+}
+async function afterMoveGroup(target,affected){
+  selection=[];selInfo();
+  toast('已移入「'+target+'」处理 '+affected+' 条，播单生效');
+  await loadStats();$('groupSel').value=target;
+  $('delGroupBtn').style.display='';$('renameGroupBtn').style.display='';$('mergeGroupBtn').style.display='';
+  page=1;await load();
+}
+function mergeGroup(){
+  const g=$('groupSel').value;
+  if(!g)return toast('先在上方分组下拉选一个分组',true);
+  openForm({
+    title:'把「'+g+'」合并到别的分组',
+    desc:'整组 '+(groupCounts[g]||0)+' 个台移入目标分组，源全部保留；目标组已有同名台时源去重合并、重复条目删除。改动前自动备份，播单立刻生效。',
+    submitLabel:'确认合并',
+    fields:targetGroupFields(g),
+    onSubmit:async(v,err)=>{
+      const target=v.newGroup||v.target;
+      if(!target){err('先选目标分组');return true}
+      if(target===g){err('目标分组和原分组一样');return true}
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'merge_group',group:g,name:target})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      await afterMoveGroup(target,d.affected);
+    }
+  });
+}
+$('mergeGroupBtn').addEventListener('click',mergeGroup);
+function moveChannels(){
+  if(!selection.length)return toast('先勾选要移的台',true);
+  const names=selection.map(s=>s.name).join('、');
+  openForm({
+    title:'勾选台移分组',
+    desc:'已勾 '+selection.length+' 台：'+names+'\n移入目标分组，源保留，·影视副本跟着一起移；目标组已有同名台时源去重合并。改动前自动备份。',
+    submitLabel:'确认移动',
+    fields:targetGroupFields(''),
+    onSubmit:async(v,err)=>{
+      const target=v.newGroup||v.target;
+      if(!target){err('先选目标分组');return true}
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'move_channels',name:target,
+          merge_idxs:selection.map(s=>s.idx)})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      await afterMoveGroup(target,d.affected);
+    }
+  });
+}
+$('moveBtn').addEventListener('click',moveChannels);
 
 async function show(){
   $('loginView').style.display='none';$('appView').style.display='block';
@@ -684,7 +751,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){clearTimeout(searchTim
 $('q').addEventListener('input',()=>{
   clearTimeout(searchTimer);searchTimer=setTimeout(searchNow,450);
 });
-$('groupSel').addEventListener('change',()=>{$('delGroupBtn').style.display=$('groupSel').value?'':'none';$('renameGroupBtn').style.display=$('groupSel').value?'':'none';searchNow()});
+$('groupSel').addEventListener('change',()=>{$('delGroupBtn').style.display=$('groupSel').value?'':'none';$('renameGroupBtn').style.display=$('groupSel').value?'':'none';$('mergeGroupBtn').style.display=$('groupSel').value?'':'none';searchNow()});
 $('prevBtn').addEventListener('click',()=>{if(page>1){page--;load();scrollTo({top:0,behavior:'smooth'})}});
 $('nextBtn').addEventListener('click',()=>{if(page<totalPages){page++;load();scrollTo({top:0,behavior:'smooth'})}});
 
@@ -696,6 +763,7 @@ function selInfo(){
     :'未勾选台';
   $('clearSelBtn').style.display=selection.length?'':'none';
   $('mergeBtn').textContent=selection.length>=2?('合并勾选台（'+selection.length+'）'):'合并勾选台';
+  $('moveBtn').textContent=selection.length?('勾选台移分组（'+selection.length+'）'):'勾选台移分组';
 }
 $('clearSelBtn').addEventListener('click',()=>{
   selection=[];selInfo();
@@ -906,6 +974,28 @@ function playUrl(idx,name,url){
 function setPlayStatus(msg,bad){
   const el=$('pstatus');el.textContent=msg;el.className=bad?'err':'muted';
 }
+let probeSeq=0;
+async function probePreview(url,ua){
+  const seq=++probeSeq;
+  const box=$('probeBox'),msg=$('probeMsg'),img=$('probeFrame');
+  box.style.display='block';img.style.display='none';img.removeAttribute('src');
+  msg.textContent='服务端检测编码并抽帧中…（黑屏时看这里结论）';
+  try{
+    const d=await api('/admin/api/probe-preview',{method:'POST',
+      body:JSON.stringify({url,ua})},60000);
+    if(seq!==probeSeq)return;
+    const meta=[d.video_codec?('视频 '+d.video_codec):'',
+      d.width?(d.width+'x'+d.height):'',
+      d.audio_codec?('音频 '+d.audio_codec):'',
+      d.segment_sizes?('分片 '+d.segment_sizes.join('/')+' 字节'):''].filter(Boolean).join(' · ');
+    msg.textContent=(d.message||'检测完成')+(meta?'（'+meta+'）':'');
+    msg.className=(d.verdict==='h264_ok'||d.verdict==='ok')?'muted':'err';
+    if(d.frame_data_url){img.src=d.frame_data_url;img.style.display='block'}
+  }catch(e){
+    if(seq!==probeSeq)return;
+    msg.textContent='编码检测失败：'+e.message;msg.className='err';
+  }
+}
 function startPlay(){
   if(!playTarget.url){setPlayStatus('没有可播放的源地址',true);return}
   const ua=$('playua').value.trim()||'OKhttp/1.31';
@@ -915,22 +1005,25 @@ function startPlay(){
   const done=busy($('playBtn'),'加载中…');
   setPlayStatus('用 UA「'+ua+'」加载中…');
   const v=$('video');closeHls();
+  probePreview(playTarget.url,ua);
   let settled=false;
-  const ok=()=>{if(!settled){settled=true;done();setPlayStatus('正在播放 · UA「'+ua+'」。好使就点下面「好使，添加进台」。')}};
+  const ok=()=>{if(v.videoWidth>0&&!settled){settled=true;done();setPlayStatus('正在播放 · UA「'+ua+'」· '+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}};
   const fail=m=>{if(!settled){settled=true;done();setPlayStatus('播不了：'+m+'。可换个 UA 再试，或关掉后点「测UA」看排行。',true)}};
   v.onerror=()=>fail('浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）');
   v.onplaying=ok;
   if(window.Hls&&Hls.isSupported()){
     hls=new Hls();
     hls.loadSource(u);hls.attachMedia(v);
-    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});ok()});
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});setPlayStatus('列表已加载，等画面…黑屏看下方编码检测结论。')});
     hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)fail(d.type+' / '+d.details)});
   }else{
     v.src=u;
     const p=v.play();
-    if(p&&p.then)p.then(ok).catch(e=>fail(e.message));
+    if(p&&p.then)p.then(()=>setTimeout(ok,300)).catch(e=>fail(e.message));
   }
-  setTimeout(()=>{if(!settled){done();setPlayStatus('还在加载（已等 15 秒）…源可能很慢，可换个 UA 再试，或先点「测UA」。',true)}},15000);
+  setTimeout(()=>{if(!settled){done();
+    if(v.videoWidth>0)ok();
+    else setPlayStatus('有时间没画面（黑屏）：看下方服务端编码/抽帧结论。HEVC 浏览器不支持、空包假源换源；H.264 有抽帧则等一会儿或换 UA。',true)}},12000);
 }
 $('addPlayedBtn').addEventListener('click',async e=>{
   if(!playTarget.idx){toast('当前没有对应台，用「新建台添加」',true);return}
