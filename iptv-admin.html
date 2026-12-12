@@ -435,9 +435,10 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
 
 <div id="searchModal" class="modal-backdrop"><div class="modal wide">
   <div class="modal-head"><h2>全网搜源</h2><span class="spacer"></span><button class="btn" onclick="closeModal('searchModal')">关闭</button></div>
-  <div class="small">输入台名，TG/库内已采集 + GitHub 公开播单 + 搜索引擎一起搜，不翻墙直接出链接。点播放试播，关播放器回来结果还在。</div>
+  <div class="small">输入台名，TG/库内已采集 + GitHub 公开播单 + 搜索引擎一起搜（找地址在服务端）；试播/直连测走你浏览器网络（不翻墙=家里网，翻墙=节点网）。点播放试播，关播放器回来结果还在。</div>
   <div class="row" style="margin:14px 0"><input id="searchQ" placeholder="台名，如 湖南卫视" style="flex:1;min-width:200px" onkeydown="if(event.key==='Enter')runWebSearch()">
-  <button class="btn black" onclick="runWebSearch()">搜源</button></div>
+  <button class="btn black" onclick="runWebSearch()">搜源</button>
+  <button class="btn" onclick="directTestAllSearch(this)">全部直连测（我家网）</button></div>
   <div id="searchInfo" class="small"></div>
   <div id="searchResults" style="margin-top:10px"></div>
 </div></div>
@@ -445,7 +446,11 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
 <div id="playerModal" class="modal-backdrop"><div class="player-modal">
   <div class="modal-head"><h2 id="playerTitle"></h2><span class="spacer"></span>
     <button class="btn" onclick="openPlayerWindow()">新窗口打开</button><button class="btn" onclick="closePlayer()">关闭</button></div>
-  <div class="row" style="margin-bottom:12px"><span class="small">UA：</span>
+  <div class="row" style="margin-bottom:8px"><span class="small">试播网络：</span>
+    <button class="btn small playmode black" data-mode="direct" onclick="setPlayMode('direct');startPlayback()">直连（我家网/我翻墙的网）</button>
+    <button class="btn small playmode" data-mode="proxy" onclick="setPlayMode('proxy');startPlayback()">德国代理（可选 UA）</button>
+    <span class="small">默认直连；浏览器不让改 UA，直连用浏览器 UA，选 UA 测切德国代理</span></div>
+  <div class="row" style="margin-bottom:12px"><span class="small">UA（德国代理时生效）：</span>
     <button class="btn small ua-preset" data-ua="OKhttp/1.31" onclick="setPlayerUa('OKhttp/1.31');startPlayback()">OKhttp/1.31</button>
     <button class="btn small ua-preset" data-ua="Mozilla/5.0" onclick="setPlayerUa('Mozilla/5.0');startPlayback()">Mozilla/5.0</button>
     <button class="btn small ua-preset" data-ua="SYTV/1.6" onclick="setPlayerUa('SYTV/1.6');startPlayback()">SYTV/1.6</button>
@@ -453,7 +458,8 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
     <datalist id="uaLibList"></datalist>
     <button class="btn small black" onclick="startPlayback()">用这个 UA 播放</button>
     <button class="btn small" onclick="addCustomUa()">存入 UA 库</button>
-    <button class="btn small" onclick="runUaTest()">测 UA 排行</button></div>
+    <button class="btn small green" onclick="runDirectTest(this)">国内直连测（我家网）</button>
+    <button class="btn small" onclick="runUaTest()">德国测 UA 排行</button></div>
   <video id="video" controls autoplay muted playsinline></video>
   <div class="row" style="margin-top:14px"><span id="playerUrl" class="small" style="flex:1;word-break:break-all"></span><button class="btn small" onclick="copyText(playerState.url)">复制直链</button></div>
   <p id="playerError" class="error"></p>
@@ -925,6 +931,50 @@ async function restartService(){
     setTimeout(async()=>{try{await api('/api/stats');toast('服务已恢复');await loadAll()}catch(e){toast('还在重启，等几秒再刷新',false)}btn.disabled=false;btn.textContent='重启服务'},4500);
   }catch(e){btn.disabled=false;btn.textContent='重启服务';toast(e.message,false)}
 }
+
+/* ---------- 国内直连测试（走用户浏览器网络：不翻墙=家里网，翻墙=节点网） ---------- */
+async function directTest(url,timeoutMs){
+  timeoutMs=timeoutMs||8000;
+  const t0=Date.now();
+  if(location.protocol==='https:'&&/^http:\/\//i.test(url))
+    return {ok:false,kind:'mixed',ms:0,detail:'http 源被浏览器混合内容拦截（后台页是 https），浏览器直连测不了；盒子/My TV 不受此限，可添加后盒子试，或点德国代理试播看画面'};
+  const timedFetch=async(u,opts)=>{
+    const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),timeoutMs);
+    try{return await fetch(u,Object.assign({cache:'no-store',redirect:'follow',signal:ctl.signal},opts||{}))}
+    finally{clearTimeout(tm)}};
+  try{
+    const r=await timedFetch(url,{mode:'cors'});
+    const ms=Date.now()-t0;
+    if(!r.ok)return {ok:false,kind:'http',ms,status:r.status,detail:'你家网直连返回 HTTP '+r.status};
+    const txt=await r.text();
+    if(!/\.m3u8(\?|$)/i.test(url)&&txt.indexOf('#EXTM3U')<0)
+      return {ok:true,kind:'ok',ms,status:r.status,detail:'你家网直连通（HTTP '+r.status+'，'+ms+'ms）'};
+    const lines=txt.split(/\r?\n/).map(x=>x.trim()).filter(x=>x&&x[0]!=='#');
+    if(!lines.length)return {ok:false,kind:'empty',ms,status:r.status,detail:'列表能拉但没有分片，假源/空源'};
+    let seg=lines[lines.length-1];
+    try{seg=new URL(seg,r.url||url).href}catch(e){}
+    if(location.protocol==='https:'&&/^http:\/\//i.test(seg))
+      return {ok:false,kind:'mixed',ms,status:r.status,detail:'列表通但分片是 http，浏览器混合内容拦截；盒子可试'};
+    try{
+      const sr=await timedFetch(seg,{mode:'cors',headers:{Range:'bytes=0-8191'}});
+      const sms=Date.now()-t0;
+      if(sr.ok||sr.status===206)return {ok:true,kind:'ok',ms:sms,status:r.status,detail:'你家网直连能放：列表+分片都通（'+sms+'ms）'};
+      return {ok:false,kind:'http',ms:sms,status:sr.status,detail:'列表通，分片 HTTP '+sr.status};
+    }catch(e){
+      return {ok:false,kind:'cors',ms:Date.now()-t0,status:r.status,detail:'列表通，分片被跨域(CORS)拦或拉不动；浏览器播不了不等于盒子播不了'};
+    }
+  }catch(e){
+    if(e&&e.name==='AbortError')return {ok:false,kind:'timeout',ms:Date.now()-t0,detail:'你家网直连超时（'+timeoutMs/1000+'秒没响应），源慢/不通/需翻墙'};
+    try{
+      await timedFetch(url,{mode:'no-cors'});
+      return {ok:false,kind:'cors',ms:Date.now()-t0,detail:'你家网能连上源，但源没开跨域(CORS)，浏览器读不了也播不了；盒子/My TV 不受 CORS 限，可能能放，添加后盒子试'};
+    }catch(e2){
+      return {ok:false,kind:'net',ms:Date.now()-t0,detail:'你家网直连不通（连不上/被拦/需翻墙）'};
+    }
+  }
+}
+function directLabel(r){return (r.ok?'✅ 直连能放 · ':'❌ ')+r.detail}
+
 // ---------- 全网搜源 / UA 优选 / 合并重复台（与直播源后台对齐） ----------
 let uaLib = [], uaResults = [], searchResults = [], searchExisting = null;
 const UA_PRESETS = ['OKhttp/1.31', 'Mozilla/5.0', 'SYTV/1.6'];
@@ -939,6 +989,14 @@ function setPlayerUa(ua){
   playerState.ua=ua;$('playerUa').value=ua;
   document.querySelectorAll('.ua-preset').forEach(b=>b.classList.toggle('black',b.dataset.ua===ua));
 }
+let playMode='direct';
+function setPlayMode(m){playMode=m;document.querySelectorAll('.playmode').forEach(b=>b.classList.toggle('black',b.dataset.mode===m))}
+async function runDirectTest(btn){
+  if(btn){btn.disabled=true;btn.textContent='直连测中…'}
+  $('uaStatus').textContent='走你浏览器网络直连测中…';
+  try{const r=await directTest(playerState.url);$('uaStatus').textContent=directLabel(r)}
+  finally{if(btn){btn.disabled=false;btn.textContent='国内直连测（我家网）'}}
+}
 function proxyUrl(url,ua){
   return API+'/api/proxy?token='+encodeURIComponent(token)
     +'&ua='+encodeURIComponent(ua||playerState.ua||globalUa())
@@ -946,11 +1004,11 @@ function proxyUrl(url,ua){
 }
 function startPlayback(){
   const url=playerState.url, ua=($('playerUa').value||'').trim()||globalUa();
-  playerState.ua=ua;playerState.proxied=proxyUrl(url,ua);
+  playerState.ua=ua;playerState.proxied=playMode==='direct'?url:proxyUrl(url,ua);
   document.querySelectorAll('.ua-preset').forEach(b=>b.classList.toggle('black',b.dataset.ua===ua));
-  $('playerError').textContent='加载中…（服务器拉流，慢的话等十几秒）';
+  $('playerError').textContent=playMode==='direct'?'直连加载中（走你浏览器网络，浏览器 UA）…':'德国代理加载中（服务器拉流，慢的话等十几秒）…';
   const v=$('video');stopHls();
-  v.onerror=()=>$('playerError').textContent='播不了：浏览器加载失败，源可能失效或格式不支持，可换个 UA 或测 UA 排行';
+  v.onerror=()=>$('playerError').textContent=playMode==='direct'?'直连播不了：可能是跨域(CORS)/http混合内容/需翻墙/源失效，盒子不一定播不了；可切「德国代理」看画面，或添加后盒子试':'播不了：浏览器加载失败，源可能失效或格式不支持，可换个 UA 或德国测 UA 排行';
   if(window.Hls&&Hls.isSupported()&&/\.m3u8(\?|$)/i.test(url)){
     hls=new Hls({manifestLoadingTimeOut:60000,manifestLoadingMaxRetry:3,
       levelLoadingTimeOut:60000,levelLoadingMaxRetry:3,
@@ -958,14 +1016,14 @@ function startPlayback(){
       manifestLoadingRetryDelay:1500,levelLoadingRetryDelay:1500,
       fragLoadingRetryDelay:1000});
     hls.loadSource(playerState.proxied);hls.attachMedia(v);
-    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});$('playerError').textContent='正在播放 · UA「'+ua+'」，好使就点下面「好使，添加进台」。'});
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});$('playerError').textContent=(playMode==='direct'?'直连正在播放（你家网），好使就点下面「好使，添加进台」。':'德国代理正在播放 · UA「'+ua+'」，好使就点下面「好使，添加进台」。')});
     hls.on(Hls.Events.ERROR,(e,d)=>{
       if(!d.fatal)return;
-      if(d.type===Hls.ErrorTypes.NETWORK_ERROR){$('playerError').textContent='网络慢/源拉取失败（'+d.details+'），自动重试中… B站/虎牙/央视PLTV等国内源德国代理可能拉不动，盒子直连不一定坏，可测 UA 或换源';hls.startLoad()}
+      if(d.type===Hls.ErrorTypes.NETWORK_ERROR){$('playerError').textContent=playMode==='direct'?('直连拉取失败（'+d.details+'）：可能是 CORS/http混合内容/需翻墙，盒子不一定播不了，可切德国代理看画面或添加后盒子试'):('网络慢/源拉取失败（'+d.details+'），自动重试中… 国内源德国代理可能拉不动，盒子直连不一定坏');if(playMode!=='direct')hls.startLoad()}
       else if(d.type===Hls.ErrorTypes.MEDIA_ERROR){$('playerError').textContent='解码问题（'+d.details+'），尝试恢复…';hls.recoverMediaError()}
       else $('playerError').textContent='播不了：'+d.type+' / '+d.details+'，可换个 UA 试试';
     });
-  }else{v.src=playerState.proxied;v.play().then(()=>$('playerError').textContent='正在播放 · UA「'+ua+'」').catch(e=>$('playerError').textContent='播不了：'+e.message)}
+  }else{v.src=playerState.proxied;v.play().then(()=>$('playerError').textContent=playMode==='direct'?'直连正在播放（你家网）':'德国代理正在播放 · UA「'+ua+'」').catch(e=>$('playerError').textContent='播不了：'+e.message)}
 }
 function saveUaResults(){
   try{localStorage.setItem('iptvUaTest:'+playerState.url,
@@ -1001,7 +1059,7 @@ async function runUaTest(){
   await loadUaLib();
   const custom=JSON.parse(localStorage.getItem('iptvCustomUas')||'[]');
   const uas=[...new Set([...(uaLib.length?uaLib:UA_PRESETS),...custom])].slice(0,50);
-  $('uaStatus').textContent='并发测 UA 中（'+uas.length+' 个，测完一个先出一个）…';
+  $('uaStatus').textContent='德国服务器并发测 UA 中（不是你家网，'+uas.length+' 个，测完一个先出一个）…';
   $('uaResults').innerHTML='';uaResults=[];
   try{
     const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),20000);
@@ -1079,6 +1137,8 @@ function renderSearchResults(){
     <span style="min-width:90px">${esc(r.name)}</span><code>${esc(r.url)}</code>
     ${r.in_library?'<span class="badge green">已在库</span>':''}
     <button class="btn small" onclick="copyText(searchResults[${i}].url)">复制</button>
+    <button class="btn small" onclick="directTestSearch(${i})">直连测</button>
+    <span class="small" id="searchdirect-${i}"></span>
     <button class="btn small green" onclick="playSearch(${i})">▶ 播放</button>
     <button class="btn small" onclick="uaSearch(${i})">测 UA</button>
     <button class="btn small black" onclick="addSearch(${i})">${searchExisting?'添加进台':'新建台添加'}</button>
@@ -1089,6 +1149,23 @@ function playSearch(i){
   playUrl(r.name,r.url,{idx:searchExisting?searchExisting.idx:0,title:r.name});
 }
 function uaSearch(i){playSearch(i);runUaTest()}
+async function directTestSearch(i){
+  const el=$('searchdirect-'+i);if(el)el.textContent='直连测中…';
+  const d=await directTest(searchResults[i].url);
+  if(el)el.textContent=directLabel(d);return d;
+}
+async function directTestAllSearch(btn){
+  if(!searchResults.length)return toast('先搜源',false);
+  if(btn){btn.disabled=true;btn.textContent='直连测中…'}
+  let next=0,okc=0;
+  const worker=async()=>{while(next<searchResults.length){const i=next++;
+    const el=$('searchdirect-'+i);if(el)el.textContent='直连测中…';
+    const d=await directTest(searchResults[i].url,6000);
+    if(d.ok)okc++;if(el)el.textContent=directLabel(d);}};
+  try{await Promise.all([worker(),worker(),worker(),worker(),worker()]);
+    $('searchInfo').textContent='直连测完（你家网）：'+okc+' / '+searchResults.length+' 条能放';}
+  finally{if(btn){btn.disabled=false;btn.textContent='全部直连测（我家网）'}}
+}
 async function addSearch(i){
   const r=searchResults[i];
   try{
