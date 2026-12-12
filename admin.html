@@ -205,6 +205,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
     <div class="row">
       <input id="q" class="search" placeholder="搜台名、编号或源地址，回车搜索">
       <select id="groupSel"><option value="">全部分组</option></select>
+      <button id="renameGroupBtn" class="small" type="button" style="display:none">改分组名</button>
       <button id="delGroupBtn" class="small danger" type="button" style="display:none">删除此分组</button>
       <button id="searchBtn" class="primary" type="button">搜索</button>
       <button id="createBtn" type="button">＋新建台</button>
@@ -561,7 +562,7 @@ async function loadStats(){
     o.value=k;o.textContent=k+' ('+s.groups[k]+')';g.appendChild(o);
   }
   g.value=cur;
-  $('delGroupBtn').style.display=g.value?'':'none';
+  $('delGroupBtn').style.display=g.value?'':'none';$('renameGroupBtn').style.display=g.value?'':'none';
 }
 function delGroup(){
   const g=$('groupSel').value;
@@ -583,6 +584,27 @@ function delGroup(){
   });
 }
 $('delGroupBtn').addEventListener('click',delGroup);
+function renameGroup(){
+  const g=$('groupSel').value;
+  if(!g)return toast('先选一个分组',true);
+  openForm({
+    title:'改分组名',desc:'当前分组：'+g+'（'+(groupCounts[g]||0)+' 个台），改完播单分组同步。',submitLabel:'确认改名',
+    fields:[{key:'name',label:'新分组名',value:g,placeholder:'输入新分组名'}],
+    onSubmit:async(v,err)=>{
+      if(!v.name){err('分组名不能为空');return true}
+      if(v.name===g){err('新分组名和原来一样');return true}
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'rename_group',group:g,name:v.name})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      toast('分组已改名，播单生效');
+      await loadStats();$('groupSel').value=v.name;
+      $('delGroupBtn').style.display='';$('renameGroupBtn').style.display='';
+      page=1;await load();
+    }
+  });
+}
+$('renameGroupBtn').addEventListener('click',renameGroup);
+
 async function show(){
   $('loginView').style.display='none';$('appView').style.display='block';
   $('chgPwBtn').style.display='';$('logoutBtn').style.display='';
@@ -662,7 +684,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){clearTimeout(searchTim
 $('q').addEventListener('input',()=>{
   clearTimeout(searchTimer);searchTimer=setTimeout(searchNow,450);
 });
-$('groupSel').addEventListener('change',()=>{$('delGroupBtn').style.display=$('groupSel').value?'':'none';searchNow()});
+$('groupSel').addEventListener('change',()=>{$('delGroupBtn').style.display=$('groupSel').value?'':'none';$('renameGroupBtn').style.display=$('groupSel').value?'':'none';searchNow()});
 $('prevBtn').addEventListener('click',()=>{if(page>1){page--;load();scrollTo({top:0,behavior:'smooth'})}});
 $('nextBtn').addEventListener('click',()=>{if(page<totalPages){page++;load();scrollTo({top:0,behavior:'smooth'})}});
 
