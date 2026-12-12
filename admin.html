@@ -34,6 +34,7 @@ main{padding:12px 16px;max-width:1100px;margin:auto}
 <select id="group" onchange="page=1;load()"><option value="">全部分组</option></select>
 <button onclick="page=1;load()">搜索</button>
 <button onclick="createCh()">＋新建台</button>
+<button class="gray" onclick="openChgPw()">修改密码</button>
 <button class="gray" onclick="logout()">退出</button></div>
 <div id="stats"></div>
 <div style="color:#ffd60a;font-size:14px;margin-top:6px">合并重复台：①搜台名 ②勾选重复的台（第一个勾的为保留台）③点「合并勾选台」④确认保留台名 → 源去重并入、其余删除，改动前自动备份</div>
@@ -68,6 +69,18 @@ main{padding:12px 16px;max-width:1100px;margin:auto}
 <div id="ualist" style="margin:10px 0;max-height:32vh;overflow:auto"></div>
 <div class="row"><button onclick="runUaTest()">逐个测勾选的 UA</button><span id="uastatus" style="color:#aaa"></span></div>
 <div id="uaresults" style="margin-top:12px"></div></div></div>
+<div id="chgpw" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:11;padding:16px">
+<div style="max-width:380px;margin:12vh auto;background:#1c1c1e;border-radius:12px;padding:20px">
+<h2 style="margin:0 0 6px">设置 · 修改管理密码</h2>
+<p style="color:#aaa;font-size:14px;margin:0 0 12px">改完旧密码立刻失效，其他已登录设备也要用新密码重新登录。</p>
+<input id="oldpw" type="password" placeholder="旧密码" style="width:100%;box-sizing:border-box;margin:6px 0">
+<input id="newpw" type="password" placeholder="新密码（至少 6 位）" style="width:100%;box-sizing:border-box;margin:6px 0">
+<input id="newpw2" type="password" placeholder="再输一次新密码" style="width:100%;box-sizing:border-box;margin:6px 0"
+ onkeydown="if(event.key==='Enter')submitChgPw()">
+<p id="pwerr" style="color:#ff453a;min-height:20px;margin:6px 0"></p>
+<div class="row"><button onclick="submitChgPw()" style="flex:1">确认修改</button>
+<button class="gray" onclick="$('chgpw').style.display='none'">取消</button></div>
+</div></div>
 <div id="toast"></div>
 <script>
 const API=(location.hostname.includes('uber.space')?'':'https://us261123.uber.space');
@@ -80,6 +93,20 @@ async function login(){const r=await fetch(API+'/admin/api/login',{method:'POST'
  body:JSON.stringify({password:$('pw').value})});const d=await r.json();
  if(d.token){token=d.token;localStorage.setItem('relayAdminToken',token);show()}else $('lerr').textContent=d.error||'登录失败'}
 function logout(){token='';localStorage.removeItem('relayAdminToken');$('app').style.display='none';$('login').style.display='block'}
+function openChgPw(){$('oldpw').value=$('newpw').value=$('newpw2').value='';$('pwerr').textContent='';
+ $('chgpw').style.display='block';$('oldpw').focus()}
+async function submitChgPw(){const o=$('oldpw').value,n=$('newpw').value,n2=$('newpw2').value;
+ if(!o){$('pwerr').textContent='先输旧密码';return}
+ if(n.length<6){$('pwerr').textContent='新密码至少 6 位';return}
+ if(n!==n2){$('pwerr').textContent='两次新密码不一致';return}
+ if(n===o){$('pwerr').textContent='新密码不能和旧密码一样';return}
+ const r=await fetch(API+'/admin/api/change-password',{method:'POST',
+  headers:{'Authorization':'Bearer '+token,'Content-Type':'application/json'},
+  body:JSON.stringify({old_password:o,new_password:n,confirm:n2})});
+ const d=await r.json().catch(()=>({}));
+ if(r.ok&&d.token){token=d.token;localStorage.setItem('relayAdminToken',token);
+  $('chgpw').style.display='none';toast('密码已改，下次用新密码登录')}
+ else $('pwerr').textContent=d.error||'修改失败'}
 async function show(){$('login').style.display='none';$('app').style.display='block';
  const s=await api('/admin/api/stats');
  $('stats').textContent=`共 ${s.channels} 台 · ${s.sources} 个源 · 无源 ${s.sourceless} 台`+(s.global_ua?' · 全局推荐 UA：'+s.global_ua:'');
