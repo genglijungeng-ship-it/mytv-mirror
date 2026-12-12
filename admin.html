@@ -378,24 +378,38 @@ function busy(btn,label){
 
 /* ---------- API（超时 + 失败提示 + 401 退登录） ---------- */
 async function api(path,opt,timeoutMs){
-  opt=opt||{};timeoutMs=timeoutMs||25000;
-  const ctl=new AbortController();
-  const timer=setTimeout(()=>ctl.abort(),timeoutMs);
-  let r;
-  try{
-    r=await fetch(API+path,Object.assign({},opt,{
-      signal:ctl.signal,
-      headers:Object.assign({},opt.headers||{},{
-        'Authorization':'Bearer '+token,'Content-Type':'application/json'})
-    }));
-  }catch(e){
-    if(e&&e.name==='AbortError')throw new Error('请求超时（'+Math.round(timeoutMs/1000)+' 秒没响应），网络慢或服务重启中，等几秒再试');
-    throw new Error('连不上服务器（网络慢或服务重启中），等几秒再试；还不行用直达地址 us261123.uber.space/admin');
-  }finally{clearTimeout(timer)}
-  const d=await r.json().catch(()=>({}));
-  if(r.status===401){logout('登录已失效，请重新登录');throw new Error('登录已失效，请重新登录')}
-  if(!r.ok)throw new Error(d.error||d.msg||('请求失败 HTTP '+r.status));
-  return d;
+  opt=opt||{};
+  const isGet=!opt.method||opt.method==='GET';
+  timeoutMs=timeoutMs||(isGet?12000:25000);
+  const tries=isGet?3:1;
+  let lastErr=null;
+  for(let attempt=0;attempt<tries;attempt++){
+    if(attempt)await new Promise(r=>setTimeout(r,attempt*900));
+    const ctl=new AbortController();
+    const timer=setTimeout(()=>ctl.abort(),timeoutMs);
+    let r;
+    try{
+      r=await fetch(API+path,Object.assign({},opt,{
+        signal:ctl.signal,
+        headers:Object.assign({},opt.headers||{},{
+          'Authorization':'Bearer '+token,'Content-Type':'application/json'})
+      }));
+    }catch(e){
+      lastErr=new Error((e&&e.name==='AbortError')
+        ?'请求超时，网络慢或服务重启中，正在重试…'
+        :'连不上服务器，正在重试…');
+      continue;
+    }finally{clearTimeout(timer)}
+    const d=await r.json().catch(()=>({}));
+    if(r.status===401){logout('登录已失效，请重新登录');throw new Error('登录已失效，请重新登录')}
+    if(!r.ok){
+      lastErr=new Error(d.error||d.msg||('请求失败 HTTP '+r.status));
+      if([502,503,504].includes(r.status))continue;
+      throw lastErr;
+    }
+    return d;
+  }
+  throw new Error((lastErr?lastErr.message:'请求失败')+'；还不行用直达地址 us261123.uber.space/admin');
 }
 function opOk(d){return d&&d.msg==='ok'}
 async function doOp(payload,btn,okMsg){
@@ -416,25 +430,34 @@ async function login(){
   $('lerr').textContent='';
   if(!pw){$('lerr').textContent='先输入管理密码';$('pw').focus();return}
   const done=busy($('loginBtn'),'登录中…');
-  const ctl=new AbortController();
-  const timer=setTimeout(()=>ctl.abort(),20000);
   try{
-    const r=await fetch(API+'/admin/api/login',{method:'POST',
-      headers:{'Content-Type':'application/json'},signal:ctl.signal,
-      body:JSON.stringify({password:pw})});
-    const d=await r.json().catch(()=>({}));
+    let d=null,lastErr=null;
+    for(let attempt=0;attempt<3&&!d;attempt++){
+      if(attempt){$('lerr').textContent='连不上，正在重试（'+(attempt+1)+'/3）…';
+        await new Promise(r=>setTimeout(r,attempt*900))}
+      const ctl=new AbortController();
+      const timer=setTimeout(()=>ctl.abort(),12000);
+      try{
+        const r=await fetch(API+'/admin/api/login',{method:'POST',
+          headers:{'Content-Type':'application/json'},signal:ctl.signal,
+          body:JSON.stringify({password:pw})});
+        const dd=await r.json().catch(()=>({}));
+        if(dd.token||r.status===401)d=dd;
+        else lastErr=new Error('登录失败 HTTP '+r.status);
+      }catch(e){lastErr=e}
+      finally{clearTimeout(timer)}
+    }
+    if(!d)throw lastErr||new Error('连不上服务器');
     if(d.token){
       token=d.token;localStorage.setItem('relayAdminToken',token);
       $('pw').value='';toast('登录成功');
-      await show();
+      await show(d.bootstrap);
     }else{
       $('lerr').textContent=d.error||(r.status===401?'密码不对，再检查一下':'登录失败 HTTP '+r.status);
     }
   }catch(e){
-    $('lerr').textContent=(e&&e.name==='AbortError')
-      ?'登录超时（20 秒没响应），网络慢或服务重启中，等几秒再点登录'
-      :'连不上服务器（网络慢或服务重启中），等几秒再点登录；还不行用直达地址 us261123.uber.space/admin';
-  }finally{clearTimeout(timer);done()}
+    $('lerr').textContent='连不上服务器（已重试 3 次），等几秒再点登录；还不行用直达地址 us261123.uber.space/admin';
+  }finally{done()}
 }
 $('loginBtn').addEventListener('click',login);
 $('pw').addEventListener('keydown',e=>{if(e.key==='Enter')login()});
@@ -560,8 +583,8 @@ $('confirmOk').addEventListener('click',async()=>{
 
 /* ---------- 统计 / 分组 ---------- */
 let groupCounts={};
-async function loadStats(){
-  const s=await api('/admin/api/stats');
+async function loadStats(prefetched){
+  const s=prefetched||await api('/admin/api/stats');
   groupCounts=s.groups||{};
   $('statChannels').textContent=s.channels;
   $('statSources').textContent=s.sources;
@@ -674,11 +697,17 @@ function moveChannels(){
 }
 $('moveBtn').addEventListener('click',moveChannels);
 
-async function show(){
+async function show(boot){
   $('loginView').style.display='none';$('appView').style.display='block';
   $('chgPwBtn').style.display='';$('logoutBtn').style.display='';
-  try{await loadStats()}catch(e){if(token)toast('统计加载失败：'+e.message,true)}
-  await load();
+  if(boot&&boot.stats&&boot.channels){
+    await loadStats(boot.stats).catch(()=>{});
+    await load(boot.channels);
+    return;
+  }
+  await Promise.all([
+    loadStats().catch(e=>{if(token)toast('统计加载失败：'+e.message,true)}),
+    load()]);
 }
 
 /* ---------- 频道列表 ---------- */
@@ -687,12 +716,12 @@ function syncPager(){
   $('prevBtn').disabled=loadingList||page<=1;
   $('nextBtn').disabled=loadingList||page>=totalPages;
 }
-async function load(){
-  if(loadingList)return;
+async function load(prefetched){
+  if(loadingList&&!prefetched)return;
   loadingList=true;syncPager();
-  $('list').innerHTML='<div class="list-status"><span class="spinner"></span>加载频道中…</div>';
+  if(!prefetched)$('list').innerHTML='<div class="list-status"><span class="spinner"></span>加载频道中…</div>';
   try{
-    const d=await api('/admin/api/channels?q='+encodeURIComponent($('q').value.trim())+
+    const d=prefetched||await api('/admin/api/channels?q='+encodeURIComponent($('q').value.trim())+
       '&group='+encodeURIComponent($('groupSel').value)+'&page='+page+'&size='+PAGE_SIZE);
     totalCount=d.total||0;
     totalPages=Math.max(1,Math.ceil(totalCount/PAGE_SIZE));
