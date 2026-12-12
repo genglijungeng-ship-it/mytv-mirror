@@ -1102,7 +1102,17 @@ function playUrl(idx,name,url){
 function setPlayStatus(msg,bad){
   const el=$('pstatus');el.textContent=msg;el.className=bad?'err':'muted';
 }
-let probeSeq=0;
+let probeSeq=0,playSucceeded=false;
+function probePlayingOk(){
+  const v=$('video');
+  return playSucceeded||(v&&v.videoWidth>0);
+}
+function suppressProbeWarning(){
+  const msg=$('probeMsg');
+  if(!msg)return;
+  msg.textContent='试播已出画面，源好使；德国抽帧没抓到（加密/地域/分片问题）不用管，不用换源。';
+  msg.className='muted';
+}
 $('probeRetryBtn').addEventListener('click',()=>{
   probePreview(playTarget.url,$('playua').value.trim()||'OKhttp/1.31')});
 async function probePreview(url,ua,retry){
@@ -1111,9 +1121,10 @@ async function probePreview(url,ua,retry){
   box.style.display='block';img.style.display='none';img.removeAttribute('src');
   btn.style.display='none';msg.className='muted';
   const t0=Date.now();
-  const tick=()=>{if(seq===probeSeq)
+  const tick=()=>{if(seq===probeSeq){
+    if(probePlayingOk()){suppressProbeWarning();return}
     msg.textContent='德国服务器抽帧参考（不是你家网）检测中…已等 '+Math.round((Date.now()-t0)/1000)+
-      ' 秒（一般 15 秒内出图，超时会给结论）'};
+      ' 秒（一般 15 秒内出图，超时会给结论）'}};
   tick();const timer=setInterval(tick,1000);
   try{
     const d=await api('/admin/api/probe-preview',{method:'POST',
@@ -1127,18 +1138,24 @@ async function probePreview(url,ua,retry){
       d.width?(d.width+'x'+d.height):'',
       d.audio_codec?('音频 '+d.audio_codec):'',
       d.elapsed_ms?('检测 '+(d.elapsed_ms/1000).toFixed(1)+' 秒'+(d.cached?'·缓存':'')):''].filter(Boolean).join(' · ');
-    msg.textContent='德国抽帧参考：'+(d.message||'检测完成')+(meta?'（'+meta+'）':'');
-    msg.className=(d.verdict==='h264_ok'||d.verdict==='ok')?'muted':'err';
+    if(probePlayingOk()&&d.verdict!=='h264_ok'&&d.verdict!=='ok'){
+      suppressProbeWarning();
+    }else{
+      msg.textContent='德国抽帧参考：'+(d.message||'检测完成')+(meta?'（'+meta+'）':'');
+      msg.className=(d.verdict==='h264_ok'||d.verdict==='ok'||d.verdict==='encrypted')?'muted':'err';
+    }
     if(d.frame_data_url){img.src=d.frame_data_url;img.style.display='block'}
     btn.style.display='';
   }catch(e){
     clearInterval(timer);
     if(seq!==probeSeq)return;
+    if(probePlayingOk()){suppressProbeWarning();btn.style.display='';return}
     msg.textContent='德国抽帧参考超时/失败：'+e.message+'。点「重新检测」抓新分片再试。';
     msg.className='err';btn.style.display='';
   }
 }
 function startPlay(){
+  playSucceeded=false;
   if(!playTarget.url){setPlayStatus('没有可播放的源地址',true);return}
   const ua=$('playua').value.trim()||'OKhttp/1.31';
   $('playua').value=ua;syncPreset();
@@ -1150,14 +1167,17 @@ function startPlay(){
   const v=$('video');closeHls();
   probePreview(playTarget.url,ua);
   let settled=false;
-  const ok=()=>{if(v.videoWidth>0&&!settled){settled=true;done();setPlayStatus((playMode==='direct'?'直连正在播放（你家网）· ':'德国代理正在播放 · UA「'+ua+'」· ')+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}};
+  const ok=()=>{if(v.videoWidth>0){playSucceeded=true;
+    const pm=$('probeMsg');
+    if(pm&&(pm.className==='err'||/换源|没检测到|检测中/.test(pm.textContent)))suppressProbeWarning();
+    if(!settled){settled=true;done();setPlayStatus((playMode==='direct'?'直连正在播放（你家网）· ':'德国代理正在播放 · UA「'+ua+'」· ')+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}}};
   const fail=m=>{if(!settled){settled=true;done();setPlayStatus('播不了：'+m+(playMode==='direct'?'。直连失败可能是跨域(CORS)/http混合内容/需翻墙，盒子不一定播不了；可切上方「德国代理」看画面，或添加后盒子试。':'。可换个 UA 再试。'),true)}};
   v.onerror=()=>fail('浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）');
   v.onplaying=ok;
   if(window.Hls&&Hls.isSupported()){
     hls=new Hls();
     hls.loadSource(u);hls.attachMedia(v);
-    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});setPlayStatus('列表已加载，等画面…黑屏看下方编码检测结论。')});
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});if(!playSucceeded)setPlayStatus('列表已加载，等画面…黑屏看下方德国抽帧参考结论。')});
     hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)fail(d.type+' / '+d.details)});
   }else{
     v.src=u;
