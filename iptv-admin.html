@@ -243,6 +243,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
           </div>
           <div class="row"><span class="tool-label">组内频道</span><span class="small">排序：手动</span>
             <button id="batchBtn" class="btn small black" onclick="toggleBatch()">批量管理</button>
+            <button class="btn small black" onclick="autoDedupe(this)">一键识别重复台</button>
             <button class="btn small" onclick="clearOrder()">恢复默认排序</button>
           </div>
         </div>
@@ -254,6 +255,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
         <button class="btn small red" onclick="batch('batch_delete')">批量删除</button>
         <button class="btn small" onclick="checkSelected()">测活选中</button>
         <button class="btn small black" onclick="mergeSelected()">合并勾选台（第一个保留）</button>
+        <button class="btn small black" onclick="autoDedupe(this)">一键识别重复台</button>
         <button class="btn small" onclick="clearSelection()">清除选择</button>
       </div>
       <div id="channelGrid" class="channel-grid"></div>
@@ -1074,6 +1076,33 @@ async function mergeSelected(){
     selected.clear();updateSelection();
     sourceSummaryData=null;await loadStats();await loadChannels(page);await loadHidden();
   }catch(e){toast(e.message,false)}
+}
+
+async function autoDedupe(btn){
+  const idxs=[...selected];
+  const group=currentGroup||'';
+  if(!idxs.length&&!group)return toast('先勾选台，或先在左侧选一个分组',false);
+  await busy(btn,async()=>{
+    try{
+      const d=await post('/api/dedupe-preview',{idxs,group});
+      if(d.error)return toast(d.error,false);
+      if(!d.clusters||!d.clusters.length)
+        return toast('没识别到重复台（'+(d.scope||'')+'）');
+      const lines=d.clusters.slice(0,50).map(c=>
+        '保留「'+c.keep.name+'」'+(c.keep.group?'（'+c.keep.group+'）':'')+
+        ' ← 合并 '+c.drop.map(x=>'「'+x.name+'」'+(x.group?'（'+x.group+'）':'')).join('、')+
+        '，源 '+c.sources_before+'→'+c.sources_after);
+      if(d.clusters.length>50)lines.push('…还有 '+(d.clusters.length-50)+' 组');
+      if(!confirm('一键合并 '+d.total_clusters+' 组重复台？\n范围：'+d.scope+'\n'+
+        lines.join('\n')+'\n共删 '+d.total_drop+
+        ' 条重复台，源去重并入保留台，·影视副本同步。改动前自动备份。'))return;
+      const r=await post('/api/dedupe-merge',{idxs,group});
+      if(r.msg!=='ok')return toast('失败：'+(r.msg||'未知错误'),false);
+      toast('已合并 '+r.total_clusters+' 组重复台，删 '+r.total_drop+' 条');
+      selected.clear();updateSelection();
+      sourceSummaryData=null;await loadStats();await loadChannels(page);await loadHidden();
+    }catch(e){toast(e.message,false)}
+  });
 }
 
 if(token)init().catch(()=>showLogin());else showLogin();
