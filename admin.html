@@ -215,7 +215,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
       <button id="dedupeBtn" class="primary" type="button">一键识别重复台</button>
       <button id="moveBtn" type="button">勾选台移分组</button>
     </div>
-    <div class="merge-hint">一键识别重复台：勾选台（或选一个分组）→ 点「一键识别重复台」→ 自动按台名识别重复台、预览保留/合并哪些 → 一键合并，源去重、·影视副本同步，改动前自动备份。手动合并：勾选重复台（第一个为保留台）点「合并勾选台」<br>
+    <div class="merge-hint">一键识别重复台：勾选台（或选一个分组，组内一键识别）→ 点「一键识别重复台」→ 繁体字、没加 CCTV 前缀（如央视精品/老故事）、央视/中央新影前缀都识别为同一台，预览保留/合并哪些，合并后按官方名（如 CCTV央视文化精品、CCTV老故事）→ 一键合并，源去重、·影视副本同步，改动前自动备份。手动合并：勾选重复台（第一个为保留台）点「合并勾选台」<br>
     把整组合并到别的分组：①上方分组下拉选一个分组（如「央视付费频道」）②点「合并到别的分组」③选目标分组确认 → 整组台移入目标分组、源保留，目标组已有同名台自动合并源。只移几个台：勾选台后点「勾选台移分组」选目标分组（·影视副本跟着一起移）</div>
     <div class="row" style="margin-top:10px">
       <span id="selinfo">未勾选台</span>
@@ -965,7 +965,7 @@ $('dedupeBtn').addEventListener('click',async e=>{
   if(!d.clusters||!d.clusters.length)
     return toast('没识别到重复台（'+(d.scope||'')+'）');
   const lines=d.clusters.slice(0,50).map(c=>
-    '保留「'+c.keep.name+'」'+(c.keep.group?'（'+c.keep.group+'）':'')+
+    '保留「'+c.keep.name+'」'+(c.keep.rename_from?'（原「'+c.keep.rename_from+'」改官方名）':'')+(c.keep.group?'（'+c.keep.group+'）':'')+
     ' ← 合并 '+c.drop.map(x=>'「'+x.name+'」'+(x.group?'（'+x.group+'）':'')).join('、')+
     '，源 '+c.sources_before+'→'+c.sources_after);
   if(d.clusters.length>50)lines.push('…还有 '+(d.clusters.length-50)+' 组');
