@@ -95,6 +95,9 @@ main{max-width:1120px;margin:auto;padding:18px 16px 40px}
 .meta{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0 4px}
 .badge{font-size:12px;color:var(--muted);background:var(--surface2);border-radius:99px;padding:2px 9px}
 .badge.first{color:var(--amber);background:var(--amber-bg);font-weight:700}
+.badge.vpn{color:#b45309;background:#fef3c7;font-weight:800;border:1px solid #f59e0b}
+.badge.direct{color:#047857;background:#d1fae5;font-weight:700}
+.badge.unknown{color:var(--muted);background:var(--surface2)}
 .src{display:flex;gap:7px;align-items:flex-start;margin:9px 0 0;padding-top:9px;border-top:1px dashed var(--border)}
 .src .badge{margin-top:5px;flex:none}
 .src code{flex:1;min-width:0;word-break:break-all;background:var(--code-bg);color:var(--code-ink);
@@ -351,6 +354,8 @@ let itemsByIdx=new Map();
 let selection=[]; /* [{idx,name}] 按勾选先后，第一个为合并保留台 */
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vpnBadge=c=>c&&c.vpn?'<span class="badge vpn" title="需要挂节点看（梯）">梯</span>':'';
+const accessBadge=r=>r.access==='vpn'||r.vpn===true?'<span class="badge vpn" title="需要挂节点看">梯</span>':(r.access==='direct'||r.vpn===false?'<span class="badge direct" title="国内直连，不用翻墙">直连</span>':'<span class="badge unknown" title="判不准，试播/盒子实测为准">待判</span>');
 
 /* ---------- 主题（白天暖白默认，黑白切换并记住） ---------- */
 function syncThemeBtn(){$('themeBtn').textContent=document.documentElement.dataset.theme==='light'?'黑夜':'白天'}
@@ -749,7 +754,7 @@ function renderList(items){
       '<div class="card-head">'+
         '<input type="checkbox" class="sel" data-idx="'+c.idx+'" '+(selSet.has(c.idx)?'checked ':'')+
           'aria-label="勾选合并 '+esc(c.name)+'">'+
-        '<span class="name">'+esc(c.name)+'</span><span class="spacer"></span>'+
+        '<span class="name">'+esc(c.name)+'</span>'+vpnBadge(c)+'<span class="spacer"></span>'+
         '<button class="small" data-act="rename">改名</button>'+
         '<button class="small" data-act="addsrc">＋加源</button>'+
         '<button class="small danger" data-act="delch">删台</button>'+
@@ -1270,7 +1275,7 @@ async function runWeb(){
       (webExisting?(' · 库内已有台「'+webExisting.name+'」'):' · 库内无此台，添加时新建')+
       ((d.notes&&d.notes.length)?(' · '+d.notes.join('；')):'');
     $('webresults').innerHTML=webResults.length?webResults.map((r,i)=>
-      '<div class="ua-result"><div class="row"><b>'+esc(r.name)+'</b>'+
+      '<div class="ua-result"><div class="row"><b>'+esc(r.name)+'</b>'+accessBadge(r)+
       '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+(r.in_relay?' · 已在库内':'')+'</span></div>'+
       '<code>'+esc(r.url)+'</code><div class="row">'+
       '<button class="small" data-web="copy" data-i="'+i+'">复制</button>'+
