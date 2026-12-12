@@ -1089,7 +1089,7 @@ async function autoDedupe(btn){
       if(!d.clusters||!d.clusters.length)
         return toast('没识别到重复台（'+(d.scope||'')+'）');
       const lines=d.clusters.slice(0,50).map(c=>
-        '保留「'+c.keep.name+'」'+(c.keep.group?'（'+c.keep.group+'）':'')+
+        '保留「'+c.keep.name+'」'+(c.keep.rename_from?'（原「'+c.keep.rename_from+'」改官方名）':'')+(c.keep.group?'（'+c.keep.group+'）':'')+
         ' ← 合并 '+c.drop.map(x=>'「'+x.name+'」'+(x.group?'（'+x.group+'）':'')).join('、')+
         '，源 '+c.sources_before+'→'+c.sources_after);
       if(d.clusters.length>50)lines.push('…还有 '+(d.clusters.length-50)+' 组');
