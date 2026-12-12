@@ -29,12 +29,10 @@ HOY TV,https://caonima.898757.xyz/l/sueFnqNhKzPbQmmn-ohnxWdxl4N5A0XUxmUtXC3eOFUO
 凤凰资讯,http://[2409:8087:3428:20:500::1009]:6610/PLTV/88888888/224/3221227226/index.m3u8?servicetype=1
 凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx2
 翡翠台,http://r.jdshipin.com/qClQf
+翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,https://cc.123.rr.kg/163189/fct
 翡翠台,http://113.64.147.131:808/hls/67/index.m3u8
-翡翠台,http://113.64.147.138:808/hls/67/index.m3u8
-翡翠台,http://113.64.147.176:808/hls/67/index.m3u8
 翡翠台,http://183.239.108.37:1698/hls/92/index.m3u8
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
@@ -213,12 +211,12 @@ TVB亚洲武侠,http://php.jdshipin.com/TVOD/iptv.php?id=yzwx
 TVB亚洲武侠,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
 TVB亚洲武侠,http://pili-live-hdl.qhmywl.com:80/dsdtv/cfd2b3912b756d6d4965f018fd7d3717.m3u8
 TVB亚洲武侠,http://cdn6.123.rr.kg/163189/yzwx
+华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+华丽翡翠台,https://cdn6.cc.cd/163189/hlfct
 华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
-华丽翡翠台,http://cc.123.rr.kg/163189/hlfct
+华丽翡翠台,https://cdn.qd.je/163189/hlt
 华丽翡翠台,http://cdn5.163189.xyz/163189/hlfct
-华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
-华丽翡翠台,https://cc.123.rr.kg/163189/jade
-华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
+华丽翡翠台,https://cdn.qd.je/163189/hlfct
 天映新加坡,https://cdn3.indevs.in/stream/live/typd/
 天映新加坡,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
 天映新加坡,http://php.jdshipin.com:8880/smt.php?id=Celestial
@@ -372,10 +370,10 @@ TVB Drama,https://cc.123.rr.kg/163189/tvbd
 TVB Drama,https://cdn.qd.je/163189/tvbd
 华丽翡翠台「新加坡」,https://cdn6.cc.cd/163189/hlfct
 华丽翡翠台「新加坡」,https://cdn3.indevs.in/stream/live/hlt/
-华丽翡翠台「新加坡」,https://cdn3.123.rr.kg/stream/live/hlt/
+华丽翡翠台「新加坡」,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 华丽翡翠台「新加坡」,https://cdn.qd.je/163189/hlt
-华丽翡翠台「新加坡」,https://cdn.qd.je/163189/jade
-华丽翡翠台「新加坡」,http://r.jdshipin.com/thuYX
+华丽翡翠台「新加坡」,https://cdn.qd.je/163189/hlfct
+华丽翡翠台「新加坡」,http://cdn5.163189.xyz/163189/hlfct
 天映經典「新加坡」,https://cdn3.indevs.in/stream/live/ccm/
 天映經典「新加坡」,http://php.jdshipin.com:8880/TVOD/iptv.php?id=ccm
 天映經典「新加坡」,https://cdn.qd.je/163189/ccm
@@ -3660,12 +3658,10 @@ Sony HD,https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df5
 Sony HD,http://38.96.178.205/SONYHD/index.m3u8
 Sony HD,http://170.83.16.50/SONY_CHANNEL/index.m3u8
 Sony HD,https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-TVB Jade,https://php.946985.filegear-sg.me/mytv265.php?id=JUHD
-TVB Jade,https://cdn6.163189.xyz/163189/hlt
-TVB Jade,https://drums-compliant-geo-cup.trycloudflare.com/tvbjade
-TVB Jade,http://aktv-stream.m16tv.cfd/stream/astro_a1/tvbjade/AKTV.m3u8
 TVB Jade,http://r.jdshipin.com/qClQf
-TVB Jade,https://cdn.qd.je/163189/hlt
+TVB Jade,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+TVB Jade,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+TVB Jade,https://cdn3.indevs.in/stream/tvb/fct/
 Dmax,https://s6.hopslan.com/dmaxX/index.m3u8
 Dmax,http://102.129.186.182:81/dmax/index.m3u8
 Dmax,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
@@ -4883,8 +4879,6 @@ TVBJ1,http://php.jdshipin.com/TVOD/iptv.php?id=j1
 TVBJ1,http://php.jdshipin.com/TVOD/iptv.php?id=tvbj1
 TVB翡翠剧集,https://cdn6.cc.cd/163189/tvbd
 TVB翡翠剧集,https://cdn3.indevs.in/stream/live/hlt/
-TVB翡翠剧集,https://cc.123.rr.kg/163189/tvbd
-TVB翡翠剧集,http://cc.123.rr.kg/163189/tvbd
 TVB翡翠剧集,http://cdn5.163189.xyz/163189/tvbd
 TVB翡翠剧集,https://cdn.qd.je/163189/tvbd
 TVB武侠,https://cdn.qd.je/163189/yzwx
@@ -20589,12 +20583,10 @@ TVB经典台·影视,https://cdn.qd.je/163189/tvbc
 纬来戏剧台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/82605f105052ccaef7bb5d55ebc1341d.m3u8
 纬来戏剧台·影视,http://www.zzrs888.top/tw5.php?id=?來戲劇
 翡翠台·影视,http://r.jdshipin.com/qClQf
+翡翠台·影视,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 翡翠台·影视,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 翡翠台·影视,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台·影视,https://cc.123.rr.kg/163189/fct
 翡翠台·影视,http://113.64.147.131:808/hls/67/index.m3u8
-翡翠台·影视,http://113.64.147.138:808/hls/67/index.m3u8
-翡翠台·影视,http://113.64.147.176:808/hls/67/index.m3u8
 翡翠台·影视,http://183.239.108.37:1698/hls/92/index.m3u8
 臺灣戲劇臺·影视,sop://br4.gmtv.net:80/20795
 金光布袋戲·影视,sop://br4.gmtv.net:80/20237
@@ -20780,19 +20772,17 @@ CHC影迷电影·影视,http://27.12.12.101:1234/952383261
 CHC影迷电影·影视,http://39.134.18.66/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/1.m3u8
 TVB翡翠剧集·影视,https://cdn6.cc.cd/163189/tvbd
 TVB翡翠剧集·影视,https://cdn3.indevs.in/stream/live/hlt/
-TVB翡翠剧集·影视,https://cc.123.rr.kg/163189/tvbd
-TVB翡翠剧集·影视,http://cc.123.rr.kg/163189/tvbd
 TVB翡翠剧集·影视,http://cdn5.163189.xyz/163189/tvbd
 TVB翡翠剧集·影视,https://cdn.qd.je/163189/tvbd
 TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
 TVB话当年·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqHxb39j3TweD
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+华丽翡翠台·影视,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+华丽翡翠台·影视,https://cdn6.cc.cd/163189/hlfct
 华丽翡翠台·影视,https://cdn3.indevs.in/stream/live/hlt/
-华丽翡翠台·影视,http://cc.123.rr.kg/163189/hlfct
-华丽翡翠台·影视,http://cdn5.163189.xyz/163189/hlfct
-华丽翡翠台·影视,https://cc.123.rr.kg/163189/hlfct
-华丽翡翠台·影视,https://cc.123.rr.kg/163189/jade
 华丽翡翠台·影视,https://cdn.qd.je/163189/hlt
+华丽翡翠台·影视,http://cdn5.163189.xyz/163189/hlfct
+华丽翡翠台·影视,https://cdn.qd.je/163189/hlfct
 TVBS欢乐台·影视,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
 TVBS欢乐台·影视,https://litv.zapi.us.kg/?id=4gtv-4gtv068
 TVBS欢乐台·影视,https://z88.ubtvfans.com/live/rx1/40/8ceb045b439bef6cb1f623464f39c519/index.m3u8
