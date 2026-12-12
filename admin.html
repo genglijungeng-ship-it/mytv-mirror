@@ -25,7 +25,7 @@ main{padding:12px 16px;max-width:1100px;margin:auto}
 </style></head><body>
 <div id="login" style="display:none"><h1>直播源管理后台</h1>
 <input id="pw" type="password" placeholder="输入管理密码">
-<button onclick="login()" style="width:100%">登录</button>
+<button id="loginbtn" onclick="login()" style="width:100%">登录</button>
 <p id="lerr" style="color:#ff453a"></p></div>
 <div id="app" style="display:none">
 <header><h1>直播源管理后台</h1>
@@ -89,9 +89,14 @@ const $=id=>document.getElementById(id);
 function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2000)}
 async function api(path,opt={}){opt.headers={...(opt.headers||{}),'Authorization':'Bearer '+token,'Content-Type':'application/json'};
  const r=await fetch(API+path,opt);if(r.status===401){logout();throw new Error('未登录')}return r.json()}
-async function login(){const r=await fetch(API+'/admin/api/login',{method:'POST',headers:{'Content-Type':'application/json'},
- body:JSON.stringify({password:$('pw').value})});const d=await r.json();
- if(d.token){token=d.token;localStorage.setItem('relayAdminToken',token);show()}else $('lerr').textContent=d.error||'登录失败'}
+async function login(){const b=$('loginbtn');b.disabled=true;b.textContent='登录中…';$('lerr').textContent='';
+ const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),20000);
+ try{const r=await fetch(API+'/admin/api/login',{method:'POST',headers:{'Content-Type':'application/json'},signal:ctl.signal,
+  body:JSON.stringify({password:$('pw').value.trim()})});const d=await r.json().catch(()=>({}));
+  if(d.token){token=d.token;localStorage.setItem('relayAdminToken',token);show()}
+  else $('lerr').textContent=d.error||('登录失败 HTTP '+r.status)}
+ catch(e){$('lerr').textContent='连不上服务器（网络慢或服务重启中），等几秒再点登录；还不行用直达地址 us261123.uber.space/admin'}
+ finally{clearTimeout(timer);b.disabled=false;b.textContent='登录'}}
 function logout(){token='';localStorage.removeItem('relayAdminToken');$('app').style.display='none';$('login').style.display='block'}
 function openChgPw(){$('oldpw').value=$('newpw').value=$('newpw2').value='';$('pwerr').textContent='';
  $('chgpw').style.display='block';$('oldpw').focus()}
