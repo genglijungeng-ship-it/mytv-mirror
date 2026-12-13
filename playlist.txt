@@ -1842,6 +1842,8 @@ Astro Premier League 5,http://50.7.233.114:8278/go_assp5/playlist.m3u8
 Astro SuperSport Plus 1,http://50.7.233.114:8278/Assp1/playlist.m3u8
 Astro SuperSport Plus 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
 Astro SuperSport Plus 5,http://50.7.233.114:8278/Assp5/playlist.m3u8
+HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 Cinemax,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 TVB Xing He,https://drums-compliant-geo-cup.trycloudflare.com/tvbxinghe
 AEC,sop://br4.gmtv.net:80/23418
@@ -6562,6 +6564,7 @@ YY果国际电影频道,https://goodiptv.club/yy/1382627144
 笑傲江湖吕颂贤版,https://live.ottiptv.cc/yy/1507704566
 新三国~24h经典好剧,https://live.ottiptv.cc/yy/1354744544
 🇸🇬 新加坡频道,#genre#
+CHANNEL 5,sop://br4.gmtv.net:80/20149
 CHANNEL 8,https://cc.123.rr.kg/163189/ch8
 CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
 Ch 5 (HD),https://cdn6.cc.cd/163189/ch5
