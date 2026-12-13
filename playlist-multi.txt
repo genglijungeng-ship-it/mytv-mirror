@@ -743,11 +743,11 @@ My Cinema Europe HD 我的歐洲電影,https://www.caonizuzong.cc.cd/4gtv?id=lit
 人間衛視,http://61.216.67.119:1935/bltvhd/bltv1/playlist.m3u8
 人間衛視,https://5ddce30eb4b55.streamlock.net:443/bltvhd/bltv1/chunklist.m3u8
 HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Hits,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
 HBO Hits,http://50.7.233.114:8278/hbohits_twn/playlist.m3u8
 HBO Hits,https://liveanevia.mncnow.id/live/eds/HBOHits/sa_hls/HBOHits.m3u8
 HBO Hits,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
-HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
-HBO Hits,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
 TVBS精采台,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 TVBS精采台,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
 TVBS精采台,https://tv.iill.top/litv/4gtv-4gtv067
@@ -1392,10 +1392,10 @@ HBO,http://181.78.61.202:8000/play/a02a
 HBO,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 HBO,http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO Signature,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
-HBO Signature,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature,http://23.26.239.95:3599/xsj.php?id=hbo-signature
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 EYE TV戏剧台,http://96.44.160.246:9999/smt.php?id=eyetvxiju_twn
@@ -1479,11 +1479,11 @@ MOMO TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=241
 SJTV,http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 MoMoTV-4K,rtmp://f13h.mine.nu/sat/tv761
 HBO Family Taiwan,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
-HBO Family Taiwan,http://45.171.64.30:6060/play/a00k/index.m3u8
 HBO Family Taiwan,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO Family Taiwan,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO Family Taiwan,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
 HBO Family Taiwan,https://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO Family Taiwan,http://45.171.64.30:6060/play/a00k/index.m3u8
 BabyFirst,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 BabyFirst,http://ms003.happytv.com.tw/live/F9YMztT5DcwWEr1f/index.m3u8
 华视教育体育文化台,http://125.227.210.55:3092/VideoInput/play.ts
@@ -1618,6 +1618,8 @@ Z頻道,https://z88.ubtvfans.com/live/rx1/1130/e739576b1aff666f9fdddf5a90b2cf92/
 臺灣戲劇臺,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNePBu2fkvCW5
 臺灣戲劇臺,tvbus://3pzjntL4DRwc8A5wYm5HMRmLGWrVEH8iWcxzWLbftDSNjtkMDj
 CINEMAX(TW),http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+CINEMAX(TW),http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+CINEMAX(TW),http://111.180.199.137:9895/php/twjd678-1.php?id=58
 CINEMAX(TW),sop://br4.gmtv.net:80/20771
 鏡新聞,sop://br4.gmtv.net:80/20616
 鏡新聞,http://37.27.111.214:8080/live/62/hls.m3u8
@@ -1676,17 +1678,17 @@ BBS佛教广播,http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w
 电影一台,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 电影一台,p3p://focus169.org:35351/6410224e00097a01985ff68e53d22e70
 HBO原创,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO原创,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO原创,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO原创,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO原创,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
-HBO原创,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO原创,http://23.26.239.95:3599/xsj.php?id=hbo-signature
 HBO强档,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
-HBO强档,p3p://focus169.org:35351/64137f970005246ea5845a9326ce6233
-HBO强档,p3p://focus169.org:35351/64137f700008f329a583c3344ddf5dfc
 HBO强档,http://php.jdshipin.com:8880/smt.php?id=hbohits_twn
+HBO强档,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO强档,https://smt.giptv.indevs.in/Hbohitshd/playlist.m3u8
 HBO强档,https://smt.goiptv.us.ci/Hbohitshd/playlist.m3u8
+HBO强档,p3p://focus169.org:35351/64137f970005246ea5845a9326ce6233
 卫视HD电影,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
 Thrill惊栗电影台,http://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
 Thrill惊栗电影台,p3p://focus169.org:35351/644a0879000272f67a89b6687af342ae
@@ -1695,10 +1697,10 @@ Thrill惊栗电影台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
 Thrill惊栗电影台,tvbus://3nKfPKKYwt9Fwv9o5mwJ3LWyKioKVBB8qnBZLYzCPQamdHaHX8
 Thrill惊栗电影台,tvbus://3UQbDjTZ1CqAfXeAkeekhU1ompovU9mLM4eh5tDeLVkD6q8wAC
 CINEMAX台湾,http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+CINEMAX台湾,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+CINEMAX台湾,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 CINEMAX台湾,p3p://focus169.org:35351/641380160003b61ca5864a4e3d49763a
 CINEMAX台湾,p3p://focus169.org:35351/6413802a000969a0a58699e441aa3320
-CINEMAX台湾,p3p://focus169.org:35351/645fa937000e6330cf052b7426d66c5d
-CINEMAX台湾,p3p://focus169.org:35351/64682c13000f0c0bf0441ce2648a038d
 HITS Movies,https://caonima.898757.xyz/l/AaA4dBvy_g0e_uoDybpdzjKHz7Rf9tmT9o_OfSAg8WW5wruGl1554FcvN3KGLlfE/index.m3u8
 HITS Movies,p3p://focus169.org:35351/6413808800072695a588087e3cc239d1
 HITS Movies,p3p://focus169.org:35351/6413852a000f0a74a59a235e4e1c318d
@@ -20617,6 +20619,8 @@ TVB经典台·影视,https://cdn.qd.je/163189/tvbc
 龙祥时代·影视,http://120.84.96.113:808/hls/35/index.m3u8
 龙祥时代·影视,http://120.84.96.87:808/hls/35/index.m3u8
 CINEMAX(TW)·影视,http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+CINEMAX(TW)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+CINEMAX(TW)·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 CINEMAX(TW)·影视,sop://br4.gmtv.net:80/20771
 Cinemax Asia Taiwan (1080p)·影视,http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
 Cinemax Asia Taiwan (1080p)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
@@ -20644,16 +20648,16 @@ HBO Asia Taiwan (1080p)·影视,http://218.202.220.2:5000/nn_live.m3u8?id=HBO
 HBO Asia Taiwan (1080p)·影视,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HBO/index.m3u8
 HBO Asia Taiwan (1080p)·影视,http://61.221.81.93:8078/hls/23/80/hbo.m3u8
 HBO Hits·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
-HBO Hits·影视,http://php.jdshipin.com:8880/smt.php?id=hbohits_twn
-HBO Hits·影视,http://php.jdshipin.com:8880/smt.php?id=Hbohits
+HBO Hits·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Hits·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
 HBO Hits·影视,http://50.7.233.114:8278/hbohits_twn/playlist.m3u8
 HBO Hits·影视,https://liveanevia.mncnow.id/live/eds/HBOHits/sa_hls/HBOHits.m3u8
-HBO Hits·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Hits·影视,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
 HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO Signature·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature·影视,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
-HBO Signature·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature·影视,http://23.26.239.95:3599/xsj.php?id=hbo-signature
 HBO TW·影视,https://streaming.onnethn.com/HBO/playlist.m3u8
 HBO TW·影视,http://181.78.61.202:8000/play/a02a
@@ -20823,28 +20827,28 @@ HBO台湾·影视,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 HBO台湾·影视,http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
-HBO家庭·影视,http://45.171.64.30:6060/play/a00k/index.m3u8
 HBO家庭·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO家庭·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO家庭·影视,http://45.171.64.30:6060/play/a00k/index.m3u8
 HBO强档·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
-HBO强档·影视,p3p://focus169.org:35351/64137f970005246ea5845a9326ce6233
-HBO强档·影视,p3p://focus169.org:35351/64137f700008f329a583c3344ddf5dfc
 HBO强档·影视,http://php.jdshipin.com:8880/smt.php?id=hbohits_twn
+HBO强档·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO强档·影视,https://smt.giptv.indevs.in/Hbohitshd/playlist.m3u8
 HBO强档·影视,https://smt.goiptv.us.ci/Hbohitshd/playlist.m3u8
+HBO强档·影视,p3p://focus169.org:35351/64137f970005246ea5845a9326ce6233
 HBO原创·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO原创·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO原创·影视,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO原创·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO原创·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
-HBO原创·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO原创·影视,http://23.26.239.95:3599/xsj.php?id=hbo-signature
 CINEMAX台湾·影视,http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+CINEMAX台湾·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 CINEMAX台湾·影视,p3p://focus169.org:35351/641380160003b61ca5864a4e3d49763a
 CINEMAX台湾·影视,p3p://focus169.org:35351/6413802a000969a0a58699e441aa3320
-CINEMAX台湾·影视,p3p://focus169.org:35351/645fa937000e6330cf052b7426d66c5d
-CINEMAX台湾·影视,p3p://focus169.org:35351/64682c13000f0c0bf0441ce2648a038d
 📚 纪录片频道,#genre#
 A&E Crime 360 CA,https://caonima.898757.xyz/l/0psXXnuyhZhrOw4Sw4zgYWOH0VXkdJM4k5hSJlEKuSLB397f7lhB2HH5wpO1BtJP/play
 BBC Antiques Roadshow UK,https://caonima.898757.xyz/l/FQZqx5kfmAtN9kQJG48FYfIeRdznT2Ein6vxGa2X43Ct0D7IcFZcLYPP50QdBlIw/play
