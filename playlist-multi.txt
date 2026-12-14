@@ -471,6 +471,8 @@ NOW星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW星影粤,http://108.181.20.193:27347/livehttpplay?channel_id=13003
 NOW星影粤,http://23.26.239.95:3599/xsj.php?id=now-baogu-superstars
 NOW星影粤,http://111.160.76.101:80/香蕉哥/now星影.live.flv
+NOW星影粤,http://219.76.112.16/hlslive/HLS_CH138/stream02-streamPlaylist.m3u8
+NOW星影粤,https://stream1.freetv.fun/b56bee75906bfad78f50f3eccffccdc4ed2dfe763f4fd01135948baae9af8e35.m3u8
 香港国际卫视,http://8.138.7.223/so/tool/live/20261106192753_00001.m3u8
 亚洲卫视,http://8.138.7.223/so/tool/live/20261104220500_00030.m3u8
 香港电台,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
@@ -550,7 +552,7 @@ Mei Ah,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 NOW爆谷台,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 NOW爆谷台,http://qingyi.7766.org:7007/1.ts
 NOW爆谷台,http://qingyi.7766.org:7007/0.ts
-NOW爆谷台,http://124.244.129.167:7007/0.ts
+NOW爆谷台,http://219.76.112.16/hlslive/HLS_CH133/stream02-streamPlaylist.m3u8
 NOW爆谷台,http://108.181.20.193:27347/livehttpplay?channel_id=13002
 NOW爆谷台,http://111.160.76.101:80/香蕉哥/now爆谷.live.flv
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
@@ -20409,10 +20411,12 @@ NOW星影粤·影视,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW星影粤·影视,http://108.181.20.193:27347/livehttpplay?channel_id=13003
 NOW星影粤·影视,http://23.26.239.95:3599/xsj.php?id=now-baogu-superstars
 NOW星影粤·影视,http://111.160.76.101:80/香蕉哥/now星影.live.flv
+NOW星影粤·影视,http://219.76.112.16/hlslive/HLS_CH138/stream02-streamPlaylist.m3u8
+NOW星影粤·影视,https://stream1.freetv.fun/b56bee75906bfad78f50f3eccffccdc4ed2dfe763f4fd01135948baae9af8e35.m3u8
 NOW爆谷台·影视,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 NOW爆谷台·影视,http://qingyi.7766.org:7007/1.ts
 NOW爆谷台·影视,http://qingyi.7766.org:7007/0.ts
-NOW爆谷台·影视,http://124.244.129.167:7007/0.ts
+NOW爆谷台·影视,http://219.76.112.16/hlslive/HLS_CH133/stream02-streamPlaylist.m3u8
 NOW爆谷台·影视,http://108.181.20.193:27347/livehttpplay?channel_id=13002
 NOW爆谷台·影视,http://111.160.76.101:80/香蕉哥/now爆谷.live.flv
 东森电影·影视,http://120.84.96.21:808/hls/32/index.m3u8
