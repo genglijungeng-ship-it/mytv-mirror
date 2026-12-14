@@ -6215,6 +6215,8 @@ CCTV16-4K,http://124.88.73.78:8901/CCTV16-4K?cors
 喜剧影院,http://111.180.199.137:9895/php/IPTV.php?id=xjyy
 喜剧影院,http://150.138.8.143/00/SNM/CHANNEL00000602/index.m3u8
 少年包青天,http://173.208.234.146/live/vlsnbqt.m3u8
+少年包青天,https://mursor.ottiptv.cc/bilibili/1896525489
+少年包青天,http://iptv77.iptv66.eu.org:35455/bilibili/1896525489
 少年包青天,https://live.metshop.top/yy/1461199021
 少年包青天,https://mursor.ottiptv.cc/yy/1356043677
 少年包青天,https://live.ottiptv.cc/yy/1356043677
@@ -6275,8 +6277,10 @@ CCTV16-4K,http://124.88.73.78:8901/CCTV16-4K?cors
 雍正王朝,https://mursor.ottiptv.cc/yy/1356043620
 雍正王朝,https://live.ottiptv.cc/yy/1356043620
 黄百鸣,http://173.208.234.146/live/vlhbm.m3u8
+老片回放《武林外传》,https://mursor.ottiptv.cc/bilibili/22342243
+老片回放《武林外传》,http://iptv77.iptv66.eu.org:35455/bilibili/22342243
 老片回放《武林外传》,http://173.208.234.146/live/lbwlwz.m3u8
-老片回放《武林外传》,http://iptv77.iptv66.eu.org:35455/bilibili/22102223
+老片回放《武林外传》,video://https://live.bilibili.com/22342243
 哈哈炫动,http://183.207.255.188/live/program/live/xdkt/1300000/mnf.m3u8
 哈哈炫动,http://223.109.53.49/liveplay-kk.rtxapp.com/live/program/live/hhxdhd/4000000/mnf.m3u8
 哈哈炫动,http://112.25.48.69/live/program/live/hhxdhd/4000000/mnf.m3u8
@@ -7805,7 +7809,7 @@ laughing哥很拉风,https://mursor.ottiptv.cc/huya/20985845
 数码宝贝,https://huyaa.pages.dev/huya/29941782?type=hls
 数码宝贝,https://huyazhibo.de5.net/?id=29941782
 ⬇️赛事抖音网页直播⬇️,http://rihou.cc:555/tv/t
-央视网抖直播,http://iptv77.iptv66.eu.org:35455/bilibili/8178490
+央视网抖直播,https://mursor.ottiptv.cc/bilibili/8178490
 央视网快看播,http://iptv77.iptv66.eu.org:35455/bilibili/22142427
 央视七套直播,http://107.150.60.122/live/cctv7hd.m3u8
 央视七套直播,http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub
@@ -9771,6 +9775,8 @@ Yuki,https://mursor.ottiptv.cc/huya/23663418
 【动漫】超燃 怀旧 经典,https://douyu.445569.xyz/live/1174353
 【动漫】超燃 怀旧 经典,https://douyuu.pages.dev/douyu/1174353
 神探狄仁杰,https://douyu.445569.xyz/live/12655359
+神探狄仁杰,https://mursor.ottiptv.cc/bilibili/1805924909
+神探狄仁杰,http://iptv77.iptv66.eu.org:35455/bilibili/1805924909
 神探狄仁杰,http://112.74.200.9:88/tv000000/m3u8.php?/migu/625574493
 神探狄仁杰,https://douyuu.pages.dev/douyu/12655359
 神探狄仁杰,http://luobo.bkpcp.top/yy/1382705592
@@ -13443,6 +13449,7 @@ YY一起看·国内直连,#genre#
 赵本山《蓝光版》,video://https://www.yy.com/32160832
 赵本山《蓝光版》,https://live.ottiptv.cc/yy/32160832
 纪晓岚,https://www.goodiptv.club/yy/1352227227
+纪晓岚,https://mursor.ottiptv.cc/bilibili/23333830
 纪晓岚,https://huyazhibo.de5.net/?id=11342396
 纪晓岚,https://www.goodiptv.club/yy/1354143978
 纪晓岚,https://www.goodiptv.club/yy/1382781415
