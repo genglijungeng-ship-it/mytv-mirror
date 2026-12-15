@@ -480,6 +480,7 @@
  "1d49a272fa407d67d32a5f4769d13c3e.jpg": {
   "file_path": "/xF6V1cqZaEiO38hRwESPOTSUttc.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "第五名发家",
   "title": "第五名发家",
@@ -834,6 +835,7 @@
  "2d57e8bbcff64f0c2538dbae559383ad.jpg": {
   "file_path": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
   "height": 1080,
+  "iso": "text",
   "kind": "tv",
   "matched": "后会友期",
   "title": "后会友期",
@@ -1057,6 +1059,7 @@
  "3ed3bee2e771468e94400fb2a6f10552.jpg": {
   "file_path": "/1zjYoBml8sDVydnwc6DInscwa4p.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "妈妈发疯了",
   "title": "妈妈发疯了",
@@ -1136,6 +1139,7 @@
  "42628ebb245b0d88cdc6c4aeca105b16.jpg": {
   "file_path": "/zH2SpgJYuZcej3RkPq3zNLjTAG7.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "无上神帝",
   "title": "无上神帝",
@@ -1449,6 +1453,16 @@
   "tmdb_id": 340978,
   "width": 1920
  },
+ "560067d09a40e9fa0d22a8c3a0f354b9.jpg": {
+  "file_path": "/82t7C4gWcM93DwIIqONKrRJLqMS.jpg",
+  "height": 1080,
+  "iso": "text",
+  "kind": "tv",
+  "matched": "夏日的星星",
+  "title": "夏日的星星",
+  "tmdb_id": 341771,
+  "width": 1920
+ },
  "569218dbb2dd72a8cbfa499df22405e9.jpg": {
   "file_path": "/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
   "height": 1080,
@@ -1716,6 +1730,7 @@
  "66dcfb8abb96b83a53a8804af234a792.jpg": {
   "file_path": "/iWS5Z9wsQT8hC0HYAUN6WXLmFNP.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "武神主宰",
   "title": "武神主宰",
@@ -2085,6 +2100,16 @@
   "matched": "漫长的季节",
   "title": "漫长的季节",
   "tmdb_id": 225008,
+  "width": 1920
+ },
+ "7e44de7799e3187dcbe2a3b5d17559e4.jpg": {
+  "file_path": "/iAlEIgE5Tx56kzuaYpLPV63hJwN.jpg",
+  "height": 1080,
+  "iso": null,
+  "kind": "tv",
+  "matched": "假面骑士麦斯",
+  "title": "假面骑士麦斯",
+  "tmdb_id": 318445,
   "width": 1920
  },
  "7fbfe9e611a2c7371d30efbe8e47ec0c.jpg": {
@@ -2600,6 +2625,7 @@
  "9d60ee35aeaedf63b909b1a792fb9dd8.jpg": {
   "file_path": "/jPiEvvrgWzJyNB1P9cdbiPeMqjw.jpg",
   "height": 1078,
+  "iso": null,
   "kind": "tv",
   "matched": "豆腐妈妈",
   "title": "豆腐妈妈",
@@ -3807,6 +3833,7 @@
  "f04a700a91d70b3d3cc8b8c694d4561c.jpg": {
   "file_path": "/eGOPFrXNbey435WRgCttWRGJxRP.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "全民星攻略",
   "title": "全民星攻略",
@@ -3914,6 +3941,7 @@
  "f55632ae966763094902a52f1f727bfb.jpg": {
   "file_path": "/iGJ9eOBsWcOPOQkZmH8LwWub4eL.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "炼气十万年",
   "title": "炼气十万年",
