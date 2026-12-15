@@ -193,11 +193,11 @@ HOY资讯台,http://api.kkitv.itv888.vip:8080/streams/o6fp2zqodp/index.m3u8
 HOY资讯台,https://cdn.123.rr.kg/163189/hoy78
 HOY资讯台,https://cdn.qd.je/163189/hoy78
 NOW新闻台,https://fast.hidns.vip/163189/now
+NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+NOW新闻台,http://219.76.112.16/hlslive/HLS_CH332/stream02-streamPlaylist.m3u8
 NOW新闻台,tvbus://3397arvg1RauuQUs44b8S5zjHTEcRue1exkcoEigXUZstyik3B
 NOW新闻台,https://cdn.qd.je/163189/now
 NOW新闻台,https://cdn.qd.je/163189.php?id=now
-NOW新闻台,http://cdn.163189.xyz/163189/now
-NOW新闻台,http://194.147.100.152/jsy/p3.php/?id=5Ngq_zxDNJZssbKhmZJgpg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
 Thrill,https://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
 Thrill,http://php.jdshipin.com:8880/smt.php?id=Thrill
 Thrill,http://50.7.233.114:8278/Thrill/playlist.m3u8
@@ -603,6 +603,8 @@ NOW LIVE,sop://br4.gmtv.net:80/40001
 有線18臺,http://194.147.100.152/jsy/p3.php/?id=mMnkVay0zKQU_HubaFqi8A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
 罪案偵緝,sop://br4.gmtv.net:80/20250
 NOW NEWS,https://fast.hidns.vip/163189/now
+NOW NEWS,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+NOW NEWS,http://219.76.112.16/hlslive/HLS_CH332/stream02-streamPlaylist.m3u8
 NOW NEWS,https://10.fast.hidns.vip/163189/now
 NOW NEWS,sop://br4.gmtv.net:80/43002
 NOW NEWS,http://cdn.163189.xyz/163189/now
@@ -614,7 +616,7 @@ NOW NEWS,http://cdn.163189.xyz/163189/now
 RTHK TV 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 RTHK TV 31,sop://br4.gmtv.net:80/40003
 now直播,http://62.210.89.250:24696/?id=d233d0704d6a6a82
-now直播,http://194.147.100.152/jsy/p3.php/?id=uVThNWppdWTiZvCWrqwLzA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+now直播,http://219.76.112.16/hlslive/HLS_CH331/stream02-streamPlaylist.m3u8
 now直播,tvbus://31eSLmVEZXrJ39deL42j78gDMDFsuSagavhBbtLzKTpZ2CcuUa
 now直播,tvbus://39Jj79AsnT4sE4K3Ug9sR6NE2CjWWzfGQmiCiBHpM3HwRVAEH8
 无线华丽台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=huali
@@ -779,6 +781,7 @@ myTV SUPER直播足球4台,https://caonima.898757.xyz/l/Oor2LRamG-drY_mmQ1RVn3BE
 華語劇台,https://caonima.898757.xyz/l/OQ8mVYAFzQgfNyRQXgw6J8kPuN4qeihm2xN3j2qn0UD30Pov4G1ufDXmRLiqFFNh/index.m3u8
 雲南瀾湄國際衛視,https://caonima.898757.xyz/l/18RWO-31tMnENiVZ5QBJNsoGoA-WZ8UmONVusU6AlystTwT52hTrUFNgPNu-qg1J/index.m3u8
 Now Sports Prime HD,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/199981
+Now Sports Prime HD,http://219.76.112.16/hlslive/HLS_CH630/stream02-streamPlaylist.m3u8
 Now Sports 精选,https://iptv.yang-1989.xyz/hk/qj7vdb.m3u8
 TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 TVB无线新闻,https://cdn.qd.je/163189.php?id=wxxw
@@ -792,9 +795,13 @@ TVB无线新闻,https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.ama
 翡翠剧集台,https://cdn.qd.je/163189/tvbd
 Now Golf 2,http://62.210.89.250:24696/?id=978f57f7fb74b919
 NOW Prime,http://62.210.89.250:24696/?id=41b23c983cc47833
+NOW Prime,http://219.76.112.16/hlslive/HLS_CH630/stream02-streamPlaylist.m3u8
 NOW 英超 621,http://62.210.89.250:24696/?id=2c44be8ad0aec91c
+NOW 英超 621,http://219.76.112.16/hlslive/HLS_CH621/stream02-streamPlaylist.m3u8
 NOW sports 2,http://62.210.89.250:24696/?id=81430c7c7e32814d
+NOW sports 2,http://219.76.112.16/hlslive/HLS_CH632/stream02-streamPlaylist.m3u8
 NOW sports 3,http://62.210.89.250:24696/?id=c8ce0bd81ae2e15e
+NOW sports 3,http://219.76.112.16/hlslive/HLS_CH633/stream02-streamPlaylist.m3u8
 NOW sports 7,http://62.210.89.250:24696/?id=468f31382991186c
 TVB 儿童台,http://62.210.89.250:24696/?id=581ff591bef5fc36
 🇹🇼 台湾频道,#genre#
@@ -5315,7 +5322,7 @@ NOW财经,http://219.76.112.16/hlslive/HLS_CH333/stream02-streamPlaylist.m3u8
 NOW财经,http://my.wifi942.com:9981/mytv/test/index.php?id=477534&token=f447c4354d825c8a24d9a7a383a6e89e2c0f8405b3656a27e4719c2f6e82a8fa
 NOW财经,https://iptv807.com/?act=play&token=ff09bccddbae366640b53234bf505afd&tid=gt&id=18
 NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
-NOW财经,http://194.147.100.152/jsy/p3.php/?id=AeZdfLHX42d9PBUG94As3g&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+NOW财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
 天映电影,http://120.84.96.108:808/hls/85/index.m3u8
 天映电影,http://120.84.96.120:808/hls/85/index.m3u8
 天映电影,http://120.84.96.133:808/hls/85/index.m3u8
