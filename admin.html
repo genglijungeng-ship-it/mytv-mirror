@@ -1138,6 +1138,40 @@ $('dedupeBtn').addEventListener('click',async e=>{
 function isMixedHttp(url){
   return location.protocol==='https:'&&/^http:\/\//i.test(url||'');
 }
+/* 已放行证据：只要有一次 http 直连真连上（列表/no-cors 探活/出画面），
+   就记下本站已放行，之后失败一律按跨域/源站问题报，不再弹放行引导
+   （用户已放行、地址栏都显示「不安全」了还弹引导是误报）。 */
+function mixedAllowedKnown(){
+  try{return localStorage.getItem('mixedAllowed:'+location.origin)==='1'}catch(e){return false}
+}
+function markMixedAllowed(){
+  try{localStorage.setItem('mixedAllowed:'+location.origin,'1')}catch(e){}
+}
+async function fetchNoCors(u,timeoutMs){
+  const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),timeoutMs||5000);
+  try{return await fetch(u,{mode:'no-cors',cache:'no-store',redirect:'follow',signal:ctl.signal})}
+  finally{clearTimeout(tm)}
+}
+/* 拿一个已知能通的 http 地址探浏览器放没放行混合内容：
+   能连上=已放行（记下）；两个都连不上=大概率还没放行。 */
+async function probeHttpAllowed(timeoutMs){
+  if(location.protocol!=='https:')return true;
+  if(mixedAllowedKnown())return true;
+  for(const u of ['http://example.com/favicon.ico','http://neverssl.com/favicon.ico']){
+    try{await fetchNoCors(u,timeoutMs||4000);markMixedAllowed();return true}catch(e){}
+  }
+  return false;
+}
+/* 直连失败分类：'mixed'=混合内容拦截（才弹放行引导）；
+   'cors'=网通但源站跨域拒绝浏览器读；'net'=源在用户网连不上。
+   判法：no-cors 能连上源=网通且混合已放行，只剩跨域；
+   连不上源再探已知 http 地址，分清没放行还是源不通。 */
+async function classifyDirectFailure(url,timeoutMs){
+  if(!isMixedHttp(url))return 'cors';
+  if(mixedAllowedKnown())return 'cors';
+  try{await fetchNoCors(url,timeoutMs||6000);markMixedAllowed();return 'cors'}catch(e){}
+  return (await probeHttpAllowed(timeoutMs))?'net':'mixed';
+}
 function browserKind(){
   const ua=navigator.userAgent||'';
   /* 360 在非 360 域名下隐藏 UA 特征（只剩 Chrome 字样），必须先认 360：
@@ -1195,7 +1229,8 @@ function mixedStepsHtml(){
           '<li>找不到「不安全内容」：换电脑自带 Edge 打开后台，地址栏粘贴 edge://settings/content/insecureContent 放行</li>'};
 }
 let mixedRetryFn=null;
-function showMixedGuide(retryFn){
+function showMixedGuide(retryFn,force){
+  if(!force&&mixedAllowedKnown())return false; /* 已放行过，不再误弹 */
   mixedRetryFn=retryFn||null;
   const g=mixedStepsHtml();
   $('mixedBrowser').textContent=g.who;
@@ -1222,12 +1257,12 @@ $('mixedRetryBtn').addEventListener('click',async e=>{
   }finally{done()}
 });
 $('mixedHelpBtn').addEventListener('click',()=>showMixedGuide(
-  ()=>{startPlay();return null}));
+  ()=>{startPlay();return null},true));
 $('mixedHelpBtn2').addEventListener('click',()=>showMixedGuide(
   async()=>{const r=await directTest(uaTarget.url);
     $('directresult').textContent=directLabel(r);
     $('directresult').className=r.ok?'muted':'err';
-    return r.kind!=='mixed'}));
+    return r.ok?true:(r.kind==='mixed'?false:null)},true));
 
 /* ---------- 国内直连测试（走用户浏览器网络：不翻墙=家里网，翻墙=节点网） ---------- */
 async function directTest(url,timeoutMs){
@@ -1240,6 +1275,7 @@ async function directTest(url,timeoutMs){
     finally{clearTimeout(tm)}};
   try{
     const r=await timedFetch(url,{mode:'cors'});
+    if(mixed)markMixedAllowed(); /* http 列表真拉到了=已放行 */
     const ms=Date.now()-t0;
     if(!r.ok)return {ok:false,kind:'http',ms,status:r.status,detail:'你家网直连返回 HTTP '+r.status};
     const txt=await r.text();
@@ -1252,20 +1288,31 @@ async function directTest(url,timeoutMs){
     const segMixed=isMixedHttp(seg);
     try{
       const sr=await timedFetch(seg,{mode:'cors',headers:{Range:'bytes=0-8191'}});
+      if(segMixed)markMixedAllowed();
       const sms=Date.now()-t0;
       if(sr.ok||sr.status===206)return {ok:true,kind:'ok',ms:sms,status:r.status,detail:'你家网直连能放：列表+分片都通（'+sms+'ms）'};
       return {ok:false,kind:'http',ms:sms,status:sr.status,detail:'列表通，分片 HTTP '+sr.status};
     }catch(e){
-      if(segMixed)return {ok:false,kind:'mixed',ms:Date.now()-t0,status:r.status,detail:'列表通但分片是 http，被浏览器拦了；照「放行办法」放行后刷新后台再测，盒子不受此限'};
+      if(segMixed){
+        const k=await classifyDirectFailure(seg,timeoutMs);
+        if(k==='mixed')return {ok:false,kind:'mixed',ms:Date.now()-t0,status:r.status,detail:'列表通但分片是 http，被浏览器拦了（混合内容）；照「放行办法」放行后刷新后台再测，盒子不受此限'};
+        if(k==='net')return {ok:false,kind:'net',ms:Date.now()-t0,status:r.status,detail:'列表通，分片在你家网连不上（源站拒绝/需翻墙）；不是浏览器拦截，盒子可试'};
+        return {ok:false,kind:'cors',ms:Date.now()-t0,status:r.status,detail:'浏览器直连读不了这个源的分片（多半源站跨域限制）；德国代理能看画面认台，添加后盒子/My TV 能播'};
+      }
       return {ok:false,kind:'cors',ms:Date.now()-t0,status:r.status,detail:'列表通，分片被跨域(CORS)拦或拉不动；浏览器播不了不等于盒子播不了'};
     }
   }catch(e){
     if(e&&e.name==='AbortError')return {ok:false,kind:'timeout',ms:Date.now()-t0,detail:'你家网直连超时（'+timeoutMs/1000+'秒没响应），源慢/不通/需翻墙'};
     try{
       await timedFetch(url,{mode:'no-cors'});
-      return {ok:false,kind:'cors',ms:Date.now()-t0,detail:'你家网能连上源，但源没开跨域(CORS)，浏览器读不了也播不了；盒子/My TV 不受 CORS 限，可能能放，添加后盒子试'};
+      if(mixed)markMixedAllowed(); /* http 能连上=已放行，失败只剩跨域 */
+      return {ok:false,kind:'cors',ms:Date.now()-t0,detail:'浏览器直连读不了这个源（多半源站跨域限制）；德国代理能看画面认台，添加后盒子/My TV 能播'};
     }catch(e2){
-      if(mixed)return {ok:false,kind:'mixed',ms:Date.now()-t0,detail:'http 源被浏览器拦了（混合内容）；照「放行办法」给本站放行「不安全内容」、刷新后台，就能在浏览器里直连测'};
+      if(mixed){
+        if(await probeHttpAllowed(timeoutMs))
+          return {ok:false,kind:'net',ms:Date.now()-t0,detail:'浏览器已放行 http，但这个源在你家网连不上（源站拒绝/需翻墙）；不是浏览器拦截，德国代理看画面认台，添加后盒子试'};
+        return {ok:false,kind:'mixed',ms:Date.now()-t0,detail:'http 源被浏览器拦了（混合内容）；照「放行办法」给本站放行「不安全内容」、刷新后台，就能在浏览器里直连测'};
+      }
       return {ok:false,kind:'net',ms:Date.now()-t0,detail:'你家网直连不通（连不上/被拦/需翻墙）'};
     }
   }
@@ -1439,14 +1486,27 @@ function startPlay(){
   probePreview(playTarget.url,ua);
   let settled=false;
   const ok=()=>{if(v.videoWidth>0){playSucceeded=true;
+    if(playMode==='direct'&&isMixedHttp(playTarget.url))markMixedAllowed();
     const pm=$('probeMsg');
     if(pm&&(pm.className==='err'||/换源|没检测到|检测中/.test(pm.textContent)))suppressProbeWarning();
     if(!settled){settled=true;done();setPlayStatus((playMode==='direct'?'直连正在播放（你家网）· ':'德国代理正在播放 · UA「'+ua+'」· ')+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}}};
   const fail=m=>{if(!settled){settled=true;done();
-    if(playMode==='direct'&&isMixedHttp(playTarget.url)){
-      setPlayStatus('播不了：http 源被浏览器拦了（混合内容）。照弹窗里步骤放行、刷新后台，就能直连试播；盒子不受此限。',true);
-      showMixedGuide(()=>{startPlay();return null});
-    }else setPlayStatus('播不了：'+m+(playMode==='direct'?'。直连失败可能是跨域(CORS)/需翻墙，盒子不一定播不了；可切上方「德国代理」看画面，或添加后盒子试。':'。可换个 UA 再试。'),true)}};
+    if(playMode==='direct'){
+      /* 先分清混合拦截还是源站跨域，确属混合才弹放行引导，
+         已放行的用户（地址栏显示「不安全」）不再被误导反复放行。 */
+      setPlayStatus('播不了，正在分清是浏览器拦截还是源站跨域…',true);
+      classifyDirectFailure(playTarget.url,6000).then(k=>{
+        if(playSucceeded)return;
+        if(k==='mixed'){
+          setPlayStatus('播不了：http 源被浏览器拦了（混合内容）。照弹窗里步骤放行、刷新后台，就能直连试播；盒子不受此限。',true);
+          showMixedGuide(()=>{startPlay();return null});
+        }else if(k==='cors'){
+          setPlayStatus('浏览器直连读不了这个源（多半源站跨域限制，'+m+'）；德国代理能看画面认台，添加后盒子/My TV 能播。',true);
+        }else{
+          setPlayStatus('这个源在你家网连不上（源站拒绝/需翻墙，'+m+'）；不是浏览器拦截，德国代理看画面认台，添加后盒子试。',true);
+        }
+      }).catch(()=>setPlayStatus('播不了：'+m+'。直连失败可能是跨域(CORS)/需翻墙，盒子不一定播不了；可切上方「德国代理」看画面，或添加后盒子试。',true));
+    }else setPlayStatus('播不了：'+m+'。可换个 UA 再试。',true)}};
   v.onerror=()=>fail('浏览器加载失败（源可能挂了或跨域被拦）');
   v.onplaying=ok;
   if(window.Hls&&Hls.isSupported()){
@@ -1461,7 +1521,14 @@ function startPlay(){
   }
   setTimeout(()=>{if(!settled){done();
     if(v.videoWidth>0)ok();
-    else if(playMode==='direct'&&isMixedHttp(playTarget.url)){setPlayStatus('没画面：http 源可能被浏览器拦了。点上方「http源测不了？放行办法」放行、刷新后台再播；盒子不受此限。',true)}
+    else if(playMode==='direct'&&isMixedHttp(playTarget.url)){
+      classifyDirectFailure(playTarget.url,6000).then(k=>{
+        if(playSucceeded||v.videoWidth>0)return;
+        if(k==='mixed')setPlayStatus('没画面：http 源被浏览器拦了（混合内容）。点上方「http源测不了？放行办法」放行、刷新后台再播；盒子不受此限。',true);
+        else if(k==='cors')setPlayStatus('没画面：浏览器直连读不了这个源（多半源站跨域限制）；德国代理能看画面认台，添加后盒子/My TV 能播。',true);
+        else setPlayStatus('没画面：这个源在你家网连不上（源站拒绝/需翻墙）；不是浏览器拦截，德国代理看画面认台，添加后盒子试。',true);
+      }).catch(()=>{});
+    }
     else setPlayStatus('有时间没画面（黑屏）：看下方德国抽帧参考结论。HEVC 浏览器不支持、空包假源换源；直连还可能是 CORS 拦截，盒子不一定播不了。',true)}},12000);
 }
 $('addPlayedBtn').addEventListener('click',async e=>{
@@ -1576,7 +1643,7 @@ $('runDirectBtn').addEventListener('click',async e=>{
       const r2=await directTest(uaTarget.url);
       $('directresult').textContent=directLabel(r2);
       $('directresult').className=r2.ok?'muted':'err';
-      return r2.kind!=='mixed'});}
+      return r2.ok?true:(r2.kind==='mixed'?false:null)});}
   finally{done()}
 });
 $('runUaBtn').addEventListener('click',async e=>{
@@ -1705,7 +1772,7 @@ $('webresults').addEventListener('click',async e=>{
     if(d.kind==='mixed')showMixedGuide(async()=>{
       el.textContent='直连测中…';
       const d2=await directTest(r.url);el.textContent=directLabel(d2);
-      return d2.kind!=='mixed'});
+      return d2.ok?true:(d2.kind==='mixed'?false:null)});
     return}
   if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
   if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
