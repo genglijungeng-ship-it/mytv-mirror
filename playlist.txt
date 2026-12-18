@@ -2666,7 +2666,7 @@ CCTV17,http://liveplay-kk.rtxapp.com/live/program/live/cctv17hd8m/8000000/mnf.m3
 山东卫视4K,http://139.213.240.6:4203/rtp/239.0.2.210:5670
 四川卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=scws4k
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
-北京卫视4K,http://106.53.99.30/tv/api.php?id=bjws4k
+北京卫视4K,http://8.138.7.223/tv/btime.php?id=bjws4k
 轮播,#genre#
 三国演义,https://huyazhibo.de5.net/?id=11602081
 刘德华,http://cfss.cc/cdn/huya/11342424.flv
