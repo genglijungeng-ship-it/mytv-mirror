@@ -150,6 +150,15 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .rank{font-weight:750}
 
+/* http 源放行引导 */
+#mixedModal{z-index:70}
+.mixed-steps{font-size:17px;line-height:1.75;margin:12px 0;padding-left:26px}
+.mixed-steps li{margin:7px 0}
+.mixed-steps b{color:var(--amber)}
+.mixed-note{font-size:15px;background:var(--amber-bg);color:var(--amber);border-radius:12px;padding:11px 14px;margin:12px 0}
+.mixed-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.mixed-actions button{flex:1;min-width:150px;padding:13px 10px;font-size:16px;border-radius:12px}
+
 /* toast */
 #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(16px);z-index:99;
   background:var(--accent);color:var(--on-accent);padding:11px 20px;border-radius:12px;font-size:14.5px;
@@ -267,6 +276,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   <div class="row" style="margin-top:12px;align-items:center">
     <button id="searchThisBtn" class="primary" type="button" style="padding:13px 22px;font-size:16px;border-radius:12px">搜这个台的其他源</button>
     <span id="protoHint" class="muted" style="font-size:14px;flex:1;min-width:200px"></span>
+    <button id="mixedHelpBtn" type="button" style="padding:10px 16px;font-size:15px;border-radius:12px">http源测不了？放行办法</button>
   </div>
   <div class="row" style="margin-top:14px">
     <span class="muted">试播网络：</span>
@@ -303,6 +313,22 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   <p id="pstatus"></p>
 </div></div>
 
+<!-- http 源放行引导弹窗 -->
+<div id="mixedModal" class="modal" role="dialog" aria-modal="true"><div class="sheet">
+  <div class="sheet-head"><div class="grow">
+    <h2>http 源被浏览器拦了，这样放行就能测</h2>
+    <p class="desc">后台页是 https、源是 http，浏览器安全规则不许 https 页面直连 http 源，页面代码绕不过去。这不是源死了。给这个后台站点放行一次，以后测 http 源都行；只放行这个站点，别全局关浏览器安全。</p>
+  </div><button id="closeMixedBtn" class="danger" type="button">关闭</button></div>
+  <p class="desc" id="mixedBrowser" style="font-size:15px"></p>
+  <ol class="mixed-steps" id="mixedSteps"></ol>
+  <div class="mixed-note" id="mixedNote">放行是按站点算的：你现在用的这个后台入口放行一次就行，换别的入口打开还要再放行一次。放行后先刷新后台页面，再回来测。</div>
+  <div class="mixed-actions">
+    <button id="mixedCopyBtn" type="button">复制后台地址</button>
+    <button id="mixedRetryBtn" class="primary" type="button">放行好了，再测一次</button>
+  </div>
+  <p class="desc">德国代理试播走的是德国服务器网络，不是你家里网，只能看画面认台，不能当家里直连测的结果。</p>
+</div></div>
+
 <!-- UA 面板 -->
 <div id="uaModal" class="modal" role="dialog" aria-modal="true"><div class="sheet wide">
   <div class="sheet-head"><div class="grow">
@@ -324,6 +350,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   <div class="row">
     <button id="runDirectBtn" class="primary" type="button">国内直连测（我家网）</button>
     <button id="runUaBtn" type="button">德国测勾选的 UA</button>
+    <button id="mixedHelpBtn2" type="button">http源测不了？放行办法</button>
     <span id="uastatus" class="muted"></span>
   </div>
   <div id="directresult" class="muted" style="margin:10px 0"></div>
@@ -1042,12 +1069,84 @@ $('dedupeBtn').addEventListener('click',async e=>{
 });
 
 
+
+/* ---------- http 源混合内容放行引导 ----------
+   https 页面直连 http 源被浏览器安全规则拦，页面代码绕不过去。
+   真·家里网直连测只有给本站放行「不安全内容」一条路（或后台页走 http，
+   现有入口都是 https，暂无 http 入口）。放行后 directTest 真去连就能测，
+   所以这里绝不提前拦截 http 源，连不上再弹引导。 */
+function isMixedHttp(url){
+  return location.protocol==='https:'&&/^http:\/\//i.test(url||'');
+}
+function browserKind(){
+  const ua=navigator.userAgent||'';
+  if(/360SE|360EE|QIHU|Qihoo/i.test(ua))return '360';
+  if(/Edg\//i.test(ua))return 'edge';
+  if(/iPhone|iPad|iPod/i.test(ua)&&/Safari/i.test(ua)&&!/CriOS|FxiOS/i.test(ua))return 'ios-safari';
+  if(/Android|Mobile/i.test(ua))return 'mobile';
+  if(/Chrome|Chromium/i.test(ua))return 'chrome';
+  return 'other';
+}
+function mixedStepsHtml(){
+  const k=browserKind();
+  const allow='<li>找到 <b>「不安全内容」</b>，改成 <b>「允许」</b></li>';
+  const refresh='<li>回来<b>刷新后台页面</b>，再点直连测/播放</li>';
+  if(k==='ios-safari')return {who:'你用的是苹果 Safari：它不给「不安全内容」放行选项，http 源在苹果手机浏览器里直连测不了。',
+    steps:'<li>用<b>电脑的 360 / Chrome</b> 打开后台，按下面电脑的办法放行后测</li>'+
+          '<li>手机上只能点「德国代理」看画面认台（德国网，不是家里网）</li>'+
+          '<li>或把源添加进台，盒子 My TV 里试（盒子不受此限）</li>'};
+  if(k==='360')return {who:'你用的是 360 浏览器，照着点：',
+    steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「网站设置」</b>（有的版本叫站点设置）</li>'+allow+refresh+
+          '<li>找不到「不安全内容」：点下方「复制后台地址」，到 360 设置里搜「不安全内容」，把这个站点加为允许</li>'};
+  if(k==='edge')return {who:'你用的是 Edge 浏览器，照着点：',
+    steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「此网站的权限」</b></li>'+allow+refresh};
+  if(k==='mobile')return {who:'你用的是手机浏览器，照着点：',
+    steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「权限」/「网站设置」</b></li>'+allow+refresh+
+          '<li>找不到「不安全内容」这一项：这个手机浏览器不给放行，换电脑 360 / Chrome 测</li>'};
+  if(k==='chrome')return {who:'你用的是 Chrome 浏览器，照着点：',
+    steps:'<li>点地址栏<b>左边的小图标/锁头</b></li><li>点 <b>「网站设置」</b></li>'+allow+refresh};
+  return {who:'照着点（360 / Chrome / Edge 都差不多）：',
+    steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「网站设置」/「此网站的权限」</b></li>'+allow+refresh+
+          '<li>找不到「不安全内容」：换电脑 360 / Chrome 打开后台再放行</li>'};
+}
+let mixedRetryFn=null;
+function showMixedGuide(retryFn){
+  mixedRetryFn=retryFn||null;
+  const g=mixedStepsHtml();
+  $('mixedBrowser').textContent=g.who;
+  $('mixedSteps').innerHTML=g.steps;
+  $('mixedNote').textContent='放行是按站点算的：你现在用的这个后台入口放行一次就行，换别的入口打开还要再放行一次。放行后先刷新后台页面，再回来测。';
+  $('mixedRetryBtn').style.display=mixedRetryFn?'':'none';
+  openModal('mixedModal');
+}
+$('closeMixedBtn').addEventListener('click',()=>closeModal('mixedModal'));
+$('mixedCopyBtn').addEventListener('click',e=>
+  copyText(location.origin+location.pathname,e.currentTarget));
+$('mixedRetryBtn').addEventListener('click',async e=>{
+  if(!mixedRetryFn){closeModal('mixedModal');return}
+  const done=busy(e.currentTarget,'再测中…');
+  try{
+    const ok=await mixedRetryFn();
+    if(ok===true){closeModal('mixedModal');toast('放行成功，现在能测 http 源了')}
+    else if(ok===null){closeModal('mixedModal')}
+    else $('mixedNote').textContent='还是被拦：多半是还没放行成功，或放行后没刷新后台页面。按上面步骤放行、刷新后台，再回来测。';
+  }catch(err){
+    $('mixedNote').textContent='再测失败：'+err.message+'。按上面步骤放行、刷新后台，再回来测。';
+  }finally{done()}
+});
+$('mixedHelpBtn').addEventListener('click',()=>showMixedGuide(
+  ()=>{startPlay();return null}));
+$('mixedHelpBtn2').addEventListener('click',()=>showMixedGuide(
+  async()=>{const r=await directTest(uaTarget.url);
+    $('directresult').textContent=directLabel(r);
+    $('directresult').className=r.ok?'muted':'err';
+    return r.kind!=='mixed'}));
+
 /* ---------- 国内直连测试（走用户浏览器网络：不翻墙=家里网，翻墙=节点网） ---------- */
 async function directTest(url,timeoutMs){
   timeoutMs=timeoutMs||8000;
   const t0=Date.now();
-  if(location.protocol==='https:'&&/^http:\/\//i.test(url))
-    return {ok:false,kind:'mixed',ms:0,detail:'http 源被浏览器混合内容拦截（后台页是 https），浏览器直连测不了；盒子/My TV 不受此限，可添加后盒子试，或点德国代理试播看画面'};
+  const mixed=isMixedHttp(url); /* 放行后真连能通，绝不提前拦截 */
   const timedFetch=async(u,opts)=>{
     const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),timeoutMs);
     try{return await fetch(u,Object.assign({cache:'no-store',redirect:'follow',signal:ctl.signal},opts||{}))}
@@ -1063,14 +1162,14 @@ async function directTest(url,timeoutMs){
     if(!lines.length)return {ok:false,kind:'empty',ms,status:r.status,detail:'列表能拉但没有分片，假源/空源'};
     let seg=lines[lines.length-1];
     try{seg=new URL(seg,r.url||url).href}catch(e){}
-    if(location.protocol==='https:'&&/^http:\/\//i.test(seg))
-      return {ok:false,kind:'mixed',ms,status:r.status,detail:'列表通但分片是 http，浏览器混合内容拦截；盒子可试'};
+    const segMixed=isMixedHttp(seg);
     try{
       const sr=await timedFetch(seg,{mode:'cors',headers:{Range:'bytes=0-8191'}});
       const sms=Date.now()-t0;
       if(sr.ok||sr.status===206)return {ok:true,kind:'ok',ms:sms,status:r.status,detail:'你家网直连能放：列表+分片都通（'+sms+'ms）'};
       return {ok:false,kind:'http',ms:sms,status:sr.status,detail:'列表通，分片 HTTP '+sr.status};
     }catch(e){
+      if(segMixed)return {ok:false,kind:'mixed',ms:Date.now()-t0,status:r.status,detail:'列表通但分片是 http，被浏览器拦了；照「放行办法」放行后刷新后台再测，盒子不受此限'};
       return {ok:false,kind:'cors',ms:Date.now()-t0,status:r.status,detail:'列表通，分片被跨域(CORS)拦或拉不动；浏览器播不了不等于盒子播不了'};
     }
   }catch(e){
@@ -1079,6 +1178,7 @@ async function directTest(url,timeoutMs){
       await timedFetch(url,{mode:'no-cors'});
       return {ok:false,kind:'cors',ms:Date.now()-t0,detail:'你家网能连上源，但源没开跨域(CORS)，浏览器读不了也播不了；盒子/My TV 不受 CORS 限，可能能放，添加后盒子试'};
     }catch(e2){
+      if(mixed)return {ok:false,kind:'mixed',ms:Date.now()-t0,detail:'http 源被浏览器拦了（混合内容）；照「放行办法」给本站放行「不安全内容」、刷新后台，就能在浏览器里直连测'};
       return {ok:false,kind:'net',ms:Date.now()-t0,detail:'你家网直连不通（连不上/被拦/需翻墙）'};
     }
   }
@@ -1255,8 +1355,12 @@ function startPlay(){
     const pm=$('probeMsg');
     if(pm&&(pm.className==='err'||/换源|没检测到|检测中/.test(pm.textContent)))suppressProbeWarning();
     if(!settled){settled=true;done();setPlayStatus((playMode==='direct'?'直连正在播放（你家网）· ':'德国代理正在播放 · UA「'+ua+'」· ')+v.videoWidth+'x'+v.videoHeight+'。好使就点下面「好使，添加进台」。')}}};
-  const fail=m=>{if(!settled){settled=true;done();setPlayStatus('播不了：'+m+(playMode==='direct'?'。直连失败可能是跨域(CORS)/http混合内容/需翻墙，盒子不一定播不了；可切上方「德国代理」看画面，或添加后盒子试。':'。可换个 UA 再试。'),true)}};
-  v.onerror=()=>fail('浏览器加载失败（源可能挂了、跨域被拦或 http 混合内容）');
+  const fail=m=>{if(!settled){settled=true;done();
+    if(playMode==='direct'&&isMixedHttp(playTarget.url)){
+      setPlayStatus('播不了：http 源被浏览器拦了（混合内容）。照弹窗里步骤放行、刷新后台，就能直连试播；盒子不受此限。',true);
+      showMixedGuide(()=>{startPlay();return null});
+    }else setPlayStatus('播不了：'+m+(playMode==='direct'?'。直连失败可能是跨域(CORS)/需翻墙，盒子不一定播不了；可切上方「德国代理」看画面，或添加后盒子试。':'。可换个 UA 再试。'),true)}};
+  v.onerror=()=>fail('浏览器加载失败（源可能挂了或跨域被拦）');
   v.onplaying=ok;
   if(window.Hls&&Hls.isSupported()){
     hls=new Hls();
@@ -1270,7 +1374,8 @@ function startPlay(){
   }
   setTimeout(()=>{if(!settled){done();
     if(v.videoWidth>0)ok();
-    else setPlayStatus('有时间没画面（黑屏）：看下方德国抽帧参考结论。HEVC 浏览器不支持、空包假源换源；直连还可能是 CORS/http 拦截，盒子不一定播不了。',true)}},12000);
+    else if(playMode==='direct'&&isMixedHttp(playTarget.url)){setPlayStatus('没画面：http 源可能被浏览器拦了。点上方「http源测不了？放行办法」放行、刷新后台再播；盒子不受此限。',true)}
+    else setPlayStatus('有时间没画面（黑屏）：看下方德国抽帧参考结论。HEVC 浏览器不支持、空包假源换源；直连还可能是 CORS 拦截，盒子不一定播不了。',true)}},12000);
 }
 $('addPlayedBtn').addEventListener('click',async e=>{
   const target=actualTarget||playTarget;
@@ -1379,7 +1484,12 @@ $('runDirectBtn').addEventListener('click',async e=>{
   $('directresult').textContent='走你浏览器网络直连测中…';
   try{const r=await directTest(uaTarget.url);
     $('directresult').textContent=directLabel(r);
-    $('directresult').className=r.ok?'muted':'err';}
+    $('directresult').className=r.ok?'muted':'err';
+    if(r.kind==='mixed')showMixedGuide(async()=>{
+      const r2=await directTest(uaTarget.url);
+      $('directresult').textContent=directLabel(r2);
+      $('directresult').className=r2.ok?'muted':'err';
+      return r2.kind!=='mixed'});}
   finally{done()}
 });
 $('runUaBtn').addEventListener('click',async e=>{
@@ -1471,13 +1581,19 @@ async function runWeb(){
   try{
     const d=await api('/admin/api/web-search',{method:'POST',body:JSON.stringify({q})},180000);
     webExisting=d.existing;webResults=d.results||[];
-    $('webstatus').textContent='搜到 '+webResults.length+' 条候选'+
+    const newN=(d.new_total!=null?d.new_total:webResults.filter(r=>!r.in_relay).length);
+    const inN=(d.in_relay_total!=null?d.in_relay_total:webResults.length-newN);
+    const pl=d.playlists?(' · 播单库 '+d.playlists.playlists_ok+'/'+d.playlists.playlists_total+' 个拉到'+(d.playlists.playlists_failed?('，'+d.playlists.playlists_failed+' 个拉取失败'):'')+''):'';
+    $('webstatus').textContent='搜到 '+webResults.length+' 条候选（新源 '+newN+' 条在前 · 已在库内 '+inN+' 条）'+pl+
       (webLockedTarget?(' · 添加默认进「'+webLockedTarget.name+'」变首选（画面台标对不上，试播时改实际台）')
         :(webExisting?(' · 库内已有台「'+webExisting.name+'」'):' · 库内无此台，添加时新建'))+
-      ((d.notes&&d.notes.length)?(' · '+d.notes.join('；')):'');
+      ((d.notes&&d.notes.length)?(' · '+d.notes.join('；')):'')+
+      (webResults.length<=2?' · 结果太少不代表全网就这些，可换繁体/英文台名再搜（如影劇、Drama、Movie）':'');
     $('webresults').innerHTML=webResults.length?webResults.map((r,i)=>
       '<div class="ua-result"><div class="row"><b>'+esc(r.name)+'</b>'+accessBadge(r)+
-      '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+(r.in_relay?' · 已在库内':'')+'</span></div>'+
+      '<span class="badge'+(r.in_relay?'':' first')+'">'+(r.in_relay?'已在库内':'新源')+'</span>'+
+      (r.proto&&r.proto!=='http'&&r.proto!=='https'?'<span class="badge">'+esc(r.proto)+'</span>':'')+
+      '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+'</span></div>'+
       '<code>'+esc(r.url)+'</code><div class="row">'+
       '<button class="small" data-web="copy" data-i="'+i+'">复制</button>'+
       '<button class="small primary" data-web="direct" data-i="'+i+'">直连测</button>'+
@@ -1498,7 +1614,12 @@ $('webresults').addEventListener('click',async e=>{
   if(btn.dataset.web==='copy'){copyText(r.url,btn);return}
   if(btn.dataset.web==='direct'){
     const el=$('webdirect-'+btn.dataset.i);el.textContent='直连测中…';
-    const d=await directTest(r.url);el.textContent=directLabel(d);return}
+    const d=await directTest(r.url);el.textContent=directLabel(d);
+    if(d.kind==='mixed')showMixedGuide(async()=>{
+      el.textContent='直连测中…';
+      const d2=await directTest(r.url);el.textContent=directLabel(d2);
+      return d2.kind!=='mixed'});
+    return}
   if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
   if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
   if(btn.dataset.web==='add'){
@@ -1510,13 +1631,16 @@ $('webresults').addEventListener('click',async e=>{
 $('webDirectAllBtn').addEventListener('click',async e=>{
   if(!webResults.length){toast('先搜源',true);return}
   const done=busy(e.currentTarget,'直连测中…');
-  let next=0,okc=0;
+  let next=0,okc=0,mixedc=0;
   const worker=async()=>{while(next<webResults.length){const i=next++;
     const el=$('webdirect-'+i);if(el)el.textContent='直连测中…';
     const d=await directTest(webResults[i].url,6000);
-    if(d.ok)okc++;if(el)el.textContent=directLabel(d);}};
+    if(d.ok)okc++;if(d.kind==='mixed')mixedc++;
+    if(el)el.textContent=directLabel(d);}};
   try{await Promise.all([worker(),worker(),worker(),worker(),worker()]);
-    $('webstatus').textContent='直连测完（你家网）：'+okc+' / '+webResults.length+' 条能放';}
+    $('webstatus').textContent='直连测完（你家网）：'+okc+' / '+webResults.length+' 条能放'+
+      (mixedc?('；'+mixedc+' 条 http 源被浏览器拦，放行后刷新后台再测'):'');
+    if(mixedc)showMixedGuide(null);}
   finally{done()}
 });
 /* ---------- 启动 ---------- */
