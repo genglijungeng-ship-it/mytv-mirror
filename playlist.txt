@@ -34,7 +34,7 @@ RTHK32,https://fast.hidns.vip/163189/rthk32
 HOY国际财经台,https://cdn11.163189.xyz/163189/hoy76
 HOY资讯台,https://fast.hidns.vip/163189/hoy78
 NOW新闻台,https://fast.hidns.vip/163189/now
-Thrill,https://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
+Thrill,http://php.jdshipin.com:8880/smt.php?id=Thrill
 TvN,http://91.226.96.110:5555/tvnturbo/index.m3u8
 千禧經典台,http://62.210.89.250:24696/?id=087be49ba7d653a4
 美亚电视C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
@@ -84,8 +84,7 @@ TVB Drama,https://cdn6.cc.cd/163189/tvbd
 香港電台普通話台,https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8
 Golden Jade,http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 CMusic,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-梦工场动漫,https://caonima.898757.xyz/l/mzj_g7rnC1GgCQRSRm4CsWCrocHR5-Sbt8G7sRLxlwDQqIN3j9ocPhd1_n1gA10R/index.m3u8
-精选动漫台,https://caonima.898757.xyz/l/2KhM8v5NRCbLKaym8bFPdskmKLZXPwW1zGIKpntGS1Vo-I1HOQPneOavXkgD0x8Y/index.m3u8
+精选动漫台,https://cdn12.178.indevs.in/163189/jxdmt
 TVB剧集台,https://cdn6.cc.cd/163189/tvbd
 TVB经典台,https://cdn3.indevs.in/stream/live/tvbc/
 HOY 76,https://php.946985.filegear-sg.me/iptv/jacktv.php?id=7tad3n
@@ -127,7 +126,7 @@ NOW LIVE,sop://br4.gmtv.net:80/40001
 有線18臺,http://r.jdshipin.com/Nr5jq
 罪案偵緝,sop://br4.gmtv.net:80/20250
 NOW NEWS,https://fast.hidns.vip/163189/now
-黃金翡翠臺,https://caonima.898757.xyz/l/FyS9u0Ya1NMgen9er0acilVIiKjBk4q7LQyZMIqddcutNKGzc-qLQyQRtp22U10M/index.m3u8
+黃金翡翠臺,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNSSA1CmpvKRL
 RTHK TV 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 now直播,http://62.210.89.250:24696/?id=d233d0704d6a6a82
 无线华丽台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=huali
@@ -137,11 +136,11 @@ Bread TV面包台,https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 TVB Pearl Drama,https://amg01868-tvb-amg01868c1-plex-us-1579.playouts.now.amagi.tv/65ddf185-64b8-487e-98d0-6aa6a63ac76b/playlist.m3u8
 音乐欣赏1,http://61.221.215.25:8800/hls/49/index.m3u8
 香港C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
-SUPER煲劇,https://caonima.898757.xyz/l/VuQe2jGoMcLYRQ2HI699fcP8yfMrZ8uVw51tM2Gvg-sBewv3mgQzWWFOZOwA9Oli/index.m3u8
+SUPER煲劇,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
 SUPER劇場,p3p://focus169.org:35351/682cee6f00051d91c9780ee4019f2eb9
 TVB粤语片台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNM88JiaPah7y
 TVB华语剧台,http://62.210.89.250:24696/?id=107d5f6c0a686b9e
-TVB戏曲台,https://caonima.898757.xyz/l/HSzmb1WazfOo8XUjJLEi4D5TSNyryNcaiF7uG7allDFO2hUCCzwgPsQ6NE2azaA1/index.m3u8
+TVB戏曲台,http://62.210.89.250:24696/?id=59c72c03089f983e
 TVB EYT,http://62.210.89.250:24696/?id=feaf03186cbc2483
 TVB 18台,http://62.210.89.250:24696/?id=a2b1938747ad9502
 TVB 88台,http://62.210.89.250:24696/?id=2662893a46cddd10
@@ -154,7 +153,7 @@ TVB体育台,http://62.210.89.250:24696/?id=d374e68cfb87a934
 TVB亚洲剧台,http://62.210.89.250:24696/?id=0fb5147f65421746
 TVB音乐台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqgeFdWeUYeMm
 TVB粤语台,http://62.210.89.250:24696/?id=e57f44d8e0697521
-TVB奖门人,https://caonima.898757.xyz/l/f-DEWB1W0ZnVtilxqdpGBVl6R5xfaHAAZx37qu54c-tcHmk_UhXxwEIazgTL0cwR/index.m3u8
+TVB奖门人,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPThgg1bJPj9
 TVB话当年,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqHxb39j3TweD
 KIX动作电影,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX4xSWVUizm4V
 邵氏影院,http://www.goodiptv.club/douyu/4246519
@@ -166,46 +165,17 @@ Concerto,https://php.946985.filegear-sg.me/mytv265.php?id=CONC
 Docsville,https://php.946985.filegear-sg.me/mytv265.php?id=DOCV
 Globetrotter,https://php.946985.filegear-sg.me/mytv265.php?id=GLBT
 Pulse Documentaries,https://php.946985.filegear-sg.me/mytv265.php?id=PULS
-ROCK Extreme,https://caonima.898757.xyz/l/pty4yZ39yHNssFNFBDtSRsREU-Q1jWUj1YA3Jtb3YNQKBXNpdwJj94DdmkUCSE-j/index.m3u8
-ROCK 綜藝娛樂,https://caonima.898757.xyz/l/nX28UkEzUaK22whMTv5bL53C4KBn7o4t1JgVAWM0BsxmZGZuqm1eOQGVoQo97RpJ/index.m3u8
 Rialto Classic Movies (RCM),https://php.946985.filegear-sg.me/mytv265.php?id=RCM
-SUPER EYT,https://caonima.898757.xyz/l/59HqCZ2bzJj_vKLMXryXIbCDkQxQ2T1e34nE0bHlTPJKYgauE45aOmaY3wOLrMtV/index.m3u8
-SUPER FREE,https://caonima.898757.xyz/l/HYKD51D1I8Pkv4HPGLt5vQLOLB2_NKAqh6L3PBZR-UlyUsdVWtdwThp2tPU9q3kI/index.m3u8
-SUPER Kids Channel,https://caonima.898757.xyz/l/1DeVJAxnaI1CBRzCB9wqa0Uz-6k0wnSdnMQJILmXTPw-8wc5gQGMXlAC5wUQf_R6/index.m3u8
-SUPER Sports,https://caonima.898757.xyz/l/9rvLyR0YHSUys575U3T-ZCbE3UhbFj7eNoKC4LrO8esdilFQGVdBrySGNd_nZnvw/index.m3u8
-SUPER 識嘆,https://caonima.898757.xyz/l/EyUy3XA0b5MjNYCYhXtj4zvDw0z048e5_e9SNKKgBkaiia6xDjdeL_uEK2GpyErD/index.m3u8
+SUPER EYT,https://php.946985.filegear-sg.me/mytv265.php?id=SEYT
+SUPER FREE,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709446.m3u8
+SUPER 識嘆,https://php.946985.filegear-sg.me/mytv265.php?id=STRA
 SUPER 識食,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709465.m3u8
 myTV SUPER 18台,https://php.946985.filegear-sg.me/mytv265.php?id=C18
-myTV SUPER 直播足球2台,https://caonima.898757.xyz/l/yNGG2jngSGiOEthicV0IRaic9dKuzRkIZCwURRimQrH4-PA6wK2yMbIcvBTC-ZSP/index.m3u8
-myTV SUPER 直播足球3台,https://caonima.898757.xyz/l/d_hpnA-RxBTZq68X9mf1xLhVQGCMzzuuA0Jy7-FQvtS9gX7rIzNokqB5Z8vt9UPf/index.m3u8
-myTV SUPER 直播足球5台,https://caonima.898757.xyz/l/G7Hfo2k3e9JtbFgCHMa3gc7Xaq5t-JoqJOG0L4Vn-dFNEfVM5cm6gIz5TjgpZU0r/index.m3u8
-myTV SUPER 直播足球6台,https://caonima.898757.xyz/l/yPrE_PusoOjVPdmcIFpxMxXiDWwvEEgGNK-IElbI1esK5snbSQda4z1pX8r12Rfm/index.m3u8
-myTV SUPER 直播足球7台,https://caonima.898757.xyz/l/aLPbbVT76fywz8Dq2dtRlepBXiOAfL0RHSTn84iaCTuJXanvGjtZu1Qw0GMbkprO/index.m3u8
-myTV SUPER直播足球4台,https://caonima.898757.xyz/l/Oor2LRamG-drY_mmQ1RVn3BEdd9hx-3uDhj-Ugo92jlYVeXmnHHQNAPXWCG42Y9V/index.m3u8
-中央電視台 中文國際頻道,https://caonima.898757.xyz/l/Qowfmateb1Fx4o8dEyQSxWXZgjquvvpVhBLClbtStOdvo0uumh_WKfT3Wpcc8vi4/index.m3u8
-中央電視台 娛樂頻道,https://caonima.898757.xyz/l/niQc6YRDxwqdNX6vER4SuAQ4FxjIZh-VEOB2dCAJ-VtfGhvnXG2nxVWL806A-QA7/index.m3u8
-中央電視台 戲曲頻道,https://caonima.898757.xyz/l/YuY_JZUnnRlamLH8LPI-8tOjNYiWap9ME5-T9W7XLAmqyiFUrH-8NfuVnMbcU0Md/index.m3u8
-中央電視台 綜合頻道,https://caonima.898757.xyz/l/blAOyp40EzKnIZB6Z-gEHql_iCCyQIas2Gaf8MbNC_d7EtELJDpMxWI-c9axuEYY/index.m3u8
-互動窗 2,https://caonima.898757.xyz/l/sjSQhonuYi0n6bebk0sFe60aoE9ry-Dg80nHcizEh0bmAIanmiOnsWJ3Md8WSGfN/index.m3u8
 亞洲劇台,http://62.210.89.250:24696/?id=0fb5147f65421746
 亞洲新聞台,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-北京電視台國際頻道,https://caonima.898757.xyz/l/qglUDxO7rv2s-nxZJRyrW3oBsCUkW3u9KqZZSZTiO_bnsM--ympYnKC4xU3fwV7a/index.m3u8
-半島電視台英語頻道,https://caonima.898757.xyz/l/Ua_0sASiHAdz3SWLlqMifMTwsvrteUUaCDW2AVaWXEKj_BMU6RWM7LCdfBod2Lw6/index.m3u8
-安徽廣播電視台國際頻道,https://caonima.898757.xyz/l/oGu-s38aycfKZNAvqpy0HK-3P_txPUqnzAvrAhKuNmMYoRqJOof59SvVxmydCyzC/index.m3u8
-廣東廣播電視台大灣區衛視頻道,https://caonima.898757.xyz/l/KRd3jF_2rlsNlwMEXBi4X3IGpBaHassbocileLGvLc9Dc54ZnYkr7jUS0B6vZonf/index.m3u8
-戲曲台,https://caonima.898757.xyz/l/HSzmb1WazfOo8XUjJLEi4D5TSNyryNcaiF7uG7allDFO2hUCCzwgPsQ6NE2azaA1/index.m3u8
-東方衛視國際頻道,https://caonima.898757.xyz/l/9tmY6V4O-C0W6loEheaI4UtjncfLj_1MbWR43u6S8_MAJy5Se3MS4kQOso-2ury-/index.m3u8
-江蘇電視台國際頻道,https://caonima.898757.xyz/l/DL23wwOfllPRPFEktrhZwFLfvnhXW7nn-atyPkYLoK6Lx2mtjwJxeIkaapPSMeeA/index.m3u8
-浙江電視台國際頻道,https://caonima.898757.xyz/l/wWtdLAUoXtlrzELjtiQTlYwYUEy2OTPn30DzrAMts7Hh-4TmBZsZQT0ziM3HTtH8/index.m3u8
-深圳衛視國際頻道,https://caonima.898757.xyz/l/u-ThghXtcutwXeYdH9oeIh0jTOz1FUWJoNVQb2lVjKeUk5vcCvWiAr9kgPlfvUTh/index.m3u8
-湖南電視台國際頻道,https://caonima.898757.xyz/l/q8KTSsxPa3C-ZTXy1yZ6eZ1a7zP81wLAfU-JlFTJ4gUI0Uoo0GZDwhHgQ0G9ug73/index.m3u8
-無線衛星亞洲台,https://caonima.898757.xyz/l/KnRbwpl_n_I87AvbIYHliS6lrQA2HbIb3P3M6yViZdrk27keXhrzR8RrYqECSAQc/index.m3u8
-無線衛星新聞台,https://caonima.898757.xyz/l/e8IR5_nJUSwVznz989G8M0zrXiWzSkDgDi1WvzHBGi_7wNRbu_rFKTUJVYefqa8o/index.m3u8
-真情SUPER煲,https://caonima.898757.xyz/l/EWMrPQb34iMqNANctD7LEVcWBw6VO1bFfJR3X2e1EGEeuGm6xd6TFWkzGJRV3reN/index.m3u8
-福建海峽衛視國際頻道,https://caonima.898757.xyz/l/OZoOgmRCLmyjbnwnqUV26ZoI5V6awhsGY8ZJ21h9haaDk6nkM8gHZgeBeUY2jrhY/index.m3u8
-粵語片台,https://caonima.898757.xyz/l/oDu-Q8DHMECq5DQIuIcXX6cQNCa1hhIg-tB1ZwSLTuAgLUFk0Vy1HlukdSMzGHs7/index.m3u8
+戲曲台,http://62.210.89.250:24696/?id=59c72c03089f983e
+真情SUPER煲,https://php.946985.filegear-sg.me/mytv265.php?id=SDOC
 華語劇台,http://62.210.89.250:24696/?id=107d5f6c0a686b9e
-雲南瀾湄國際衛視,https://caonima.898757.xyz/l/18RWO-31tMnENiVZ5QBJNsoGoA-WZ8UmONVusU6AlystTwT52hTrUFNgPNu-qg1J/index.m3u8
 Now Sports Prime HD,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/199981
 Now Sports 精选,https://iptv.yang-1989.xyz/hk/qj7vdb.m3u8
 TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
@@ -223,25 +193,25 @@ Bloomberg TV,http://213.91.179.28:8000/play/a04m
 FRANCE24 英文台,https://freem3u.xyz/api/live/play.m3u8?vid=96
 TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 CinemaWorld,https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
-My Cinema Europe HD 我的歐洲電影,https://caonima.898757.xyz/l/1h94ygj_cRvqP2OV5OCzAa4Yor7HudWWD2abaCFAquJIJhpFm0iiayHTYXQt15qq/index.m3u8
+My Cinema Europe HD 我的歐洲電影,https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 人間衛視,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
-TVBS精采台,https://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
+TVBS精采台,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
 wedotv Movies,https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 东森幼幼 Yoyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=969
 中天亚洲台,http://app.kds666.top:5566/api.php?id=14&s=4
 中視新聞,http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
 好消息2台,http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
-年代新闻,https://caonima.898757.xyz/l/9M_qf9dW8jR0Vqz8eGW1H0lqCuHjI-Xi1jKNyBK1Mi5nVAgQJf1vm4-QTH96ugHn/index.m3u8
+年代新闻,https://us261123.uber.space/s/151.m3u8
 民視,http://211.72.174.95:8115/0.ts
 民視新聞台,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 纬来电影台,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 纬来综合台,https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
 美亚电影,http://62.210.89.250:24696/?id=dcaffc337e95821e
 華視,http://211.72.174.95:8114/0.ts
-靖天卡通台,https://caonima.898757.xyz/l/sO8E8Szn8z1gkJf27FkBCTyEgCIQ55ERC1JiE1CjEHB34rdnKI6-5EYm02rmWxd6/index.m3u8
+靖天卡通台,http://220.135.64.124:5050/li-4gtv-4gtv044/index.m3u8?proxy=true
 經典電影台,http://113.25.252.226:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-博斯無限台,https://caonima.898757.xyz/l/GHmK3x89E4TpQVrfvSzyENg5S-q1emVUEwxoRia_CZjtX59Sr0PBY99cGAbgikJu/index.m3u8
+博斯無限台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2087
 台視綜合台,http://211.72.174.95:8112/0.ts
 民視台灣台,https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 纬来戏剧台,https://cdn.qd.je/163189/wlxj
@@ -265,7 +235,7 @@ Cinemax Asia Taiwan (1080p),http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Discovery Asia Taiwan (1080p),http://125.227.210.55:1004/VideoInput/play.ts
 三立台湾台,https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 东森戏剧,https://cdn6.163189.xyz/163189/dsxj
-东森新闻,https://caonima.898757.xyz/l/n1BAvnACjLLyHMoUhT3tsh1K58sKkofFIipR06UQGFRHcEojRCK2_PGwnPUjhL_L/index.m3u8
+东森新闻,http://220.134.196.147:9514/index.m3u8
 东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 东森美洲卫视,http://38.64.72.148:80/hls/modn/list/2016/chunklist0.m3u8
 东森财经新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
@@ -279,23 +249,23 @@ Discovery Asia Taiwan (1080p),http://125.227.210.55:1004/VideoInput/play.ts
 华视新闻,http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
 TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 民视第一台,https://hami.gxdx.org/hami/1535.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-鏡電視新聞台,https://caonima.898757.xyz/l/ag3lMl9bkdz0M5KjCMEabcyNsB13MCWKt4Foere9LZHuYHJsYV2Xi_WY1k671SBs/index.m3u8
+鏡電視新聞台,http://www.336699.live:1935/blockfour/4gtv-4gtv075.stream/playlist.m3u8
 八大精彩台,http://62.210.89.250:24696/?id=6d17036e10131419
 八大綜藝台,http://62.210.89.250:24696/?id=261ba01efbc24011
 靖天綜合台,https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
-靖天戲劇台,https://caonima.898757.xyz/l/T-4YbHZHFbx4mA6yKjYsRh_14mqLdHg9WyNLYxddJSvTZIt58njqM38JRXVmKIyk/index.m3u8
-靖洋戲劇台,https://caonima.898757.xyz/l/AEvoh6qLokAcfefLFxrBPb0pw7lEYOPSqBr7Cp5nSyTjRPsaWk4AXRHT7lJzqaNY/index.m3u8
-民視綜藝台,https://caonima.898757.xyz/l/M-iDadYfXq8aUkA4RT8D2-vAAKwSEe-BbmzELBcTsiSOuQB_T2NE0TuaQ7zhdxc-/index.m3u8
-豬哥亮歌廳秀,https://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
-LiveABC互動英語頻道,https://caonima.898757.xyz/l/QM-7FcBtI8cnA2iylxjSCPSUDjsmamIinoMAi8AJRLtpxLSHPPNF2GJVCyWCBsVH/index.m3u8
+靖天戲劇台,http://www.336699.live:1935/blockfour/4gtv-4gtv058.stream/playlist.m3u8
+靖洋戲劇台,https://cdn.qd.je/163189/jyxj
+民視綜藝台,http://www.336699.live:1935/blockfour/4gtv-4gtv004.stream/playlist.m3u8
+豬哥亮歌廳秀,http://www.336699.live:1935/blockfour/4gtv-4gtv006.stream/playlist.m3u8
+LiveABC互動英語頻道,http://www.336699.live:1935/blocksix/4gtv-live030.stream/chunklist.m3u8
 達文西頻道,http://62.210.89.250:24696/?id=f9369f1f7239af3a
-公视戏剧,https://caonima.898757.xyz/l/hcxtglT1B4N2PxzdKLWXrwondoC6-l0aGyCPSUnQoBBPnpXywKgz9GJY9TXD2d88/index.m3u8
+公视戏剧,https://cdn.qd.je/163189/gsxj
 东森电影,http://120.84.96.21:808/hls/32/index.m3u8
-中国电影,https://caonima.898757.xyz/l/9C3rvVnU8svhrqWAQeqwkJwt08sGNB0zPZYfJLBWocIR9lE-afeYhn-y3i5IRT_H/index.m3u8
+中国电影,http://lcx-olt.8866.org:8181/tsfile/live/1074_1.m3u8
 壹电视电影,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
 民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
-靖天映画,https://caonima.898757.xyz/l/i0W8gAd2Z4ynDomJliHVTQoRJL2dkZnGZedhjDF8NjhclfV7zq0ldctRNOFUagOu/index.m3u8
-靖天电影,https://caonima.898757.xyz/l/OzFmaZkffuvJRUWTu8wttjMVCc2oQDJDRtaeRzOsXnVD9IPxAXbAtXQQ7JYxkIBc/index.m3u8
+靖天映画,https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv055
+靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 龙华经典,https://8.fast.hidns.vip/163189/lhjd
 Mnews,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 三立iNEWS,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
@@ -313,21 +283,21 @@ Mnews,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 国家地理频道,https://hrtv.118138.xyz/hr/5Zu95a625Zyw55CG.m3u8
 寰宇新闻,http://220.135.64.124:5050/of-litv-longturn14/index.m3u8?proxy=true
 年代MUCH,tvbus://3q6VJzHFJ18pkXbaFotTmAzSgW7xHZwueW8MADQ9c3PDfxuk9d
-民视旅游,https://caonima.898757.xyz/l/7jYJxzSQRIJlI16zm3gUBOb0tyAfy3I1WK7Oi6vZeFfRuP6qLlhEGoadGFut5ezy/index.m3u8
+民视旅游,http://62.210.89.250:24696/?id=677e85265337811a
 爱尔达日华,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5pel5Y2O.m3u8
 龙华 iE,https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8
 龙华日韩,http://cdn5.163189.xyz/163189/lhrh
 爱尔达综合,sop://br4.gmtv.net:80/20255
 爱尔达影视,http://php.jdshipin.com:8880/smt.php?id=eltayingju_twn
 东森洋片台,http://120.84.96.28:808/hls/33/index.m3u8
-靖天育乐台,https://caonima.898757.xyz/l/2kzmbNBQU4ouCdr9-QwKMfZakqJ_f7oS-xxSUS4viQ33UxfuV-xQUSzcrK0r3Vh_/index.m3u8
+靖天育乐台,https://tv.iill.top/litv/4gtv-4gtv062
 靖天欢乐台,http://62.210.89.250:24696/?id=961420c2febcd40e
-靖天日本台,https://caonima.898757.xyz/l/fjGR2IjzQiovHSWMEDZsidv9QeEuBSrMIRcqeQzkEz5OWWVz78D7xtrIVkTV2lAN/index.m3u8
-靖天资讯台,https://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYbHiMgqjlmbjHX/index.m3u8
-靖洋卡通台,https://caonima.898757.xyz/l/fvVhLiR3WW-8es6nTskN-M41y5LBLgghH5cT0ITWS07t_aS88lCjHRcKtycEOqpE/index.m3u8
+靖天日本台,http://www.336699.live:1935/blockfour/4gtv-4gtv047.stream/playlist.m3u8
+靖天资讯台,http://www.336699.live:1935/blockfour/4gtv-4gtv065.stream/playlist.m3u8
+靖洋卡通台,http://62.210.89.250:24696/?id=c8a60b931268f307
 寰宇新闻2台,http://pili-live-hdl.qhmywl.com:80/dsdtv/0d192b1fb482857fb4694a12c2718302.m3u8
 寰宇综合,http://pili-live-hdl.qhmywl.com:80/dsdtv/82b78befe54a601876654e1db3e3741a.m3u8
-寰宇财经台,https://caonima.898757.xyz/l/Bd9_EyHpV8zdY4XFuinz98TQ8MRA5JqMIGkzEKmVpa5wJzUBFOslaXjanMWFObAO/index.m3u8
+寰宇财经台,https://tv.iill.top/litv/litv-longturn23
 三立戏剧台,http://61.221.215.25:8800/hls/41/index.m3u8
 三立都会台,https://pull-l3-cny.douyincdn.com/live/fa4ccc70c6ded26f6b53be25f821804d.m3u8
 公视2台,http://62.210.89.250:24696/?id=e0fe9b2bd4f471e1
@@ -337,8 +307,8 @@ Mnews,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 卫视洋片台,http://pili-live-hdl.qhmywl.com:80/dsdtv/78c4edcada009192a9b1f8976b5692ab.m3u8
 八大第一台,http://125.227.210.55:1085/VideoInput/play.ts
 八大戏剧台,https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
-TVBS欢乐台,https://caonima.898757.xyz/l/owcxzrIICovlCU5ci3u7DF7gSXDSpN5-7HIbPZ4PJIVRNguBwzWXOg1mgzCGkRId/index.m3u8
-亚洲旅游台,https://caonima.898757.xyz/l/kKSuqapIqPesvI4MBQg8y1MFfeDAJpeiTv2NZ4ca4FgJPR5DY7uwpGCRjb4DkXNG/index.m3u8
+TVBS欢乐台,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
+亚洲旅游台,http://62.210.89.250:24696/?id=435fb65723505ef7
 亚洲美食频道,http://62.210.89.250:24696/?id=f657fcc69af2c088
 TLC旅游生活频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/2389cbac5b421dd5b069a232f3d321bc.m3u8
 中视经典,http://62.210.89.250:24696/?id=1d2d9bf03e4fb528
@@ -351,22 +321,22 @@ TLC旅游生活频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/2389cbac5b421dd5b
 博斯高球1台,http://62.210.89.250:24696/?id=dddbefbfc77cc9ee
 博斯高球2台,http://pili-live-hdl.qhmywl.com:80/dsdtv/9dd0941038e16fd8207f4c485c2fd34b.m3u8
 博斯魅力网,http://pili-live-hdl.qhmywl.com:80/dsdtv/906ff5c1e590fdc0f41744077f56672a.m3u8
-博斯网球台,https://caonima.898757.xyz/l/8rwsJotokC781c8P-u1socQgzMVlHaOpXBEvuJ44q0qwhO3gy4bcS8aSuuC9QnOG/index.m3u8
-博斯运动一台,https://caonima.898757.xyz/l/CgKq00AW77v7eJ7vWaHKA1uU7XDzvWgkBcg4DydIPyjMfqQDwbKBzV6yYup3roVY/index.m3u8
-博斯运动二台,https://caonima.898757.xyz/l/Q_lG1EX9MOf6VPQo23_wOAnDmvHU30mct0KEgLGHR7e3wBKe3pHTtuetXSOw-Hpp/index.m3u8
+博斯网球台,sop://br4.gmtv.net:80/20279
+博斯运动一台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX6DTh1HL6Wt8
+博斯运动二台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXCvN8Rz17MVs
 星卫娱乐,http://pili-live-hdl.qhmywl.com:80/dsdtv/4c3c2a7fe5ffc33e45bca04f983f02b0.m3u8
 星卫HD电影台,p3p://focus169.org:35351/642521030009ef43ea62780c438e2a38
 JET综合台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNU7qHVNS2pBC
 国家地理悠人,http://pili-live-hdl.qhmywl.com:80/dsdtv/0293b493509468a0a896adea05ad5e30.m3u8
 EYE TV旅游台,http://php.jdshipin.com:8880/smt.php?id=eyetvtravel_twn
-MOMO亲子台,https://caonima.898757.xyz/l/npe4q7YFE_2oDf6OzzqkONLW2oyhqEMgJXNcIRsUEAaqpzt9oTZPquVKangkN8Kx/index.m3u8
+MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 国兴卫视,sop://br4.gmtv.net:80/20147
 ET综合台,http://pili-live-hdl.qhmywl.com:80/dsdtv/f6e19af652637cfde3c0f5d34822b4b5.m3u8
 霹雳台湾台,tvbus://4fkBfYWUmiS9REDpxsWk38pHEGur3m5UgFZCxZQLQza7mXKRBn
-客家电视台,https://caonima.898757.xyz/l/A6xBlMGE-wQ7gpsXKZRMt5FzJEAmP_UxnHkF2UOFwVSAjGzKVQV5sv_sLNLzBM7Q/index.m3u8
+客家电视台,https://tv.iill.top/litv/4gtv-4gtv043
 原住民频道,https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 GOOD TV烤箱读书会,http://live.streamingfast.net/osmflivech10.m3u8
 GOOD TV健康新煮流,http://live.streamingfast.net/osmflivech13.m3u8
@@ -431,12 +401,12 @@ Z頻道,http://62.210.89.250:24696/?id=34cb524909d67937
 富立電視臺,sop://br4.gmtv.net:80/20791
 幸福空間居家,sop://br4.gmtv.net:80/20238
 影迷數位電影臺,sop://br4.gmtv.net:80/20797
-新唐人亞太臺,https://caonima.898757.xyz/l/JGWPueEFxVv2HuJ4SRmbuHSOPB4Vf488gheGygr2dM0p_rYwlqB6i2_aZ5YsXxAx/index.m3u8
-智林體育臺,https://caonima.898757.xyz/l/dPL316PUCGiK0lXS55Ys-MrpDu4PQ1ISfOAEo5XdAYKRnonMag64-6BK4Trm9am3/index.m3u8
+新唐人亞太臺,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
+智林體育臺,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXP63A2ye16ro
 海豚綜合台,sop://br4.gmtv.net:80/20330
 親子臺,sop://br4.gmtv.net:80/21101
 采昌影劇,http://62.210.89.250:24696/?id=951f26503293ad54
-金光布袋戲,https://caonima.898757.xyz/l/LUZfpD5XkbREN620cwPu9yYLQXTq0iJy6PDy7RV3d_uUbK1UkS_ajJsLNJEEhAhq/index.m3u8
+金光布袋戲,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXK5YA9Qvn8kf
 電影原聲臺CMUSIC,http://62.210.89.250:24696/?id=9115d60c78e54091
 非凡商業,http://62.210.89.250:24696/?id=6bbf1a45b3655117
 高點綜臺,sop://br4.gmtv.net:80/20355
@@ -453,7 +423,7 @@ TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 东森财经,http://62.210.89.250:24696/?id=640ea1a3f220a13d
 民视新闻,http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
 生命电视台,http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_1200K_ts&cpid=admin&size=1920X1080&data=normal
-纬来体育,https://caonima.898757.xyz/l/dvsmZxb7Qvl2AAOodpL0KiN4QNv5_liiwfz69CXe4t_6Q1O2ipZnidBUGy5f8yZ4/index.m3u8
+纬来体育,http://aktv_stream1.m16tv.cfd/stream/aktv3/null-1/AKTV.m3u8
 公视台语,http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
 华艺综合,http://62.210.89.250:24696/?id=658f880de6707d48
 信吉,http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
@@ -468,7 +438,7 @@ BBS佛教广播,http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w
 大爱电视国际,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 电影一台,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 卫视HD电影,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
-Thrill惊栗电影台,https://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
+Thrill惊栗电影台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
 CINEMAX台湾,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 HITS Movies,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7zDc6mgDEFVW3
 MOVIE MOVIE,http://62.210.89.250:24696/?id=2c540a92f5b9f26a
@@ -477,48 +447,23 @@ MOVIE MOVIE,http://62.210.89.250:24696/?id=2c540a92f5b9f26a
 壹电影,http://62.210.89.250:24696/?id=e7705a111edad7ee
 amc最愛電影,http://62.210.89.250:24696/?id=217dbdfbb74260a4
 EYE戏剧台,http://62.210.89.250:24696/?id=9ae0f00da41c1186
-ABC Australia 澳洲公廣頻道,https://caonima.898757.xyz/l/ZaG98bPEexsuJuZRX3aNteaylWNP6rOdseyckOpl_TGnhMHdYPyspPlHnaGM3NtT/index.m3u8
-ARIRANG阿里郎頻道,https://caonima.898757.xyz/l/XNkzLwQQO2sydU5qVcnTV3FyHeULYaaZs7SD9zkXyp2f7llfIiF8tgk7nVUR_KEA/index.m3u8
-ELTV生活英語台,https://caonima.898757.xyz/l/GAIzk2W7uD0vY4r2a0nC-BMiFBWPCr7OeL2O05FGZoURs9rokONDLqfxCnN0e_gp/index.m3u8
-INULTRA,https://caonima.898757.xyz/l/ML-4narRlACO9D8B1Gg5EWGpuistfNRNR2DewDviQvpSq7Ep7HooNFPDnb7CR_WQ/index.m3u8
-LUXE TV Channel,https://caonima.898757.xyz/l/fOgdBEEiyLqYa1MWHJxMDe4rWaGCxPhxjVXA3F0EwXLZ-3LH8yWUmb5ZCRfmAmgE/index.m3u8
-Nice TV 靖天歡樂台,https://caonima.898757.xyz/l/7dalWVXHcl3lNFHDO9YEqpj_uca3rPlsAJFxyGBVq4vif_GC5pi9qMdTzdyc-Tpt/index.m3u8
-OUTtv,https://caonima.898757.xyz/l/bYmvyvzlluKBzASSopQLp0bCBwpH_t3IFIuL3uZ7DL4cvWg86axfGDa_Wgk3QgqK/index.m3u8
+ELTV生活英語台,http://62.210.89.250:24696/?id=0aaeffffcaeaab4e
+INULTRA,http://62.210.89.250:24696/?id=7b826683db269cb7
 ROCK Entertainment,http://62.210.89.250:24696/?id=d1d21ff69d257911
-ROCK Xstream搖滾極限頻道,https://caonima.898757.xyz/l/SRpw-AE1sSRhzo76jmPXXqcD8gl6FAMTZAeFYuOmergUTe3F1C0zhVANhuNf13DM/index.m3u8
-SBN全球財經台,https://caonima.898757.xyz/l/cZ_TCyT5wqts7ngte4BUTQCR-w-EArS1P3mjde7rZL2IrpzvyWVUvWj8xphaK2Co/index.m3u8
-TV5MONDE STYLE HD 生活時尚,https://caonima.898757.xyz/l/EoXga3O6SjHFKowsYfbRYDr3AlNZWAoBMX-nocS86Hmiaz6wMF2ofz6jwAf2f-cX/index.m3u8
-getwin sport運動台,https://caonima.898757.xyz/l/rMjd1zL0riYse3o2i1p5T1HzFgbi8XLRLCXtweP02qDtPDM80e4Rmbo2utVXoQr7/index.m3u8
-三立新聞iNEWS,https://caonima.898757.xyz/l/AywmrsrtoWTYK9xaKB44_-u18jE9HrFmo_o5tX4XjUEBKeU6Qb0Q9PZI9Glm9_v6/index.m3u8
-中天娱乐 CTI Entertaiment,https://caonima.898757.xyz/l/BTphkr6zawFn3_g81-ostooJGrOfgFjL9dNxrR778nd57T53oZq_BTxOduDJD3mq/index.m3u8
-中天新聞 CTI News,https://caonima.898757.xyz/l/vn6RI6siKYHnF29ri-P-TQ7cw7LVI4CNwK0114i2N6LiL4xI2K4jzABHhOwLLcYn/index.m3u8
-中天综合 CTI Metro,https://caonima.898757.xyz/l/0PNREsgtfvOtTPKOVsLADKYxH2QN30Q4TNBvVAgHAPzqBHsiRaiJtOAvR2n2YqUg/index.m3u8
-半島國際新聞台,https://caonima.898757.xyz/l/DPIrL9LRgB81b1UPAOdFz8UZ42Fd6xSgq7059Piv8BRA0AOKFN5NE6rIUmVA3TG9/index.m3u8
-博斯無限二台,https://caonima.898757.xyz/l/MMQPu99IwpDFjXS7a8DBQpGAsGXkXWWmYHqETo1HbdLZUEB_DfQzen-htWkmRZ-l/index.m3u8
-博斯高球二台,https://caonima.898757.xyz/l/DRHHY9-q2fXC5WuvqhK5VK6JV6zIoAqw45z9oYCXwN7BcrNEK0ayahx-rvjSLIEn/index.m3u8
-博斯高球台,https://caonima.898757.xyz/l/Uvqsjd7Ff50bIW6uVycliTnDAT1OTa4dpWG--dPN97vexFdhkOKiAUIM4Ii_qGsP/index.m3u8
-國會頻道2,https://caonima.898757.xyz/l/8HraVbvFmVo6wgrlHHwY_BPNmUSADrRH4uOcAB8iGTcKNRE5Sz1hXaoQGEOWZwEu/index.m3u8
-大愛電視,https://caonima.898757.xyz/l/5a-A8KRrPA0cV5ibObhiP5C_L8Ergm4XF5D-I1KfS-miABWhT2c3GM5jlSk_hMKm/index.m3u8
-寰宇新聞台灣台,https://caonima.898757.xyz/l/ag4mWLZGOUYPN3EM_kwALOqfoacE-Hk0p6qiJi8lrVzImCmbRVjr2JfgFvFPheAR/index.m3u8
-愛爾達生活旅遊台,https://caonima.898757.xyz/l/x8bVv1k4q9WhtpTKr_M-ENHOK3PhNrJSLNAIlJXSyAZRiThGJk2-x3oOu4h_GhWU/index.m3u8
-時尚運動X,https://caonima.898757.xyz/l/oQxAOOos3J-lyOaCb54fNPsSB4pfOVTaD5zoOPFqZFNOPL_lyWCcf-hXLlfX_H9i/index.m3u8
-東森購物一台,https://caonima.898757.xyz/l/S0HnorM0mavkH6i1Keryh04dl8rtI7GR1evggohykysD92Rd1h_YSitaST0VkXdM/index.m3u8
-東森購物三台,https://caonima.898757.xyz/l/x9eAdoj_yfXj3dd7OhW7q4vNqdezkQDIDr0-5Iz7OapN0CQkOan-sGBE8cS2znrg/index.m3u8
-東森購物二台,https://caonima.898757.xyz/l/XBzae-96FpnfActqx8mOSfmIPk_e7SjHmqNytw1oU9BTIaD5vUPEI_S7ZSQchmCr/index.m3u8
-東森購物四台,https://caonima.898757.xyz/l/hLDFrUYQT4u0jiHjbDzU4H42WUE29r9PW6haN2Py_rHAF9xhEJXMUQ2bT78hbMtb/index.m3u8
-滾動力rollor,https://caonima.898757.xyz/l/vy3CU5C0AaoVGiUw6SVb_cVIiK4TKOQjw-0Sx72rM6vIiPg5AVfNT1lpeZA5KQGn/index.m3u8
-灣聲線上音樂廳,https://caonima.898757.xyz/l/MEJgLP54L_LKMT7QIAIaD-PhX-mKjPdbxSg0iF7APmBQSAXpZaA5S5rsdxXOVlgU/index.m3u8
-經典卡通台,https://caonima.898757.xyz/l/6ciosIMG1GWI1h66qyR8oZ28WunIuDnKUjUh5jGlRaW3hum90FZfFROfdWbxZ83y/index.m3u8
-車迷TV,https://caonima.898757.xyz/l/-NWQW7ayMk348tOiw18G2u-sJ2F24WGGA4Z4OHu3_832sblLnm74Pi8em2shburZ/index.m3u8
-韓國娛樂台 KMTV,https://caonima.898757.xyz/l/Nndhskl7GnMSX-9sxyoMDWsdjR4xCLQleEV3xQ0VcVf8r185CwaGBOVe82jmZCKg/index.m3u8
+三立新聞iNEWS,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live089
+博斯無限二台,http://62.210.89.250:24696/?id=4c258d58a356e7ad
+博斯高球二台,http://62.210.89.250:24696/?id=0520d0ea3e58b531
+國會頻道2,http://62.210.89.250:24696/?id=c1bc4fc3a014c45e
+寰宇新聞台灣台,http://62.210.89.250:24696/?id=06eb11611772a91c
+時尚運動X,http://62.210.89.250:24696/?id=7b16646ee2a9c536
 TVBS DRAMA,http://2k.tstvs.com/live/047306b75f/b5a06cc482d6/500948.ts
 爱尔达体育 一,http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
-爱尔达体育 三,https://caonima.898757.xyz/l/57emLW00Uk5ytJJt9h0slZHx07bz2-PHufwB_Nlg7RbQKoUkiBnzS8VFpLNXFGlj/index.m3u8
+爱尔达体育 三,http://php.jdshipin.com:8880/smt.php?id=eltasport3_twn
 爱尔达体育 二,http://php.jdshipin.com:8880/smt.php?id=eltasport2_twn
-爱尔达体育 四,https://caonima.898757.xyz/l/F12a8Dm85cx3MuxZjaqVKR6Gxq2joClr9KtybsfSskEB5CvyWosHj0DVqAtgjZJu/index.m3u8
+爱尔达体育 四,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
 ELTA影居台,http://62.210.89.250:24696/?id=9859c69be7996606
-ELTA日韩台,http://194.147.100.152/jsy/p3.php/?id=mtIaffSthnXU-UD2Zn1rkg&uid=l1.Ypqk36WgIyVCHTGfXuw1pYBFFdNmwebzPnYWnjeadJ2V5LyjUv8
-韩国娱乐台,http://194.147.100.152/jsy/p3.php/?id=eNeUYgVhNOvKXbtlHvV10Q&uid=l1.Ypqk36WgIyVCHTGfXuw1pYBFFdNmwebzPnYWnjeadJ2V5LyjUv8
+ELTA日韩台,http://194.147.100.152/jsy/p3.php/?id=mtIaffSthnXU-UD2Zn1rkg&uid=l1.lX6yMSG0oja8AMb-Jz4XtB52jG2Gf2xrMlM7CG9-hq-wATwXXjQ
+韩国娱乐台,http://194.147.100.152/jsy/p3.php/?id=eNeUYgVhNOvKXbtlHvV10Q&uid=l1.lX6yMSG0oja8AMb-Jz4XtB52jG2Gf2xrMlM7CG9-hq-wATwXXjQ
 ETtoday综合台,http://62.210.89.250:24696/?id=f2c9ec87b975afcd
 Nicke Jr,http://62.210.89.250:24696/?id=fb1fd62e5be737be
 曼迪日本台,http://62.210.89.250:24696/?id=6b9012d38915035b
@@ -531,7 +476,7 @@ Ginx TV电竞频道,http://62.210.89.250:24696/?id=b62ca05d79dbd61d
 HGTV,https://mediapackage-sky-hgtv-source.fullscreen.nz/index_5.m3u8
 探索家庭健康,http://62.210.89.250:24696/?id=59cbebb4c55642e6
 CNEX纪实频道,http://62.210.89.250:24696/?id=8739c4633e27a477
-ROCK Action,https://caonima.898757.xyz/l/VkoFuHYj3vDsYqPTAsSsEthElEvraYWO6D4VjaEBhHY5IMoCMgFJq5Hr4obfrbOA/index.m3u8
+ROCK Action,http://62.210.89.250:24696/?id=4204211ae9e98390
 ROCK X Stream,http://62.210.89.250:24696/?id=8827bebb10f19108
 TV5Monde,http://62.210.89.250:24696/?id=5617755d1400bfdf
 公视新闻台,http://62.210.89.250:24696/?id=bfe3f1acc5a5a023
@@ -1866,8 +1811,6 @@ Astro Premier League 5,http://50.7.233.114:8278/go_assp5/playlist.m3u8
 Astro SuperSport Plus 1,http://50.7.233.114:8278/Assp1/playlist.m3u8
 Astro SuperSport Plus 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
 Astro SuperSport Plus 5,http://50.7.233.114:8278/Assp5/playlist.m3u8
-HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
-HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 TVB Xing He,https://drums-compliant-geo-cup.trycloudflare.com/tvbxinghe
 AEC,sop://br4.gmtv.net:80/23418
@@ -1884,34 +1827,10 @@ SUN TV,sop://br4.gmtv.net:80/21056
 歡喜臺 HUA HEE DAI,sop://br4.gmtv.net:80/23411
 華麗臺 WAH LAI TOI,sop://br4.gmtv.net:80/20496
 K+,https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkRTFJaldNT1Y1cWxaTnRnVlJmSWpOdDhRWmU4dlpuQmpSQmw2UEZ8Y2Q9MTA3MjkyZmQmY249MWUwZDU4NGMmY3A9ZmY3MzFjNWImY3U9OTcwZjA2OWYmcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=307343c8ca4261dea8c13d9c0df698ac
-Astro Sunmusic,https://caonima.898757.xyz/l/tHZAjpEPM0upQopi4_LJ5bpILbL8icuVb2Puv9UY2HVd4P7tH_AsrG4B8930Ok6C/index.m3u8
-Astrol Kplus,https://caonima.898757.xyz/l/VE5ZvToiBTVE8i-zeNpwn9A5ctcD_9TYeHzjIqZ5GWviaQQ5Gp-aA8j88tY4pC3O/index.m3u8
-Awani,https://caonima.898757.xyz/l/p3y2x-8aLlzCt-QtIf2Q9WZxMnd-tbWSAhFgKJ-l1v7YtRq88T2HxGb1u_x3eMBv/index.m3u8
-Awesome TV,https://caonima.898757.xyz/l/zFBRREqKRjc7n_MWNMwJqH4ueQ_q43zDBMMjDEvnRV2edjf888rPsmChz3IlYYUv/index.m3u8
-Citra,https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4/index.m3u8
-Citra backup,https://caonima.898757.xyz/l/FrFMRSLhtTVLvDoLhxK71UpwTMe7ewCYF6taT6MyxZ2NuLdIhut0VOBkrm3fXAyn/index.m3u8
-NHK Premium,https://caonima.898757.xyz/l/88vgO6ofIREPf5kXWVweUqKmkoO4p5LMgyWLohxftWzK-NhPvAHiK-7uAPvuLxo2/index.m3u8
-NatGeo Wild,https://caonima.898757.xyz/l/0oVaDIBc7vIJA9RV-RHA4utoNKbJsLYuJ6bgH8-I5JXUB2RdKyrOq4tGTiX9XsmC/index.m3u8
-Panda TV,https://caonima.898757.xyz/l/fI5RRjTsYCj-UY8TZrTLNg79EGV7f99ahcGr9mG7gFFCQ1fhjq8JOFOGQV6IiE_P/index.m3u8
-Rania,https://caonima.898757.xyz/l/oi0hDfG1h3wi4ceA2VVgo64vpu66fYXOVoMx5Hd4T24FhB2WIGKLKkFqy00UX6p3/index.m3u8
-Ria,https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf/index.m3u8
-Ria backup_1,https://caonima.898757.xyz/l/GVYFhuC0rdSW-7OHdeOz1uqG1DDZI-p-OqIgCLyKr7JbakOnw07C_kicrjEYg_3X/index.m3u8
-Sensasi,https://caonima.898757.xyz/l/tAVLKcewJyvswk1yriARPODNeJ_lBASBycupCRUWdhcqc25hW3b9WlkRNBJZ56v9/index.m3u8
-Showcase,https://caonima.898757.xyz/l/TJx6W-OqAQYa2aMqGhIBxQgEnbqrLblcQVijzS4-M490Zh3AStPDEpbuq0NJqaPQ/index.m3u8
-Siar,https://caonima.898757.xyz/l/5DMrJtWSwGqP_RKSL7aWRlgl1XBvthRuHIw03UkZ1OffIB5BvtuPX_FLmSzP3Wg8/index.m3u8
-Siar backup,https://caonima.898757.xyz/l/f13ve_APbkEwPIscp8bf-i495I2_SQrBi1XYEj7QiMSwXGjhfw1nMgqz-lbEDxK_/index.m3u8
-Sunnah,https://caonima.898757.xyz/l/FWhybuTfMq2en9h5ck0Y9TtjCUDyVGrDQasiOgZEwHsDCvjPZQx8CpD39_oKGhUu/index.m3u8
-Vellithirai,https://caonima.898757.xyz/l/swqZnq_w9pdU1rtfG8RAbs6fsjXxUHR3HTum2gjQtZ6WrTJ_mAlustQ6J6tlbU5l/index.m3u8
-Vinmeen,https://caonima.898757.xyz/l/qBpbCuAy3USHPr2NxFDyLNxrTgtmpZFjcOHS7H01Iknv4sWr45gkq1ujgPJ90KzS/index.m3u8
+NatGeo Wild,http://23.237.104.106:8080/USA_NAT_GEO_WILD/tracks-v1a1/mono.m3u8
 🔴 新闻直播,#genre#
 CNA SG,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-Al Jazeera QA,https://caonima.898757.xyz/l/4HWrDVEYdnaCRpgy1QL2ArebS0tWigdt3-nuqJLWTTJEnxya0qeOOsJVwAjQamji/play
-CBS News 24/7,https://caonima.898757.xyz/l/14t7NX9GvAMVnWc5CZckXtqntzNlSgeQeRAs1Ns1B_yeOCmKfk0gRtWwEMr-5T7y/play
-CNN International,https://caonima.898757.xyz/l/daAxPvvBUc-to-4X19Cz2YVRH2H0SqylDg-ieTQ5YyheJzFoEl0KIb-FCWg9zzTf/play
-GB News UK,https://caonima.898757.xyz/l/Oj2plBa6fgxqlYGQitpsoNhdMWDiZhI8hGYEvx4G3JnHjXQ_EBfzs4IUFnSuywgR/play
-NBC News NOW,https://caonima.898757.xyz/l/mHrBy5Iva9LXcjrjUJ332u6g38tewoCQ-F5InjQyKLnObtQgq_7eZRcHN9-rUjhO/play
-Sky News International,https://caonima.898757.xyz/l/MQnc5n8GMsqzDcg251y-M5Y7Rhh6nCCtR0Mz_MncVXrfCGF85XYqkhuk3zMw3fkt/play
-TRT World TR,https://caonima.898757.xyz/l/6gJ-TcFd3pZHPndD9GYjEDr28U70vafBp8Oiiw7GKoF00y7XynQjqdiG-Avh5vnr/play
+NBC News NOW,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
 Smart | 体育频道,#genre#
 Astro Badminton 1,http://50.7.233.114:8278/Pak_badminton1/playlist.m3u8
 Astro Beinsports 1,http://50.7.233.114:8278/Astrobein1/playlist.m3u8
@@ -1932,7 +1851,7 @@ NBA1,http://23.237.104.106:8080/USA_NBA/index.m3u8
 劲爆体育,http://112.50.243.8/PLTV/88888888/224/3221226139/1.m3u8
 FB TV,http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 Turkmenistan Sport,http://217.174.225.146/hls/ch004_720/index.m3u8
-Arryadia,https://caonima.898757.xyz/l/Wqrf7F2ikMDvmAbLqKnf4wpyH5urS26wmxMKcrN9RWgH2x7BgvyyaK1vXEZbsgkr/play
+Arryadia,http://149.100.11.252:8000/play/a065/index.m3u8
 体育休闲频道,https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20vbWlndT9pZD02MjYwNjQ3MDcmdG9rZW49NjU0OWIzZmU0ZTk1YmNlZjcyMDZiNjViNDNkZjEwOTk&tk=307343c8ca4261dea8c13d9c0df698ac
 赛事最经典,http://mg.cttv.vip/646596895
 体坛名栏汇,http://mg.cttv.vip/629943305
@@ -2150,7 +2069,7 @@ ONE冠军赛 ONE周五格斗夜178：育乐佩VS觉刷温 英文原声 21:25,htt
 WTT 男女单打1/8决赛及双打1/4决赛、混双半决赛 高文清 21:30,http://mg.cttv.vip/969164819
 WTT 男女单打1/8决赛及双打1/4决赛、混双半决赛 1号桌 21:30,http://mg.cttv.vip/969164776
 WTT 男女单打1/8决赛及双打1/4决赛、混双半决赛 2号桌 21:30,http://mg.cttv.vip/969164792
-Elta体育3台,https://caonima.898757.xyz/l/57emLW00Uk5ytJJt9h0slZHx07bz2-PHufwB_Nlg7RbQKoUkiBnzS8VFpLNXFGlj/index.m3u8
+Elta体育3台,http://php.jdshipin.com:8880/smt.php?id=eltasport3_twn
 AMC Overtime,https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
 Eurosport 1,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 ARENA 2,sop://br4.gmtv.net:80/20562
@@ -2206,7 +2125,6 @@ AS3 Sport TV,https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 ATG Live,https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
 Agro TV,https://restr2.bgtv.bg/agro/hls/agro.m3u8
 Agrotendencia TV,https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
-Al Iraqia Sport,https://caonima.898757.xyz/l/WIRKkIJMmDLg1by2lu523aPMz1smsTKW2y-iK2c5N8eJjLr7ZIbdEg4YYQUh5k-8/play
 Bahrain Sports 1,https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 Bahrain Sports 2,https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 Belarus5,https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
@@ -2337,99 +2255,15 @@ beIN Sports USA,https://tvsen6.aynaott.com/beinsports/index.m3u8
 fubo Sports Network,https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 talkSPORT,https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 wedotv Auta,https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
-ACC Digital Network,https://caonima.898757.xyz/l/jhY8KU083i8nZTGmzUOf8axuzCOkoNhNZxmlDIhpJYU4NGegd9jcgyGFPv8-cHWV/play
-Africa 24 Sport,https://caonima.898757.xyz/l/Bw_sqtZyJRvN7HEjFgUAV3D12_5jKZIwP3B-CtXLX3j_ucGL9yuwYNZG77zwAvme/play
-American Ninja Warrior,https://caonima.898757.xyz/l/upOq0lQTgF3KNMh2Ws6VJDsouYNn9O9cSmlXqbRd70_mEPBqR4qd7ajyXZNOvNmh/play
-Arena Sport 1,https://caonima.898757.xyz/l/QCsG3g1x9sBAeRMPnEXito6p_JM_JSyeSxSO1DFlJ95sE0hgfY7jIRW3uWBXlk4e/play
-Arena4,https://caonima.898757.xyz/l/fX6jvQw2ot7jLvxxDkaQSJBnbReC98-Fm2dewATvMcyt4dQC8MlRboBSHTgvuDin/play
-Astrahan.Ru Sport,https://caonima.898757.xyz/l/0aifzilVt4tih1tdPKSYNqtHpMO78es-GIlSVVC3wg5SXyPh92XywkoIsKTTTddv/play
-BEK Sports West,https://caonima.898757.xyz/l/BssnF7oKeZ9uU7mlUOaVQ07IJxPPd4IIJ3v9okStW3ZQAURCvWJy7mmE7F1dCuKK/play
-Bellator MMA,https://caonima.898757.xyz/l/81GkWF3QKYxqo-jzNHe6QEYMvYBmr6-R5HjIERZUl3BHLKDY9H7VB7Isa7wG4iee/play
-Brondby TV,https://caonima.898757.xyz/l/fye4kL6J4JDWh5CX34mBNY98reJqztevN9rGBjLE3vJpa5eXoZJEXxC5CTInTZRG/play
-CBS Sports HQ,https://caonima.898757.xyz/l/oae4UU1dZnWbrH9fjFJRwi2PbHpR2edkOmLeJGYx4rFp2yRE9-Fl-Dig_0sgKj_q/play
-CCTV-Storm Football,https://caonima.898757.xyz/l/CdJ8aSa4TOtHyBtlLhjHWAxsMKsgeGdRspeIupwwj3CGmhcl36SnmW3ZqS6_tn90/play
-CRTV (Chile),https://caonima.898757.xyz/l/80A9q6HnV67e8Q4bpE_F12BykpBLiVEsRFMd_xZozNxQ1rcq0yO9sapSRAvze7nQ/play
-CRTV Sports and Entertainment SD (360p),https://caonima.898757.xyz/l/VjtFgbMIXLheJleST19x1a6HlpGFeO9vGwlefAmXGgjeBgI72I0DylrLUc4lsYnB/play
-CT Sport,https://caonima.898757.xyz/l/043gt2DPZpmSWi4H5l5uzWMZAqvq-KV7Ow2G6JdSv1saDs-2kSIkzTQ8Hey7wKrL/play
-Colimdo TV,https://caonima.898757.xyz/l/RKTbcUuJVSnaSya26NxqF77bdb_Uj7L3MkLIeEaDOjZ34f9YAzXW_PhV3CN2zBMh/play
-DAZN Combat (684p),https://caonima.898757.xyz/l/3aoOo2NBXKu5FIUHII8pD3xQ9gd5uynOkQ4jv7L5h2ODBY9P_CsHmp5YJcDTSKzC/play
-DAZN Darts x Pluto TV,https://caonima.898757.xyz/l/i1YOCU7lOXlboxm8BMIQSg6Z6zwjkeqG3Fmx20C_a9TV2pL8md2XKHbxK7VKEEFX/play
-DAZN Heldinnen x Pluto TV,https://caonima.898757.xyz/l/b920BfBLcsn89wqkVUc4lv4ZohiKra8-aByM2PE7D1kLFzx7kmfSpsdlZfI4O0MV/play
-Dong Nai TV 2,https://caonima.898757.xyz/l/gbSO0b-Q2C-wBgGhiJSx4gq6i2xiWzT4inxIAnaSKY0Q4bA0T0vd4HqinyltluLu/play
-ESPN (Brazil),https://caonima.898757.xyz/l/i6wLRE8RifeHPVJZTDrACliEKgMZ-3o8HA3Vi6VVmjcYHA6MEiGMZKQhRBQV7vT-/play
-ESPN (United States),https://caonima.898757.xyz/l/HKxkxiluS8nVe7br-ApyrmEedOpasgvqeejBCuPiEy2tZDn5-E_g3GfZy3YMLGcl/play
-ESPN 2 (United States),https://caonima.898757.xyz/l/4hpNMo3z3oxMcs8VdLzvSA_3cqvmgpLJXQ-fg_tRnGsnETMaF4d1csif2uoZBVmq/play
-ESPN Latin America Mexico,https://caonima.898757.xyz/l/Vw0EUdu2WzKeZJN5UdbMD9L8yB0vrDUWUQi-lJkArkfDjZZQWDksIj_lZV0UjXPY/play
-ESPN8: The Ocho,https://caonima.898757.xyz/l/A9VCnqe21VNGq8nYcGPI9oS7reJzS1FjK5aiAhxLs_KeSeOh8XDWeAVUTQceyLoj/play
-Eleven Sports 2,https://caonima.898757.xyz/l/g8abTx4rtdrHCPMReuwy0Vtz7PsegoBMwAfxGHBSzBFKJY0eqSc6QEtwcblvk7zi/play
-Eleven Sports 3,https://caonima.898757.xyz/l/E24EAqCtMxEJ_ysndrBePkBnM42Oy4hxUXbH948Mdhwjznfv0brCJ_Mu2t_d7iw2/play
-Eleven Sports 4,https://caonima.898757.xyz/l/cXpfwanGZJkkcNAvvZVYmOsQZdqXxba1KAkUmV4n3ih8JWNXkTMRN2jgz_aWHsmd/play
-Eurosport 1 Hungary,https://caonima.898757.xyz/l/hm8_RcM48DacOVEDBBuZo2QcQo0ngAIZBX6Xhm9f7vx0ELgXPhMhtxUFnaOcgt91/play
-Eurosport 2 Hungary,https://caonima.898757.xyz/l/guW1j7C9xUs3AOIVpulYEl_3lr5DpOH_haupXrQMlTFTBL7RDEIAcSeKXI4zfVCk/play
-Eurosport 4K Czechia,https://caonima.898757.xyz/l/XgOCvqTuDOQo4DTTErhq7fsYVu61il0lqVYaAzI-vVVDrgNS9OFxs3TMHDdV_1Kj/play
-FCK Lovinderne,https://caonima.898757.xyz/l/HnwZfVBbr92Je3nNcvnhxSVKd7ji6_zdSNO6is-i9Hy8eu47t72mX9U67LizsQk_/play
-FIFA+ Hispanic America,https://caonima.898757.xyz/l/_qSvndVaJ4F2QGjYq2hGM2tBBfDRn8JOQdPg1N6IykheAkoyuuBoRJB6g0qwXGwa/play
-FTV (Bolivia),https://caonima.898757.xyz/l/63mEC1gPBqXJW_fENdvIw02ULG8D87x9FlfAFT4rACMm91IfJAqO68LDa_xtInKu/play
-FightBox,https://caonima.898757.xyz/l/8jxv-M_NN2_hgpWRSP6vDyfs_VEAasvhZRQe3ytX-sQsl1-pn5va4yF7HohjBjvE/play
-FightBox Poland (576i),https://caonima.898757.xyz/l/Sch0egInD4gB-o6BAUr3RkDk88DLsSHRsj0EQWM-kiJm0glx4myMJkyBEhCltOTv/play
-FloHockey,https://caonima.898757.xyz/l/AuEYEolXv1dSPCslA7wn9fmnReg2wBUhb8WCgpobkW2rhtXs39hJpQvqZtr1DBXi/play
-Glory Kickboxing Poland,https://caonima.898757.xyz/l/RFJTk01CNP06nM5fLcqtyr8Ay2NSHU0oc4te4XidSbtsKUrZGdNAUN2is5U5wYa_/play
-Golazo Network,https://caonima.898757.xyz/l/k9oLeQ4ECrVqLyHII0RiU3R4kXw79kiovNCRZ-XycGgtyqgB2JJbaNfZrQBvrhiA/play
-Golf + (1080p) [Geo-blocked],https://caonima.898757.xyz/l/v6U5FdcRN-i3fKu2_3y2xCy92I52CfFZXdROlIMMp4vqzowNUyrj3lY_49-MA011/play
-HTV Sports (1080i),https://caonima.898757.xyz/l/hJkgWb_-XdlnpHkSKvwHciNjXk62GFsfNt-06EIirxMzdE-l_vQ_c637F6lp0cTb/play
-Inter TV (Italy),https://caonima.898757.xyz/l/9B_OcEOuCaDSNLemthqCdAhWqrV52ErQ8YqmxOK_6v0uq-6W20jdpvobrvAeQ_M6/play
-Kabaddi 24x7,https://caonima.898757.xyz/l/TSLyYPSlr_j15kIHMak76aHVSCdhQTjUtLYT_m5DbKtLdL92HFlr8FJUsFETxJB9/play
-L'Equipe,https://caonima.898757.xyz/l/eZN9WwKtO-bo9wZtyqSg6OQlzvKGnMQ5ATL7nRiG4n3k0KeJK634SVdsW0jRNbd-/play
-Lazio Style Channel,https://caonima.898757.xyz/l/7h7SbSYs8_QYMyBWczIWEiR4IyFQ-yvZaon_UHlyXNN-JynLCJaRt7yuUC3wvcvs/play
-M4 Sport,https://caonima.898757.xyz/l/3q1JGhGibBf7xr-quYCUUDLVG_eiTcU37r2M210DDatOzYl9-K5zrPO_o_zgmq_a/play
-MLB,https://caonima.898757.xyz/l/J1eiH3DGIFefnaVZMmjDpsfmAqcetQvV6_LInkxF7tsNOzOwdNjP3JvHeoOqLeav/play
-MMA-TV.com,https://caonima.898757.xyz/l/eTwwXjnDrTKCIlE6QysjgnEq5-H8xmNzSB8yod-TY7zeKc_t2XmrsXzjCR_KuB-Y/play
-MRTV Sports [Not 24/7],https://caonima.898757.xyz/l/uX-0FZlbPo8ObwsBDIGE7DK7-1rNFauAubfsNg5Y4saHiJo817blLNLbbrB8cynM/play
-Match4,https://caonima.898757.xyz/l/5k2HsscVBlUN--Z414VJYZGI44Yuj3W42l2TzHkQUeWbB0mQy9AEt0Ugplmh34wZ/play
-Milan TV,https://caonima.898757.xyz/l/QZ7Sxwal_UtFvAMmAS8JionqNNe3dInprzqHmPVCtQHee6kbgH477x-P59YFQ9qu/play
-NBC Sports NOW,https://caonima.898757.xyz/l/S6qbGO-Ej_gXlBU-2rwslv_eIS5U9ZcdcWriIadDnaSR7INcQ290eBAV-6Ye1oNu/play
-NFL Channel,https://caonima.898757.xyz/l/JIYzT0v5-PXr-zrx2OG0JOQ2l9zcaevpcYi-HP_Doi1_1SPEG1bHKOvycYMGungP/play
-PBR RidePass,https://caonima.898757.xyz/l/tF4bMEpYcO4HcqNhzLWPUqigcBGxyXen_FkOjFCE1C_guHGmdfrPnr2IlsN3oETD/play
-PFL MMA,https://caonima.898757.xyz/l/-fuWj-rP6zSSSzwftsQJEzKEORIeWGN6F4ldlAF10oUcEfI0LWzeNAeEYYw0MSAO/play
-Pluto TV Competition,https://caonima.898757.xyz/l/nU8eg8M33rpFSd5Xaft0PA0grOLvVr98Pdc4yjbB90paI4OfttyBySZ1vU_dQRQ_/play
-Pluto TV Deportes,https://caonima.898757.xyz/l/Ttqs8Izu0ewjeHQocL4yZ4YtxKoJjISxyNo9uFMjNQjPp26AUD-9O2OVuqcnRsgA/play
-Pluto TV E-Sports,https://caonima.898757.xyz/l/Lz2M2hVcn_lVTAxZFHTrKDYT68dL-efLCb5ja9_-YNGeJ22HjVsrDTQNL2f_oyXN/play
-Pluto TV Esportes,https://caonima.898757.xyz/l/-TSjIEb3c5bZ0dYS49f74u0ORUBePNmDsWRlRFCDRMA8RLOGjhGKDoIOFNBdtPiM/play
-Pluto TV Fishing,https://caonima.898757.xyz/l/8H9KTSpGaXE6--eGM73sORwShdeLMDg-XnAUjRiEwkvCprZWb4IWkD8YmYa_0DVK/play
-Pluto TV Handbold Highlights,https://caonima.898757.xyz/l/UbeO8kvxT4eFt-vwzYYlz-JA-ahyAt1hGK8qQHgxIoelXhUGygug6kltoc9drEe4/play
-Pluto TV Handbold Live,https://caonima.898757.xyz/l/5M_od7URaktIBrVB05YwTyhOutRS5s8c8xauTkGeh_FJ5t4o0i57gEF4_HEOxsZv/play
-Pluto TV Handboll Highlights,https://caonima.898757.xyz/l/8Leugx6M_RyS2cLcffwRnLJrKmo23YHWlt3ayghd_O6QEuiDhMw9uwwJKfbsOntm/play
-Pluto TV Handboll Live,https://caonima.898757.xyz/l/QsnwANSKUL9Z_1bYAKDOmMJY6AO8tfHCT5q-kXA6gpDxSKANBz57gWtD7ehgu41J/play
-Pluto TV Snooker 900 (Sweden),https://caonima.898757.xyz/l/SS_EE8U7KE6IKXF3nnCBVYqNbemUeeXPUg2R5nF_nT3RecKfBE61SN3EaL2AzNcJ/play
-Pluto TV Snooker 900 (United States),https://caonima.898757.xyz/l/h34WWUfcNnp1zIH3Lc10Q1kr2E1EVbZy65EPBIDwbGokOExxV-DvFGGk_EnszHY1/play
-Pluto TV Sport (Sweden),https://caonima.898757.xyz/l/stvZRvuRZ7XNm_Ddrv-f3LG2541mrFypIqjH_9JLNUBkuEKvEm7FtsQoRStSmbkK/play
-Pluto TV Sport (Sweden) DK,https://caonima.898757.xyz/l/UWbYnahqQshqjygt71OHX6TJNvVT-AhDzIMIq63KpOEbMeBhfxpLfXPSfXgRJNhm/play
-PokerGo,https://caonima.898757.xyz/l/Aga5FOqZ9DU9rO1uWkfxsd_G2KRmskGwkcP7Q-lfuKPwdqODt20D0Ccv5N8KGGCp/play
-Premier Sports,https://caonima.898757.xyz/l/W8jMXj2ag5nZxA_tV9oRfTwbhUcu2M2ICWau4b9A-2vfvwrsgy0PdI5xUHYmhUv1/index.m3u8
-Prima Sport Czechia,https://caonima.898757.xyz/l/kQxl7b5U7zyE0Faijhh0fiH9oqp4wbP0MPiX_fekUYUjlwwHo9CQGTZAqNi32ocl/play
-Prime (Syria),https://caonima.898757.xyz/l/A6GP5Iy2G3uWeKKneRG85gK7inWZxE22YDbITHNiUwTn3kUYP1XuCUljARzGGagL/play
-Right Now TV,https://caonima.898757.xyz/l/MO6bGCWDn6M7WychqEq2IUtzwxjR88x_hOrtCxB3uu-vWHi4sFyt7-J_2-_d3MJm/play
-Spiler 1,https://caonima.898757.xyz/l/aneDpZl8IaH6nWDTlpXgVFN8jgaJpo5E8sWPP7_x6NekbYoIw1nM2mkEffBsVD7D/play
-Spiler 2,https://caonima.898757.xyz/l/-BhaYiZTGWrlnFsm_gRGzWR168psdauBOv6IJiNhyK-49QfNU3vN2tKNAUkyhD4R/play
-Sport (Slovakia),https://caonima.898757.xyz/l/db1N6LHNBUsZfyvAVOMErOEfybpT5P7jIIPC01VaD5Qw5VlgPnoVtyB94ouk4HtC/index.m3u8
-Sport1,https://caonima.898757.xyz/l/KbesEAeuQKau6898YSCtdtx-PFmcksnKfIe1cnqkDHbmWLT42NExRHCG4MWgjoGK/play
-Sport2,https://caonima.898757.xyz/l/nap-eXpARnWlYczwhaTKNYpNOnWreUioW7OKzJkAIFGcgfsPg7-W2KX9G6AeSA2k/play
-Sportitalia Solocalcio,https://caonima.898757.xyz/l/ZdBOOfokx1YrUltKoPH8nYWPvZO73V_CXHRTIK0Yr7tEREGA04Wczwz0UY848cKg/play
-Sports Television (720p) [Not 24/7],https://caonima.898757.xyz/l/gm5pTYZXitZu3SOYPd0SoJfbXAdxYdWImwlRLK_5ncFz7RS4ixb2CTD5FDDji-Hj/play
-SuperTennis,https://caonima.898757.xyz/l/Te6zjDchZIAc84sOv2fqr29VWPThNSekEk9uoCN-jn5GeTtqOadcM3wEW74yt7pF/play
-Swerve Sports,https://caonima.898757.xyz/l/Ig41SHLoN0hwJUcwWg2K1fVKndU6fyGx3Vurithp3VFMRNjGusAyXVCBR28o92MT/play
-TVR Sport,https://caonima.898757.xyz/l/Jb6_9N5mLEUQjX-B8dvwcHmNmJgL6ALhOICPpsBbhQoLLPDjO9htAZ753DbACMwR/play
-Teletrak TV,https://caonima.898757.xyz/l/grj7-IyCxOdisTeTCqp7y_Yo2Kri6PkCyNGR0PaKTT7D7lVcfjmm1Bc83hKSV4ip/play
-Tennis Channel +2,https://caonima.898757.xyz/l/jRwfGTMk-CUe31gOJ-RoJtKeC1mgY4PMVKCDg7-YdQjpqoKxD4mcLXnx5SSYRAUp/play
-Tennis Channel 2,https://caonima.898757.xyz/l/bfmBcTX9iizP9Spauk7N-M03wlmRVjRG5DHNiup7r-SXHuO9eYKtK3YnpqrDDPMI/play
-Tour Spot TV (1280p) [Not 24/7],https://caonima.898757.xyz/l/KNnIzj6zXJ6Aac9RABMbRMMF2d-JviTcblwYzay-q3TnvCo-tkB0pHWSolFPyzAZ/play
-Trace Sport Stars Russia,https://caonima.898757.xyz/l/NSG5XVt-AywLjaSjiigSkaLgcIv5DQ4sYS-tk86DprCEZYXsIabS6lNEIaf1HC5d/play
-Turkmenistan Sport (406p) [Not 24/7],https://caonima.898757.xyz/l/m3Rvz844n8zHl0s1Y6s3SI6DeyTj0_fVhcx6SMuL09VZeZ1_CquY8rZqpZyZmfiE/play
-Vinh Long TV 4,https://caonima.898757.xyz/l/3Fi7e8i4QC25UTKR9RZpYy4URVZ8beHK9nhVOXSOAZDIDPeygJniZelWkTLGk6Ms/play
-Win+ Futbol,https://caonima.898757.xyz/l/HlhwHM1umA2PT2bKr6zKLw4hp_ZVXPk-e0zowAVEqeTaqFZTq6qNkv1xJT-rGX3a/play
-World Poker Tour Germany,https://caonima.898757.xyz/l/ffpUiGNxfPdmj9HqBJlFHHnAXBl2JPemukWrbHWQxo9rKVEV1oP8GkzvdvBSxrmo/play
-World Poker Tour Poland,https://caonima.898757.xyz/l/vBXKJEQCO6VI_w8GZB3jchT0Zw6SkQUgwdwT5aImdoJ1WtCyGbQK_hZMhUBAJ3Cy/play
+Africa 24 Sport,https://edge11.vedge.infomaniak.com/livecast/ik:africa24sport/chunklist_w1029070158.m3u8
+American Ninja Warrior,http://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
+Dong Nai TV 2,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
+ESPN 2 (United States),http://iptvpremium.ink:55577/Segund823/Segund823s/167217
+HTV Sports (1080i),https://dethich.pw/htvthethao/index.m3u8
+MLB,http://62.210.89.250:24696/?id=46aef70da7e29901
+Premier Sports,http://62.210.89.250:24696/?id=b818feed58d6bda4
 W-Sport,http://62.210.89.250:24696/?id=48269dda9edfe17e
+HubPremier1,http://194.147.100.152/jsy/p3.php/?id=k2xMvv3wA-DTwgvfpBNeRw&uid=l1.lX6yMSG0oja8AMb-Jz4XtB52jG2Gf2xrMlM7CG9-hq-wATwXXjQ
 星火-不用翻墙,#genre#
 河北4K,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.57:8336
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
@@ -2628,24 +2462,6 @@ CHC华诚影视,http://120.76.248.139/live/bfgd/4200000289.m3u8
 CCTV-梨园,http://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 CCTV16-4K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2012492303.m3u8
 央视高码率,#genre#
-CCTV1,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv1hd8m/8000000/mnf.m3u8
-CCTV2,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv2hd8m/8000000/mnf.m3u8
-CCTV3,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv38m/8000000/mnf.m3u8
-CCTV4,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv4hd8m/8000000/mnf.m3u8
-CCTV5,http://223.109.136.51/liveplay-kk.rtxapp.com/live/program/live/cctv58m/8000000/mnf.m3u8
-CCTV5+,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv5phd8m/8000000/mnf.m3u8
-CCTV6,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv6hd8m/8000000/mnf.m3u8
-CCTV7,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv7hd8m/8000000/mnf.m3u8
-CCTV8,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv8hd8m/8000000/mnf.m3u8
-CCTV9,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv9hd8m/8000000/mnf.m3u8
-CCTV10,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv10hd8m/8000000/mnf.m3u8
-CCTV11,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv11hd8m/8000000/mnf.m3u8
-CCTV12,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv12hd8m/8000000/mnf.m3u8
-CCTV13,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv13xwhd8m/8000000/mnf.m3u8
-CCTV14,http://223.110.242.134:6610/cntv/live1/HD-8000k-1080P-cctv14/1.m3u8
-CCTV15,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv15hd8m/8000000/mnf.m3u8
-CCTV16,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv16hd8m/8000000/mnf.m3u8
-CCTV17,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv17hd8m/8000000/mnf.m3u8
 轮播,#genre#
 三国演义,https://huyazhibo.de5.net/?id=11602081
 刘德华,http://173.208.234.146/live/vlldh.m3u8
@@ -6607,7 +6423,6 @@ YY果国际电影频道,https://goodiptv.club/yy/1382627144
 笑傲江湖吕颂贤版,https://live.ottiptv.cc/yy/1507704566
 新三国~24h经典好剧,https://live.ottiptv.cc/yy/1354744544
 🇸🇬 新加坡频道,#genre#
-CHANNEL 5,sop://br4.gmtv.net:80/20149
 CHANNEL 8,https://cc.123.rr.kg/163189/ch8
 CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
 Ch 5 (HD),https://cdn6.cc.cd/163189/ch5
@@ -7497,7 +7312,7 @@ NICKELODEON US,sop://br4.gmtv.net:80/10046
 3ABN Kids,https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 6 Wise Tv,https://edge.enhdtv.com/8150/index.m3u8
 ADN TV+,https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
-ADO TV,https://caonima.898757.xyz/l/mCB3L_lsXong3T3BfNtgnWRIn0z1Ns0l4b0XPzKVTT0vMwP91jsr0-LtgZFdoOtl/play
+ADO TV,https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 AMG TV,https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 AVA Family,https://familyhls.avatv.live/hls/stream.m3u8
 Afarin TV,https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
@@ -7553,7 +7368,6 @@ Minika Go,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 Minimax,http://88.212.7.14/live/minimax_hun/index.m3u8
 Mixkurdy,https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
 Moonbug Kids,https://moonbug-rokuus.amagi.tv/playlist.m3u8
-Naruto,https://caonima.898757.xyz/l/4S2dPD2hY_AW5hN_4VBp82GymiqLPDbOPjv_1v6LnhdRte-irDXqyGufbKMEFLgi/play
 Nick,https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 NickOnline,https://x1colegal.com/hls/stream.m3u8
 Nickelodeon Asia,http://103.165.207.108:8000/play/a00v/index.m3u8
@@ -7964,9 +7778,9 @@ that's 70s (Rakuten),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightnin
 MBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 ウェザーニュースLiVE,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 TOKYO MX チャンネル,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
-共同通信News,https://caonima.898757.xyz/l/1AtLMfJAa-t7zCAtZco3qtADSL1HgMlAAcZ8aS4Ok5CapICwJPOJIcP7XMPbelSo/play
+共同通信News,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
 日テレNEWSセレクト グルメや生活情報、ニュース解説満載！,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
-オリコンニュース,https://caonima.898757.xyz/l/4mi-iiHPRrHSJf54f1xsRwJGlrWBzLUviGwwROcadzEiBCh9oK3ygsQZU8FH2OTr/play
+オリコンニュース,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
 [英語]ﾌﾞﾙｰﾑﾊﾞｰｸﾞTV＋,https://www.bloomberg.com/media-manifest/streams/us.m3u8
 [英語]ユーロニュース,https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 [英語]Reuters 60,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
@@ -7977,7 +7791,7 @@ TOP BARÇA,https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglis
 日ﾃﾚﾌﾟﾛﾚｽ ｱｰｶｲ部,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
 スカイA　サプリ,https://a-sky-a-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-8-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=skyaeu&ads.rtv_content_id=8&ads.stream_type=hlslinear&channel_id=8&publishing_platform_id=16&tenant_identifier=rchannels
 GAORA ZERO,https://gaora-zero-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-11-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=gaoraeu&ads.rtv_content_id=11&ads.stream_type=hlslinear&channel_id=11&publishing_platform_id=16&tenant_identifier=rchannels
-FUEL TV,https://caonima.898757.xyz/l/6r2FgkREfYvTicszBwV7IR4HparYkyvc7M1ZDtybYVg4IOmXOHI0zrBW0ohy38Af/play
+FUEL TV,https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 アニメ [DRM],https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime1hls-rakutenjp/playlist.m3u8
 昭和アニメ [DRM],https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime3cmafhls-rakutenjp/playlist.m3u8
 手塚プロダクションTV,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
@@ -7989,17 +7803,17 @@ FUEL TV,https://caonima.898757.xyz/l/6r2FgkREfYvTicszBwV7IR4HparYkyvc7M1ZDtybYVg
 NEW KPOP,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
 映画＆ドラマ１ [DRM],https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-nikkatsu-movies-cmaf-rakutenjp/playlist.m3u8
 映画＆ドラマ２ [DRM],https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rchannelmovie3hlscmaf-rakutenjp/playlist.m3u8
-ムビドラTV,https://caonima.898757.xyz/l/ap8xfVSioFxBDlYgxo8xHKserxlN_FVQYdLPYqVnFak_2dhdK1-yCsAgrva669_z/play
+ムビドラTV,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-moviecmaf-rakutenjp/playlist.m3u8
 ミリタリー＆テクノロジー,https://military-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-6-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=militaryeu&ads.rtv_content_id=6&ads.stream_type=hlslinear&channel_id=6&publishing_platform_id=16&tenant_identifier=rchannels
 鉄道・旅,https://train-travel-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-13-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=traineu&ads.rtv_content_id=13&ads.stream_type=hlslinear&channel_id=13&publishing_platform_id=16&tenant_identifier=rchannels
-九州・沖縄　街ネタ,https://caonima.898757.xyz/l/QxDQfw_nbK9ZGLySHdkxpBZwLVDN8v7lwSdVh_LMvn6rtgDyLuao44avCrEhWE7G/play
+九州・沖縄　街ネタ,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
 北海道・東北 街ネタ,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-hokkaidotohoku-cmaf-rakutenjp/playlist.m3u8
-ワンニャンチャンネル,https://caonima.898757.xyz/l/jvqkdLlPFTCMSuSt7PZ0lEafMEHI928GbRug5Pqy0Hjb1nK5PfwrBc2jRBjSPH1X/play
+ワンニャンチャンネル,https://pet-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-18-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=peteu&ads.rtv_content_id=18&ads.stream_type=hlslinear&channel_id=18&publishing_platform_id=16&tenant_identifier=rchannels
 ぷれいば！ ～ゲーム専門チャンネル～,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
 釣り,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-fishinghlscmaf-rakutenjp/playlist.m3u8
-囲碁・将棋ライト,https://caonima.898757.xyz/l/6cUiaWRCLxPCUcJ_ApPo8VnRYc358E6UX8mcs-v3nziO3BZWWOHeZJQE9ZojLl3R/play
+囲碁・将棋ライト,https://igo-shogi-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-12-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=igoshogieu&ads.rtv_content_id=12&ads.stream_type=hlslinear&channel_id=12&publishing_platform_id=16&tenant_identifier=rchannels
 将棋,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
-麻雀,https://caonima.898757.xyz/l/LE8wk_yU0kybN4zPRiVoLOw8u_LwIoWA_lvbPq2NxOT-0eVUYlZC4x-i2oturZZq/play
+麻雀,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8
 パチンコ・パチスロ,https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pachislocmaf-rakutenjp/playlist.m3u8
 エンタメ～テレDEEP,https://deep-nagoya-tv-jp.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rchannels-9-playout/master.m3u8?ads.country=jp&ads.custom_device_type=r_channels&ads.language=ja&ads.rtv_channel_name=nagoyatveu&ads.rtv_content_id=9&ads.stream_type=hlslinear&channel_id=9&publishing_platform_id=16&tenant_identifier=rchannels
 that’s 70s,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
@@ -8008,7 +7822,7 @@ that’s 90s00s,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightninginte
 that’s Rock,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
 演歌・歌謡,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
 ABCテレビ,sop://br4.gmtv.net:80/20164
-BS-TBS,https://caonima.898757.xyz/l/ORm2F-98HwuTqJv_iD2cnRq4ERhbov42Ew_HXJJQKq2kw8iQwOEPnQBH3BK8e1DP/play
+BS-TBS,http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs04&isp=10&bind=0&uin=159413&playseek=0
 BS10スターチャンネル,sop://br4.gmtv.net:80/20899
 BSテレ東,sop://br4.gmtv.net:80/20183
 BSフジ,sop://br4.gmtv.net:80/20168
@@ -8045,77 +7859,13 @@ WOWOW ライブ,sop://br4.gmtv.net:80/20185
 衛星劇場,sop://br4.gmtv.net:80/20907
 ＮＨＫ ＢＳ4K,sop://br4.gmtv.net:80/20177
 NHK World,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-BS 10 Star Channel,https://caonima.898757.xyz/l/4KIXbp-euJyKNqTFF29Tp5_QIpIGp5cM8BOFbScBLZPwflLyQS0FTx6yAp2O6pUA/play
-BS Asahi,https://caonima.898757.xyz/l/buSxdK7z4V_18WPQqyIIXmRG5EUj5-Lf1Q5qN2VBnF3n574fGQc8CQVtVz9Ggnhq/play
-BS Fuji,https://caonima.898757.xyz/l/HRymjXH-pr3Yr92yTZ2DxJqbOJ23j8DWm5vF_Rl9q-tvixB3_inl1n8DXjYm5eEQ/play
-BS NTV,https://caonima.898757.xyz/l/x0LTsvWt5wY3sZsZdslexWgNmMheqTyxM8UanGrMSGroSaLD7ZYFVGyJK4LTM4gl/play
-BS TV Tokyo,https://caonima.898757.xyz/l/liqo1p7Xzv3Ekc5vjHPAY9yerEAoTA8s9Ejj0fgOoSEBhXJEFPYV-D_J4MkTMLAf/play
-CGNTV Japan,https://caonima.898757.xyz/l/uuZm27JWKfiovuz7zVVKt5UWL3M98E-3svMJjgU5VJbvwmMOA9RcF8NLQ4HLoYoU/play
-CNNj,https://caonima.898757.xyz/l/Up9yZluYq03S9nxsHz_z5GJAVUVlylol_L74LfgWkYd4aVp1rsruAnz4q5VmwZZK/play
-Channel Ginga,https://caonima.898757.xyz/l/kjFnXgBJnm0BPgjZ3BQQ8er1fzuksPXE8VINn909Rmdcijgm9ZtyvAHnpKsXpC0_/play
-Eisei Gekijo,https://caonima.898757.xyz/l/2SlEO1gQFD-y3dx9BP30j8bD9F7rTb5dNzuK1pjHSaJqQdRnNrU-LCFwSxxwp9DZ/play
-FASHIONPLUS (FAST),https://caonima.898757.xyz/l/rcCUyq8GNidZNB2zvI4PwlSzedwqH5-_4JOjwE-9DM15AGsqiAZCqQ0skKi4Ji1h/play
-Family Gekijyo,https://caonima.898757.xyz/l/_st02iHnIgbqAbSlIC3A38jIHUKvFz2O6--uhUBJIMKaPV7FHfXTC8bcTqOpqpw0/play
-Fishing Vision,https://caonima.898757.xyz/l/vlLvKlrtGIbvKELIL4-T6xWwG5X5m4kXKmzK5SlbVzWybO1Tfpj4Sm05Ihq4wC5W/play
-Fuji TV,https://caonima.898757.xyz/l/WrJSzMMydVwr6G4kyD-uZuwfmcuatbU578kazAttjykJOV8VhFTSgOKu3IOFOUyw/play
-Fuji TV Next,https://caonima.898757.xyz/l/XuBdpwXsSrQHi4YNrY8gMPFvrtso_Gxg_810gWwYbKsryfwG4YRzKTjhuD-PYXlf/play
-GAORA SPORTS,https://caonima.898757.xyz/l/s6OKnZkknAtptj5E8Ji5L2AZ5OS24ekAL-Y4yv_BToTpaHqACNgsrHi2J5K-Z98D/play
-GOLF LIFE (FAST),https://caonima.898757.xyz/l/Aq2ArHiT1wU2r7cgRdEcQrb0o3nqB1nWdxDf7ANWP7C-rRUGQwQPdw48scqQ-Jty/play
-Golf Network,https://caonima.898757.xyz/l/VN84HBrF2QDZKAngtQQ9NNIy_f-JMOMOD7k1E903-TmEVVKyF7ZUlusGKzNt30BT/play
-Green Channel,https://caonima.898757.xyz/l/85fPkk_DHXI9Mgj40m7Pn9M9HOyFJf_QqZW_yuyK5R9P9UfVNnLMkQz7sr6EJqjs/play
-Home Drama Channel,https://caonima.898757.xyz/l/II1ud1dIffwg9FIwBp33dct7p1ZyQuShtJ7lkML6XFODjXFS6jGBmhY6JPKDDPh3/play
-JCOM BS,https://caonima.898757.xyz/l/ZOh1gUTlpQYivXSA8UQzxhh8nyrPnhldpsyy-Zu8qRuzeJhngLTo3G8kDqMHZzXy/play
-JSport 1,https://caonima.898757.xyz/l/R2gUmCTeCwKS0weaWraGxvdF_reCmodgodjKT2lBidop8CcVCFBtRlWz7_M4xCzd/play
-JSport 2,https://caonima.898757.xyz/l/9tVpfKOLgJzhkvMBC8efZmZaGHruXHB00Rk82KeLEzTeKBguCHTzGli70nAKI8d1/play
-JSport 3,https://caonima.898757.xyz/l/ebWohk3VTY80LRnW6H2AsveNu41lnyv58T7Ia1LeSW5SPGYIHx9uSofR9vC2DnOE/play
-JSport 4,https://caonima.898757.xyz/l/dq8IAHOHidmnEHp5HTK5IGg9f_ql-ldfWmit_qEQuOGMjDOXVybMho0lU_wSHbAH/play
-Jidaigeki Senmon,https://caonima.898757.xyz/l/ae145Am8cabZc5pLGo3x1acckOqjL_7Z4VV_8jX0hFAEjn4YkkO8gKru5fCEEt2l/play
-Kansai TV,https://caonima.898757.xyz/l/QbLPUHqBrBZn-n4pFvNtUiPaNW-bw0BEJre1p7c1RoPuyFFtOTqC7iEY9SlPH6jd/play
-Kayo Pops,https://caonima.898757.xyz/l/golCurkFIa4e9shDbr51e09E6n7L7BkKgTmAluCzgikjzJGGJF3Gg0pniBf_0u32/play
-Kids Staton TV,https://caonima.898757.xyz/l/i0ywEdveTyNvv0sybP1tLWbkVrsSvPpliL2TQfc6AlqxNxHhZE1A3K4gsktHNk9I/play
-LaLa TV,https://caonima.898757.xyz/l/FJ1D6zqsdGdXpH9UpXnIpUqonmzgtf8l9Vevqs3JfIKFWjQ4XbIRHyYWVc4hqd5M/play
-LeminoTV (FAST),https://caonima.898757.xyz/l/ftJzksAV44ni8vypyr-XjmCZrmp-sz4K8Et9foi2rjJjdXTH4TM23sbrwcvS45_7/play
-MBS,https://caonima.898757.xyz/l/SFBE3ehaxQq6GF6O4dbEnH0z4L6Wq2Hvb8JA2WkLRrvR5LLMyLpp0l1qoo-iHwK7/play
-MNB World,https://caonima.898757.xyz/l/Ud0TeahsKjf-5OqvqW7djA6B_-cUMgXrHl1IHpYR12qznCdkbV6UF-ScgKheoN9h/play
-Mondo TV,https://caonima.898757.xyz/l/Po39A5fZ-Sc_spggyE6ctNgIC-AgKI139ieLWnjyOIOAk1Zq4QUJuLUQl15Gpv-H/play
-Movie Plus,https://caonima.898757.xyz/l/tMrTbQ2x5w5WZHvzlmgBEwcCIVgH_fP0NwR2p8t_0_RScFozUK1RRPNUkWg5jbWq/play
-Music Japan TV,https://caonima.898757.xyz/l/hcUrODobsyWYKAkQcYyuS0w3uMLm2kOyUD2-9SuAwiC6RTNkgtYYHj9om7LTLhL1/play
-NHK E,https://caonima.898757.xyz/l/voDiVzkqbGesvfU_3Guf6jZ3ZAsgIo65KmKVsSrC3MJWAVGnD0t4SCEcyOfMvmpN/play
-NHK G Osaka,https://caonima.898757.xyz/l/a9puphaZGlFEvTKQin1KJ6bSv3LYlnIxE3KsHbg7q7Q0rMSKP9pEx77ED_y-MuGU/play
-NTV,https://caonima.898757.xyz/l/v-mns493okqjG-NBrW2K7a51CkPfUCN8I_sQC7YXpK9P862TtaWN9etG9729lM1e/play
-National Geographic Japan,https://caonima.898757.xyz/l/cEu4W2q0E1CSmq1aSzQU5YugNPdCEJrUerLuEhIs1eKpQPVGTjvZvtTMlW5b4nFF/play
-Nihon Eiga Senmon,https://caonima.898757.xyz/l/kc3twKeQeb_-psPBWQvNGIMNY2Vl8kxCZ7vQBeb6wcKpF0ppP-GGoT3jJ6Kfrr9g/play
-Nittele G+,https://caonima.898757.xyz/l/Eim6-3US_acUhxmlvoxIcZ66xmdD9eIWf2-4V37HeMnUzoqv9rtXEUQwZ2t1txyz/play
-QVC (Japan),https://caonima.898757.xyz/l/u0bt7RZ3K5jYsvay83tDdcVevYUj1U2h0Zgd4tRAqVoIeihE7GkNwXUeSOIvtEuR/play
-Reuters 60,https://caonima.898757.xyz/l/ULlZcto1PVnr7TMu0ZpQ1K_Klce_yR7-7a-Qk8mtF6653QfllAnAwudlKwd1VAef/play
-SUN,https://caonima.898757.xyz/l/Gtm7CYaaSkx_jOYIA06MTAwoDB8ixq4RcmvniB7W7AngW7YGnPx_vYpNCiWU8N7N/play
-Sky A,https://caonima.898757.xyz/l/3ULeAPGCoTXmYvJyaiJeifOGsL2CrZi204JUS56y0h7J5A1x0c0MnGrrjhY7pz-9/play
-Space Shower TV,https://caonima.898757.xyz/l/sfmI4he0_ew4faue-j3sru9pu_boCIjIwI5sij8kE5qOZOB7hgA7dwrZZ7I9VwSv/play
-TBS News,https://caonima.898757.xyz/l/Oj4xOZCBhx4vyJAlschm2c20ndm0qamFZfqT1dl3x7Q3e7i5hVbASna-UhHZwFXA/play
-TOKYO MX1,https://caonima.898757.xyz/l/AlV4r5SAb0AnbqrB8tlTVX8rKn76_OBn0jIEF94lCrSq9Gm_ApwqiBe_NFd9nk7f/play
-TV Asahi,https://caonima.898757.xyz/l/DKqsCzJBBDkFnhc1NWD-mCPnWzTb-Hu3YgldgSpvPuXu7g91M7OlRO502H-QapXS/play
-TV Osaka,https://caonima.898757.xyz/l/8ToZlVMIW_MeU3XUKh4eN_a184qmGF7s91IPAyf600RwNbdExcukWWc-DgYATnxd/play
-TV Tokyo,https://caonima.898757.xyz/l/GV8lmjCU3qE36DGx-MYuLVpvs9D96_n_0IbToiEHl03JxJKEgG9xk1l3d-9BwV5a/play
-Tabi Channel,https://caonima.898757.xyz/l/R5IPoSQxRTiVwjNVePMIFoaWYpqi373iGzWNE5Wp-zUP1CsQcrxr8gYfS2PyqFiY/play
-Takarazuka Sky Stage,https://caonima.898757.xyz/l/oDA2X5ricshL7VlsepyobdCLzhvPG85k8WdMrr7o9Do4HfvLKJo5-Jtjq-7jsbHv/play
-Toei Channel,https://caonima.898757.xyz/l/JvpN4eK51HOz1Ss8Q6bJjzWOkm1FBdZowr-zvFp2Aozl3xzGS7aAjKqsEP0cWJrG/play
-WOWOW Cinema,https://caonima.898757.xyz/l/EW8HC8y7REGlpgtu_2aiAR6xQOC72zI0sRPlG3WfXPsr-zj0Rvw_mwkfeCHv8Q3Q/play
-WOWOW Live,https://caonima.898757.xyz/l/IhNzG0GpwgRPGPwNhpeyXMyTwFWdPySbYnR4bLqVT9P4sxEP3Q3hRWMFSMk-DjnQ/play
-WOWOW Prime,https://caonima.898757.xyz/l/VDM0EAVcaOmW3YbxurXsSaRR-LDnMgpHJsKNBEep0A-hbJQvEbsveS5eWD-thKCO/play
-ytv,https://caonima.898757.xyz/l/3EsV8f6UEuFeBOYaJgHvlWmFHsXM9ktSCRTwkbiEVnjhSQVJKj8SxoFkK4T0GHAk/play
-ぴあ落語ざんまい (FAST),https://caonima.898757.xyz/l/qsHYRKUtpXUetRuz-zrdiEh9EIwAHNiKFx7v1xhBpX-dXI_1uKEA2Q1acV8caAVg/play
-ぷれいば！,https://caonima.898757.xyz/l/3LAbKpNjR0Fhw4A-WW3x7iQzpwHk3fhq1TztFSXLcTP6o4nU8Tf3aXsbBj61djtb/play
-エンタメニュース (FAST),https://caonima.898757.xyz/l/Nvglf3B0czkj-65Pqu_VwxzkxjtRnI1-r57RKdtPxgBbThP58kbv6C4KpuNFq4mV/play
-エンタメ・アジア (FAST),https://caonima.898757.xyz/l/3oPzpF5-R-JUQhmhk1YCErxAIz7r1QVHCKMdAyShgTQYN5VMfnom9fJLlTG9W6YG/play
-キャンプ・アウトドア (FAST),https://caonima.898757.xyz/l/XZ8cOrMqBSmbwCT-GFl13lFPJwLfF-BIMcND3vbtgvMG9r39e0dJ59S_mqD0n3mm/play
-ビジネス・プレミアム (FAST),https://caonima.898757.xyz/l/FG7iP8_qqI11rocu3fUkuQWL0OWxFoUhWsT4c816mDVllZbrx4Yy2-Uyu4g_yvZ_/play
-ペットTV (FAST),https://caonima.898757.xyz/l/P_g-i82QQ1vc6GSRFfu2PFCfSa91jdic1eb-5aoTsLgw1q4OVWfPVwAdFKqTTBXZ/play
-丸ごと九州 (FAST),https://caonima.898757.xyz/l/OU2zzBUiU6oF05ZELCbwSFrojg4iUv9rmjDvM5jJCle-lapu6Cgyp0l82zwCcxuH/play
-丸ごと北海道 (FAST),https://caonima.898757.xyz/l/ivUZjF85bXyfy9pOmq0DQKOX9KhleOzS6VKwfZSpQmDkeX63QBy3ozoTj067fuuO/play
-今日のごはんなに? (FAST),https://caonima.898757.xyz/l/0T-jyH1sIAEyjs8rlvb_Cj7_354aLK3Y8CZhCklJWgi3XCw66EQzwKZL6ntlDhHE/play
-東海ロキポ (FAST),https://caonima.898757.xyz/l/nYxQFOZMY7vL0VaFZuzat4HKw6PgPSulQ_loo82Mbn5pPfescCN4VdFQFuw8eRRi/play
-観るたび (FAST),https://caonima.898757.xyz/l/1lJkZWS-BP_NhpvfKCZqp6o6peDgZkZ_pn837h4Cs_m8ispYbI_l52i_dvh8d5Hf/play
-韓流チャンネル (FAST),https://caonima.898757.xyz/l/x2LFBJojg1I1x82QJBKeZdQN3TtTdBE2crygOHm_PyrIXaKyuw1kbPSUIn8ZVCLv/play
+CNNj,http://62.210.89.250:24696/?id=7254fadc9357cade
+GAORA SPORTS,http://62.210.89.250:24696/?id=ddce61b2f411d448
+Golf Network,http://62.210.89.250:24696/?id=d54435a0c6d26289
+Mondo TV,http://62.210.89.250:24696/?id=5119cf2d9a52333c
+Music Japan TV,http://62.210.89.250:24696/?id=fe494297f37d2bc0
+TOKYO MX1,http://62.210.89.250:24696/?id=932545636f1e7cc0
+Takarazuka Sky Stage,http://62.210.89.250:24696/?id=bc11047718495e0b
 NHK総合,http://62.210.89.250:24696/?id=555fa67e237d3927
 河南地方,#genre#
 三门峡新闻综合,http://sdray.gicp.net:8822/rtp/239.16.20.141:11410
@@ -8472,7 +8222,7 @@ Dog the Bounty Hunter,https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.
 EBS Cinema,https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
 ETV Cinema,https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 ETV Comedy,https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
-Ebony TV by Lionsgate,https://caonima.898757.xyz/l/i9DWkOZa1Afy_wWSJNPibpKhYLw0SOAx-ZBuIUqQ-X8920Asjf96P-V4D3qRpsnI/play
+Ebony TV by Lionsgate,https://pb-6csswagmy4nat.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-6csswagmy4nat/f64e9566-08e1-4207-88dd-a19cd4bfc750/3.m3u8
 Epic Bhojpuri,https://fta.ektv.in/live/467/master.m3u8
 FILMBOX+ Festival,https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 Fear Factor,https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv/playlist/amg00627-banijaygroup-fearfactor-samsungau/playlist.m3u8
@@ -8540,7 +8290,6 @@ Novelisima,http://138.59.177.78:9999/play/a0gg/index.m3u8
 ON Movies,https://freem3u.xyz/api/live/play.m3u8?vid=181
 Oscar Movies Bhojpuri,https://cdn.pishow.tv/ott/live/233/master.m3u8
 OuterSphere,https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
-PBS Nature,https://caonima.898757.xyz/l/-ZsIHJmdl62q7SFMltO5A3QPVvMx-maqE1vd-Wsu862nd-USw2YXbK-6BcPszeQd/play
 Persiana Cinema,https://cinehls.persiana.live/hls/stream.m3u8
 Persiana Comedy,https://comedyhls.persiana.live/hls/stream.m3u8
 Persiana Family,https://familyhls.persiana.live/hls/stream.m3u8
@@ -8637,32 +8386,25 @@ ZillarBarta News,https://server.zillarbarta.com/zillarbarta/index.m3u8
 Star Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2258
 tvN Movie,https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkRTFJamFTV1ZSYXU2UmVlak50OFFaZTh2Wm5CalJCbDZQRnxjZD0xMDcyOTJmZCZjbj0xZTBkNTg0YyZjcD0wYTBhOWEwNiZjdT05NzBmMDY5ZiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=307343c8ca4261dea8c13d9c0df698ac
 Studio Universal,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
-At the Movies,https://caonima.898757.xyz/l/DorEe7SnP2cuigMiJe4v9n3r3L5Z0jBdnzbj3PsZDuBzJSNOsvvUDaFlB4i_ReDT/play
 BET x Tyler Perry Comedy,http://d3vmpkkd3o2grv.cloudfront.net/playlist.m3u8
 BET x Tyler Perry Drama,https://doumbtmvnsp0z.cloudfront.net/playlist.m3u8
-BritBox Mysteries UK,https://caonima.898757.xyz/l/cehg64nQvCZgKTUkX_NVT3vYcV--6HN4dvZiiDHI7rk4y7ZZdRqztqj5rZfV3Efp/play
-CINELIFE,https://caonima.898757.xyz/l/5zzGsXtq_i0OBjpzKqxp5U_iQCllokNTX4cZK6crhjYdi4mNbtkrI-uz4ocXARd2/play
-CINEVAULT,https://caonima.898757.xyz/l/8w6x4OBr7uG81BDl1QTt-WW-ThcCb0D0T8y0IMZ93f0u-pHVLc8FuyeiUpTi_ij6/play
-CINEVAULT: Classics,https://caonima.898757.xyz/l/qrfGyCVe-q-eMqtZphDL78GqRdH0kAr8EOdTaFleYnU-3QdmxaJ9R2hHjx9UREaT/play
-CW Forever,https://caonima.898757.xyz/l/eGwHt0psG5Z6I9y6lk1YPK3yknh4VnFROM_2k8f7cOOJib99F8KcmN2bKapxPHEI/play
+BritBox Mysteries UK,https://1d7f286dfb844497ac68dd9d6eeb6ea6.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-796-BRITBOXMYSTERIES-LG_US/a623a951-0765-40f6-83dd-307e7c64a4f5/0.m3u8
+CW Forever,https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
 CW Gold,https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
-FilmRise Action,https://caonima.898757.xyz/l/l9jK8YlPB7rPF4hJ1jpOq9TVoP_Z7BenBoTZEKPYcHzvDvrbkHQVpNDeKzgx6sOY/play
-FilmRise Sci-Fi,https://caonima.898757.xyz/l/hMCpGrp-apWMnRp6nbemWzEqHG9b7eGI4cm7fV0mapwvine-76IFZ2wMwoxtSaTu/play
-Great! Movies UK,https://caonima.898757.xyz/l/QrQEjAWY0jGAYfFrATHN6NBwnmanHO4CN6IdKG-U5vbO5J36_6ao0byq6mUc9vbj/play
-HerSphere by Lionsgate,https://caonima.898757.xyz/l/RXVqcbpnjEjRn5MT6skV2dDcF1nFi4rrUtu0hbIt6sQH1fBa8w_6JIJ50ebLR2lo/play
-MGM Present,https://caonima.898757.xyz/l/Q5xB8SEZIokpwnSjQnW2W8qby5UE9W2jxIl_-7eb6vMd-2vX4pwKmhxYNhLch9qg/play
-MGM Present Horror,https://caonima.898757.xyz/l/JvVNVjPcK4hdD5DgqE3uoHbwAg8p_xBI_Cmxl0lEspzli_iYu2z0IzHGMhz07iC1/play
-OuterSphere by Lionsgate,https://caonima.898757.xyz/l/Htme6RCtb_H4bXOXQBhTtvh1-u_D7_NXQSYnVCZRwZpifcY21iepVRLrogHCZz24/play
-Sony One Action HITS UK,https://caonima.898757.xyz/l/xHzlPYoQLgFV9yESMbZJ2K5b3ks3GxEdicuq5IFAFbwHAUpo1bb3Qfsq22m-lsdm/play
-Sony One Comedy HITS UK,https://caonima.898757.xyz/l/D4n4h-tZcaEzEGol7zqfqxeFGIMYE45ZxrIaCKxhDO_YlVIEa8ziZa79ZwrKvgkk/play
-Sony One Comedy TV UK,https://caonima.898757.xyz/l/KxRfKjj9YOG-bcTHAGO7SnTdr0jImyORbQDa8MpJLZMVF1RAJNKks5JQ0VAe8TNS/play
-Sony One FAVES UK,https://caonima.898757.xyz/l/iD1mR-cJgYgf15yAVTKkoQd5KyeoYKSqh9cm-L5W7AfaxXrsVDKjlSTOs0_Jh9fE/play
-Sony One Thriller TV UK,https://caonima.898757.xyz/l/k3I3g8T-j7z8EzzGDdiMzhFUXugZPMfBMBCnEJzaof8wSg4__FLQCkT-oYL4KWbs/play
-Universal Action,https://caonima.898757.xyz/l/rWgJ4GBHIOD-NaAy681luNxzJ-zQOnF8BEqXd3lPl_hQ-5H7zExyCB4AhltpY4fu/play
-Universal Crime,https://caonima.898757.xyz/l/7NZWpNM7fMLofzfVPJfFSp9Rx22KPcuP0rqLoZP8HvewvONFrDfrq4MbNQZrSmEW/play
+Great! Movies UK,https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb573d18796c648b92d43b64cef34082847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a9764cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7fcb55f47896ba6b5014bc32c45fa83439fd501b3d3805f8312d371f912cbc4a2df8212818cbf599406e627474c21428a946b9ac75ac4b7f00222a85217752a67cf8db4e3144cec2e4258ebb1c8b075ef12bcea4fe0306dc86aff4e8023c46fa30dd58924c6b68bec6b6524febc310626a4f6ee8ef52141d00c90b9ddfc415bbcc23b4873d4379848453994ee851594d32a92b92e84bd676f56aafd5ebaad82bccb9fa06bb50bd79d88f251434a704a03964d9d946cd62caf14c2a408006c7d7b83bb78e19beb465a0d27500335ae71309c99eea8da0022cb126a308a41ff2bcfe85156161ac42beb933f6df34b6258fa56893f188f4ffeb93ff4e5a18ddcf4deaca510a7159f9805dff403ba6c7c7d0ba0e63e56465837b0bc2365b81eb2d99cc07d932579a09513a0d10fa78d24195d3c2d8df0ee739ac1ee281404ce512f5ab9717d9929d973d60c4501619c5083ec41438c082522f1b47f736e2cc798ffd1dc96fd4dbb298794bd21796f10239c23152a6be4b38f72f42c042b290ace5c3203f52c7276c7b985a5958965cbdc43af3b691b2a85d31f53065f762c5bcfc0268710b2dd4df9a8cb5acdfd845d10d66bed5246eca5b606cfe48fc3401883ea064915f0fd1385227d8947ae68e2b457d7bf520a1946306bca9c5bf25af992daf0229428a258103c8d5cbe8fe8a7d9765c85c713d352c9b8ded034fc9256b12c65101e0ce3a22bc9b4efd8/69/1920x1080_5903040/index.m3u8
+HerSphere by Lionsgate,https://amg00353-lionsgatestudio-hersphere-lgus-3vv9h.amagi.tv/ts-us-w2-n2/playlist/amg00353-lionsgatestudio-hersphere-lgus/cb543e1f796c648e9dd43c66cef340a1f9431fde1d6988693eb5518975d10724d4efa89da914ac30578f6680255f314120369809a11f11afce7ba83e357978738388c33b99c5476ee78a74736eac7f1d56e00d13c03d285aedc43644c531bc720053cf0c6d5d3dc4fd2af5340d98d5158a7b2c95adc361277d4a3cce0b0ca7f941a6fce64346de7eb5e21a1b9c7e11e7845fc8814eee9dd55ac8429b27f617cb8fa5ded61686d09360ab52b2365319481398846addcd58a0d3996c349d7a2d34713f8b98b7db7815a5627c71d9d4ee823fbe79a08821922e36ab108e4a96238364a47bc88b239b8c8bef7d771c96f7724e099dbfd5e0933437ae28fcabffd30115f3912f5668e74efd1f717bfa92ca10978d1486a63091bb7b182dd29d37ebf7dcb8ce80bd75af11e5f5d1ad0f6e73394568e85ca68923df2ccb71abcb07384c4836c2f038ffa2fc6819416ab9b467e43626e3a0e1e8de0a2884610b4ae661d45e7700a65e575dd51dc6b41d41ac1b50ff5f56fa5c26ce41f3ad22e1b5c2976d51dce5e46dca41db8733efac7cc3013d5d11fdf03951414078d9ea14635a15f864d4e3f5c3422724c0d2f0a4b2395f063d041c008af69517f1ebfb053022fc09650a1b1113854ad16dcf124a0f20da1bddb87b04ef681a0ac2970d627943b8fb94afb3eb9030df17d2cbee77283f4971cf5b6f4055f492bd6bc0623414175c841c2a56ae17484bfc94cafcebee04a2a751990752264af3d13478340801096d9a947b9958e1986fdef1af67eacca62f1ff956cf00148d9eca65fdfa92ce550ae2c63d735ca1fa02f24004fd32e971f8b816d9b44648152c322ea8ea6fd66f8485e1ad409b28be010a78eb6ca28ce6c1ba0c3cdcb86c120c3d6c275a6f2c5166d4dbd1774e7fe9aa2ee558efef27c4283f081b62e8ab237bb9c15321c64d140da4a4d8c5a9c50d1fde7df179c51264cc32360acfff05b0c0d89cfb837c1a04dca0a24fbeac8785c9dab85614655714bef7767652e70bdfa822cd90470e85ee8ae1c9209e73e347dceed315cd1a81f6e67ec4f69cfae839025f283196a5cccf35e6e64e2fd77adf5e630c9d98e3f171fadece73129866d4a435498b0a5f79f68ad728e71c9dc204709bed0058d1677cc5edfe2d19ba4bcd4d0959d4fba84d1ef0ee2eb868a6a7c6653fe4baf6eb3d3c49873e93afb06768a1971c0e569f646dee56b7b812d8c410d4f64736230c767543b11219446c591b62929aaa7d903e00f7fed6438b459393e21dc9831fe7f28bdba1eb3f5a8cf80211c8de8661ac0ec1c386f434a51c34e438d1524fa7dcd5f0dce3d4bf949f37540c9348db24c975dae99ad14d465b2ae15e6e757fb55de21b195f91f350c88c4478c98bae548d5502054a3f18fb3492d055444c288ca65a98de616d202c13e0d109ba16fb145fd11927f34a21425f345347a385c4548b7a8b39e2a22b6f8fe1989166dfde588fccb9b7ef765fb8154c286f96b8889dd53350dd849a9d3012ecc86da71f783c6bcf9a8d747bfa874307fdb18660b4ac69e449625a8fb3337e9d6019415af23469838979f99b58f390d8f5a3/140/1920x1080_6046040/index.m3u8
+MGM Present,https://ffef67628f584802af88ab884a963471.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1071-MGMPRESENTS-TCLTV/7035defd-1fc3-49cd-9dd6-8f646549cc42/0.m3u8
+MGM Present Horror,https://99f62fea411048679ce5e233e88f2b95.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1217-MGMPRESENTSHORROR-TCLTV/55852247-e42e-4f5f-81b9-54a3f0a893bf/0.m3u8
+Sony One Action HITS UK,https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/af2459de-b2ca-47eb-8435-5e6998ec22dc/0.m3u8
+Sony One Comedy HITS UK,https://9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-802-UK-SONYONECOMEDYHITS-LG_UK/cc1d2891-3e9b-4e4c-a518-383d37092998/0.m3u8
+Sony One Comedy TV UK,https://ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/09055582-32bf-4ef3-a52d-c2396416feb2/0.m3u8
+Sony One FAVES UK,https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-LG_UK/f3dfc4d0-f5ec-4ea8-b4b0-d0db3982bd9c/0.m3u8
+Sony One Thriller TV UK,https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/02d6917b-e5da-46e2-82d5-c3b3103bfd0e/0.m3u8
+Universal Action,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/14c3da40-a4a0-4788-bd7d-210fbed221dd/4.m3u8
+Universal Crime,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8c099bf8-0c15-481f-a109-1a3162361da8/4.m3u8
 Universal Monsters,https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
-Universal Movies,https://caonima.898757.xyz/l/XZWh0G7OPA1wBQy6m3Zm0Ye-udJ-VYnJ4XhZX_KYe9m_zHvMlDpog9eqtnn2opcj/play
-Universal Western,https://caonima.898757.xyz/l/4jI-xOZ56LwrQggsuo0eVSxBwUUDDYHdWE7tRmjoPXwDhul5IYgH7kzAN-On9Kdt/play
+Universal Movies,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/e7275bfb-fb8d-49d8-969f-854481fa7e71/4.m3u8
+Universal Western,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8
 🎵 音乐频道,#genre#
 13 Festival,https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 30A Music,https://30a-tv.com/music.m3u8
@@ -9035,9 +8777,6 @@ Zoom,http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
 Zwei Music Television,https://zweiapp.b-cdn.net/1080p/index.m3u8
 m2o TV,https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 mfm,https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
-Deluxe Dance By Kontor DE,https://caonima.898757.xyz/l/g7FCnxs0pbbIwITgFSpsqqKBgZ731P_Wvfon1PnGIwpKsYc8W4x_oC6J7BnXeYp9/play
-Stingray DJAZZ,https://caonima.898757.xyz/l/LKh7PIcUcyPabH8XF_TuPRUFsfNs6UIG0YIv1wja4hdd2Brs1Hwq7vFQeUKp2wYQ/play
-Trace UK UK,https://caonima.898757.xyz/l/xumM8luWeQWU29K1FWRj08fgVM8RfZjqxTIzHvEs4LgszE17d6Z5FjgD6kcVedTI/play
 纪录片,#genre#
 Adventure Earth,https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 Al Arabiya Programs,https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
@@ -9588,11 +9327,11 @@ AMC电影台·影视,sop://br4.gmtv.net:80/20358
 CAT电影·影视,http://www.336699.live:1935/blockfour/4gtv-4gtv076.stream/playlist.m3u8
 Catchplay电影台·影视,http://62.210.89.250:24696/?id=36ba2b5cfb4d6a6f
 ELTA影剧·影视,http://62.210.89.250:24696/?id=e0b13da39d96fc00
-My Cinema Europe HD 我的歐洲電影·影视,https://caonima.898757.xyz/l/1h94ygj_cRvqP2OV5OCzAa4Yor7HudWWD2abaCFAquJIJhpFm0iiayHTYXQt15qq/index.m3u8
+My Cinema Europe HD 我的歐洲電影·影视,https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 NOW星影粤·影视,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW爆谷台·影视,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 东森电影·影视,http://120.84.96.21:808/hls/32/index.m3u8
-中国电影·影视,https://caonima.898757.xyz/l/9C3rvVnU8svhrqWAQeqwkJwt08sGNB0zPZYfJLBWocIR9lE-afeYhn-y3i5IRT_H/index.m3u8
+中国电影·影视,https://us261123.uber.space/s/9738.m3u8
 凤凰电影·影视,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 卫视电影台·影视,p3p://focus169.org:35351/642525150008a4ecea725e071929091e
 壹电视电影·影视,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
@@ -9618,8 +9357,8 @@ NOW爆谷台·影视,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 美亚电影·影视,http://62.210.89.250:24696/?id=dcaffc337e95821e
 美亚电视C+·影视,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 采昌影劇·影视,http://62.210.89.250:24696/?id=951f26503293ad54
-靖天映画·影视,https://caonima.898757.xyz/l/i0W8gAd2Z4ynDomJliHVTQoRJL2dkZnGZedhjDF8NjhclfV7zq0ldctRNOFUagOu/index.m3u8
-靖天电影·影视,https://caonima.898757.xyz/l/OzFmaZkffuvJRUWTu8wttjMVCc2oQDJDRtaeRzOsXnVD9IPxAXbAtXQQ7JYxkIBc/index.m3u8
+靖天映画·影视,https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv055
+靖天电影·影视,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 龙华影剧·影视,http://62.210.89.250:24696/?id=a7126372a893a9fc
 EYE TV戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 TVB 星河粤·影视,https://cdn6.cc.cd/163189/tvbxh
@@ -9631,16 +9370,16 @@ TVB经典台·影视,https://cdn3.indevs.in/stream/live/tvbc/
 东森戏剧·影视,https://cdn6.163189.xyz/163189/dsxj
 中视经典·影视,http://62.210.89.250:24696/?id=1d2d9bf03e4fb528
 八大戏剧台·影视,https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
-公视戏剧·影视,https://caonima.898757.xyz/l/hcxtglT1B4N2PxzdKLWXrwondoC6-l0aGyCPSUnQoBBPnpXywKgz9GJY9TXD2d88/index.m3u8
+公视戏剧·影视,https://cdn.qd.je/163189/gsxj
 千禧經典台·影视,http://62.210.89.250:24696/?id=087be49ba7d653a4
 无线星河·影视,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 明珠台·影视,https://cdn3.indevs.in/stream/tvb/mzt/
 纬来戏剧台·影视,https://cdn.qd.je/163189/wlxj
 翡翠台·影视,https://us261123.uber.space/s/6.m3u8
 臺灣戲劇臺·影视,http://62.210.89.250:24696/?id=06adf98c2b9ba80b
-金光布袋戲·影视,https://caonima.898757.xyz/l/LUZfpD5XkbREN620cwPu9yYLQXTq0iJy6PDy7RV3d_uUbK1UkS_ajJsLNJEEhAhq/index.m3u8
-靖天戲劇台·影视,https://caonima.898757.xyz/l/T-4YbHZHFbx4mA6yKjYsRh_14mqLdHg9WyNLYxddJSvTZIt58njqM38JRXVmKIyk/index.m3u8
-靖洋戲劇台·影视,https://caonima.898757.xyz/l/AEvoh6qLokAcfefLFxrBPb0pw7lEYOPSqBr7Cp5nSyTjRPsaWk4AXRHT7lJzqaNY/index.m3u8
+金光布袋戲·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXK5YA9Qvn8kf
+靖天戲劇台·影视,http://www.336699.live:1935/blockfour/4gtv-4gtv058.stream/playlist.m3u8
+靖洋戲劇台·影视,https://cdn.qd.je/163189/jyxj
 黄金华剧台·影视,https://php.946985.filegear-sg.me/mytv265.php?id=TVO
 龙华戏剧·影视,http://free.xiptv.x10.bz/4gtv.php?id=litv-longturn18
 龙华经典·影视,https://8.fast.hidns.vip/163189/lhjd
@@ -9655,17 +9394,17 @@ HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO TW·影视,https://streaming.onnethn.com/HBO/playlist.m3u8
 TVB Plus·影视,https://cdn3.indevs.in/stream/tvb/tvbp/
 电影一台·影视,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
-SUPER煲劇·影视,https://caonima.898757.xyz/l/VuQe2jGoMcLYRQ2HI699fcP8yfMrZ8uVw51tM2Gvg-sBewv3mgQzWWFOZOwA9Oli/index.m3u8
+SUPER煲劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
 SUPER劇場·影视,p3p://focus169.org:35351/682cee6f00051d91c9780ee4019f2eb9
-黃金翡翠臺·影视,https://caonima.898757.xyz/l/FyS9u0Ya1NMgen9er0acilVIiKjBk4q7LQyZMIqddcutNKGzc-qLQyQRtp22U10M/index.m3u8
+黃金翡翠臺·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNSSA1CmpvKRL
 TVB粤语片台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNM88JiaPah7y
 TVB华语剧台·影视,http://62.210.89.250:24696/?id=107d5f6c0a686b9e
-TVB戏曲台·影视,https://caonima.898757.xyz/l/HSzmb1WazfOo8XUjJLEi4D5TSNyryNcaiF7uG7allDFO2hUCCzwgPsQ6NE2azaA1/index.m3u8
+TVB戏曲台·影视,https://us261123.uber.space/s/9822.m3u8
 东森洋片台·影视,http://120.84.96.28:808/hls/33/index.m3u8
 卫视中文·影视,p3p://focus169.org:35351/64252507000eefc4ea7228f32f390502
 好萊塢電影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/8e678565884cdebd00f8b3121b3b7ee1.m3u8
 卫视HD电影·影视,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
-Thrill惊栗电影台·影视,https://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
+Thrill惊栗电影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
 Axn HD·影视,http://185.227.34.179:8080/axn-black/index.m3u8
 Animax·影视,https://php.946985.filegear-sg.me/mytv265.php?id=CANI
 HITS Movies·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7zDc6mgDEFVW3
@@ -9681,7 +9420,7 @@ TVB粤语台·影视,http://62.210.89.250:24696/?id=e57f44d8e0697521
 數位電影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXUi7wJkSbKnc
 壹电影·影视,http://62.210.89.250:24696/?id=e7705a111edad7ee
 amc最愛電影·影视,http://62.210.89.250:24696/?id=217dbdfbb74260a4
-TVB奖门人·影视,https://caonima.898757.xyz/l/f-DEWB1W0ZnVtilxqdpGBVl6R5xfaHAAZx37qu54c-tcHmk_UhXxwEIazgTL0cwR/index.m3u8
+TVB奖门人·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPThgg1bJPj9
 天映电影·影视,http://120.84.96.108:808/hls/85/index.m3u8
 CHC动作电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC家庭影院·影视,http://192.151.150.154/live/chcjt.m3u8
@@ -9690,8 +9429,8 @@ TVB翡翠剧集·影视,https://cdn6.cc.cd/163189/tvbd
 TVB话当年·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqHxb39j3TweD
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 华丽翡翠台·影视,https://cdn.qd.je/163189/hlfct
-TVBS欢乐台·影视,https://caonima.898757.xyz/l/owcxzrIICovlCU5ci3u7DF7gSXDSpN5-7HIbPZ4PJIVRNguBwzWXOg1mgzCGkRId/index.m3u8
-TVBS精采台·影视,https://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
+TVBS欢乐台·影视,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
+TVBS精采台·影视,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
 KIX动作电影·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX4xSWVUizm4V
 EYE戏剧台·影视,http://62.210.89.250:24696/?id=9ae0f00da41c1186
 怀旧剧场·影视,http://173.208.212.130:8181/720p/hjjc.m3u8
@@ -9703,72 +9442,20 @@ SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
 HBO台湾·影视,https://streaming.onnethn.com/HBO/playlist.m3u8
 HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
-📚 纪录片频道,#genre#
-A&E Crime 360 CA,https://caonima.898757.xyz/l/0psXXnuyhZhrOw4Sw4zgYWOH0VXkdJM4k5hSJlEKuSLB397f7lhB2HH5wpO1BtJP/play
-BBC Antiques Roadshow UK,https://caonima.898757.xyz/l/FQZqx5kfmAtN9kQJG48FYfIeRdznT2Ein6vxGa2X43Ct0D7IcFZcLYPP50QdBlIw/play
-BBC History DE,https://caonima.898757.xyz/l/X1YUfarOKEqxrcgrBalV7VcLOCsq2YgzgwexAOjA0ahtNHnox7cN0u9N_DwoVBJa/play
-CTV Gridlock CA,https://caonima.898757.xyz/l/P7E0dExX7NlgjfPhNgc_cDgS-Mqk-WdeD8gkp2R2RzBiJsFdCMLwSbG0bv4JfUv3/play
-MagellanTV Wildest,https://caonima.898757.xyz/l/aDHfub-YzWK2POzTpc0VMM8zqLc7L5QvSAEZ0QctH9p8MA-fUfRsfJIb4PlObXb5/play
-PBS History,https://caonima.898757.xyz/l/Te8Xipo__g3ItAW4d_o6-f5zfsau0iY5-lveKRxBmhwNQiDkmMF8v3cWJpbLSeRs/play
-REELZ Famous & Infamous,https://caonima.898757.xyz/l/oxD-9zc8HGK3-KivYvL8madjkoBgHMznL4a8Xm4uxDYN1tlYYqnSY-EYEb6zOYGn/play
-Smithsonian Channel Selects,https://caonima.898757.xyz/l/fU4h53GYi5vu8jhY1etbPmXODPtIWghFCD5imTAJq_ZlyGUgv0dST-6Rz7MrOkGL/play
-Space & Beyond,https://caonima.898757.xyz/l/iBWRbvv_z5SAZnUn1R6Fidan-QgO0qKgu8B9BdsqnkPBAXEe6iJbcyvsdEFNYMGY/play
-The Judge Judy Channel,https://caonima.898757.xyz/l/HEs0hSjVhvNw6rOXZBWSBQi0VdgJaXiz4qBRiEVNXOx-gfX7fndq_5_M0zM1pG_o/play
 🇸🇬 Astro频道,#genre#
-ABO Movies Thangathirai,https://caonima.898757.xyz/l/xsYs-oFj2_hRu1WBhmyazJiCWFMcx3BOZzN0eZJgZmme7TwdD6XQW-H6nFFJasy8/index.m3u8
-ASTRO ARENA 1,https://caonima.898757.xyz/l/z-tpPVz6DF4PA3jN6CW-8KqIu8YyZUxuY2cif_RH-3zBQQj0AOJlEClipyRcQppk/index.m3u8
-ASTRO SUPERSPORTS 4,https://caonima.898757.xyz/l/tO-vouPLuuEh2-i_Qkp_YluXA5vnV8NP2P7WBvM-8w31AzqBROoBSdWUm7zpUVcG/index.m3u8
-Astro Arena 2,https://caonima.898757.xyz/l/ycDg8S0HsoKErgnggTV7qQXV3ohZJj5uXA9ul4AxKRHHzk_DJqdzXENaoMr1JELH/index.m3u8
-Astro Hua Hee Dai,https://caonima.898757.xyz/l/slfPFUCFBFKb11rKMLf27FT0Asi4ARtrSpJYSZEDFt21xhk2AkmhxFcVo0wXTkSQ/index.m3u8
-Astro Oasis,https://caonima.898757.xyz/l/duFkY6ABlsLaY8nwwIfD57HwodRhd3zlB9Trq7L6xRCPq8x7CmKtpJnGR1fKS4ae/index.m3u8
-Astro Sport Plus,https://caonima.898757.xyz/l/Ae-33UwzdOEJAxtPeZ9vAES__-ij4mBH5zNXkL571Uj61ibyuvC93J3R29Q-_32_/index.m3u8
-Astro Tutor TV SMK,https://caonima.898757.xyz/l/An7vb2NX6UT48jdAcwv3dUsdLdbqgftAduoNGHYY_rpogyOLprjUukRr1ojCTvEW/index.m3u8
-Colors Hindi,https://caonima.898757.xyz/l/VJy4q8YMF3xAOA-ele7i0AEIl_KQA2KC5_DkNBCg1uDxecbpPy_Vbw0SkdnpZ6ZG/index.m3u8
-HITS NOW,https://caonima.898757.xyz/l/VIAfZJoiGYJ6v3xj99RrQHs9Moc3zelZn0JYD5EQ6AEoCSVSWVvjuyyG8WOAUTJP/index.m3u8
-IQIYI,https://caonima.898757.xyz/l/usI6WLqHURY-BZou9BcdkRfVST84ALJoKFgKQIo8c17zI5mzQkGz9_3wNs-Hq5sM/index.m3u8
-SHOWCASE MOVIES,https://caonima.898757.xyz/l/Wqqm_q5Hwi7JsIG3cdpKQ_3lykxZKFzkn7OViTj4Dm9KRI19MUAPmKubRpvSTpTv/index.m3u8
-STAR VIJAY,https://caonima.898757.xyz/l/aL6GsBzrkmIHqQGUvufCdrcUHxxXGGipX0fgqdQXvUTDHu74TVqW6uQbjNuc0Cjg/index.m3u8
-TV AlHijrah,https://caonima.898757.xyz/l/9sDiKcky5VknfM6jLi3QNIstdepSHzVyulJPuwXJQ4z2VAPJ12bsR3aNiji5lrAi/index.m3u8
-TV OKEY,https://caonima.898757.xyz/l/rZnaifAQ3xIOAd1_aIdd3EqI8f2gtv_TtB36shTmqN8233tQSYt0UA0X0Qho8r5m/index.m3u8
-TVB Entertainment News,https://caonima.898757.xyz/l/eRnTAcTIrbuQT5LE5a4fUPcTD7DDFVb3NDsfl-8d8MB9PwiLe1H-MNBXlhbpJ5gm/index.m3u8
-Zee Cinema,https://caonima.898757.xyz/l/tKg6AaVhpgka7NPfvDcyEC8Z39WwWuH6cMRXo-BTFOsbjkO0M4V-4yEwd5ytEuSJ/index.m3u8
-⚽ 北美体育,#genre#
-Billiard TV,https://caonima.898757.xyz/l/xGYEZglg2PUHsEIskRaTerAem_EkOJP-lZ8dsmVZDAi3pk3K-479iP8kdw6QsuSp/play
-Bowling TV,https://caonima.898757.xyz/l/TrdCId3Ztc-6beHdsT8-OHCgGbtb8e9M-ipI0dPgKnzb4n2KiTDmPS14c6oEgkv8/play
-⚽ 欧洲体育,#genre#
-CANAL+ Sport FR,https://caonima.898757.xyz/l/4t93ORdLaVeYV8RKDYFJyS2BfcBPD9qNdJd_DFOych54nr93CdX9i-EiS0lvjFHR/play
-🌿 生活频道,#genre#
-CTV @ Home CA,https://caonima.898757.xyz/l/CFJXPO91YuWqibgnVf-51O3hXRb-M_7_KEOsW3PoUT1DWIGlj86eJtnr-B8mD0AV/play
+Astro Arena 2,http://62.210.89.250:24696/?id=b25841cf4b9f8bdb
+Astro Oasis,http://62.210.89.250:24696/?id=5f173fe71bad38a7
+Colors Hindi,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708700.m3u8
+HITS NOW,http://62.210.89.250:24696/?id=bc4e713ef483e03b
+IQIYI,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477808.m3u8
+STAR VIJAY,http://62.210.89.250:24696/?id=611996391c25c6d9
+TV AlHijrah,http://62.210.89.250:24696/?id=e00072334cf06362
+TV OKEY,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/486107.m3u8
+Zee Cinema,http://62.210.89.250:24696/?id=27d10a1ff04ead9a
 🇺🇸 美国频道,#genre#
-Circle Country,https://caonima.898757.xyz/l/3QtGrj6fENJF5terU5a9XXK6GMjarRzyXzGINb_CiTvjHT4tLIqOqq31eP2JJ41b/play
-Crime & Investigation,https://caonima.898757.xyz/l/EU4QWuI1G5RvqZpjLUAob0VkmO-YMcDv2r3FXqw5fJ3fK5qR-hc26rlHLp3fZ-Kx/index.m3u8
-The Weather Channel,https://caonima.898757.xyz/l/BKCKovgcV0jPC3U5MF7lHqR4UHp3JcLfYQSJxqfpB-fL4qusD-Tsjjb-KbrPuGgx/play
-🔥 精选频道,#genre#
-Comet,https://caonima.898757.xyz/l/RiZS-zKdduG68QXPwqAv0DsOlhHzzgds_DAGx3B6QjM6KGO5rXjSfJi9aoixS8pX/play
-ION Television,https://caonima.898757.xyz/l/VKrJen4Q2-9P4QOQKUaiZQcq255rooYgiFPcDVd_XaOHhHhJkRq19-3FIHTTB1nt/play
-🇹🇼 Hami(体育),#genre#
-MagellanTV頻道,https://caonima.898757.xyz/l/HCB4BPAFcelMKGTemcu30F0kWX_AeYn9tF2FpJIuU_bdSAy-81KFTZN95B166sCV/index.m3u8
+Crime & Investigation,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/mpegts
+The Weather Channel,https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/3.m3u8
 🌈 4K UHD,#genre#
-NHK BS8K JP,https://caonima.898757.xyz/l/6SlPUZ038LKqvVEN44YyvRkGnEKsZX4UpoXf37ecTuoPXRRY_10iUJeBI6g1LG0b/index.m3u8
-NHK BSP4K JP,https://caonima.898757.xyz/l/SDXaKLPZOCTetYYYWxstJmFFNbSlu3pFhbhKfqKJVJBquyjVpmqBZNFcxriFZg53/index.m3u8
+NHK BSP4K JP,https://ri.shinori.my.id/pxx.php?shk_cid=bs01
 🇺🇸 美国体育,#genre#
-PFL,https://caonima.898757.xyz/l/quKvodnorhbZqW6BMaR8fT8GXw9Nu-yyjLjhhKwhDInmljogyzp586Vn2drRcSHH/play
-佛系维护,#genre#
-Sports NBA,https://caonima.898757.xyz/l/dzs1U7v9Vo4hoEzNxSS9GjI8LvmYQLGSxs_UPkr3bjKjhy3Yf464l8qGbh4a5Z8U/index.m3u8
-Sports 英超2台,https://caonima.898757.xyz/l/ereTqADNK1sFOogVg7axyvH7QZeIwN57oI-YAaSm1DtMaN-zEnbTmLF26ntGPF0k/index.m3u8
-🧒 少儿频道,#genre#
-The LEGO Channel,https://caonima.898757.xyz/l/KSpRzuYqMXwaTEU_cZtHtSa_-4v-OMInDSfTnzTcW5-mOP0yJ1WL-QV9QTMrYhYp/play
-每天临时比赛,#genre#
-緯來體育 HD訊號 (CH02),https://caonima.898757.xyz/l/_Ap-21caDZAkUArh5TogEuWkYnlXBgcRFveREhlE37PiZufudmk_ilHAJkamg1mv/index.m3u8
-緯來體育台 同步訊號 (CH06),https://caonima.898757.xyz/l/mNNs5iKxJUl2bMl1h27h631wTuFTLqmdHG6Z268Es0w2C67svcllydBRMUCGrNt4/index.m3u8
-賽事訊號 CH03,https://caonima.898757.xyz/l/Q3TPGZEa38UIpAFTOgXcXtVqj_DvjjDnNhUft-V5McyvTdV8z8Von-E30bY1rk6_/index.m3u8
-賽事訊號 CH04 (記者會),https://caonima.898757.xyz/l/jC_6S0dwUd8QydK_dl6_RoR-Bg0yOgU_o144XsrPMPJrPRSoU0Dx4NPyr8CSjNQz/index.m3u8
-賽事訊號 CH05,https://caonima.898757.xyz/l/lKQbw_dQl1mE74hbt-LoOQZHY921xmLOUQZutURFA1YiNOggayqDmDYJJe_y_AHQ/index.m3u8
-賽事訊號 CH07 (MotoGP),https://caonima.898757.xyz/l/IEGGj3YjDsm6q7NBqURbQF-hso-ayfuhPHwEJQJln731aDFLYtGDZGaI7LDZQKxE/index.m3u8
-賽事訊號 CH08 (NFL),https://caonima.898757.xyz/l/p2kXYtWnIwFvGXwW257UzfZK2XcTKGGq-a34-whWFX9eQ0JG5uAr_HkNoxVtWsHV/index.m3u8
-賽事訊號 CH09,https://caonima.898757.xyz/l/BK8BMYRWgSQWJkjNYEettdx30tLt7dJHqtCQRzM0EA1A4gqgL_GJkha8cLgb-yXx/index.m3u8
-賽事訊號 CH10 (TPBL台籃),https://caonima.898757.xyz/l/jHYQkST7L4W93vNdWyRHrQzjB0mjXg1apLU3j_ZWV_o8hk7T0crHu1E5MkhlijOB/index.m3u8
-賽事訊號 CH11,https://caonima.898757.xyz/l/60JIj8TivwMiDT6ANluZl73W6n8XO02s7YDttAMDn5jgxlicWXiDHDWNosB231xe/index.m3u8
-賽事訊號 CH12 (中職),https://caonima.898757.xyz/l/Td2mf1hYboNy4vrWowxhQVM-9UxWS1C-OeA-UlWAiOCFbRaBJ4RroZYPV_eeb8ki/index.m3u8
-賽事訊號 CH13 (中職),https://caonima.898757.xyz/l/4a6oeutghrh1XVw4VqG6ejQUl-EpwbpZbhHzKD3Q0T_EcZGt2KmMlc4g8HZqWI6y/index.m3u8
-賽事訊號 CH14,https://caonima.898757.xyz/l/uG0N7ST41nNXe3jnz8PEeQpanybWUgqDKbNTjBHi9uWZH7HrSeJaoPneHoT-eOWX/index.m3u8
+PFL,http://d2w9b8sam7j3zv.cloudfront.net/v1/pfl_pflmma_1/samsungheadend_us/latest/main/hls/playlist.m3u8
