@@ -186,9 +186,11 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
 
 <header><div class="header-in">
   <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></div>
-  <div><h1>直播源管理后台</h1><div class="subtitle">频道与源 · 试播 · UA 优选</div></div>
+  <div><h1>直播源管理后台</h1><div class="subtitle">频道与源 · 试播 · UA 优选 · 改完点保存并同步，约1-2分钟后去电视更新直播源（不点也会自动同步）</div></div>
   <div class="header-actions">
     <button id="themeBtn" type="button">黑夜</button>
+    <span id="syncStatus" style="font-size:13px" title="改完直播源点保存并同步，约1-2分钟后去电视更新直播源；不点也会自动同步"></span>
+    <button id="saveSyncBtn" class="primary" type="button" style="display:none" title="改完点这里，同步到国内镜像，显示已同步时间后再去电视更新直播源">保存并同步</button>
     <button id="chgPwBtn" type="button" style="display:none">改密码</button>
     <button id="logoutBtn" type="button" style="display:none">退出</button>
   </div>
@@ -519,6 +521,7 @@ function logout(msg){
   selection=[];closePlayer();closeModal('uaModal');
   $('appView').style.display='none';$('loginView').style.display='block';
   $('chgPwBtn').style.display='none';$('logoutBtn').style.display='none';
+  $('saveSyncBtn').style.display='none';$('syncStatus').textContent='';
   if(msg)$('lerr').textContent=msg;
   $('pw').focus();
 }
@@ -552,6 +555,61 @@ async function submitChgPw(){
 }
 $('chgPwSubmit').addEventListener('click',submitChgPw);
 $('newpw2').addEventListener('keydown',e=>{if(e.key==='Enter')submitChgPw()});
+
+/* ---------- 保存并同步国内镜像（2026-12-18） ----------
+   改完点顶部按钮触发同步，轮询状态显示已同步时间；
+   不点也会自动同步（后台每分钟检查，改动停稳约1分钟后同步）。 */
+function fmtSyncTime(ts){
+  if(!ts)return '';
+  const d=new Date(ts*1000);
+  return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+}
+function setSyncStatus(text,color){
+  const el=$('syncStatus');el.textContent=text;el.style.color=color||'';
+}
+async function refreshSyncStatus(){
+  try{
+    const d=await api('/admin/api/sync-status');
+    if(d.status==='failed')setSyncStatus('上次没同步成功：'+(d.last_error||''),'#e53935');
+    else if(d.last_sync_at)setSyncStatus('已同步 '+fmtSyncTime(d.last_sync_at),'#2e7d32');
+    else setSyncStatus('改完点保存并同步','');
+    return d;
+  }catch(e){return null}
+}
+let syncPolling=false;
+async function saveAndSync(){
+  if(syncPolling)return;
+  syncPolling=true;
+  const btn=$('saveSyncBtn');btn.disabled=true;btn.textContent='同步中…';
+  setSyncStatus('同步中，约1-2分钟…','');
+  try{
+    await api('/admin/api/sync-request',{method:'POST',body:'{}'});
+    const deadline=Date.now()+5*60*1000;
+    while(Date.now()<deadline){
+      await new Promise(r=>setTimeout(r,5000));
+      const d=await api('/admin/api/sync-status').catch(()=>null);
+      if(!d)continue;
+      if(d.status==='done'&&d.last_sync_at>=(d.requested_at||0)-5){
+        setSyncStatus('已保存，已同步 '+fmtSyncTime(d.last_sync_at),'#2e7d32');
+        toast('已保存，已同步 '+fmtSyncTime(d.last_sync_at)+'，去电视更新直播源吧');
+        return;
+      }
+      if(d.status==='failed'){
+        setSyncStatus('没同步成功：'+(d.last_error||'未知错误'),' #e53935'.trim());
+        toast('没同步成功：'+(d.last_error||'未知错误'),true);
+        return;
+      }
+    }
+    setSyncStatus('同步超时，还没确认同步好，等一会儿再点一次','#e53935');
+    toast('同步超时，还没确认同步好',true);
+  }catch(e){
+    setSyncStatus('没同步成功：'+e.message,'#e53935');
+    toast('没同步成功：'+e.message,true);
+  }finally{
+    syncPolling=false;btn.disabled=false;btn.textContent='保存并同步';
+  }
+}
+$('saveSyncBtn').addEventListener('click',saveAndSync);
 
 /* ---------- 弹窗开关 ---------- */
 function openModal(id){$(id).classList.add('open')}
@@ -752,6 +810,7 @@ $('moveBtn').addEventListener('click',moveChannels);
 async function show(boot){
   $('loginView').style.display='none';$('appView').style.display='block';
   $('chgPwBtn').style.display='';$('logoutBtn').style.display='';
+  $('saveSyncBtn').style.display='';refreshSyncStatus();
   if(boot&&boot.stats&&boot.channels){
     await loadStats(boot.stats).catch(()=>{});
     await load(boot.channels);

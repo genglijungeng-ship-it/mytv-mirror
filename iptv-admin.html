@@ -198,6 +198,8 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
   <div class="top-actions">
     <button class="btn icon theme-btn" onclick="toggleTheme()" title="白天 / 黑夜">☾</button>
     <button class="btn icon" onclick="logout()" title="退出登录">↪</button>
+    <span id="syncStatus" style="font-size:13px" title="改完点保存并同步，显示已同步时间就说明更新好了"></span>
+    <button id="saveSyncBtn" class="restart" onclick="saveAndSync()" title="改完点这里保存并同步，显示已同步时间后再去更新">保存并同步</button>
     <button id="restartBtn" class="restart" onclick="restartService()">重启服务</button>
   </div>
 </header>
@@ -555,8 +557,30 @@ function tab(name){
   window.scrollTo({top:0,behavior:'smooth'});
   if(name==='sources')loadSourceSummary().catch(e=>toast(e.message,false));
 }
+function fmtSyncTime(ts){if(!ts)return '';const d=new Date(ts*1000);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+async function refreshSyncStatus(){
+  try{const d=await api('/api/save-status');
+    if(d.last_sync_at){$('syncStatus').textContent='已同步 '+fmtSyncTime(d.last_sync_at);$('syncStatus').style.color='#2e7d32'}
+    else $('syncStatus').textContent='改完点保存并同步';
+  }catch(e){}
+}
+async function saveAndSync(){
+  const btn=$('saveSyncBtn');btn.disabled=true;btn.textContent='同步中…';
+  $('syncStatus').textContent='同步中…';$('syncStatus').style.color='';
+  try{
+    const d=await post('/api/save-request',{});
+    $('syncStatus').textContent='已保存，已同步 '+fmtSyncTime(d.last_sync_at);
+    $('syncStatus').style.color='#2e7d32';
+    toast('已保存，已同步 '+fmtSyncTime(d.last_sync_at));
+  }catch(e){
+    $('syncStatus').textContent='没同步成功：'+e.message;
+    $('syncStatus').style.color='#e53935';
+    toast('没同步成功：'+e.message,false);
+  }finally{btn.disabled=false;btn.textContent='保存并同步'}
+}
 async function init(){
   $('login').style.display='none';$('app').style.display='block';
+  refreshSyncStatus();
   loading(true);
   try{await loadConfig();await Promise.all([loadStats(),loadChannels(1),loadHidden()])}
   finally{loading(false)}
