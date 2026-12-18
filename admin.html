@@ -325,6 +325,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
   <ol class="mixed-steps" id="mixedSteps"></ol>
   <div class="mixed-note" id="mixedNote">放行是按站点算的：你现在用的这个后台入口放行一次就行，换别的入口打开还要再放行一次。放行后先刷新后台页面，再回来测。</div>
   <div class="mixed-actions">
+    <button id="mixedCopySetBtn" type="button">复制放行设置地址</button>
     <button id="mixedCopyBtn" type="button">复制后台地址</button>
     <button id="mixedRetryBtn" class="primary" type="button">放行好了，再测一次</button>
   </div>
@@ -1139,34 +1140,59 @@ function isMixedHttp(url){
 }
 function browserKind(){
   const ua=navigator.userAgent||'';
-  if(/360SE|360EE|QIHU|Qihoo/i.test(ua))return '360';
+  /* 360 在非 360 域名下隐藏 UA 特征（只剩 Chrome 字样），必须先认 360：
+     UA 标记 + mimeTypes 插件特征 + showModalDialog + 360智脑注入节点。 */
+  if(/360SE|360EE|360GT|QIHU|Qihoo|QihooBrowser|QHBrowser| 360 /i.test(ua))return '360';
+  try{
+    const mts=[...((navigator.mimeTypes)||[])].map(m=>m.type).join(',');
+    if(/360softmgrplugin|npqihooquicklogin|npjlgplayer3|gameplugin/i.test(mts))return '360';
+  }catch(e){}
+  if(window.showModalDialog&&/Chrome\/(\d+)/.test(ua)&&+RegExp.$1>36)return '360';
+  try{if(document.querySelector('#ai-assist-root'))return '360'}catch(e){}
   if(/Edg\//i.test(ua))return 'edge';
   if(/iPhone|iPad|iPod/i.test(ua)&&/Safari/i.test(ua)&&!/CriOS|FxiOS/i.test(ua))return 'ios-safari';
   if(/Android|Mobile/i.test(ua))return 'mobile';
-  if(/Chrome|Chromium/i.test(ua))return 'chrome';
+  if(/Chrome|Chromium/i.test(ua)){
+    /* 真 Chrome 的 userAgentData 带 Google Chrome 品牌；没有的就是
+       360/QQ/搜狗等国产 Chromium 套壳，锁头多半只有证书、没网站设置，
+       不能误判成 Chrome 给错步骤。 */
+    try{
+      const brands=((navigator.userAgentData||{}).brands||[]).map(b=>b.brand);
+      if(brands.length&&!brands.includes('Google Chrome'))return '360like';
+    }catch(e){}
+    return 'chrome';
+  }
   return 'other';
+}
+function mixedSettingsUrl(){
+  return browserKind()==='edge'
+    ?'edge://settings/content/insecureContent'
+    :'chrome://settings/content/insecureContent';
 }
 function mixedStepsHtml(){
   const k=browserKind();
   const allow='<li>找到 <b>「不安全内容」</b>，改成 <b>「允许」</b></li>';
   const refresh='<li>回来<b>刷新后台页面</b>，再点直连测/播放</li>';
   if(k==='ios-safari')return {who:'你用的是苹果 Safari：它不给「不安全内容」放行选项，http 源在苹果手机浏览器里直连测不了。',
-    steps:'<li>用<b>电脑的 360 / Chrome</b> 打开后台，按下面电脑的办法放行后测</li>'+
+    steps:'<li>用<b>电脑自带的 Edge</b> 打开后台，地址栏粘贴 edge://settings/content/insecureContent 放行后测</li>'+
           '<li>手机上只能点「德国代理」看画面认台（德国网，不是家里网）</li>'+
           '<li>或把源添加进台，盒子 My TV 里试（盒子不受此限）</li>'};
-  if(k==='360')return {who:'你用的是 360 浏览器，照着点：',
-    steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「网站设置」</b>（有的版本叫站点设置）</li>'+allow+refresh+
-          '<li>找不到「不安全内容」：点下方「复制后台地址」，到 360 设置里搜「不安全内容」，把这个站点加为允许</li>'};
+  if(k==='360'||k==='360like')return {who:(k==='360'?'你用的是 360 浏览器':'你用的是 360 这类国产浏览器（它把自己伪装成 Chrome）')+
+      '：点锁头只有证书信息、没有「网站设置」，别在锁头里找，照下面点：',
+    steps:'<li>点下方<b>「复制放行设置地址」</b>，新开一个标签页，粘贴到地址栏回车</li>'+
+          '<li>打开「不安全内容」页后，在<b>「允许」</b>右边点<b>「添加」</b>，把后台站点 <b>'+location.origin+'</b> 填进去（点「复制后台地址」可复制）</li>'+
+          '<li>上面地址打不开/是空白：点 360 右上角<b>菜单 → 设置 → 高级设置</b>，找<b>「网络设置」→「网页内容高级设置」</b>，里面找「不安全内容」同样添加允许</li>'+
+          '<li>360 里实在找不到这一项：换电脑自带的 <b>Edge</b> 打开后台，地址栏粘贴 <b>edge://settings/content/insecureContent</b>，在「允许」里添加同一站点，刷新后台再测</li>'+refresh};
   if(k==='edge')return {who:'你用的是 Edge 浏览器，照着点：',
     steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「此网站的权限」</b></li>'+allow+refresh};
   if(k==='mobile')return {who:'你用的是手机浏览器，照着点：',
     steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「权限」/「网站设置」</b></li>'+allow+refresh+
-          '<li>找不到「不安全内容」这一项：这个手机浏览器不给放行，换电脑 360 / Chrome 测</li>'};
+          '<li>找不到「不安全内容」这一项：这个手机浏览器不给放行，换电脑 Edge 测</li>'};
   if(k==='chrome')return {who:'你用的是 Chrome 浏览器，照着点：',
     steps:'<li>点地址栏<b>左边的小图标/锁头</b></li><li>点 <b>「网站设置」</b></li>'+allow+refresh};
-  return {who:'照着点（360 / Chrome / Edge 都差不多）：',
+  return {who:'照着点：',
     steps:'<li>点地址栏<b>左边的小锁头</b></li><li>点 <b>「网站设置」/「此网站的权限」</b></li>'+allow+refresh+
-          '<li>找不到「不安全内容」：换电脑 360 / Chrome 打开后台再放行</li>'};
+          '<li>找不到「不安全内容」：换电脑自带 Edge 打开后台，地址栏粘贴 edge://settings/content/insecureContent 放行</li>'};
 }
 let mixedRetryFn=null;
 function showMixedGuide(retryFn){
@@ -1179,6 +1205,8 @@ function showMixedGuide(retryFn){
   openModal('mixedModal');
 }
 $('closeMixedBtn').addEventListener('click',()=>closeModal('mixedModal'));
+$('mixedCopySetBtn').addEventListener('click',e=>
+  copyText(mixedSettingsUrl(),e.currentTarget));
 $('mixedCopyBtn').addEventListener('click',e=>
   copyText(location.origin+location.pathname,e.currentTarget));
 $('mixedRetryBtn').addEventListener('click',async e=>{
