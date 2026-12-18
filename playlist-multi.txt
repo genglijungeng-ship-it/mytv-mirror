@@ -6163,7 +6163,6 @@ CCTV2,http://39.135.133.170/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212255
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
 CCTV2,https://tvbox.catvod.com/hsj1/live/hsjde41b92ed761.m3u8?exp=1798182291&sig=f6b4e537f96cfa794ff33320dd2bff95a9f4417515c261c0265572668d92f2b3
 CCTV2,http://219.147.245.238:25480/newlive/live/hls/2/live.m3u8
-CCTV2,http://221.7.175.154:8445/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2,http://194.147.100.152/jsy/p3.php?id=skNHhnjDM0zv6aoLGME2cA&uid=l1.lX6yMSG0oja8AMb-Jz4XtB52jG2Gf2xrMlM7CG9-hq-wATwXXjQ
 CCTV2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a9fc3179b68fd8e7b655d24a154311&i=0
 CCTV3,https://tvbox.catvod.com/hsj1/live/hsj270f81c7d822.m3u8?exp=1798182291&sig=5280c30d844b1d9f388ec7779bb8c3b1c18ad7590ef4016a607a4b00d705f60b
@@ -6761,6 +6760,7 @@ CCTV16-4K,http://ott.mobaibox.com/PLTV/3/224/3221228168/index.m3u8
 CCTV16-4K,http://ott.mobaibox.com/PLTV/3/224/3221228314/index.m3u8
 CCTV16-4K,http://124.77.81.21:1905/relay/ysp-cctv164k.m3u8
 央视高码率,#genre#
+CCTV1,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8
 CCTV1,http://114.254.89.131:2222/rtp/239.3.1.129:8008
 CCTV1,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
 CCTV1,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024078203.m3u8
@@ -6773,6 +6773,7 @@ CCTV1,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv1hd8m/800
 CCTV1,http://dsj.motem.top:8880/gaoma/cctv1.m3u8
 CCTV1,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv1/1.m3u8
 CCTV1,http://125.74.6.15:8088/liveplay-kk.rtxapp.com/live/program/live/cctv1hd8m/8000000/mnf.m3u8
+CCTV2,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
 CCTV2,http://114.254.89.131:2222/rtp/239.3.1.60:8084
 CCTV2,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226893/1.m3u8?
 CCTV2,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024075403.m3u8
@@ -6785,6 +6786,7 @@ CCTV2,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv2hd8m/800
 CCTV2,http://dsj.motem.top:8880/gaoma/cctv2.m3u8
 CCTV2,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv2/1.m3u8
 CCTV2,http://39.135.138.58:18890/ysten-businessmobile/live/HD-8000k-1080P-cctv2/1.m3u8
+CCTV3,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
 CCTV3,http://114.254.89.131:2222/rtp/239.3.1.172:8001
 CCTV3,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226471/1.m3u8?
 CCTV3,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024068503.m3u8
@@ -6797,6 +6799,7 @@ CCTV3,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv38m/80000
 CCTV3,http://dsj.motem.top:8880/gaoma/cctv3.m3u8
 CCTV3,http://13937899.xyz:35455/gaoma/cctv3.m3u8
 CCTV3,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv3/1.m3u8
+CCTV4,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
 CCTV4,http://114.254.89.131:2222/rtp/239.3.1.105:8092
 CCTV4,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226335/1.m3u8?
 CCTV4,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2029797103.m3u8
@@ -6809,6 +6812,7 @@ CCTV4,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv4hd8m/800
 CCTV4,http://dsj.motem.top:8880/gaoma/cctv4.m3u8
 CCTV4,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv4/1.m3u8
 CCTV4,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv4hd8m/8000000/mnf.m3u8
+CCTV5,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 CCTV5,http://114.254.89.131:2222/rtp/239.3.1.173:8001
 CCTV5,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226469/1.m3u8?
 CCTV5,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024078403.m3u8
@@ -6821,6 +6825,7 @@ CCTV5,http://223.109.136.51/liveplay-kk.rtxapp.com/live/program/live/cctv58m/800
 CCTV5,http://dsj.motem.top:8880/gaoma/cctv5.m3u8
 CCTV5,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv5/1.m3u8
 CCTV5,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv58m/8000000/mnf.m3u8
+CCTV5+,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
 CCTV5+,http://114.254.89.131:2222/rtp/239.3.1.130:8004
 CCTV5+,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?
 CCTV5+,http://hsv4dcdn.qnqcdn.net/gdcucc-livod.qn-cdn.gitv.tv/gitv_live/G_CCTV-5PLUS-HQ/G_CCTV-5PLUS-HQ.m3u8?p=GITV&area=GD_CUCC
@@ -6832,6 +6837,7 @@ CCTV5+,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv5phd8m/8
 CCTV5+,http://dsj.motem.top:8880/gaoma/cctv5p.m3u8
 CCTV5+,http://13937899.xyz:35455/gaoma/cctv5p.m3u8
 CCTV5+,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv05plus/1.m3u8
+CCTV6,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 CCTV6,http://114.254.89.131:2222/rtp/239.3.1.174:8001
 CCTV6,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226468/1.m3u8?
 CCTV6,http://hsv4dcdn.qnqcdn.net/gdcucc-livod.qn-cdn.gitv.tv/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8?p=GITV&area=GD_CUCC
@@ -6843,6 +6849,7 @@ CCTV6,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv6hd8m/800
 CCTV6,http://13937899.xyz:35455/gaoma/cctv6.m3u8
 CCTV6,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv6/1.m3u8
 CCTV6,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv6hd8m/8000000/mnf.m3u8
+CCTV7,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
 CCTV7,http://114.254.89.131:2222/rtp/239.3.1.61:8104
 CCTV7,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?
 CCTV7,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024072003.m3u8
@@ -6855,6 +6862,7 @@ CCTV7,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv7hd8m/800
 CCTV7,http://dsj.motem.top:8880/gaoma/cctv7.m3u8
 CCTV7,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv7/1.m3u8
 CCTV7,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv7hd8m/8000000/mnf.m3u8
+CCTV8,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
 CCTV8,http://114.254.89.131:2222/rtp/239.3.1.175:8001
 CCTV8,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?
 CCTV8,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2029793003.m3u8
@@ -6867,6 +6875,7 @@ CCTV8,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv8hd8m/800
 CCTV8,http://dsj.motem.top:8880/gaoma/cctv8.m3u8
 CCTV8,http://13937899.xyz:35455/gaoma/cctv8.m3u8
 CCTV8,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv8/1.m3u8
+CCTV9,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
 CCTV9,http://114.254.89.131:2222/rtp/239.3.1.62:8112
 CCTV9,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?
 CCTV9,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024078603.m3u8
@@ -6879,6 +6888,7 @@ CCTV9,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv9hd8m/800
 CCTV9,http://dsj.motem.top:8880/gaoma/cctv9.m3u8
 CCTV9,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv9/1.m3u8
 CCTV9,http://223.110.242.142:6610/cntv/live1/HD-8000k-1080P-cctv9/1.m3u8
+CCTV10,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8
 CCTV10,http://114.254.89.131:2222/rtp/239.3.1.63:8116
 CCTV10,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226937/1.m3u8?
 CCTV10,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2024078703.m3u8
@@ -6891,6 +6901,7 @@ CCTV10,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv10hd8m/8
 CCTV10,http://dsj.motem.top:8880/gaoma/cctv10.m3u8
 CCTV10,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv10/1.m3u8
 CCTV10,http://39.135.138.58:18890/ysten-businessmobile/live/HD-8000k-1080P-cctv10/1.m3u8
+CCTV11,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8
 CCTV11,http://114.254.89.131:2222/rtp/239.3.1.152:8120
 CCTV11,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226334/1.m3u8?
 CCTV11,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2027248703.m3u8
@@ -6903,6 +6914,7 @@ CCTV11,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv11hd8m/8
 CCTV11,http://dsj.motem.top:8880/gaoma/cctv11.m3u8
 CCTV11,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv11hd8m/8000000/mnf.m3u8
 CCTV11,http://61.156.216.23/liveplay-kk.rtxapp.com/live/program/live/cctv11hd8m/8000000/mnf.m3u8
+CCTV12,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8
 CCTV12,http://114.254.89.131:2222/rtp/239.3.1.64:8124
 CCTV12,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?
 CCTV12,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2027248803.m3u8
@@ -6915,6 +6927,7 @@ CCTV12,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv12hd8m/8
 CCTV12,http://dsj.motem.top:8880/gaoma/cctv12.m3u8
 CCTV12,http://13937899.xyz:35455/gaoma/cctv12.m3u8
 CCTV12,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv12/1.m3u8
+CCTV13,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226571/index.m3u8
 CCTV13,http://114.254.89.131:2222/rtp/239.3.1.124:8128
 CCTV13,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?
 CCTV13,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2025896003.m3u8
@@ -6927,6 +6940,7 @@ CCTV13,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv13xwhd8m
 CCTV13,http://dsj.motem.top:8880/gaoma/cctv13.m3u8
 CCTV13,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv13/1.m3u8
 CCTV13,http://nas.suntao.online:35455/gaoma/cctv13.m3u8
+CCTV14,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226591/index.m3u8
 CCTV14,http://114.254.89.131:2222/rtp/239.3.1.65:8132
 CCTV14,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?
 CCTV14,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2027248903.m3u8
@@ -6941,6 +6955,7 @@ CCTV14,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv14/1.m3u8
 CCTV14,http://13937899.xyz:35455/gaoma/cctv14.m3u8
 CCTV14,http://39.135.138.58:18890/ysten-businessmobile/live/HD-8000k-1080P-cctv14/1.m3u8
 CCTV14,http://223.110.240.208:6610/cntv/live1/HD-8000k-1080P-cctv14/HD-8000k-1080P-cctv14.m3u8
+CCTV15,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8
 CCTV15,http://114.254.89.131:2222/rtp/239.3.1.153:8136
 CCTV15,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?
 CCTV15,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2027249003.m3u8
@@ -6953,6 +6968,7 @@ CCTV15,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv15hd8m/8
 CCTV15,http://dsj.motem.top:8880/gaoma/cctv15.m3u8
 CCTV15,http://13937899.xyz:35455/gaoma/cctv15.m3u8
 CCTV15,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv15hd8m/8000000/mnf.m3u8
+CCTV16,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 CCTV16,http://114.254.89.131:2222/rtp/239.3.1.183:8001
 CCTV16,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227002/1.m3u8?
 CCTV16,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2027249303.m3u8
@@ -6965,6 +6981,7 @@ CCTV16,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv16hd8m/8
 CCTV16,http://dsj.motem.top:8880/gaoma/cctv16.m3u8
 CCTV16,http://13937899.xyz:35455/gaoma/cctv16.m3u8
 CCTV16,http://117.169.124.149:8080/live/HD-8000k-1080P-cctv16/1.m3u8
+CCTV17,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
 CCTV17,http://114.254.89.131:2222/rtp/239.3.1.151:8144
 CCTV17,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?
 CCTV17,http://23.236.104.41/outlivecloud-cdn.ysp.cctv.cn/ysp/2027249403.m3u8
