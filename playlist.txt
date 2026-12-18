@@ -1811,6 +1811,8 @@ Astro Premier League 5,http://50.7.233.114:8278/go_assp5/playlist.m3u8
 Astro SuperSport Plus 1,http://50.7.233.114:8278/Assp1/playlist.m3u8
 Astro SuperSport Plus 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
 Astro SuperSport Plus 5,http://50.7.233.114:8278/Assp5/playlist.m3u8
+HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 TVB Xing He,https://drums-compliant-geo-cup.trycloudflare.com/tvbxinghe
 AEC,sop://br4.gmtv.net:80/23418
@@ -2462,6 +2464,24 @@ CHC华诚影视,http://120.76.248.139/live/bfgd/4200000289.m3u8
 CCTV-梨园,http://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 CCTV16-4K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2012492303.m3u8
 央视高码率,#genre#
+CCTV1,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv1hd8m/8000000/mnf.m3u8
+CCTV2,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv2hd8m/8000000/mnf.m3u8
+CCTV3,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv38m/8000000/mnf.m3u8
+CCTV4,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv4hd8m/8000000/mnf.m3u8
+CCTV5,http://223.109.136.51/liveplay-kk.rtxapp.com/live/program/live/cctv58m/8000000/mnf.m3u8
+CCTV5+,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv5phd8m/8000000/mnf.m3u8
+CCTV6,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv6hd8m/8000000/mnf.m3u8
+CCTV7,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv7hd8m/8000000/mnf.m3u8
+CCTV8,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv8hd8m/8000000/mnf.m3u8
+CCTV9,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv9hd8m/8000000/mnf.m3u8
+CCTV10,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv10hd8m/8000000/mnf.m3u8
+CCTV11,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv11hd8m/8000000/mnf.m3u8
+CCTV12,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv12hd8m/8000000/mnf.m3u8
+CCTV13,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv13xwhd8m/8000000/mnf.m3u8
+CCTV14,http://223.110.242.134:6610/cntv/live1/HD-8000k-1080P-cctv14/1.m3u8
+CCTV15,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv15hd8m/8000000/mnf.m3u8
+CCTV16,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv16hd8m/8000000/mnf.m3u8
+CCTV17,http://101.33.17.11/liveplay-kk.rtxapp.com/live/program/live/cctv17hd8m/8000000/mnf.m3u8
 轮播,#genre#
 三国演义,https://huyazhibo.de5.net/?id=11602081
 刘德华,http://173.208.234.146/live/vlldh.m3u8
@@ -6423,6 +6443,7 @@ YY果国际电影频道,https://goodiptv.club/yy/1382627144
 笑傲江湖吕颂贤版,https://live.ottiptv.cc/yy/1507704566
 新三国~24h经典好剧,https://live.ottiptv.cc/yy/1354744544
 🇸🇬 新加坡频道,#genre#
+CHANNEL 5,sop://br4.gmtv.net:80/20149
 CHANNEL 8,https://cc.123.rr.kg/163189/ch8
 CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
 Ch 5 (HD),https://cdn6.cc.cd/163189/ch5
