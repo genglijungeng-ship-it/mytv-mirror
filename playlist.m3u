@@ -13693,6 +13693,10 @@ http://39.134.65.149/PLTV/88888888/224/3221225734/1.m3u8
 #EXTINF:-1 tvg-id="大庆公共" tvg-name="大庆公共" group-title="黑龙江" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%A4%A7%E5%BA%86%E5%85%AC%E5%85%B1.png",大庆公共
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226525/index.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
+http://live1.aesq.top:96/xhch/gat.php?id=tvb-news
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
+http://live2.aesq.top:96/xhch/gat.php?id=tvb-news
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
 https://us261123.uber.space/s/1632.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
 http://120.234.44.98:18180/TV00000000000000000034@HHZT
