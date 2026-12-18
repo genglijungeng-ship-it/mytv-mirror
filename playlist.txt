@@ -195,7 +195,7 @@ TVBS,http://live1.aesq.top:96/xhch/gat.php?id=tvbs
 CinemaWorld,https://us261123.uber.space/s/59.m3u8
 My Cinema Europe HD 我的歐洲電影,http://caonima.898757.xyz/l/qfJXLe_2Fn7xOUg55bxLyPOewlAk1eY3ktOzLFBvKvseiEQz84Y8IIGNpouQstdq/index.m3u8
 人間衛視,https://us261123.uber.space/s/93.m3u8
-HBO Hits,https://tvbox.catvod.com/hsj1/live/hsja9dabd84589a.flv?exp=1798182291&sig=5019a836b99554b9fff46fdcd7fdd7ecbc91572e8903982897bda68899742041
+HBO Hits,https://us261123.uber.space/s/120.m3u8
 TVBS精采台,http://live1.aesq.top:96/xhch/gat.php?id=tvbs-jc
 wedotv Movies,https://us261123.uber.space/s/140.m3u8
 东森幼幼 Yoyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=969
@@ -331,6 +331,9 @@ JET综合台,https://tvbox.catvod.com/hsj1/live/hsj5b0b1252c014.flv?exp=17981822
 EYE TV旅游台,http://live1.aesq.top:96/xhch/gat.php?id=eyetv-travel
 MOMO亲子台,http://live1.aesq.top:96/xhch/gat.php?id=momo-kids
 HBO,https://us261123.uber.space/s/3736.m3u8
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+HBO Family,https://us261123.uber.space/s/3831.m3u8
+HBO HD,https://us261123.uber.space/s/77.m3u8
 HBO Signature,https://tvbox.catvod.com/hsj1/live/hsjaa60ef971fae.flv?exp=1798182291&sig=27d3f6f9a5526eb49d23cee1848505a2b50fd3bc9059050f957859666bac2c4e
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 国兴卫视,https://tvbox.catvod.com/hsj1/live/hsj4bea741e3ef1.flv?exp=1798182291&sig=2b301b32b3bf485142745720474f88976e43107b3915e2735d3f01cb52657368
@@ -9593,7 +9596,10 @@ Cinemax Asia Taiwan (1080p)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax精选·影视,https://us261123.uber.space/s/9795.m3u8
 Cinemax经典·影视,https://us261123.uber.space/s/9796.m3u8
 HBO·影视,https://us261123.uber.space/s/9797.m3u8
-HBO Hits·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+HBO Family·影视,https://us261123.uber.space/s/3831.m3u8
+HBO HD·影视,https://us261123.uber.space/s/77.m3u8
+HBO Hits·影视,https://us261123.uber.space/s/120.m3u8
 HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO TW·影视,https://us261123.uber.space/s/9801.m3u8
 TVB Plus·影视,https://us261123.uber.space/s/9802.m3u8

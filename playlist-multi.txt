@@ -997,8 +997,9 @@ My Cinema Europe HD 我的歐洲電影,https://www.caonizuzong.cc.cd/4gtv?id=lit
 人間衛視,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 人間衛視,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
 人間衛視,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-HBO Hits,https://tvbox.catvod.com/hsj1/live/hsja9dabd84589a.flv?exp=1798182291&sig=5019a836b99554b9fff46fdcd7fdd7ecbc91572e8903982897bda68899742041
+HBO Hits,https://us261123.uber.space/s/120.m3u8
 HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+HBO Hits,https://tvbox.catvod.com/hsj1/live/hsja9dabd84589a.flv?exp=1798182291&sig=5019a836b99554b9fff46fdcd7fdd7ecbc91572e8903982897bda68899742041
 HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO Hits,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
 HBO Hits,http://50.7.233.114:8278/hbohits_twn/playlist.m3u8
@@ -1830,6 +1831,20 @@ HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO,http://194.147.100.152/jsy/p3.php/?id=rSj6XwCUV1uzeWtvQO8n5w&uid=l1.lX6yMSG0oja8AMb-Jz4XtB52jG2Gf2xrMlM7CG9-hq-wATwXXjQ
 HBO,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8903.ts
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Cinemax,http://111.180.199.137:9895/php/twjd678-1.php?id=58
+Cinemax,http://111.180.199.137:9895/php/twjd678-2.php?id=109
+Cinemax,http://111.180.199.137:9895/php/twjd678-2.php?id=40
+Cinemax,http://211.23.95.147:18881/live/71_h265.ts
+HBO Family,https://us261123.uber.space/s/3831.m3u8
+HBO Family,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+HBO Family,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
+HBO Family,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
+HBO Family,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO HD,https://us261123.uber.space/s/77.m3u8
+HBO HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+HBO HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+HBO HD,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO Signature,https://tvbox.catvod.com/hsj1/live/hsjaa60ef971fae.flv?exp=1798182291&sig=27d3f6f9a5526eb49d23cee1848505a2b50fd3bc9059050f957859666bac2c4e
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
@@ -25682,6 +25697,21 @@ HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709
 HBO·影视,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO·影视,http://194.147.100.152/jsy/p3.php/?id=rSj6XwCUV1uzeWtvQO8n5w&uid=l1.lX6yMSG0oja8AMb-Jz4XtB52jG2Gf2xrMlM7CG9-hq-wATwXXjQ
 HBO·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8903.ts
+Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Cinemax·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
+Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=109
+Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=40
+Cinemax·影视,http://211.23.95.147:18881/live/71_h265.ts
+HBO Family·影视,https://us261123.uber.space/s/3831.m3u8
+HBO Family·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+HBO Family·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
+HBO Family·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
+HBO Family·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO HD·影视,https://us261123.uber.space/s/77.m3u8
+HBO HD·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+HBO HD·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+HBO HD·影视,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
+HBO Hits·影视,https://us261123.uber.space/s/120.m3u8
 HBO Hits·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
 HBO Hits·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO Hits·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
