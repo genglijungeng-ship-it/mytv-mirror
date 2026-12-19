@@ -932,6 +932,8 @@ TVB 儿童台,http://live2.aesq.top:96/xhch/gat.php?id=tvb-kids
 TVB 儿童台,https://us261123.uber.space/s/10658.m3u8
 TVB 儿童台,http://62.210.89.250:24696/?id=581ff591bef5fc36
 台湾,#genre#
+纬来体育台,http://live1.aesq.top:96/xhch/gat.php?id=videoland-sport
+纬来体育台,http://live3.aesq.top:96/xhch/gat.php?id=videoland-sport
 纬来体育台,https://us261123.uber.space/s/48.m3u8
 纬来体育台,http://api3.52tb.xyz/info?id=376&token=20221127jxwhhemby
 纬来体育台,http://api2.52tb.xyz/info?id=375&token=20230120rdbtgv
@@ -2115,6 +2117,8 @@ TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 生命电视台,http://61.216.67.119:1935/lifetv/lifetv.stream/playlist.m3u8
 生命电视台,http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
 生命电视台,https://5ddce30eb4b55.streamlock.net/lifetv/lifetv.stream/playlist.m3u8
+纬来体育,http://live1.aesq.top:96/xhch/gat.php?id=videoland-sport
+纬来体育,http://live3.aesq.top:96/xhch/gat.php?id=videoland-sport
 纬来体育,http://aktv_stream1.m16tv.cfd/stream/aktv3/null-1/AKTV.m3u8
 公视台语,http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
 华艺综合,https://us261123.uber.space/s/9640.m3u8
