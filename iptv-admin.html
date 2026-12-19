@@ -223,7 +223,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
         </div>
       </div>
       <div class="subscription">
-        <label>订阅地址</label><input id="subStandard" readonly>
+        <label>IPTV 订阅地址（本后台自己的台）</label><input id="subStandard" readonly>
         <button class="btn" onclick="copyLink('standard_m3u')">复制</button>
         <button class="btn" onclick="copyLink('compat_txt')">兼容版</button>
         <button class="btn" onclick="copyLink('proxy_m3u')">全代理版</button>
@@ -380,7 +380,7 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-a
     <div class="panel-card"><h2>版本与数据</h2><div id="aboutInfo" class="small">加载中…</div>
       <div class="row" style="margin-top:16px"><button class="btn" onclick="loadAll()">刷新数据</button><button class="btn black" onclick="restartService()">重启服务</button></div>
     </div>
-    <div class="panel-card"><h2>说明</h2><div class="small">按 akiralereal/iptv 原版界面与功能面复刻的自有代码实现，不部署原版代码。数据源与现有直播源后台共用，主播单保持纯直链；隐藏、屏蔽、排序和配置档只影响本后台订阅。</div></div>
+    <div class="panel-card"><h2>说明</h2><div class="small">按 akiralereal/iptv 原版界面与功能面复刻的自有代码实现，不部署原版代码。数据源是本后台自己的 iptv-channels（akiralereal/iptv 内置清单 + 动态抓取模块），与 My TV 直播源是两套数据、互不串台；这里的订阅下载的都是 IPTV 自己的台。隐藏、屏蔽、排序和配置档只影响本后台订阅。</div></div>
   </div>
 </section>
 </main></div>
@@ -628,7 +628,7 @@ async function profileChanged(){
 }
 function renderSubLinks(){
   $('subStandard').value=subLinks.standard_m3u||'';$('subEpg').value=subLinks.epg||'';
-  const labels={standard_m3u:'标准 M3U',compat_txt:'兼容 TXT',proxy_m3u:'全代理 M3U',epg:'EPG 节目单',main_m3u:'主播单 M3U（纯直链）',main_txt:'主播单 TXT'};
+  const labels={standard_m3u:'IPTV 标准 M3U（本后台自己的台）',compat_txt:'IPTV 兼容 TXT（本后台自己的台）',proxy_m3u:'IPTV 全代理 M3U（本后台自己的台）',epg:'EPG 节目单'};
   $('subLinks').innerHTML=Object.entries(labels).map(([k,label])=>`<div class="link-row"><span style="min-width:150px">${label}</span><code>${esc(subLinks[k]||'')}</code><button class="btn small" onclick="copyLink('${k}')">复制</button></div>`).join('');
 }
 async function copyText(text){try{await navigator.clipboard.writeText(text);toast('已复制')}catch(e){prompt('复制这个地址',text)}}
