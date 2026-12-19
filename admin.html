@@ -365,7 +365,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
 <div id="webModal" class="modal" role="dialog" aria-modal="true"><div class="sheet wide">
   <div class="sheet-head"><div class="grow">
     <h2>全网搜源</h2>
-    <p class="desc">输入台名，服务端搜 TG/库内已采集源 + GitHub 公开播单 + 公开 IPTV 列表 + 搜索引擎（找地址在服务端）；试播/直连测走你浏览器网络（不翻墙=家里网，翻墙=节点网）。候选可直连测、试播、测 UA、添加进台。</p>
+    <p class="desc">输入台名，服务端搜 TG/库内已采集源 + GitHub 公开播单 + 公开 IPTV 列表 + 搜索引擎（找地址在服务端）；试播/直连测走你浏览器网络（不翻墙=家里网，翻墙=节点网）。候选可直连测、试播、测 UA、添加进台；点「看来源全部台」能打开这个来源播单，看里面别的台好不好使。</p>
   </div><button id="closeWebBtn" class="danger" type="button">关闭</button></div>
   <div class="row" style="margin-top:14px">
     <input id="webq" placeholder="输入台名，如 湖南卫视" style="flex:1;min-width:180px">
@@ -1707,7 +1707,8 @@ $('uaresults').addEventListener('click',async e=>{
 
 
 /* ---------- 全网搜源 ---------- */
-let webExisting=null,returnToWeb=false,webResults=[],webLockedTarget=null;
+let webExisting=null,returnToWeb=false,webResults=[],webLockedTarget=null,webSavedHtml='',webSavedStatus='';
+let browseResults=[],browsePl=null,browsePage=1,browsePages=1,browseLabel='';
 function cleanSearchName(name){return (name||'').replace(/·影视$/,'').trim()}
 function openWeb(){
   webLockedTarget=null;
@@ -1747,7 +1748,8 @@ async function runWeb(){
       '<div class="ua-result"><div class="row"><b>'+esc(r.name)+'</b>'+accessBadge(r)+
       '<span class="badge'+(r.in_relay?'':' first')+'">'+(r.in_relay?'已在库内':'新源')+'</span>'+
       (r.proto&&r.proto!=='http'&&r.proto!=='https'?'<span class="badge">'+esc(r.proto)+'</span>':'')+
-      '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+'</span></div>'+
+      '<span class="muted" style="font-size:13px">来源：'+esc(r.origin)+'</span>'+
+      (r.pl_idx!=null?'<button class="small" data-web="browse" data-i="'+i+'">看来源全部台</button>':'')+'</div>'+
       '<code>'+esc(r.url)+'</code><div class="row">'+
       '<button class="small" data-web="copy" data-i="'+i+'">复制</button>'+
       '<button class="small primary" data-web="direct" data-i="'+i+'">直连测</button>'+
@@ -1765,6 +1767,7 @@ $('webresults').addEventListener('click',async e=>{
   const r=webResults[+btn.dataset.i];if(!r)return;
   const idx=webLockedTarget?webLockedTarget.idx:(r.idx||(webExisting&&webExisting.idx)||0);
   const name=webLockedTarget?webLockedTarget.name:((webExisting&&webExisting.name)||r.name);
+  if(btn.dataset.web==='browse'){openBrowse(r.pl_idx,r.origin);return}
   if(btn.dataset.web==='copy'){copyText(r.url,btn);return}
   if(btn.dataset.web==='direct'){
     const el=$('webdirect-'+btn.dataset.i);el.textContent='直连测中…';
@@ -1777,6 +1780,66 @@ $('webresults').addEventListener('click',async e=>{
   if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
   if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
   if(btn.dataset.web==='add'){
+    if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
+    else createChannelForm({name:r.name,url:r.url});
+  }
+});
+
+/* ---------- 来源播单浏览：点开看里面全部台 ---------- */
+async function openBrowse(plIdx,label,q,page){
+  if(browsePl!==plIdx){webSavedHtml=$('webresults').innerHTML;webSavedStatus=$('webstatus').textContent}
+  browsePl=plIdx;browseLabel=label||'';browsePage=page||1;
+  $('webstatus').textContent='正在打开来源「'+browseLabel+'」…';
+  try{
+    const d=await api('/admin/api/playlist-browse',{method:'POST',body:JSON.stringify({pl_idx:plIdx,q:q||'',page:browsePage,size:100})},60000);
+    if(d.error)throw new Error(d.error);
+    browseResults=d.results||[];browsePage=d.page;browsePages=d.pages;browseLabel=d.label;
+    $('webstatus').textContent='来源「'+d.label+'」共 '+d.total_all+' 台'+(d.q?('，过滤「'+d.q+'」剩 '+d.total+' 台'):'')+' · 第 '+d.page+'/'+d.pages+' 页 · 试播看画面台标，添加默认进同名台（没有就新建）';
+    const head='<div class="row" style="margin-bottom:10px">'+
+      '<button class="small" data-browse="back">← 返回搜源结果</button>'+
+      '<input id="browseq" placeholder="在这个来源里过滤台名" value="'+esc(d.q||'')+'" style="flex:1;min-width:140px">'+
+      '<button class="small primary" data-browse="filter">过滤</button>'+
+      (browsePage>1?'<button class="small" data-browse="prev">上一页</button>':'')+
+      (browsePage<browsePages?'<button class="small" data-browse="next">下一页</button>':'')+'</div>';
+    $('webresults').innerHTML=head+(browseResults.length?browseResults.map((r,i)=>
+      '<div class="ua-result"><div class="row"><b>'+esc(r.name)+'</b>'+accessBadge(r)+
+      '<span class="badge'+(r.in_relay?'':' first')+'">'+(r.in_relay?'已在库内':'新源')+'</span>'+
+      (r.group?'<span class="muted" style="font-size:13px">'+esc(r.group)+'</span>':'')+
+      (r.proto&&r.proto!=='http'&&r.proto!=='https'?'<span class="badge">'+esc(r.proto)+'</span>':'')+'</div>'+
+      '<code>'+esc(r.url)+'</code><div class="row">'+
+      '<button class="small" data-browse="copy" data-i="'+i+'">复制</button>'+
+      '<button class="small primary" data-browse="direct" data-i="'+i+'">直连测</button>'+
+      '<span class="muted" style="font-size:13px" id="browsedirect-'+i+'"></span>'+
+      '<button class="small success" data-browse="play" data-i="'+i+'">播放</button>'+
+      '<button class="small" data-browse="ua" data-i="'+i+'">测UA</button>'+
+      '<button class="small primary" data-browse="add" data-i="'+i+'">'+(webLockedTarget?'添加进这个台变首选':(r.idx?'添加进同名台变首选':'添加进台'))+'</button>'+
+      '</div></div>').join('')
+      :'<div class="list-status">这个来源里没过滤到台，清空过滤看看</div>');
+    const bq=$('browseq');if(bq)bq.addEventListener('keydown',e=>{if(e.key==='Enter')openBrowse(browsePl,browseLabel,bq.value.trim(),1)});
+  }catch(e){toast('打开来源失败：'+e.message,true);$('webstatus').textContent='打开来源失败：'+e.message}
+}
+$('webresults').addEventListener('click',async e=>{
+  const btn=e.target.closest('button[data-browse]');if(!btn)return;
+  const act=btn.dataset.browse;
+  if(act==='back'){browsePl=null;$('webresults').innerHTML=webSavedHtml;$('webstatus').textContent=webSavedStatus;return}
+  if(act==='filter'){openBrowse(browsePl,browseLabel,($('browseq')||{}).value?$('browseq').value.trim():'',1);return}
+  if(act==='prev'){openBrowse(browsePl,browseLabel,($('browseq')||{}).value?$('browseq').value.trim():'',browsePage-1);return}
+  if(act==='next'){openBrowse(browsePl,browseLabel,($('browseq')||{}).value?$('browseq').value.trim():'',browsePage+1);return}
+  const r=browseResults[+btn.dataset.i];if(!r)return;
+  const idx=webLockedTarget?webLockedTarget.idx:(r.idx||0);
+  const name=webLockedTarget?webLockedTarget.name:r.name;
+  if(act==='copy'){copyText(r.url,btn);return}
+  if(act==='direct'){
+    const el=$('browsedirect-'+btn.dataset.i);el.textContent='直连测中…';
+    const d=await directTest(r.url);el.textContent=directLabel(d);
+    if(d.kind==='mixed')showMixedGuide(async()=>{
+      el.textContent='直连测中…';
+      const d2=await directTest(r.url);el.textContent=directLabel(d2);
+      return d2.ok?true:(d2.kind==='mixed'?false:null)});
+    return}
+  if(act==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
+  if(act==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
+  if(act==='add'){
     if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
     else createChannelForm({name:r.name,url:r.url});
   }
