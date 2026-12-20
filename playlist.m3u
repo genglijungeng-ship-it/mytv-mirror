@@ -14,18 +14,16 @@ http://uc6.i-cable.com/live_freedirect/opentvhd001_h.live/playlist.m3u8
 https://cdn6.cc.cd/163189/hoy
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hoytv.png",HOY TV
 https://altnode261122.4evr.sh/px-828cdf87f003.php?u=/s/0.m3u8
-#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
-http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
+#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png",凤凰卫视
+https://cdn6.cc.cd/163189/fhzw
+#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png",凤凰卫视
 http://221.7.175.154:8445/tsfile/live/1020_1.m3u8
-#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
+#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png",凤凰卫视
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
-#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
+#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png",凤凰卫视
+http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png",凤凰卫视
 http://120.238.94.82:9901/tsfile/live/1062_1.m3u8
-#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
-http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw
-#EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
-sop://br4.gmtv.net:80/20107
 #EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangweishi.png" vpn="1",凤凰卫视
 https://altnode261122.4evr.sh/px-828cdf87f003.php?u=/s/1.m3u8
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangxianggang.png",凤凰香港
@@ -11441,9 +11439,9 @@ http://194.147.100.152/jsy/p3.php/?id=pEIJN2HVzXTrkZlU4y5Zgg&uid=l1.S1daZ679GEXx
 #EXTINF:-1 tvg-id="澳门综艺" tvg-name="澳门综艺" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenzongyi.png",澳门综艺
 https://altnode261122.4evr.sh/px-828cdf87f003.php?u=/s/1224.m3u8
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
-https://h5cdn3.kylintv.tv/live/lotustv_iphone.m3u8
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=2
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
-https://cdn6.cc.cd/163189/amlh
+https://h5cdn3.kylintv.tv/live/lotustv_iphone.m3u8
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 https://tv.iill.top/mo/lhws
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
@@ -13877,9 +13875,11 @@ http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="凤凰电影" tvg-name="凤凰电影" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangdianying.png",凤凰电影
 https://altnode261122.4evr.sh/px-828cdf87f003.php?u=/s/1638.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangweishi.png",香港卫视
-https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
+http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangweishi.png",香港卫视
 http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangweishi.png",香港卫视
+http://115.29.242.38:9008/relay/hkstv-live.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangweishi.png",香港卫视
 http://anren.live/HK/BSJDUFpB.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangweishi.png",香港卫视
