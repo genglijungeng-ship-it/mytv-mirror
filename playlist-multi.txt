@@ -628,12 +628,10 @@ Celestial Movies,http://50.7.234.10:8278/Celestialindo/playlist.m3u8?tid=MF7F566
 Celestial Movies,https://drums-compliant-geo-cup.trycloudflare.com/celestialmovies
 Mei Ah,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 NOW爆谷台,http://live1.aesq.top:96/xhch/gat.php?id=now-baogu-y
-NOW爆谷台,http://62.210.89.250:24696/?id=a231515fe2382bf5
+NOW爆谷台,http://live3.aesq.top:96/xhch/gat.php?id=now-baogu-y
 NOW爆谷台,http://live.aesq.top:96/xhch/gat.php?id=now-baogu
-NOW爆谷台,https://us261123.uber.space/s/3830.m3u8
-NOW爆谷台,https://tvbox.catvod.com/hsj1/live/hsj4a3088d6f0da.flv?exp=1798182291&sig=1b01a9a5b93fdce23bcc61dc3f3de7877a55d13d063f3e8f8fda34258793ee99
-NOW爆谷台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=2
 NOW爆谷台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
+NOW爆谷台,https://us261123.uber.space/s/3830.m3u8
 NOW爆谷台,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 RTHK34,https://us261123.uber.space/s/3893.m3u8
 RTHK34,https://tvbox.catvod.com/hsj1/live/hsjfacd6cbf5e40.flv?exp=1798182291&sig=50615d3ed240c30bac00e130ba5d92a03cf1e58450c0c3d22c99587dbddcae0d
@@ -5640,9 +5638,8 @@ NOW直播,http://live1.aesq.top:96/xhch/gat.php?id=now-live
 NOW直播,http://live2.aesq.top:96/xhch/gat.php?id=now-live
 NOW直播,http://live3.aesq.top:96/xhch/gat.php?id=now-live
 NOW爆谷,http://live1.aesq.top:96/xhch/gat.php?id=now-baogu-y
-NOW爆谷,http://live.aesq.top:96/xhch/gat.php?id=now-baogu
-NOW爆谷,http://live2.aesq.top:96/xhch/gat.php?id=now-baogu-y
 NOW爆谷,http://live3.aesq.top:96/xhch/gat.php?id=now-baogu-y
+NOW爆谷,http://live.aesq.top:96/xhch/gat.php?id=now-baogu
 NOW星影,http://live1.aesq.top:96/xhch/gat.php?id=now-superstars-y
 NOW星影,http://live.aesq.top:96/xhch/gat.php?id=now-superstars
 NOW星影,http://live2.aesq.top:96/xhch/gat.php?id=now-superstars-y
@@ -25418,11 +25415,12 @@ NOW星影粤·影视,https://us261123.uber.space/s/9735.m3u8
 NOW星影粤·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=2
 NOW星影粤·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=2
 NOW星影粤·影视,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
-NOW爆谷台·影视,https://us261123.uber.space/s/9736.m3u8
+NOW爆谷台·影视,http://live1.aesq.top:96/xhch/gat.php?id=now-baogu-y
+NOW爆谷台·影视,http://live3.aesq.top:96/xhch/gat.php?id=now-baogu-y
+NOW爆谷台·影视,http://live.aesq.top:96/xhch/gat.php?id=now-baogu
 NOW爆谷台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
-NOW爆谷台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=2
+NOW爆谷台·影视,https://us261123.uber.space/s/9736.m3u8
 NOW爆谷台·影视,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
-NOW爆谷台·影视,http://62.210.89.250:24696/?id=5895d54791cb5e49
 东森电影·影视,https://us261123.uber.space/s/9737.m3u8
 东森电影·影视,http://194.147.100.152/jsy/p3.php/?id=oDQLSOjPr4z--sAeRPNr3g&uid=l1.uKYb_rx5NxpisPgYXZrzm-kZT00WLKeGFspBh-cn91mAxVZLRfc
 东森电影·影视,http://120.84.96.21:808/hls/32/index.m3u8
