@@ -6206,8 +6206,10 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 东南卫视,http://192.151.150.154/live/dnwshd.m3u8
 东南卫视,http://www.frankgb.cn:4022/udp/239.49.8.112:8000
 东南卫视,http://194.147.100.152/jsy/p3.php?id=JoWsTF5uP5vdcpg4XFBNyQ&uid=l1.S1daZ679GEXxosu2lG7DEqMUQ4dG8ti7yxmfIo9nF2itmccN1eg
-东方卫视,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,http://62.210.89.250:24696/?id=912f5213a258c311
+东方卫视,http://139.213.240.6:4203/rtp/239.0.2.32:5670
+东方卫视,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,https://tvbox.catvod.com/hsj1/live/hsj7df36ea48854.m3u8?exp=1798182291&sig=1ecdc65fd4a8ef45b717d2e406be3ac8affebe879cb4a390a7e6c74c20ab278a
 东方卫视,http://www.frankgb.cn:4022/udp/239.49.8.17:9606
 东方卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.28:8162
