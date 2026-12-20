@@ -262,6 +262,7 @@
  "0783fc47c26075486b79be5677541ac1.jpg": {
   "file_path": "/bHaQV6bhuZEOkj1MvqZezxOQ61u.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "驯养守则",
   "title": "驯养守则",
@@ -391,6 +392,7 @@
  "0a47027b7e4ceb83aa0f772391875ca9.jpg": {
   "file_path": "/lM89Axs76rGDlNao2yEnKMfKqIb.jpg",
   "height": 1079,
+  "iso": "text",
   "kind": "tv",
   "matched": "天才冲冲冲",
   "title": "天才冲冲冲",
@@ -3048,6 +3050,7 @@
  "5e0606783e27664ce13c7503384bbfb8.jpg": {
   "file_path": "/3XYx3pQh2sKRnc9CI9tY7UU2SPv.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "牧神记",
   "title": "牧神记",
@@ -3415,6 +3418,7 @@
  "68169bf777c676378166b0b77c6f6b19.jpg": {
   "file_path": "/dgutaqpLcLMoJInkbglyG8cLuji.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "闲着干嘛呢？",
   "title": "闲着干嘛呢？",
@@ -3913,6 +3917,7 @@
  "773a55fb5a2167afa93c5e1f582c21c5.jpg": {
   "file_path": "/pNdUVPm6RwvG9Ycd2cuYpLbM7lk.jpg",
   "height": 1079,
+  "iso": null,
   "kind": "tv",
   "matched": "惊人的星期六",
   "title": "惊人的星期六",
@@ -4750,6 +4755,7 @@
  "94575c07b133be5886571cfbc386cb5f.jpg": {
   "file_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "死神恋人",
   "title": "死神恋人",
@@ -6556,6 +6562,7 @@
  "cbfaaf5ba86507e4bd61941984cd6a77.jpg": {
   "file_path": "/rCuCHtZB5Q6VeqfaJgZgHr9F9z8.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "岁岁沉香",
   "title": "岁岁沉香",
@@ -7155,6 +7162,7 @@
  "dd8e28ed25fcb967393c0f50f6943523.jpg": {
   "file_path": "/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "借出去的魔力要用【分期还款】强制收回",
   "title": "借出去的魔力要用【分期还款】强制收回",
@@ -7219,6 +7227,16 @@
   "matched": "世界大战",
   "title": "世界大战",
   "tmdb_id": 755898,
+  "width": 1920
+ },
+ "df7ccab601506a32437b85eaeb4978c6.jpg": {
+  "file_path": "/fiDV5W1DwaaNkpECrym91vnFuCo.jpg",
+  "height": 1080,
+  "iso": null,
+  "kind": "movie",
+  "matched": "叛谍猎手",
+  "title": "叛谍猎手",
+  "tmdb_id": 1377900,
   "width": 1920
  },
  "e01391871d614271a8d6307f466637df.jpg": {
@@ -8146,6 +8164,7 @@
  "f909f40625183a877580bf6a77a5a060.jpg": {
   "file_path": "/udAyGwakaOGenXiometfO59rXKC.jpg",
   "height": 1080,
+  "iso": null,
   "kind": "tv",
   "matched": "小狸猫与小狐狸",
   "title": "小狸猫与小狐狸",
