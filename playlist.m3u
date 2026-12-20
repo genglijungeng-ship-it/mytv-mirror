@@ -27656,18 +27656,6 @@ https://stream1.freetv.fun/d577bcb77c82ff03557cf711dbf82d779138bb3ae229d658efbe8
 http://183.222.15.202:4321/rtp/239.11.0.108:5140
 #EXTINF:-1 tvg-id="CCTV+ 2" tvg-name="CCTV+ 2" group-title="🌍 海外频道" tvg-logo="https://i.imgur.com/qSg862A.png" vpn="1",CCTV+ 2
 http://183.222.206.14:8096/udp/239.94.0.2:5140
-#EXTINF:-1 tvg-id="CCTV4K超高清" tvg-name="CCTV4K超高清" group-title="四川" tvg-logo="https://i.imgur.com/fxusYlX.png",CCTV4K超高清
-http://112.192.72.72:8484/rtp/239.0.0.184:5140
-#EXTINF:-1 tvg-id="CCTV4K超高清" tvg-name="CCTV4K超高清" group-title="四川" tvg-logo="https://i.imgur.com/fxusYlX.png",CCTV4K超高清
-http://192.151.150.154/live/cctv4k.m3u8
-#EXTINF:-1 tvg-id="CCTV4K超高清" tvg-name="CCTV4K超高清" group-title="四川" tvg-logo="https://i.imgur.com/fxusYlX.png",CCTV4K超高清
-http://124.112.189.52:4022/rtp/238.1.78.137:6968
-#EXTINF:-1 tvg-id="CCTV4K超高清" tvg-name="CCTV4K超高清" group-title="四川" tvg-logo="https://i.imgur.com/fxusYlX.png",CCTV4K超高清
-https://yshipin.pages.dev/play/cctv4k?src=ysptp
-#EXTINF:-1 tvg-id="CCTV4K超高清" tvg-name="CCTV4K超高清" group-title="四川" tvg-logo="https://i.imgur.com/fxusYlX.png",CCTV4K超高清
-http://107.150.60.122/live/cctv4k.m3u8
-#EXTINF:-1 tvg-id="CCTV4K超高清" tvg-name="CCTV4K超高清" group-title="四川" tvg-logo="https://i.imgur.com/fxusYlX.png",CCTV4K超高清
-https://yshipin.pages.dev/play/cctv4k
 #EXTINF:-1 tvg-id="CDN Deportes" tvg-name="CDN Deportes" group-title="体育频道" tvg-logo="https://i.imgur.com/yU5LqTL.png",CDN Deportes
 https://hls.tvabierta.net/hls/036.m3u8
 #EXTINF:-1 tvg-id="CGNTV Chinese" tvg-name="CGNTV Chinese" group-title="🌍 海外频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cgntvchinese.png",CGNTV Chinese
