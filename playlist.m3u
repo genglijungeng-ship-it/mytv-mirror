@@ -2294,12 +2294,6 @@ http://live1.aesq.top:96/xhch/tvch.php?id=cctv4k
 http://live2.aesq.top:96/xhch/tvch.php?id=cctv4k
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" group-title="星火-不用翻墙" tvg-logo="",CCTV4K
 http://live3.aesq.top:96/xhch/tvch.php?id=cctv4k
-#EXTINF:-1 tvg-id="CCTV164K" tvg-name="CCTV164K" group-title="星火-不用翻墙" tvg-logo="",CCTV164K
-http://live1.aesq.top:96/xhch/tvch.php?id=cctv164k
-#EXTINF:-1 tvg-id="CCTV164K" tvg-name="CCTV164K" group-title="星火-不用翻墙" tvg-logo="",CCTV164K
-http://live2.aesq.top:96/xhch/tvch.php?id=cctv164k
-#EXTINF:-1 tvg-id="CCTV164K" tvg-name="CCTV164K" group-title="星火-不用翻墙" tvg-logo="",CCTV164K
-http://live3.aesq.top:96/xhch/tvch.php?id=cctv164k
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
 http://live1.aesq.top:96/xhch/tvch.php?id=bjws4k
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
