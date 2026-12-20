@@ -224,6 +224,7 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
       <button id="delGroupBtn" class="small danger" type="button" style="display:none">删除此分组</button>
       <button id="searchBtn" class="primary" type="button">搜索</button>
       <button id="createBtn" type="button">＋新建台</button>
+      <button id="createGroupBtn" type="button">＋新建分组</button>
       <button id="webSearchBtn" class="primary" type="button">全网搜源</button>
       <button id="mergeBtn" type="button">合并勾选台</button>
       <button id="dedupeBtn" class="primary" type="button">一键识别重复台</button>
@@ -693,10 +694,16 @@ $('confirmOk').addEventListener('click',async()=>{
 });
 
 /* ---------- 统计 / 分组 ---------- */
-let groupCounts={};
+let groupCounts={},virtualGroups=[];
+function syncGroupBtns(){
+  const v=$('groupSel').value,show=v&&!virtualGroups.includes(v);
+  $('delGroupBtn').style.display=show?'':'none';
+  $('renameGroupBtn').style.display=show?'':'none';
+  $('mergeGroupBtn').style.display=show?'':'none';
+}
 async function loadStats(prefetched){
   const s=prefetched||await api('/admin/api/stats');
-  groupCounts=s.groups||{};
+  groupCounts=s.groups||{};virtualGroups=s.virtual_groups||[];
   $('statChannels').textContent=s.channels;
   $('statSources').textContent=s.sources;
   $('statSourceless').textContent=s.sourceless;
@@ -705,10 +712,10 @@ async function loadStats(prefetched){
   g.innerHTML='<option value="">全部分组</option>';
   for(const k in (s.groups||{})){
     const o=document.createElement('option');
-    o.value=k;o.textContent=k+' ('+s.groups[k]+')';g.appendChild(o);
+    o.value=k;o.textContent=k+' ('+s.groups[k]+')'+(virtualGroups.includes(k)?' ·同步生成':'');g.appendChild(o);
   }
   g.value=cur;
-  $('delGroupBtn').style.display=g.value?'':'none';$('renameGroupBtn').style.display=g.value?'':'none';$('mergeGroupBtn').style.display=g.value?'':'none';
+  syncGroupBtns();
 }
 function delGroup(){
   const g=$('groupSel').value;
@@ -753,7 +760,7 @@ $('renameGroupBtn').addEventListener('click',renameGroup);
 
 /* 整组合并到别的分组 / 勾选台批量移分组 */
 function targetGroupFields(exclude){
-  const opts=Object.keys(groupCounts).filter(k=>k&&k!==exclude)
+  const opts=Object.keys(groupCounts).filter(k=>k&&k!==exclude&&!virtualGroups.includes(k))
     .map(k=>({value:k,label:k+' ('+groupCounts[k]+' 个台)'}));
   return [
     {key:'target',label:'目标分组（选已有分组）',type:'select',options:opts},
@@ -851,7 +858,10 @@ async function load(prefetched){
 }
 function renderList(items){
   if(!items.length){
-    $('list').innerHTML='<div class="list-status">没找到符合的台，换个关键词或分组试试</div>';
+    const g=$('groupSel').value;
+    $('list').innerHTML='<div class="list-status">'+(g&&groupCounts[g]===0
+      ?'分组「'+esc(g)+'」还没有台，点「＋新建台」建台时分组填这个名，或勾选别的台「移分组」移进来'
+      :'没找到符合的台，换个关键词或分组试试')+'</div>';
     return;
   }
   const selSet=new Set(selection.map(s=>s.idx));
@@ -859,15 +869,16 @@ function renderList(items){
     const urls=c.urls||[];
     return '<div class="card" data-idx="'+c.idx+'">'+
       '<div class="card-head">'+
-        '<input type="checkbox" class="sel" data-idx="'+c.idx+'" '+(selSet.has(c.idx)?'checked ':'')+
-          'aria-label="勾选合并 '+esc(c.name)+'">'+
+        (c.virtual?'':'<input type="checkbox" class="sel" data-idx="'+c.idx+'" '+(selSet.has(c.idx)?'checked ':'')+
+          'aria-label="勾选合并 '+esc(c.name)+'">')+
         '<span class="name">'+esc(c.name)+'</span>'+vpnBadge(c)+'<span class="spacer"></span>'+
         '<button class="small primary" data-act="searchch">搜这个台</button>'+
-        '<button class="small" data-act="rename">改名</button>'+
-        '<button class="small" data-act="addsrc">＋加源</button>'+
-        '<button class="small danger" data-act="delch">删台</button>'+
+        (c.virtual?'<span class="badge">同步生成 · 只读</span>'
+          :'<button class="small" data-act="rename">改名</button>'+
+           '<button class="small" data-act="addsrc">＋加源</button>'+
+           '<button class="small danger" data-act="delch">删台</button>')+
       '</div>'+
-      '<div class="meta"><span class="badge">#'+c.idx+'</span>'+
+      '<div class="meta">'+(c.virtual?'':'<span class="badge">#'+c.idx+'</span>')+
         (c.group?'<span class="badge">'+esc(c.group)+'</span>':'')+
         (c.region?'<span class="badge">'+esc(c.region)+'</span>':'')+
         '<span class="badge">'+(c.count!=null?c.count:urls.length)+' 个源</span></div>'+
@@ -879,8 +890,8 @@ function renderList(items){
             '<button class="small" data-act="copy">复制</button>'+
             '<button class="small success" data-act="play">播放</button>'+
             '<button class="small" data-act="ua">测UA</button>'+
-            (i>0?'<button class="small" data-act="promote">提首源</button>':'')+
-            '<button class="small danger" data-act="delsrc">删源</button>'+
+            (c.virtual?'':(i>0?'<button class="small" data-act="promote">提首源</button>':'')+
+            '<button class="small danger" data-act="delsrc">删源</button>')+
           '</span></div>').join('')
         :'<div class="no-src">无源，点「＋加源」添加直链</div>')+
     '</div>';
@@ -895,7 +906,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){clearTimeout(searchTim
 $('q').addEventListener('input',()=>{
   clearTimeout(searchTimer);searchTimer=setTimeout(searchNow,450);
 });
-$('groupSel').addEventListener('change',()=>{$('delGroupBtn').style.display=$('groupSel').value?'':'none';$('renameGroupBtn').style.display=$('groupSel').value?'':'none';$('mergeGroupBtn').style.display=$('groupSel').value?'':'none';searchNow()});
+$('groupSel').addEventListener('change',()=>{syncGroupBtns();searchNow()});
 $('prevBtn').addEventListener('click',()=>{if(page>1){page--;load();scrollTo({top:0,behavior:'smooth'})}});
 $('nextBtn').addEventListener('click',()=>{if(page<totalPages){page++;load();scrollTo({top:0,behavior:'smooth'})}});
 
@@ -955,7 +966,7 @@ $('list').addEventListener('click',e=>{
   if(act==='copy')copyText(url,btn);
   else if(act==='play')playUrl(idx,c.name,url);
   else if(act==='ua')openUa(idx,c.name,url,btn);
-  else if(act==='searchch')openWebForChannel(c.idx,c.name);
+  else if(act==='searchch')openWebForChannel(c.virtual?0:c.idx,c.name);
   else if(act==='rename')renameCh(c);
   else if(act==='addsrc')addSrc(c);
   else if(act==='delch')delCh(c,btn);
@@ -1056,6 +1067,26 @@ function createChannelForm(prefill){
   });
 }
 $('createBtn').addEventListener('click',()=>createChannelForm());
+
+/* 新建分组（空分组先建好，再新建台/移台进来） */
+function createGroupForm(){
+  openForm({
+    title:'新建分组',
+    desc:'先建一个空分组，建好自动选中；再点「＋新建台」分组填这个名，或勾选别的台「移分组」移进来。',
+    submitLabel:'新建分组',
+    fields:[{key:'name',label:'分组名',placeholder:'如 我的收藏'}],
+    onSubmit:async(v,err)=>{
+      if(!v.name){err('先填分组名');return true}
+      const d=await api('/admin/api/op',{method:'POST',
+        body:JSON.stringify({op:'create_group',name:v.name})});
+      if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
+      toast('分组「'+v.name+'」已建好');
+      await loadStats();$('groupSel').value=v.name;syncGroupBtns();
+      page=1;await load();
+    }
+  });
+}
+$('createGroupBtn').addEventListener('click',createGroupForm);
 
 /* 合并勾选台（表单定保留台名 → 再确认） */
 $('mergeBtn').addEventListener('click',()=>{
