@@ -3656,10 +3656,6 @@ https://cn_all_iptv.myukj.cn/086/440000/00000/00A/?id=250
 https://live.goodiptv.club/api/itouch.php?id=1200
 #EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guangdongshaoer.png",广东少儿
 http://23.26.239.95:3599/xsj.php?id=gdse
-#EXTINF:-1 tvg-id="黑龙江视" tvg-name="黑龙江视" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_280.png",黑龙江视
-http://mg.cttv.vip/738906901
-#EXTINF:-1 tvg-id="黑龙江视" tvg-name="黑龙江视" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_280.png",黑龙江视
-https://zby.130519.xyz/PLTV/11/224/3221225722/index.m3u8
 #EXTINF:-1 tvg-id="CCTV1港澳版" tvg-name="CCTV1港澳版" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_281.png",CCTV1港澳版
 http://e3.woc.iiiya.cn:18888/rtp/239.61.3.60:9878
 #EXTINF:-1 tvg-id="CCTV1港澳版" tvg-name="CCTV1港澳版" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_281.png",CCTV1港澳版
@@ -12109,17 +12105,15 @@ http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7b3d4068130e8046f884ad354c
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
 http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
-http://62.210.89.250:24696/?id=26605baf5e1f36f8
+http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
-https://tvbox.catvod.com/hsj1/live/hsjd38a6b2d9d23.m3u8?exp=1798182291&sig=48949354e9328f6dbab053f5d94b581796a22fe67b418205a01550786534db6c
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
-http://e3.woc.iiiya.cn:18888/rtp/239.61.2.34:8198
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
-http://mg.cttv.vip/738906901
+http://go.kdsvip.top/ysp/hljws
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
-http://194.147.100.152/jsy/p3.php?id=hQZTGxtpmgsTaXyoWmasTA&uid=l1.S1daZ679GEXxosu2lG7DEqMUQ4dG8ti7yxmfIo9nF2itmccN1eg
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视
-http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=137c3b94f2aff5322f0fe2d47e4b0e&i=0
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=hljws
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xizangweishi.png",西藏卫视
 http://62.210.89.250:24696/?id=211a30e49133cd63
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xizangweishi.png",西藏卫视
