@@ -14,7 +14,6 @@ HOY TV,https://media-sync.onpod.ai/relay-003cba0577ef/s/0.m3u8
 凤凰卫视,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰卫视,http://120.238.94.82:9901/tsfile/live/1062_1.m3u8
 凤凰卫视,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-凤凰卫视,http://198.16.64.10:8278/phoenixtv_hd/playlist.m3u8?tid=MF6F2163882521638825&ct=19249&tsum=2375037c2689c4190d14c8a52bc35c83
 凤凰香港,http://live1.aesq.top:96/xhch/gat.php?id=fhhk
 凤凰香港,http://live2.aesq.top:96/xhch/gat.php?id=fhhk
 凤凰香港,http://live3.aesq.top:96/xhch/gat.php?id=fhhk
@@ -274,7 +273,6 @@ HOY资讯台,http://iptv.4666888.xyz/iptv2A.php?id=35
 HOY资讯台,https://fast.hidns.vip/163189/hoy78
 HOY资讯台,http://api.mg.itv888.cn:8080/hls/5e12ccd9191/index.m3u8
 HOY资讯台,http://api.kkitv.itv888.vip:8080/streams/o6fp2zqodp/index.m3u8
-HOY资讯台,https://cdn.123.rr.kg/163189/hoy78
 NOW新闻台,http://live1.aesq.top:96/xhch/gat.php?id=now-news
 NOW新闻台,http://live2.aesq.top:96/xhch/gat.php?id=now-news
 NOW新闻台,http://live3.aesq.top:96/xhch/gat.php?id=now-news
@@ -352,7 +350,6 @@ TVB亚洲武侠,https://media-sync.onpod.ai/relay-003cba0577ef/s/1205.m3u8
 天映频道,https://cdn.qd.je/163189/typd
 天映频道,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/636710.m3u8
 天映频道,https://cdn10.163189.xyz/163189/typd
-天映频道,http://xsmt.ccwu.cc/xsmt/smt.php?id=2427
 娛樂新聞台,https://caonima.898757.xyz/l/j18oKYwQQzvf-sA8ggmmqxaPcW6OBKj7TF52Zw-GJT-OV8giQZHdxowdmW7hXJgf/index.m3u8
 娛樂新聞台,https://cdn6.cc.cd/163189/ylxw
 娛樂新聞台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbylxw
@@ -418,7 +415,6 @@ TVB星河台,https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 TVB星河台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
 TVB星河台,https://cdn6.cc.cd/163189/tvbxh
 TVB星河台,http://50.7.38.210:8072/Xinhe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-TVB星河台,https://cdn.qd.je/163189/tvbxh
 澳視葡文,https://globallive.tdm.com.mo/ch2/ch2.live/master.m3u8
 澳視葡文,https://globallive.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 澳視葡文,https://stream1.freetv.fun/64e4fe8d5dde94075a01b835c2c3743b0189a9c0ff3b84820cfd372489679b03.m3u8
@@ -459,7 +455,6 @@ TVB星河台,https://cdn.qd.je/163189/tvbxh
 香港卫视,http://anren.live/HK/BSJDUFpB.m3u8
 香港卫视,https://stream1.freetv.fun/xiang-gang-wei-shi-7.m3u8
 香港卫视,https://stream1.freetv.fun/79e4d77e2f29a2ca7f7cabbbe2ee02d32a4f2f7fb91ae94d0fb9573c9f94b4ab.ctv
-香港卫视,https://media-sync.onpod.ai/relay-003cba0577ef/s/1639.m3u8
 星空卫视,http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
 星空卫视,http://183.94.40.49:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 星空卫视,http://60.208.16.27:1505/gudou.php?id=364&id=xingkong_1500
@@ -768,7 +763,6 @@ NOW爆谷台,http://live.aesq.top:96/xhch/gat.php?id=now-baogu
 NOW爆谷台,http://hk3.66678966.xyz/xh.php?id=now-baogu-y
 NOW爆谷台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
 NOW爆谷台,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
-NOW爆谷台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3830.m3u8
 RTHK34,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 RTHK34,https://media-sync.onpod.ai/relay-003cba0577ef/s/3893.m3u8
@@ -788,8 +782,6 @@ BBC News,https://media-sync.onpod.ai/relay-003cba0577ef/s/3919.m3u8
 Pickleball Now,https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 Pickleball Now,https://media-sync.onpod.ai/relay-003cba0577ef/s/3921.m3u8
 NOW LIVE,sop://br4.gmtv.net:80/40001
-新時代 1,http://167.88.62.43:64026/0.ts
-新時代 2,http://167.88.62.43:64022/0.ts
 新時代西部,sop://br4.gmtv.net:80/40022
 有線18臺,http://r.jdshipin.com/Nr5jq
 有線18臺,https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
@@ -6344,7 +6336,6 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 厦门卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.11:8060
 厦门卫视,http://39.134.32.167:6610/270000001128/9900000058/index.m3u8?channel-id=newtv&Contentid=9900000058&livemode=1
 厦门卫视,http://47.122.125.40:6666/hls/xmtv.m3u8
-厦门卫视,http://[2409:8087:1:20:20::26]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226542/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0HuqirkTe1cAUljwazjNGw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNMvSOYesmmWPPy5i3xS4Rsb%2CEND
 厦门卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cc67cf5148b18eeb42822dafe9113a&i=1
 四川卫视,http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://62.210.89.250:24696/?id=db3347992ccd3573

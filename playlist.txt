@@ -120,8 +120,6 @@ TVB Entertainment,http://50.7.234.10:8278/Tvbentertainment/playlist.m3u8?tid=MF7
 BBC News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv8/b=827008/a=pa4/b=128000/main.m3u8
 Pickleball Now,https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 NOW LIVE,sop://br4.gmtv.net:80/40001
-新時代 1,http://167.88.62.43:64026/0.ts
-新時代 2,http://167.88.62.43:64022/0.ts
 新時代西部,sop://br4.gmtv.net:80/40022
 有線18臺,http://r.jdshipin.com/Nr5jq
 罪案偵緝,sop://br4.gmtv.net:80/20250
