@@ -873,9 +873,9 @@ function renderList(items){
           'aria-label="勾选合并 '+esc(c.name)+'">')+
         '<span class="name">'+esc(c.name)+'</span>'+vpnBadge(c)+'<span class="spacer"></span>'+
         '<button class="small primary" data-act="searchch">搜这个台</button>'+
+        '<button class="small" data-act="addsrc">＋添加源</button>'+
         (c.virtual?'<span class="badge">同步生成 · 只读</span>'
           :'<button class="small" data-act="rename">改名</button>'+
-           '<button class="small" data-act="addsrc">＋加源</button>'+
            '<button class="small danger" data-act="delch">删台</button>')+
       '</div>'+
       '<div class="meta">'+(c.virtual?'':'<span class="badge">#'+c.idx+'</span>')+
@@ -885,15 +885,19 @@ function renderList(items){
       (urls.length?urls.map((u,i)=>
         '<div class="src" data-srci="'+i+'">'+
           (i===0?'<span class="badge first">首源</span>':'')+
+          ((c.manual_urls||[]).includes(u)?'<span class="badge">手动添加</span>':'')+
           '<code>'+esc(u)+'</code>'+
           '<span class="src-actions">'+
             '<button class="small" data-act="copy">复制</button>'+
             '<button class="small success" data-act="play">播放</button>'+
             '<button class="small" data-act="ua">测UA</button>'+
-            (c.virtual?'':(i>0?'<button class="small" data-act="promote">提首源</button>':'')+
+            (c.virtual?((c.manual_urls||[]).includes(u)
+              ?((i>0?'<button class="small" data-act="promote">提首源</button>':'')+
+                '<button class="small danger" data-act="delsrc">删源</button>'):'')
+              :(i>0?'<button class="small" data-act="promote">提首源</button>':'')+
             '<button class="small danger" data-act="delsrc">删源</button>')+
           '</span></div>').join('')
-        :'<div class="no-src">无源，点「＋加源」添加直链</div>')+
+        :'<div class="no-src">无源，点「＋添加源」添加直链</div>')+
     '</div>';
   }).join('');
 }
@@ -964,14 +968,15 @@ $('list').addEventListener('click',e=>{
   const url=srcEl?(c.urls||[])[+srcEl.dataset.srci]:'';
   const act=btn.dataset.act;
   if(act==='copy')copyText(url,btn);
-  else if(act==='play')playUrl(idx,c.name,url);
+  else if(act==='play')playUrl(idx,c.name,url,c.virtual?c.group:'');
   else if(act==='ua')openUa(idx,c.name,url,btn);
-  else if(act==='searchch')openWebForChannel(c.virtual?0:c.idx,c.name);
+  else if(act==='searchch')openWebForChannel(c.virtual?0:c.idx,c.name,c.virtual?c.group:'');
   else if(act==='rename')renameCh(c);
   else if(act==='addsrc')addSrc(c);
   else if(act==='delch')delCh(c,btn);
   else if(act==='promote'){
-    doOp({op:'promote_source',idx,url},btn,'已提为首源，播单生效');
+    if(c.virtual)doOp({op:'promote_virtual_source',group:c.group,name:c.name,url},btn,'已提为首源，同步后国内更新生效');
+    else doOp({op:'promote_source',idx,url},btn,'已提为首源，播单生效');
   }
   else if(act==='delsrc'){
     openConfirm({
@@ -980,9 +985,11 @@ $('list').addEventListener('click',e=>{
       okLabel:'确认删源',
       onOk:async err=>{
         const d=await api('/admin/api/op',{method:'POST',
-          body:JSON.stringify({op:'delete_source',idx,url})});
+          body:JSON.stringify(c.virtual
+            ?{op:'delete_virtual_source',group:c.group,name:c.name,url}
+            :{op:'delete_source',idx,url})});
         if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
-        toast('源已删除，播单生效');
+        toast(c.virtual?'手动源已删除，同步后国内更新生效':'源已删除，播单生效');
         await Promise.all([loadStats(),load()]);
       }
     });
@@ -1007,7 +1014,10 @@ function renameCh(c){
 }
 function addSrc(c){
   openForm({
-    title:'给「'+c.name+'」加源',desc:'填试播能放的直链，可选填这个源要用的 UA，一起存。添加后自动变首选源。',
+    title:'给「'+c.name+'」添加源',
+    desc:c.virtual
+      ?('「'+c.group+'」是同步生成的组，原有源只读；这里添加的源单独保存、排首选，同步不会冲掉，自动同步后电视国内更新生效。自己加的源能删、能提首源。')
+      :'填试播能放的直链，可选填这个源要用的 UA，一起存。添加后自动变首选源。',
     submitLabel:'添加源变首选',
     fields:[
       {key:'url',label:'源地址（直链）',type:'textarea',placeholder:'粘贴 m3u8 / 直播直链'},
@@ -1015,11 +1025,13 @@ function addSrc(c){
     ],
     onSubmit:async(v,err)=>{
       if(!v.url){err('先粘贴源地址');return true}
-      const payload={op:'add_source',idx:c.idx,url:v.url};
+      const payload=c.virtual
+        ?{op:'add_virtual_source',group:c.group,name:c.name,url:v.url}
+        :{op:'add_source',idx:c.idx,url:v.url};
       if(v.ua)payload.ua=v.ua;
       const d=await api('/admin/api/op',{method:'POST',body:JSON.stringify(payload)});
       if(!opOk(d)){err('失败：'+(d.msg||'未知错误'));return true}
-      toast('已加源并变首选，播单生效');
+      toast(c.virtual?'已添加源并变首选，自动同步后电视国内更新生效':'已添加源并变首选，播单生效');
       await Promise.all([loadStats(),load()]);
     }
   });
@@ -1354,13 +1366,18 @@ function directLabel(r){return (r.ok?'✅ 直连能放 · ':'❌ ')+r.detail}
 let hls=null;
 let playTarget={idx:0,name:'',url:''};
 let actualTarget=null;
-function setActualTarget(idx,name,note){
-  actualTarget=idx?{idx,name}:null;
-  $('playtarget').textContent=actualTarget?('添加进：'+name):'库内无对应台';
+function setActualTarget(idx,name,note,virtualGroup){
+  actualTarget=(idx||virtualGroup)?{idx,name,virtualGroup:virtualGroup||''}:null;
+  $('playtarget').textContent=actualTarget
+    ?('添加进：'+name+(virtualGroup?'（'+virtualGroup+'）':'')):'库内无对应台';
   if(note!==undefined)$('actualInfo').textContent=note;
 }
 async function identifyActualChannel(){
   const url=playTarget.url,curIdx=playTarget.idx,curName=playTarget.name;
+  if(playTarget.virtualGroup){
+    $('actualInfo').textContent='这是「'+playTarget.virtualGroup+'」同步生成组的台，添加进这个组；画面台标对不上就搜实际台改选';
+    return;
+  }
   $('actualInfo').textContent='按源地址认实际台中…';
   try{
     const d=await api('/admin/api/channels?q='+encodeURIComponent(url)+'&page=1&size=30');
@@ -1419,12 +1436,12 @@ function nonHttpScheme(url){
   const sch=m[1].toLowerCase();
   return (sch==='http'||sch==='https')?'':sch;
 }
-function playUrl(idx,name,url){
-  playTarget={idx,name,url};
+function playUrl(idx,name,url,virtualGroup){
+  playTarget={idx,name,url,virtualGroup:virtualGroup||''};
   $('pTitle').textContent='试播 · '+name;
   $('purl').textContent=url;
   $('actualQ').value='';$('actualResults').innerHTML='';
-  setActualTarget(idx,name,'');
+  setActualTarget(idx,name,'',virtualGroup||'');
   const sch=nonHttpScheme(url);
   $('protoHint').textContent=sch
     ?('这种协议（'+sch+'://）浏览器试播不了，盒子 My TV 里可能能播，别删；想找能试播的直连源，点左边「搜这个台的其他源」。')
@@ -1442,7 +1459,7 @@ $('searchThisBtn').addEventListener('click',()=>{
   const t=playTarget;
   returnToWeb=false;returnToUa=false;
   closeHls();closeModal('playerModal');
-  openWebForChannel(t.idx,t.name);
+  openWebForChannel(t.virtualGroup?0:t.idx,t.name,t.virtualGroup||'');
 });
 $('actualSearchBtn').addEventListener('click',searchActualChannel);
 $('actualQ').addEventListener('keydown',e=>{if(e.key==='Enter')searchActualChannel()});
@@ -1564,8 +1581,14 @@ function startPlay(){
 }
 $('addPlayedBtn').addEventListener('click',async e=>{
   const target=actualTarget||playTarget;
-  if(!target.idx){toast('先按画面台标搜实际台选上，或用「新建台添加」',true);return}
   const ua=$('playua').value.trim();
+  if(target.virtualGroup){
+    await doOp({op:'add_virtual_source',group:target.virtualGroup,
+      name:target.name,url:playTarget.url,ua},e.currentTarget,
+      '已添加进「'+target.virtualGroup+' · '+target.name+'」并变首选，自动同步后电视国内更新生效');
+    return;
+  }
+  if(!target.idx){toast('先按画面台标搜实际台选上，或用「新建台添加」',true);return}
   await doOp({op:'add_source',idx:target.idx,url:playTarget.url,ua},
     e.currentTarget,'已添加进实际台「'+target.name+'」并变首选，源+UA 已存，播单生效');
 });
@@ -1746,11 +1769,13 @@ function openWeb(){
   $('webq').value=$('q').value.trim();
   openModal('webModal');$('webq').focus();
 }
-function openWebForChannel(idx,name){
-  webLockedTarget=idx?{idx,name}:null;
+function openWebForChannel(idx,name,virtualGroup){
+  webLockedTarget=virtualGroup?{idx:0,name,virtual:true,group:virtualGroup}
+    :(idx?{idx,name}:null);
   $('webq').value=cleanSearchName(name);
   $('webresults').innerHTML='';
-  $('webstatus').textContent='正在搜「'+cleanSearchName(name)+'」…'+(idx?'搜到的好使源默认添加进「'+name+'」变首选；画面台标对不上，试播时可改实际台。':'');
+  $('webstatus').textContent='正在搜「'+cleanSearchName(name)+'」…'+(webLockedTarget
+    ?('搜到的好使源默认添加进「'+(virtualGroup?virtualGroup+' · ':'')+name+'」变首选；画面台标对不上，试播时可改实际台。'):'');
   openModal('webModal');
   runWeb();
 }
@@ -1808,10 +1833,13 @@ $('webresults').addEventListener('click',async e=>{
       const d2=await directTest(r.url);el.textContent=directLabel(d2);
       return d2.ok?true:(d2.kind==='mixed'?false:null)});
     return}
-  if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
+  if(btn.dataset.web==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url,webLockedTarget&&webLockedTarget.virtual?webLockedTarget.group:'');return}
   if(btn.dataset.web==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
   if(btn.dataset.web==='add'){
-    if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
+    if(webLockedTarget&&webLockedTarget.virtual)
+      await doOp({op:'add_virtual_source',group:webLockedTarget.group,name,url:r.url},btn,
+        '已添加进「'+webLockedTarget.group+' · '+name+'」并变首选，自动同步后电视国内更新生效');
+    else if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
     else createChannelForm({name:r.name,url:r.url});
   }
 });
@@ -1868,10 +1896,13 @@ $('webresults').addEventListener('click',async e=>{
       const d2=await directTest(r.url);el.textContent=directLabel(d2);
       return d2.ok?true:(d2.kind==='mixed'?false:null)});
     return}
-  if(act==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url);return}
+  if(act==='play'){returnToWeb=true;closeModal('webModal');playUrl(idx,name,r.url,webLockedTarget&&webLockedTarget.virtual?webLockedTarget.group:'');return}
   if(act==='ua'){returnToWeb=true;closeModal('webModal');openUa(idx,name,r.url,btn);return}
   if(act==='add'){
-    if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
+    if(webLockedTarget&&webLockedTarget.virtual)
+      await doOp({op:'add_virtual_source',group:webLockedTarget.group,name,url:r.url},btn,
+        '已添加进「'+webLockedTarget.group+' · '+name+'」并变首选，自动同步后电视国内更新生效');
+    else if(idx)await doOp({op:'add_source',idx,url:r.url},btn,'已添加进「'+name+'」并变首选，播单生效');
     else createChannelForm({name:r.name,url:r.url});
   }
 });
