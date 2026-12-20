@@ -397,7 +397,10 @@ video{display:block;width:100%;aspect-ratio:16/9;max-height:56vh;background:#000
 <div id="toast" role="status"></div>
 <script>
 'use strict';
-const API=(location.hostname.includes('uber.space')?'':'https://us261123.uber.space');
+/* 2026-12-20 后台真相源迁芬兰 IRC（德国 12-23 到期只作附带拷贝）：
+   无论页面从国内镜像/德国旧地址/IRC 打开，API 一律走 IRC 代理，
+   手动添加的源才落到同步脚本拉取的覆盖表，不会写进德国丢掉。 */
+const API='https://altnode261122.4evr.sh/px-828cdf87f003.php?u=';
 const PAGE_SIZE=30;
 let token=localStorage.getItem('relayAdminToken')||'';
 let page=1,totalPages=1,totalCount=0,loadingList=false;
@@ -465,7 +468,7 @@ async function api(path,opt,timeoutMs){
     }
     return d;
   }
-  throw new Error((lastErr?lastErr.message:'请求失败')+'；还不行用直达地址 us261123.uber.space/admin');
+  throw new Error((lastErr?lastErr.message:'请求失败')+'；还不行用直达地址 altnode261122.4evr.sh/px-828cdf87f003.php?u=/admin');
 }
 function opOk(d){return d&&d.msg==='ok'}
 async function doOp(payload,btn,okMsg){
@@ -512,7 +515,7 @@ async function login(){
       $('lerr').textContent=d.error||(r.status===401?'密码不对，再检查一下':'登录失败 HTTP '+r.status);
     }
   }catch(e){
-    $('lerr').textContent='连不上服务器（已重试 3 次），等几秒再点登录；还不行用直达地址 us261123.uber.space/admin';
+    $('lerr').textContent='连不上服务器（已重试 3 次），等几秒再点登录；还不行用直达地址 altnode261122.4evr.sh/px-828cdf87f003.php?u=/admin';
   }finally{done()}
 }
 $('loginBtn').addEventListener('click',login);
