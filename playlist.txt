@@ -127,8 +127,8 @@ TVB Pearl Drama,https://amg01868-tvb-amg01868c1-plex-us-1579.playouts.now.amagi.
 香港C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
 SUPER煲劇,https://caonima.898757.xyz/l/f-1JJ8pByb4RABJXQnXy2qBWl_p0VrvbSUJ6HtdtpyUvarERgV1tff4Tgt_mmab5/index.m3u8
 SUPER劇場,https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id=STVM
-TVB粤语片台,https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
-TVB戏曲台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9821.m3u8
+TVB粤语片台,http://hk3.66678966.xyz/xh.php?id=tvb-yueyu
+TVB戏曲台,http://hk3.66678966.xyz/xh.php?id=tvb-xiqu
 TVB EYT,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=1
 TVB 18台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9840.m3u8
 TVB 88台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9841.m3u8
@@ -137,8 +137,8 @@ TVB金曲台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9844.m3u8
 TVB剧场台,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
 TVB识食台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9847.m3u8
 TVB识叹台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=1
-TVB体育台,http://2.1ll.l.cd:80/gat.php?id=tvb-sports
-TVB亚洲剧台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9850.m3u8
+TVB体育台,http://hk3.66678966.xyz/xh.php?id=tvb-sports
+TVB亚洲剧台,http://hk3.66678966.xyz/xh.php?id=tvb-asia-drama
 TVB音乐台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9852.m3u8
 TVB粤语台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 TVB奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
@@ -234,7 +234,7 @@ Discovery Asia Taiwan (1080p),http://50.7.233.114:8278/discoverytwn_twn/playlist
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 华视新闻,http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
 TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-民视第一台,https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+民视第一台,http://hk3.66678966.xyz/xh.php?id=ftv-first
 鏡電視新聞台,http://hk3.66678966.xyz/xh.php?id=mnews
 八大精彩台,https://hrtv.118138.xyz/hr/5YWr5aSn57K-5b2p.m3u8
 八大綜藝台,https://ktpremium.world/live/80996723/20332/995281.m3u8
@@ -264,7 +264,7 @@ LiveABC互動英語頻道,https://ktpremium.world/live/80996723/20332/1119093.m3
 卫视动作,https://hrtv.118138.xyz/hr/5Y2r6KeG5Yqo5L2c.m3u8
 台视,http://hk3.66678966.xyz/xh.php?id=ttv
 台视新闻,http://hk3.66678966.xyz/xh.php?id=ttv-news
-台视财经,https://ktpremium.world/live/80996723/20332/918583.m3u8
+台视财经,http://hk3.66678966.xyz/xh.php?id=ttv-finance
 国家地理频道,https://hrtv.118138.xyz/hr/5Zu95a625Zyw55CG.m3u8
 寰宇新闻,http://220.135.64.124:5050/of-4gtv-4gtv156/index.m3u8?proxy=true
 年代MUCH,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=124&s=11
@@ -292,7 +292,7 @@ LiveABC互動英語頻道,https://ktpremium.world/live/80996723/20332/1119093.m3
 卫视洋片台,http://pili-live-hdl.qhmywl.com:80/dsdtv/78c4edcada009192a9b1f8976b5692ab.m3u8
 八大第一台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=109&s=11
 八大戏剧台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=110&s=11
-TVBS欢乐台,https://ktpremium.world/live/80996723/20332/918585.m3u8
+TVBS欢乐台,http://hk3.66678966.xyz/xh.php?id=tvbs-huanle
 亚洲旅游台,http://220.135.64.124:5050/of-4gtv-4gtv076/index.m3u8?proxy=true
 亚洲美食频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e17ff9d96096b87e7902d77452ae76.m3u8
 TLC旅游生活频道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=8
@@ -432,7 +432,7 @@ Ginx TV电竞频道,https://tvbox.catvod.com/hsj1/live/hsj7e85ee8c13e0.flv?exp=1
 HGTV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=8
 探索家庭健康,https://media-sync.onpod.ai/relay-003cba0577ef/s/10685.m3u8
 CNEX纪实频道,https://media-sync.onpod.ai/relay-003cba0577ef/s/10687.m3u8
-ROCK Action,http://hk3.66678966.xyz:8107/?id=hsj_001868
+ROCK Action,http://hk3.66678966.xyz/xh.php?id=rock-action
 ROCK X Stream,https://media-sync.onpod.ai/relay-003cba0577ef/s/10689.m3u8
 TV5Monde,https://media-sync.onpod.ai/relay-003cba0577ef/s/10690.m3u8
 公视新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10691.m3u8
@@ -9375,8 +9375,8 @@ TVB Plus·影视,https://cdn3.indevs.in/stream/tvb/tvbp/
 SUPER煲劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
 SUPER劇場·影视,https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id=STVM
 黃金翡翠臺·影视,http://hk3.66678966.xyz/xh.php?id=golden-jade
-TVB粤语片台·影视,https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
-TVB戏曲台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9821.m3u8
+TVB粤语片台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-yueyu
+TVB戏曲台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-xiqu
 东森洋片台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=116&s=11
 卫视中文·影视,p3p://focus169.org:35351/64252507000eefc4ea7228f32f390502
 好萊塢電影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/8e678565884cdebd00f8b3121b3b7ee1.m3u8
@@ -9389,7 +9389,7 @@ CHC电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&p
 MOVIE MOVIE·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9837.m3u8
 TVB煲剧台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=1
 TVB剧场台·影视,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
-TVB亚洲剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9850.m3u8
+TVB亚洲剧台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-asia-drama
 TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 靖天映畫台·影视,http://hk3.66678966.xyz/xh.php?id=jtyh
 龍華電影台·影视,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
@@ -9405,7 +9405,7 @@ CHC影迷电影·影视,http://192.151.150.154/live/chchd.m3u8
 TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 华丽翡翠台·影视,http://iptv.4666888.xyz/iptv2A.php?id=28
-TVBS欢乐台·影视,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
+TVBS欢乐台·影视,http://hk3.66678966.xyz/xh.php?id=tvbs-huanle
 TVBS精采台·影视,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
 KIX动作电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=4
 EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
