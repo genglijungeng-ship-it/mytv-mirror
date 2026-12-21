@@ -195,7 +195,7 @@ wedotv Movies,https://ktpremium.world/live/80996723/20332/947918.m3u8
 博斯無限台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=4
 台視綜合台,https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
 民視台灣台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=3
-纬来戏剧台,http://2.1ll.l.cd:80/gat.php?id=videoland-drama
+纬来戏剧台,https://cdn.qd.je/163189/wlxj
 非凡新聞台,https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 龍華偶像台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=3
 龍華卡通台,https://ktpremium.world/live/80996723/20332/1029150.m3u8
@@ -209,7 +209,7 @@ WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist
 好消息1台,http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
 TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
-龙祥时代,http://hk3.66678966.xyz/xh.php?id=lstime
+龙祥时代,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 AXN Asia Taiwan (1080p),http://php.jdshipin.com:8880/smt.php?id=axn_twn
 Animax Asia Taiwan,http://hk3.66678966.xyz/xh.php?id=animax
 Discovery Asia Taiwan (1080p),http://125.227.210.55:1004/VideoInput/play.ts
@@ -335,7 +335,7 @@ GOOD TV維他命施,http://live.streamingfast.net/osmflivech12.m3u8
 台湾+,https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 中视菁采,https://ktpremium.world/live/80996723/20332/684837.m3u8
 番薯台,http://61.216.67.119:1935/TWHG/E1/chunklist_w705811302.m3u8
-AMC电影台,http://hk3.66678966.xyz/xh.php?id=amc-movie
+AMC电影台,https://cdn.qd.je/163189/amc
 CAT电影,https://litv.zapi.us.kg/?id=4gtv-4gtv077
 ELEVEN体育1,https://ktpremium.world/live/80996723/20332/910889.m3u8
 ELEVEN体育2,https://ktpremium.world/live/80996723/20332/910890.m3u8
@@ -9291,7 +9291,7 @@ PPTV-2,http://121.10.7.16:4000/rtp/239.77.1.184:5146
 8TV,https://raw.githubusercontent.com/samleong123/tonton_dailymotion_php/main/m3u8/8TV.m3u8
 Astro iQiyi,https://lunerelay1.sylvester.heiyu.space/s/iqiyi/playlist.m3u8
 🎬 电影电视剧,#genre#
-AMC电影台·影视,http://hk3.66678966.xyz/xh.php?id=amc-movie
+AMC电影台·影视,https://cdn.qd.je/163189/amc
 CAT电影·影视,https://litv.zapi.us.kg/?id=4gtv-4gtv077
 Catchplay电影台·影视,http://php.jdshipin.com:8880/smt.php?id=catchplay_twn
 ELTA影剧·影视,http://hk3.66678966.xyz/xh.php?id=elta-drama
@@ -9335,7 +9335,7 @@ TVB经典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
 千禧經典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
 无线星河·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/6508.m3u8
 明珠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-pear
-纬来戏剧台·影视,http://2.1ll.l.cd:80/gat.php?id=videoland-drama
+纬来戏剧台·影视,https://cdn.qd.je/163189/wlxj
 翡翠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-fc
 臺灣戲劇臺·影视,http://hk3.66678966.xyz/xh.php?id=tw-drama
 金光布袋戲·影视,https://caonima.898757.xyz/l/c8vdeGnDoDirvE4WqwGRBOPs43d45Fyke5Dud1Hya9qLeoCLv_n11HWrjlNR74yz/index.m3u8
@@ -9344,7 +9344,7 @@ TVB经典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
 黄金华剧台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-chinese-drama
 龙华戏剧·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=3
 龙华经典·影视,http://hk3.66678966.xyz/xh.php?id=ltv-classic
-龙祥时代·影视,http://hk3.66678966.xyz/xh.php?id=lstime
+龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 CINEMAX(TW)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax精选·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
@@ -9381,7 +9381,7 @@ TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 龍華洋片台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9858.m3u8
 數位電影台·影视,http://4gtv.cnlive.club/channel/n79da43c0/index.m3u8?q=1784259957067
 壹电影·影视,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
-amc最愛電影·影视,http://hk3.66678966.xyz/xh.php?id=amc-movie
+amc最愛電影·影视,https://cdn.qd.je/163189/amc
 TVB奖门人·影视,http://hk3.66678966.xyz/xh.php?id=tvb-jmr
 天映电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
 CHC动作电影·影视,http://120.198.86.186:9901/tsfile/live/1047_1.m3u8
