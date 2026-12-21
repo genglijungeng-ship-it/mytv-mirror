@@ -26257,7 +26257,15 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/4304.m3u8
 #EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺
 https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺
+http://iptv.4666888.xyz/iptv2A.php?id=32
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" vpn="1",黃金翡翠臺
+http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺
 https://caonima.898757.xyz/l/KFGMGg1C3xVaem8YcNyRIqt1m0lFStKRY1cSWE2ZbhxiliAv0Fvvko-AkDVwIzNd/index.m3u8
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺
+tvbus://3wSsF34LcUNyD3UEme9yP1T3DDGz5JfCkLZ5FbbWX1exeTxERK
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺
+sop://br4.gmtv.net:80/40009
 #EXTINF:-1 tvg-id="廣東民生" tvg-name="廣東民生" group-title="广东" tvg-logo="https://live.fanmingming.cn/tv/%E5%B9%BF%E4%B8%9C%E6%B0%91%E7%94%9F.png" vpn="1",廣東民生
 http://112.92.129.96:9898/hls/3/index.m3u8
 #EXTINF:-1 tvg-id="廣東民生" tvg-name="廣東民生" group-title="广东" tvg-logo="https://live.fanmingming.cn/tv/%E5%B9%BF%E4%B8%9C%E6%B0%91%E7%94%9F.png" vpn="1",廣東民生
@@ -48774,6 +48782,16 @@ https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709468.m3u8
 #EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺·影视" group-title="🎬 电影电视剧" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺·影视
 https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺·影视" group-title="🎬 电影电视剧" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺·影视
+http://iptv.4666888.xyz/iptv2A.php?id=32
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺·影视" group-title="🎬 电影电视剧" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" vpn="1",黃金翡翠臺·影视
+http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺·影视" group-title="🎬 电影电视剧" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺·影视
+https://caonima.898757.xyz/l/KFGMGg1C3xVaem8YcNyRIqt1m0lFStKRY1cSWE2ZbhxiliAv0Fvvko-AkDVwIzNd/index.m3u8
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺·影视" group-title="🎬 电影电视剧" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺·影视
+tvbus://3wSsF34LcUNyD3UEme9yP1T3DDGz5JfCkLZ5FbbWX1exeTxERK
+#EXTINF:-1 tvg-id="黃金翡翠臺" tvg-name="黃金翡翠臺·影视" group-title="🎬 电影电视剧" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",黃金翡翠臺·影视
+sop://br4.gmtv.net:80/40009
 #EXTINF:-1 tvg-id="TVB粤语片台" tvg-name="TVB粤语片台" group-title="香港" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB12.png" vpn="1",TVB粤语片台
 https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
 #EXTINF:-1 tvg-id="TVB粤语片台" tvg-name="TVB粤语片台" group-title="香港" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB12.png" vpn="1",TVB粤语片台
