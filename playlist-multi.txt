@@ -695,7 +695,6 @@ NOW NEWS,https://media-sync.onpod.ai/relay-003cba0577ef/s/4304.m3u8
 黃金翡翠臺,http://iptv.4666888.xyz/iptv2A.php?id=32
 黃金翡翠臺,http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 黃金翡翠臺,https://caonima.898757.xyz/l/KFGMGg1C3xVaem8YcNyRIqt1m0lFStKRY1cSWE2ZbhxiliAv0Fvvko-AkDVwIzNd/index.m3u8
-黃金翡翠臺,tvbus://3wSsF34LcUNyD3UEme9yP1T3DDGz5JfCkLZ5FbbWX1exeTxERK
 黃金翡翠臺,sop://br4.gmtv.net:80/40009
 now直播,https://ktpremium.world/live/80996723/20332/1013763.m3u8
 now直播,http://194.147.100.152/jsy/p2.php?id=GyZcJxvVZ69l-zCpHfrUvQ&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
@@ -744,7 +743,6 @@ TVB音乐台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9852.m3u8
 TVB粤语台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 TVB奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
 TVB奖门人,https://media-sync.onpod.ai/relay-003cba0577ef/s/9865.m3u8
-KIX动作电影,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX4xSWVUizm4V
 邵氏影院,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇,https://caonima.898757.xyz/l/R-jEK9oik6xZuN5PDcQQPO6pgo9fL8TCjsS5yVIWuVrGHXc5cMjAbWklCv0_bWfa/index.m3u8
 SUPER單元劇,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
@@ -831,6 +829,8 @@ NOW sports 3,https://media-sync.onpod.ai/relay-003cba0577ef/s/10656.m3u8
 NOW sports 7,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=15
 NOW sports 7,https://media-sync.onpod.ai/relay-003cba0577ef/s/10657.m3u8
 TVB 儿童台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10658.m3u8
+KIX动作电影,https://ktpremium.world/live/80996723/20332/910940.m3u8
+KIX动作电影,http://hk3.66678966.xyz:8107/?id=hsj_001862
 台湾,#genre#
 纬来体育台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=119&s=11
 纬来体育台,http://api3.52tb.xyz/info?id=376&token=20221127jxwhhemby
@@ -1789,7 +1789,6 @@ VIVA 1臺,sop://br4.gmtv.net:80/20055
 ViVa 2臺,sop://br4.gmtv.net:80/20285
 Z頻道,https://z88.ubtvfans.com/live/rx1/1130/e739576b1aff666f9fdddf5a90b2cf92/index.m3u8
 Z頻道,https://media-sync.onpod.ai/relay-003cba0577ef/s/3942.m3u8
-佛衛慈悲臺,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX6C9hvKUoubu
 信吉衛視,sop://br4.gmtv.net:80/20333
 信大電視,https://z88.ubtvfans.com/live/rx6/422/68859fe350eaa682d63751f3e7bf82e6/index.m3u8
 博斯無限2,https://tv.iill.top/litv/litv-longturn13
@@ -1807,7 +1806,6 @@ Z頻道,https://media-sync.onpod.ai/relay-003cba0577ef/s/3942.m3u8
 采昌影劇,https://z88.ubtvfans.com/live/rx1/2804/6736ffb2a774d12709b6fec4f2d30365/index.m3u8
 金光布袋戲,https://caonima.898757.xyz/l/c8vdeGnDoDirvE4WqwGRBOPs43d45Fyke5Dud1Hya9qLeoCLv_n11HWrjlNR74yz/index.m3u8
 金光布袋戲,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live144
-電影原聲臺CMUSIC,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXVRx6uP8EKEH
 非凡商業,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=8
 非凡商業,https://tv.iill.top/litv/4gtv-4gtv048
 非凡商業,http://111.180.199.137:9895/php/twjd678-1.php?id=46
@@ -1886,7 +1884,6 @@ BBS佛教广播,https://media-sync.onpod.ai/relay-003cba0577ef/s/9656.m3u8
 大爱电视国际,https://media-sync.onpod.ai/relay-003cba0577ef/s/9725.m3u8
 电影一台,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 卫视HD电影,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
-Thrill惊栗电影台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
 CINEMAX台湾,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 CINEMAX台湾,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 HITS Movies,https://media-sync.onpod.ai/relay-003cba0577ef/s/9834.m3u8
@@ -1969,6 +1966,11 @@ ROCK X Stream,https://media-sync.onpod.ai/relay-003cba0577ef/s/10689.m3u8
 TV5Monde,https://media-sync.onpod.ai/relay-003cba0577ef/s/10690.m3u8
 公视新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10691.m3u8
 彭博财经台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10692.m3u8
+Thrill惊栗电影台,https://ktpremium.world/live/80996723/20332/945566.m3u8
+Thrill惊栗电影台,http://hk3.66678966.xyz:8107/?id=hsj_000208
+佛衛慈悲臺,https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
+電影原聲臺CMUSIC,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+電影原聲臺CMUSIC,https://media-sync.onpod.ai/relay-003cba0577ef/s/2965.m3u8
 🌍 海外频道,#genre#
 KTV,https://tvbox.catvod.com/hsj1/live/hsj0ecac23c0ba1.flv?exp=1798182291&sig=a048776acd24a1e098a388cfc5c57a36f7b1b9ba65fb1c913b4bc9ce483af2ef
 KTV,https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
@@ -1993,8 +1995,6 @@ MBC,http://211.33.246.4:32954/cj_live/myStream.sdp/chunklist_w517347500.m3u8
 MBC,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 MBC,sop://br4.gmtv.net:80/20210
 World Fashion,https://cdn.wfc.tv/cdn/stream-eng.m3u8
-World Fashion,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPxjYV9vMVP75
-World Fashion,tvbus://4FUeZzdW8z1VsFSG4VkAJdNS16SxbC7ehFp6691Qvau8uhKfwp
 World Fashion,http://62.210.89.250:24696/?id=c8fb401d06e97c61
 KCTV,http://119.77.96.184:1935/chn05/chn05/chunklist_w1668602111.m3u8
 KCTV,http://119.77.96.184:1935/chn05/chn05/chunklist_w1306745753.m3u8
@@ -2094,7 +2094,6 @@ JTBC,https://tvbox.catvod.com/hsj1/live/hsjf0500adec13c.flv?exp=1798182291&sig=9
 JTBC,sop://br4.gmtv.net:80/20204
 JTBC,https://z88.ubtvfans.com/live/rx2/3108/3ba37ec4cf8b30e692446b8772fe4b9a/index.m3u8
 JTBC,https://z88.ubtvfans.com/live/rx3/253/fbeb76d5f12b6b9ef42dea2e92c64eae/index.m3u8
-JTBC,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z5pNYa9vj1Lq
 JTBC,http://62.210.89.250:24696/?id=449ecfb7dfd73c38
 JTBC GOLF,sop://br4.gmtv.net:80/20208
 KBS 1,https://tvbox.catvod.com/hsj1/live/hsj91de4c491114.flv?exp=1798182291&sig=571033df5d77a732fd667fce71950fa7f83c8cdbd57eb15fc0332b5ae0e2cf97
@@ -2117,7 +2116,6 @@ MBN,https://tvbox.catvod.com/hsj1/live/hsj8de9d96030d0.flv?exp=1798182291&sig=9e
 MBN,sop://br4.gmtv.net:80/20867
 MBN,https://z88.ubtvfans.com/live/rx2/3197/95d4aa5656cec229b33f06332e2cce1f/index.m3u8
 MBN,https://z88.ubtvfans.com/live/rx3/257/20a0912bde9c2d314d1b8fdaef3b7ce1/index.m3u8
-MBN,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqaG5Y5apav5R
 MBN,http://62.210.89.250:24696/?id=6832261d370344d6
 NBS골프,sop://br4.gmtv.net:80/20207
 SBS,https://tvbox.catvod.com/hsj1/live/hsjd49d8c8d91b1.flv?exp=1798182291&sig=fa67bbce4a4460f5e90e6af83565c78a7d8bf19d8d042ad93bfd9d44c737dc6a
@@ -2144,8 +2142,6 @@ SPOTV2,http://50.7.234.10:8278/go_spotv2/playlist.m3u8?tid=MF7F5665582956655829&
 TVN MOVIES,https://tvbox.catvod.com/hsj1/live/hsj276a1b7a6b11.flv?exp=1798182291&sig=a3bc161d009f7f5eb0fdc9645b03662ef787eae59a40aeac7b2b7b8bb35acb93
 TVN MOVIES,sop://br4.gmtv.net:80/21083
 TV조선,sop://br4.gmtv.net:80/20863
-TV조선,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqVxzSnTMehdY
-TV조선,tvbus://4HCbskws3317duwThUyCLRLnYQyPV1NGmhcMjTnYW9t6LM4LGB
 YTN,https://tvbox.catvod.com/hsj1/live/hsjcd5486830a48.flv?exp=1798182291&sig=69b6cba92cc8e2543bf765e84ff72ba3e4cc4c00478afe179e1f7cec361872c8
 YTN,http://210.92.207.38:40001
 YTN,http://96.44.160.246:9999/smt.php?id=ytn_korea
@@ -2155,12 +2151,8 @@ YTN,sop://br4.gmtv.net:80/20218
 연합뉴스TV,http://62.210.89.250:24696/?id=d1eb9041a3665e64
 연합뉴스TV,sop://br4.gmtv.net:80/20866
 연합뉴스TV,https://z88.ubtvfans.com/live/rx6/1039/2714b983e85b8a7b9c9d6ca22eb53d10/index.m3u8
-연합뉴스TV,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943NFXar8J8TUmp4gwLeXmze
-연합뉴스TV,tvbus://4CbnUj2L6ySHJpD1M5TtLJLtHWwRYXwDzs7LgUz4rsmqKHVgdC
 오락 KMTV,sop://br4.gmtv.net:80/20306
 채널A,sop://br4.gmtv.net:80/20862
-채널A,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPt6gGteEZ7b
-채널A,tvbus://4qDFGEGuknjVMp5ATaPsegq2F9HrnW6xdZhj8JFjA46AYkYweL
 한국경제 TV,sop://br4.gmtv.net:80/20865
 ABC,http://caonima.898757.xyz/l/lUMiYvc8jzDlFcosnQIXIzwHrJip5T41cD3dGOhV5Nv4AFqcY4vz_HeklUYeiq7M/play
 ABC,https://townnews.g-mana.live/media/14d1fd2c-0548-4803-80ad-6657831a7981/main.m3u8
@@ -2236,8 +2228,6 @@ DISCOVERY 1,sop://br4.gmtv.net:80/20752
 DISCOVERY ASIA,http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 DISCOVERY ASIA,https://tvbox.catvod.com/hsj1/live/hsj4c88ff974dbb.flv?exp=1798182291&sig=c9af9f3e097e9cb00bf647edc7b65ac83d16f8bb157ccf1b359bcc605cc3f560
 DISCOVERY ASIA,sop://br4.gmtv.net:80/20056
-DISCOVERY ASIA,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7zABPbAGFXsmf
-DISCOVERY ASIA,tvbus://4hBG6NktQTxqDerhgLTq88uV1Sh2q6zvRcJdKcudduk6KQiPU6
 DISCOVERY ASIA,http://62.210.89.250:24696/?id=bdf032ecbd65d81b
 DISCOVERY SCIENCE,sop://br4.gmtv.net:80/20785
 DISCOVERY SCIENCE,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8745.ts
@@ -2254,17 +2244,12 @@ ESPN,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598914.ts
 FOX NEWS,http://50.7.38.210:8072/foxnews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 FOX NEWS,https://tvbox.catvod.com/hsj1/live/hsjb3a556dec8dd.flv?exp=1798182291&sig=5b6b76ce33170a7cb9092f6c4b5f2e7e5853a3ea42259c2942945049c8ed6c2a
 FOX NEWS,sop://br4.gmtv.net:80/20763
-FOX NEWS,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7ptMfeZqkRh
-FOX NEWS,tvbus://3LUABLSWk83n3jp6Pnncj224PQx5DuBwoLXNJ42sZLbHGSsF4J
 FOX NEWS,http://xdplus.site:8880/live/Ferrao76/WCDNR/479338.ts
 FOX WEST,sop://br4.gmtv.net:80/20701
 FXX,sop://br4.gmtv.net:80/10091
 FXX,http://tvsen7.aynascope.net/fxx/tracks-v1a1/mono.ts.m3u8
 FXX,https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
 GOLF,sop://br4.gmtv.net:80/23398
-GOLF,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ4ey7gnxGAe4
-GOLF,tvbus://4qQkSnhk8n9EpBB76ZTWp1gh5WoQCZPpWU9BPZ3JfNwMy1vpjf
-GOLF,tvbus://4KUBMCnRMxRYR5HSti2t4GrA6scKCz6rtSDRvS347mz5rFfR8c
 GOLF,http://62.210.89.250:24696/?id=c3457b9bae29a268
 HALLMARK,sop://br4.gmtv.net:80/10092
 HGTV US,sop://br4.gmtv.net:80/10017
@@ -2312,32 +2297,22 @@ OMNI 2,https://z88.ubtvfans.com/live/rx3/1259/35f103615bee5974cd9202f5e54f0196/i
 TSN 1,https://tvbox.catvod.com/hsj1/live/hsj3bbf2b117594.flv?exp=1798182291&sig=757e85b132650b4ae6e35113c09144b413fa63b16f9ae07136acf336facbccee
 TSN 1,sop://br4.gmtv.net:80/10055
 TSN 1,https://z88.ubtvfans.com/live/rx3/1273/f23f14947cefbb8616712f2b89963cf8/index.m3u8
-TSN 1,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94F1Rjw3gt2rYofnbqSEWT7S
-TSN 1,tvbus://2xLinrCzcZG6CfKP1oapQPMtDEBHBomZmZFtczJfg4v1cqVkCt
 TSN 1,http://62.210.89.250:24696/?id=7ff68231c5d6cbb0
 TSN 2,https://tvbox.catvod.com/hsj1/live/hsj1aafccfe20f4.flv?exp=1798182291&sig=7ae0bcdd94e72d6631747de4387aa0e195d0985b43d8501aea27b8c9847e0c7f
 TSN 2,sop://br4.gmtv.net:80/10056
 TSN 2,https://z88.ubtvfans.com/live/rx3/1274/86de5062a3db4568ac97842cf4897b75/index.m3u8
-TSN 2,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94F1Rjw3gt2rYr9MYWuRXfN5
-TSN 2,tvbus://2y3ok8sbBi53bkQV6WSve9qZsqVXGJpBNGibbin662fRNdrNiQ
 TSN 2,http://62.210.89.250:24696/?id=cff08124ff3b1165
 TSN 3,https://tvbox.catvod.com/hsj1/live/hsj72163b16c9d3.flv?exp=1798182291&sig=4c3dca498fbf4ba6f9a80be56816c73f1f5a6b03c7b35c0da171240fbe94eebb
 TSN 3,sop://br4.gmtv.net:80/10057
 TSN 3,https://z88.ubtvfans.com/live/rx3/1275/47f2960010cd38e38a1f224152c5733c/index.m3u8
-TSN 3,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94F1Rjw3gt2rYpdNNR9jM8Dh
-TSN 3,tvbus://3qkCSM7dWmrNpjom81Svr6ig7QAFqXw9zDnc6Rm4Pxg4cMWp7x
 TSN 3,http://62.210.89.250:24696/?id=f1a65fa406dc3a30
 TSN 4,https://tvbox.catvod.com/hsj1/live/hsj2c7518e8faa2.flv?exp=1798182291&sig=f5f0a6ae2f2ed5d85671438438b529f563eb9078736eb4814c393a52863a9c2e
 TSN 4,sop://br4.gmtv.net:80/10058
 TSN 4,https://z88.ubtvfans.com/live/rx4/1276/d28187684ff3010df0e3b25f1e2fa933/index.m3u8
-TSN 4,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94F1Rjw3gt2rYuwQ4uMAgkX4
-TSN 4,tvbus://3HDDyvQ244h6JpSYQaYP8FHsHYvtom9ErpzoW2zBbCPSoKRmKp
 TSN 4,http://62.210.89.250:24696/?id=41961d7c10f20fba
 TSN 5,https://tvbox.catvod.com/hsj1/live/hsj2ca9c24e9f08.flv?exp=1798182291&sig=dcf4e6f3ed4254f533e0b438df0525293f994a298331e191c6690111b180229a
 TSN 5,sop://br4.gmtv.net:80/10059
 TSN 5,https://z88.ubtvfans.com/live/rx3/1277/753c0a9016ea920d0345bb3f6715a5c0/index.m3u8
-TSN 5,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94F1Rjw3gt2rYXztwsbuugss
-TSN 5,tvbus://4oaq1KEYP7GAhtJRcPKEt1wUGaSQYMbB9JKy3baz4Mxe5YEQPu
 TSN 5,http://62.210.89.250:24696/?id=d197a7ff592138c6
 BBC ONE,sop://br4.gmtv.net:80/20980
 CHANNEL 4,sop://br4.gmtv.net:80/20988
@@ -2354,32 +2329,20 @@ LFC TV,https://tv.iill.top/beesport/LFC_TV_Live_TV
 SKY SPORTS F1,https://tvbox.catvod.com/hsj1/live/hsjd12cc6b0c65f.flv?exp=1798182291&sig=363cdef98c6082cb3a71f1ad2fab3ff2fc7902d5832133d98257e99e875b37a7
 SKY SPORTS F1,sop://br4.gmtv.net:80/10071
 SKY SPORTS F1,http://e6ce69f2.kazaktelekom.com/iptv/K4NFFYMLT9ZLUX/7342/index.m3u8
-SKY SPORTS F1,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7yrpB78nn69MV
-SKY SPORTS F1,tvbus://4JoYUzaEu4uFhtSkhkg89U4MnwGqCxf7qRtmMXvoJs6kkGgRED
 SKY SPORTS F1,http://62.210.89.250:24696/?id=8dca338f3e36e243
 SKY SPORTS MAIN EVENT,http://50.7.38.210:8072/tiankongmain/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 SKY SPORTS MAIN EVENT,https://tvbox.catvod.com/hsj1/live/hsj74c176c7ed80.flv?exp=1798182291&sig=608560b823d38934f9b0e184b02a92d02807c1c577cfb456a4a731a777c2e7c6
 SKY SPORTS MAIN EVENT,sop://br4.gmtv.net:80/10064
-SKY SPORTS MAIN EVENT,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z8twmfQURoY6
-SKY SPORTS MAIN EVENT,tvbus://3LeB7E88BeEZJ8oRix62ijRST77BxwsFHGmRvfXvFiPv8Le94q
-SKY SPORTS MAIN EVENT,tvbus://3EZmgQewRVUx8KTJw4jYcrZYyR1xP444nHBEa447HnLAUtwB26
 SKY SPORTS MIX,http://50.7.38.210:8072/tiankongmix/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 SKY SPORTS MIX,https://tvbox.catvod.com/hsj1/live/hsjb46f79754c95.flv?exp=1798182291&sig=3481d211dbd0de5aabcde3b227c0428b6b2b36902b3ea9a879f7c7e28b950168
 SKY SPORTS MIX,sop://br4.gmtv.net:80/10072
-SKY SPORTS MIX,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7yxKfcEQcMsMh
-SKY SPORTS MIX,tvbus://3MJ8ncNLfV9oNmGmALtuDBo8pxqEjRg4mVYB9ymyMfV9rQG1FS
 SKY SPORTS MIX,http://62.210.89.250:24696/?id=763027899861c575
 SKY SPORTS NEWS,http://50.7.38.210:8072/tiankongnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 SKY SPORTS NEWS,https://tvbox.catvod.com/hsj1/live/hsj6b217e773086.flv?exp=1798182291&sig=1e3b9b2089b5425ae7e0b0cbf52747ccb1b523d9a3c967e180c90c8bf859e431
 SKY SPORTS NEWS,sop://br4.gmtv.net:80/10019
-SKY SPORTS NEWS,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7ynvNK7zU8Lzh
-SKY SPORTS NEWS,tvbus://3f2kLNxxz9aj7F98k6eVhHymi6NYikT8nY6LuqWxxXEJPUL15m
 SKY SPORTS NEWS,http://62.210.89.250:24696/?id=2842f3b5c8ce5ea0
 TNT SPORTS 3,https://tvbox.catvod.com/hsj1/live/hsja3e1cfef1ff0.flv?exp=1798182291&sig=032c35021e942282e07f92da3474e441bc1c5b3a2f11fed14eefe453cadff7f1
 TNT SPORTS 3,sop://br4.gmtv.net:80/10083
-TNT SPORTS 3,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z3MUSdoAFKnt
-TNT SPORTS 3,tvbus://4FPxWzr3PSoa19eeXWDeaaDduo2QiUwdrsKTAamXZuCmJuXxu6
-TNT SPORTS 3,tvbus://3b1XZGvdNfWp5RNSdZtkBrsdR6tH2CV46Z9KwxZkKn3kFcJy7n
 TNT SPORTS 3,http://62.210.89.250:24696/?id=508966ad64746be4
 AFC,sop://br4.gmtv.net:80/50050
 AFC,sop://br4.gmtv.net:80/21002
@@ -2395,9 +2358,6 @@ EURONEWS ENGLISH,sop://br4.gmtv.net:80/20354
 EURONEWS ENGLISH,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
 NBC2 NEWS,sop://br4.gmtv.net:80/20357
 TRAVEL CHANNEL,sop://br4.gmtv.net:80/23645
-TRAVEL CHANNEL,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF942xL9p9gQmEsb5famp7isWi
-TRAVEL CHANNEL,tvbus://3u13V6sezYbF7K41WnkQw2HFHh7yKY1egTgkMy2VMShsWdgixk
-TRAVEL CHANNEL,tvbus://4HdDFRosc7PKdF6UxSQLQ9585z8EvBpgkBMr71S3iuo42Bum5K
 TRAVEL CHANNEL,http://62.210.89.250:24696/?id=a1e4689e1233dafa
 視納華仁紀實頻道,http://free.xiptv.x10.bz/4gtv.php?id=4gtv-4gtv013
 視納華仁紀實頻道,https://tv.iill.top/litv/4gtv-4gtv013
@@ -2463,8 +2423,6 @@ ZEE THIRAI,sop://br4.gmtv.net:80/20139
 3 บวก,sop://br4.gmtv.net:80/20833
 3 บวก,http://62.210.89.250:24696/?id=d08968c2fd37eea8
 7เอชดี,sop://br4.gmtv.net:80/20806
-7เอชดี,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRq4qBWrn2RKSh
-7เอชดี,tvbus://46RsAs3wdE9Xinzh72JpTFLkLYWEGBfsFiUxbQnhMo5Aw9L8D6
 7เอชดี,http://62.210.89.250:24696/?id=5e849c792044bbe4
 DLTV 1,sop://br4.gmtv.net:80/20836
 DLTV 1,https://cdn-live.dltv.ac.th/dltv01.m3u8
@@ -2491,8 +2449,6 @@ VTV,sop://br4.gmtv.net:80/20821
 ชจีเอ็มเอ็ม 25,sop://br4.gmtv.net:80/20808
 ชจีเอ็มเอ็ม 25,http://62.210.89.250:24696/?id=c02c06939f8e8d45
 ช่อง 8,sop://br4.gmtv.net:80/20807
-ช่อง 8,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqFJx9tc9SDsB
-ช่อง 8,tvbus://3o8exC1nLXP8Zu6RK56pG8ttP8HJeYbmVXuYKYwzEZH8oSi1c1
 บันเทิงเกินร้อย 3,sop://br4.gmtv.net:80/20822
 ราม่า CHANNEL,sop://br4.gmtv.net:80/20824
 ลิโด้ CHANNEL,sop://br4.gmtv.net:80/20825
@@ -2603,7 +2559,6 @@ CINEMAX-US,sop://br4.gmtv.net:80/10047
 Food Network CA,sop://br4.gmtv.net:80/20712
 CHANNEL 5,sop://br4.gmtv.net:80/20989
 CHANNEL 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
-CHANNEL 5,tvbus://3nk3ekkuMfYtC1VuvopxRY694MW3sHzuuEpNR6c5GMp9uDTh3S
 CHANNEL 8 TH,sop://br4.gmtv.net:80/20832
 BBC EARTH VN,sop://br4.gmtv.net:80/20788
 BLOOMBERG ID,sop://br4.gmtv.net:80/50032
@@ -3512,7 +3467,6 @@ Stadium,https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east
 Star Bharat,https://tvbox.catvod.com/hsj2/live/hsjb5e95beb8911.m3u8?exp=1798182306&sig=3041ce67ed1c72e7ac3a4c3779945d1bea57fcbf924bf9cfcd4e4afd8d30f9a8
 Star Bharat,https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
 Star Bharat,http://62.210.89.250:24696/?id=344e8b031b9fcab7
-Star Bharat,tvbus://3A1s5AiBEENTHST9LJ4rdo6bAE5NFaDuYdNeX5YgwZcq4d3Ho9
 Sterk TV,https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
 Suceso TV,https://live.enhdtv.com:8081/8060/index.m3u8
 Such TV,https://video.primexsports.com/suchnews/live/playlist.m3u8
@@ -4254,7 +4208,6 @@ Astro Ceria,https://tvbox.catvod.com/hsj1/live/hsj293b864f3dea.flv?exp=179818229
 Astro Ceria,http://50.7.233.114:8278/Ceria/playlist.m3u8
 Astro Ceria,http://50.7.161.82:8278/Ceria/playlist.m3u8?tid=mfabd35f3f60610763675&ct=17913&tsum=83045199eb5a761e7e547c2ecd825d21
 Astro Ceria,http://23.26.239.95:3599/xsj.php?id=astro-ceria
-Astro Ceria,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ3Jwgo5s5Ngs
 Astro Ceria,http://62.210.89.250:24696/?id=b2c2f30d09981cbf
 Astro Rania,https://tvbox.catvod.com/hsj1/live/hsj3b7e6bd845b5.flv?exp=1798182291&sig=5ffa0487fd46f574dc135a8213140cbe2133fc31b34b8c2d6414295108336da6
 Astro Rania,http://php.jdshipin.com:8880/smt.php?id=Rania
@@ -4357,7 +4310,6 @@ Astro Arena Bola 2,https://tvbox.catvod.com/hsj1/live/hsj8c05e3eefdf3.flv?exp=17
 Astro Arena Bola 2,http://50.7.233.114:8278/Arena2/playlist.m3u8
 Astro Premier League 1,http://50.7.38.210:8072/go_assp1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro Premier League 1,http://50.7.233.114:8278/go_assp1/playlist.m3u8
-Astro Premier League 1,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzPisF8vzHh3vZ
 Astro Premier League 1,https://smt.goiptv.us.ci/go_assp1/playlist.m3u8
 Astro Premier League 1,http://62.210.89.250:24696/?id=cc610f74159c7d9d
 Astro Premier League 3,https://tvbox.catvod.com/hsj1/live/hsj6cd8ebaa7b9b.flv?exp=1798182291&sig=20f271d19c6734b4e8ea01ef8c0d5798a7eeddaba97f65e2a050fc5d2d841309
@@ -4406,7 +4358,6 @@ SUN TV,http://50.7.38.210:8072/Suntv/playlist.m3u8?tid=mc2ccf10825296&ct=1172267
 SUN TV,https://tvbox.catvod.com/hsj1/live/hsj5e89c63683ce.flv?exp=1798182291&sig=858ca1d810792f8f06b8f70fa0ac62db6ba081223f14f01bf9d6f44bd1908e86
 SUN TV,sop://br4.gmtv.net:80/21056
 SUN TV,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709050.m3u8
-SUN TV,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94Ba58MMbNPzQ9WGjz8Zqqvi
 全佳QUAN JIA,sop://br4.gmtv.net:80/20408
 天映經典CCM,sop://br4.gmtv.net:80/20396
 歡喜臺 HUA HEE DAI,sop://br4.gmtv.net:80/23411
@@ -4842,14 +4793,10 @@ Eurosport 1,http://88.212.7.14/live/esp1_hun/index.m3u8
 ARENA 2,sop://br4.gmtv.net:80/20562
 BEIN SPORTS  3,https://tvbox.catvod.com/hsj1/live/hsjad2137e7905b.flv?exp=1798182291&sig=130bfb8793d43e5cad676929195aa23ae7a339c245c30fa578d6614ba6a06b39
 BEIN SPORTS  3,sop://br4.gmtv.net:80/10010
-BEIN SPORTS  3,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z2JeaSqFsSEp
-BEIN SPORTS  3,tvbus://3Uiw7EukAaLnHCAyxhNMkWbfiZ9jcYjfmrZL8snFdR7A3gPQDM
 BEIN SPORTS  3,http://62.210.89.250:24696/?id=6b09666fc2ff3d93
 BEIN SPORTS 1,https://tvbox.catvod.com/hsj1/live/hsjce4ca5bc7874.flv?exp=1798182291&sig=dc50d5edbdde7a77c81ec27d2b554d6e9b63396b7776d48cf663d57f5fc52345
 BEIN SPORTS 1,sop://br4.gmtv.net:80/10008
 BEIN SPORTS 1,http://013tv.com:8080/adastream2023/Bye5XZwQ8d5Cbs5/100
-BEIN SPORTS 1,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7zJik5YewmVEE
-BEIN SPORTS 1,tvbus://3vvGJMHPg9xMLhSdo2dJ7VXJ2nWwhSzgEFS1DbM5oymMVVyi2u
 BEIN SPORTS 1 ID,sop://br4.gmtv.net:80/50121
 BEIN SPORTS 1 MY,sop://br4.gmtv.net:80/50123
 BEIN SPORTS 4,https://iptv.yang-1989.xyz/sprt/mqrkc5?token=c5015c1005c96b01751b591b914e71a5c3bb250ac15b3158
@@ -4889,15 +4836,12 @@ NFL NETWORK FHD -US,sop://br4.gmtv.net:80/10022
 NHL NETWORK HD-US,sop://br4.gmtv.net:80/10021
 PINKFONG - LEARN & PLAY,sop://br4.gmtv.net:80/20590
 RTM,sop://br4.gmtv.net:80/20476
-RTM,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z1B3xVqEpgtZ
-RTM,tvbus://4HjZSdaXtrHJDavuXsME1jXwajGR7VxUagLbBAmoJiaXYfPrpr
 RTM,http://62.210.89.250:24696/?id=8665c689ff3f56b4
 SKY SPORTS ARENA HD,https://tvbox.catvod.com/hsj1/live/hsjb899843b7993.flv?exp=1798182291&sig=487e57f9cfd05425584146a9ad1e2873f6bc49c91331b50673c1f578c92be9a5
 SKY SPORTS ARENA HD,sop://br4.gmtv.net:80/10067
 SKY SPORTS CRICKET HD,http://50.7.38.210:8072/tiankongcricket/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 SKY SPORTS CRICKET HD,https://tvbox.catvod.com/hsj1/live/hsjf8d07c93d2f8.flv?exp=1798182291&sig=ec9d249fc5a7fe8d025db8ce4a6f3f874115218aa997268ec09d6a8b1ff26a74
 SKY SPORTS CRICKET HD,sop://br4.gmtv.net:80/10069
-SKY SPORTS CRICKET HD,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z7YVGQ1qYvVo
 SKY SPORTS CRICKET HD,http://62.210.89.250:24696/?id=7e494cb7c592f0d1
 SKY SPORTS CRICKET HD,http://62.210.89.250:24696/?id=640285ce9f41551d
 SKY SPORTS GOLF HD,https://tvbox.catvod.com/hsj1/live/hsj03f42bb52040.flv?exp=1798182291&sig=58afad0558a2134525a6234d1f21750183fafbf43ea7b922511da44b3b35c73e
@@ -4906,9 +4850,6 @@ SKY SPORTS GOLF HD,http://62.210.89.250:24696/?id=a784af7eef464d1f
 SKY SPORTS GOLF HD,http://62.210.89.250:24696/?id=88e4c197584477cc
 SKY SPORTS RACING,https://tvbox.catvod.com/hsj1/live/hsje8cacc77b3d2.flv?exp=1798182291&sig=d7afd30a72aa0e846f91a822786a9a42218f1a58fce239a8c8d52d854d230c7c
 SKY SPORTS RACING,sop://br4.gmtv.net:80/10073
-SKY SPORTS RACING,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z8tfQkgP8JAD
-SKY SPORTS RACING,tvbus://33zKhhR11rMecQ52wGS1CMUxUu326hrtHQ6kpNCSR43eywediU
-SKY SPORTS RACING,tvbus://4ogLkqSrQA3YDH88o2GU2UTTQdQwSM1dWTC8gjCJ6pb77uVqwJ
 SKY SPORTS RACING,http://62.210.89.250:24696/?id=a9e13e32456af16d
 SPOTV STADIA,sop://br4.gmtv.net:80/21012
 USEESPORTS 1,sop://br4.gmtv.net:80/50132
@@ -5006,7 +4947,6 @@ MNet Sport,http://ares.mnet.mk/hls/mnet-sport.m3u8
 MUTV,https://tvbox.catvod.com/hsj1/live/hsj4cefb9e042d9.flv?exp=1798182291&sig=6dd8ea5d05430083f95484da04c31d7f5b6284cf24775d7cee8b8b73b28f2eab
 MUTV,https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 MUTV,https://tv.iill.top/beesport/MUTV_Live_TV
-MUTV,tvbus://3r5LP1MChNQK6xSNvr3nWNsMAaJXAX4BKdzAYqxeLNL8yUv6s2
 MadeinBO TV,https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 Match! Ultra,http://31.148.5.241/kanal_3/index.m3u8
 Monster Jam,https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
@@ -5923,7 +5863,6 @@ CCTV1港澳版,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ba028933722
 世界地理,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 央視精品,http://192.151.150.154/live/ysjp.m3u8
 央視精品,http://183.11.239.36:808/hls/97/index.m3u8
-央視精品,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF942xL9p9gQmEscqKnGGay3kV
 央視精品,http://62.210.89.250:24696/?id=27aca46590fd9af8
 高爾夫網球,https://tvbox.catvod.com/hsj2/live/hsj3d9e9c6547cd.m3u8?exp=1798182306&sig=f281ec711bbb07c5d0f3a5342b9a16fa6536367596f83e1ed40c379c078b4bef
 高爾夫網球,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
@@ -18471,8 +18410,6 @@ YY果国际电影频道,https://goodiptv.club/yy/1382627144
 CHANNEL 5,http://50.7.38.210:8072/Channel5HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CHANNEL 5,http://180.180.243.239/streams/3/hls
 CHANNEL 5,sop://br4.gmtv.net:80/20149
-CHANNEL 5,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7ysGsy1eWh6YJ
-CHANNEL 5,tvbus://3nk3ekkuMfYtC1VuvopxRY694MW3sHzuuEpNR6c5GMp9uDTh3S
 CHANNEL 5,https://cdn.qd.je/163189/ch5
 CHANNEL 8,http://50.7.38.210:8072/Channel8HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CHANNEL 8,https://cc.123.rr.kg/163189/ch8
@@ -18483,7 +18420,6 @@ CHANNEL 8,sop://br4.gmtv.net:80/23150
 CHANNEL U,http://50.7.38.210:8072/ChannelU/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
 CHANNEL U,https://cdn6.123.rr.kg/163189/chu
-CHANNEL U,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7z2S591dqvSiC
 CHANNEL U,https://cdn.qd.je/163189/chu
 CHANNEL U,http://62.210.89.250:24696/?id=aae7a5b0cd756e70
 Ch 5 (HD),https://cdn6.cc.cd/163189/ch5
@@ -21808,8 +21744,6 @@ JPNスポーツ 3,sop://br4.gmtv.net:80/20173
 JPNスポーツ 4,sop://br4.gmtv.net:80/20174
 MBS チャンネル,sop://br4.gmtv.net:80/20175
 NHK Eテレ,sop://br4.gmtv.net:80/20192
-NHK Eテレ,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943NFXar8J8TUNPLPqSqhV97
-NHK Eテレ,tvbus://39uPeeKfFRnAgxL2LvYwVJj7ZruRzSmbcMLnRYv7AsZeEhLf7q
 NHK Eテレ,http://62.210.89.250:24696/?id=35eb702e83c0bccf
 NHK Eテレ,http://62.210.89.250:24696/?id=bd0acac8c29f64d0
 NHK 総合大阪,sop://br4.gmtv.net:80/20179
@@ -21821,8 +21755,6 @@ WOWOW プライム,http://62.210.89.250:24696/?id=494c66b83c902297
 WOWOW プライム,http://62.210.89.250:24696/?id=104fef1f24bc5d7e
 WOWOW ライブ,https://tvbox.catvod.com/hsj1/live/hsj7da45ae54fb4.flv?exp=1798182291&sig=5b9e9376a9e90f94f26f1f95fbe2c9c2a749f11aeb387631fa4ad27bcc289c66
 WOWOW ライブ,sop://br4.gmtv.net:80/20185
-WOWOW ライブ,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943NFXar8J8TUec7F4fLJvBD
-WOWOW ライブ,tvbus://4DSAER57QRNkT59qUpjA2XvCNnngh4ATf4UpoR6q3T8yHwMJhx
 キッズステーション,https://tvbox.catvod.com/hsj1/live/hsj94bf38102cde.flv?exp=1798182291&sig=b6fc91d2e46c056683419e9cb59f5315b8bd187470bcdd355a67113eb6a97df7
 キッズステーション,sop://br4.gmtv.net:80/20898
 キッズステーション,https://stream01.willfonk.com/live_playlist.m3u8?cid=CS330&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
@@ -21833,7 +21765,6 @@ WOWOW ライブ,tvbus://4DSAER57QRNkT59qUpjA2XvCNnngh4ATf4UpoR6q3T8yHwMJhx
 ゴルフネットワーク,sop://br4.gmtv.net:80/20187
 ゴルフネットワーク,https://stream01.willfonk.com/live_playlist.m3u8?cid=CS262&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
 ゴルフネットワーク,https://z88.ubtvfans.com/live/rx3/249/973ce7b4070ffeded7e60161ee3da90b/index.m3u8
-ゴルフネットワーク,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943NFXar8J8TUNiGBLoyMknB
 サンテレビ,https://tvbox.catvod.com/hsj1/live/hsj508a5280a578.flv?exp=1798182291&sig=f9eca45c5d626d870f67f9c776e663f29addbc5b3b5ef6eb56757fc198e7e269
 サンテレビ,sop://br4.gmtv.net:80/20188
 スカイA,https://tvbox.catvod.com/hsj1/live/hsje6550053bb18.flv?exp=1798182291&sig=c0ab7d4ba13f45d3ddb83730d66f1fc5db361772ee3a7137fa254071b527e0f8
@@ -21844,7 +21775,6 @@ WOWOW ライブ,tvbus://4DSAER57QRNkT59qUpjA2XvCNnngh4ATf4UpoR6q3T8yHwMJhx
 チャンネル銀河,sop://br4.gmtv.net:80/20903
 チャンネル銀河,https://stream01.willfonk.com/live_playlist.m3u8?cid=CS305&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
 チャンネル銀河,https://stream01.willfonk.com/live_playlist.m3u8?cid=CS305&r=HD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
-チャンネル銀河,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPBszikLTccm
 チャンネル銀河,http://62.210.89.250:24696/?id=9bc17b5cf395ccb7
 テレビ大阪,https://tvbox.catvod.com/hsj1/live/hsj41ab5c90ba45.flv?exp=1798182291&sig=58e5dff3534b3f50f70f960a7c3214be51bd319b5868cb7c889d5f599e20a620
 テレビ大阪,sop://br4.gmtv.net:80/20166
@@ -21865,7 +21795,6 @@ WOWOW ライブ,tvbus://4DSAER57QRNkT59qUpjA2XvCNnngh4ATf4UpoR6q3T8yHwMJhx
 フジテレビ,sop://br4.gmtv.net:80/20194
 フジテレビ,https://stream01.willfonk.com/live_playlist.m3u8?cid=BS298&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
 フジテレビ,https://z88.ubtvfans.com/live/rx3/2203/3a8f232b9dd8455ecf57226e4dde1007/index.m3u8
-フジテレビ,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943NFXar8J8TUTKTeg34j1XU
 ムービープラス,https://tvbox.catvod.com/hsj1/live/hsje53000594158.flv?exp=1798182291&sig=05f9d8bc330573ebecd640f7d8c62ae78cc3b8ba0c4d6795c3e8ba8439dda08f
 ムービープラス,sop://br4.gmtv.net:80/20167
 ムービープラス,https://stream01.willfonk.com/live_playlist.m3u8?cid=CS240&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
@@ -22880,7 +22809,6 @@ Star Maa Movies,http://50.7.38.210:8072/starmaamovies_raj/playlist.m3u8?tid=mc2c
 Star Maa Movies,https://tvbox.catvod.com/hsj2/live/hsjbc5a9f5fdfd6.m3u8?exp=1798182306&sig=3d02ced0959f5eaf0b5ee0d6dabd84c6c1f0575c62763252b908294922c1d86f
 Star Maa Movies,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 Star Maa Movies,http://62.210.89.250:24696/?id=6291fe937454a082
-Star Maa Movies,tvbus://4CXjqZNJ9MHGwQ95AcBqhS5oQgfEcEXQwsMpty5GsHJdXv3fH8
 Star World,http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 Star World,http://111.180.199.137:9895/php/twjd678-1.php?id=60
 Star World,http://111.180.199.137:9895/php/twjd678-2.php?id=1
@@ -22943,8 +22871,6 @@ Xtrema Terror,https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 Z,https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
 Z,https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
 Z,https://live.goodiptv.club/api/bestv.php?id=fztd8m/8000000
-Z,tvbus://3aivc3Wsu4yWthiBc62ELdZJLJfGYJGrDz7ywBEPzBAWxqN2sF
-Z,tvbus://4r7ccApkNB6mtB4AKjL4yGSynS67eGeXC4zfZu9wmQmpush1bu
 ZillarBarta News,https://server.zillarbarta.com/zillarbarta/index.m3u8
 华数动作影院,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 Star Movies HD,http://50.7.38.210:8072/starmovies_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -24554,7 +24480,6 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 爱尔达影视·影视,http://96.44.160.246:9999/smt.php?id=eltayingju_twn
 爱尔达影视·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/0916fef64c4baab95f7097d001e4c27e.m3u8
 經典電影台·影视,http://113.25.252.226:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-經典電影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqEB9ZMvZyoUV
 經典電影台·影视,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live021
 經典電影台·影视,http://lysj.aylzline.top:8899/rtp/225.1.2.167:11020
 經典電影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9759.m3u8
@@ -24593,8 +24518,6 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 靖天电影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/5634d5c8ee5afeb118df8decf5eb6c56.m3u8
 靖天电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9766.m3u8
 龙华影剧·影视,http://62.210.89.250:24696/?id=a7126372a893a9fc
-龙华影剧·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNSkZNSi1zsw7
-龙华影剧·影视,tvbus://3j1vkqRkQZkbZt2sPHedyt2w6h9qMKBpV5cYKEkeFo7GYW3gWC
 龙华影剧·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/d2e1d697b31906f91d7e19a5f06f64ed.m3u8
 龙华影剧·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9767.m3u8
 EYE TV戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
@@ -24676,12 +24599,8 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 翡翠台·影视,http://r.jdshipin.com/GeWKr
 翡翠台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/6.m3u8
 臺灣戲劇臺·影视,http://62.210.89.250:24696/?id=06adf98c2b9ba80b
-臺灣戲劇臺·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNePBu2fkvCW5
-臺灣戲劇臺·影视,tvbus://3pzjntL4DRwc8A5wYm5HMRmLGWrVEH8iWcxzWLbftDSNjtkMDj
 臺灣戲劇臺·影视,sop://br4.gmtv.net:80/20795
 臺灣戲劇臺·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9785.m3u8
-金光布袋戲·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXK5YA9Qvn8kf
-金光布袋戲·影视,tvbus://4ct9xENPvqqRadFF7LgbcxQJXPwUwBNjaeE36CUiA1FWnCnbos
 金光布袋戲·影视,sop://br4.gmtv.net:80/20237
 金光布袋戲·影视,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live144
 金光布袋戲·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9786.m3u8
@@ -24712,7 +24631,6 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 龙祥时代·影视,http://50.7.38.210:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://www.stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
-龙祥时代·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXJZ2FRAbLqy5
 龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9792.m3u8
 CINEMAX(TW)·影视,sop://br4.gmtv.net:80/20771
@@ -24785,16 +24703,12 @@ SUPER劇場·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e
 黃金翡翠臺·影视,http://iptv.4666888.xyz/iptv2A.php?id=32
 黃金翡翠臺·影视,http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 黃金翡翠臺·影视,https://caonima.898757.xyz/l/KFGMGg1C3xVaem8YcNyRIqt1m0lFStKRY1cSWE2ZbhxiliAv0Fvvko-AkDVwIzNd/index.m3u8
-黃金翡翠臺·影视,tvbus://3wSsF34LcUNyD3UEme9yP1T3DDGz5JfCkLZ5FbbWX1exeTxERK
 黃金翡翠臺·影视,sop://br4.gmtv.net:80/40009
-TVB粤语片台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNM88JiaPah7y
 TVB粤语片台·影视,https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
 TVB粤语片台·影视,p3p://focus169.org:35351/643361c7000d4bee220f05703b541d41
 TVB粤语片台·影视,p3p://focus169.org:35351/641022340009a273985f91092cb6113d
 TVB粤语片台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9818.m3u8
 TVB戏曲台·影视,http://62.210.89.250:24696/?id=59c72c03089f983e
-TVB戏曲台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNLAYY8rtk21i
-TVB戏曲台·影视,tvbus://4HccUiRmjmvs6vGPLENzKEv6k7m3CgYVzMe5bmEWtvkaPH1XUh
 TVB戏曲台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9822.m3u8
 东森洋片台·影视,http://120.84.96.28:808/hls/33/index.m3u8
 东森洋片台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/24b15906d2250c062c0f0b5339e166b2.m3u8
@@ -24812,7 +24726,6 @@ TVB戏曲台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9822.m3u8
 好萊塢電影·影视,https://z88.ubtvfans.com/live/rx1/37/e99b9288d24de4ba3379acd8560e55f4/index.m3u8
 好萊塢電影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9825.m3u8
 卫视HD电影·影视,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
-Thrill惊栗电影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
 Thrill惊栗电影台·影视,p3p://focus169.org:35351/644a0879000272f67a89b6687af342ae
 Thrill惊栗电影台·影视,p3p://focus169.org:35351/641a17c6000675d0bf46995e33067f1b
 Axn HD·影视,http://185.227.34.179:8080/axn-black/index.m3u8
@@ -24824,7 +24737,6 @@ Animax·影视,https://php.946985.filegear-sg.me/mytv265.php?id=CANI
 Animax·影视,https://ri.shinori.my.id/pxx.php?shk_cid=bs15
 Animax·影视,http://62.210.89.250:24696/?id=76ee92ddc95e35e9
 Animax·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9833.m3u8
-HITS Movies·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7zDc6mgDEFVW3
 HITS Movies·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
 HITS Movies·影视,p3p://focus169.org:35351/6413808800072695a588087e3cc239d1
 HITS Movies·影视,p3p://focus169.org:35351/6413852a000f0a74a59a235e4e1c318d
@@ -24834,28 +24746,17 @@ CHC电影·影视,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 CHC电影·影视,http://api2.52tb.xyz/info?id=221&token=20230218qkyjia
 CHC电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9836.m3u8
 MOVIE MOVIE·影视,http://62.210.89.250:24696/?id=2c540a92f5b9f26a
-MOVIE MOVIE·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94F1Rjw3gt2rYvAsBV5awmYU
 MOVIE MOVIE·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9838.m3u8
 TVB煲剧台·影视,http://62.210.89.250:24696/?id=2f86e549481ee839
-TVB煲剧台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqgjuiqD36w72
-TVB煲剧台·影视,tvbus://4BCvjUtzky8CxBtJR6KChyuEBAa4b3s8dvLcDHS34EVz9iLVdJ
 TVB煲剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9843.m3u8
 TVB剧场台·影视,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
 TVB剧场台·影视,http://62.210.89.250:24696/?id=28a6950be8fc38fe
-TVB剧场台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqBkRQu2zr3BL
-TVB剧场台·影视,tvbus://4cJGxr5spvZwHM9NGmDpW4dxbXgFzAzoHvGZtvy7f9XdXf7SXJ
 TVB剧场台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9846.m3u8
 TVB亚洲剧台·影视,http://62.210.89.250:24696/?id=0fb5147f65421746
-TVB亚洲剧台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNNe7UpL5mEGM
-TVB亚洲剧台·影视,tvbus://3ZSdUJzR3ANcZNYL9NPMcnrfmYP8jbHnjTptgmPiVqLp56yGMm
 TVB亚洲剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9851.m3u8
 TVB粤语台·影视,http://62.210.89.250:24696/?id=e57f44d8e0697521
-TVB粤语台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNM88JiaPah7y
-TVB粤语台·影视,tvbus://3aQxiPpHMhEPRDtEUy3bJNa7NzexG4vkcKus72ph7ZffH4tLoP
 TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9854.m3u8
 靖天映畫台·影视,http://45.192.97.170:8880/play/1267.m3u8
-靖天映畫台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX5voFdGSxLKo
-靖天映畫台·影视,tvbus://3LrfpYp5oDoBhCow1E4PVDn8SuoZfHYGPK7funQ6Kh7jsuBf7P
 靖天映畫台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9856.m3u8
 龍華電影台·影视,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 龍華電影台·影视,https://8.fast.hidns.vip/163189/lhdy
@@ -24867,22 +24768,12 @@ TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9854.m3u8
 龍華洋片台·影视,https://smt.goiptv.us.ci/lunghuawestern_twn/playlist.m3u8
 龍華洋片台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/b7829653660ec5e84c70e7f3a01e1e6c.m3u8
 龍華洋片台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9858.m3u8
-數位電影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXUi7wJkSbKnc
-數位電影台·影视,tvbus://3HnTMaSRWAuqXGi9grWHYJEDuFxJX1d3xVXUKvFackwSKMdqnQ
-數位電影台·影视,tvbus://3iKHe2UP4XHs9HVhu5k5KxXLVWNPG6WBwJjMMbKSDpaDRVq3pg
 數位電影台·影视,http://62.210.89.250:24696/?id=35d51b31748375eb
 數位電影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9860.m3u8
 壹电影·影视,http://62.210.89.250:24696/?id=e7705a111edad7ee
-壹电影·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXBRuu9YznnQj
-壹电影·影视,tvbus://2zxSzdjcWCXzuAgEj8neBQshG3wiDWbFkcEX9vYyW6cgx1FZsd
-壹电影·影视,tvbus://39RRAqPAnwYgWnMJ5GE4eiy6DDWTEftUerMystgtUrgJ28tCyT
 壹电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9862.m3u8
 amc最愛電影·影视,http://62.210.89.250:24696/?id=217dbdfbb74260a4
-amc最愛電影·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXFEw47w4NKgz
-amc最愛電影·影视,tvbus://323CEba58t9BVSLxu3sYBjVBtEYMq3NpzETkSeJHDHkziLqkWX
-amc最愛電影·影视,tvbus://3Xc7v1fdGvKZ4gJfnVKVmbDTNpDXqf8Ff4f8JSrygdTfGWUmrz
 amc最愛電影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9864.m3u8
-TVB奖门人·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPThgg1bJPj9
 TVB奖门人·影视,p3p://focus169.org:35351/682cef090004744fc97a684a01fa4654
 TVB奖门人·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9866.m3u8
 天映电影·影视,http://120.84.96.108:808/hls/85/index.m3u8
@@ -24905,7 +24796,6 @@ CHC影迷电影·影视,http://198.204.228.26/live/chchd.m3u8
 CHC影迷电影·影视,http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
 CHC影迷电影·影视,http://8.135.27.147:1234/952383261
 CHC影迷电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9870.m3u8
-TVB话当年·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqHxb39j3TweD
 TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 华数动作影院·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9875.m3u8
@@ -24923,11 +24813,8 @@ TVBS精采台·影视,https://tv.iill.top/litv/4gtv-4gtv067
 TVBS精采台·影视,http://23.26.239.95:3599/xsj.php?id=tvbs-jc
 TVBS精采台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/15379cc75ee0fb41ab2fb3a11f3d909f.m3u8
 TVBS精采台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9878.m3u8
-KIX动作电影·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX4xSWVUizm4V
 KIX动作电影·影视,p3p://focus169.org:35351/6413854d000785b1a59aaa2924fa1aa7
 EYE戏剧台·影视,http://62.210.89.250:24696/?id=9ae0f00da41c1186
-EYE戏剧台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF942xL9p9gQmEsnt7JqADsZtG
-EYE戏剧台·影视,tvbus://3M8TUNbuvHJXJmAxb9VEPHfGTGRRbo3aLEVXRFmHgrrfYzfbU3
 EYE戏剧台·影视,https://smt.goiptv.us.ci/eyetvxiju_twn/playlist.m3u8
 EYE戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9882.m3u8
 怀旧剧场·影视,http://173.208.212.130:8181/720p/hjjc.m3u8

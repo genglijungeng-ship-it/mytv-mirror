@@ -142,7 +142,6 @@ TVB亚洲剧台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9850.m3u8
 TVB音乐台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9852.m3u8
 TVB粤语台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 TVB奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
-KIX动作电影,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX4xSWVUizm4V
 邵氏影院,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇,https://caonima.898757.xyz/l/R-jEK9oik6xZuN5PDcQQPO6pgo9fL8TCjsS5yVIWuVrGHXc5cMjAbWklCv0_bWfa/index.m3u8
 无线华丽粤,http://50.7.38.210:8072/Wlt/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -174,6 +173,7 @@ NOW sports 2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=12345
 NOW sports 3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=15
 NOW sports 7,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=15
 TVB 儿童台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10658.m3u8
+KIX动作电影,https://ktpremium.world/live/80996723/20332/910940.m3u8
 台湾,#genre#
 纬来体育台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=119&s=11
 Bloomberg TV,http://213.91.179.28:8000/play/a04m
@@ -382,7 +382,6 @@ I-FUN 動漫臺,sop://br4.gmtv.net:80/20794
 VIVA 1臺,sop://br4.gmtv.net:80/20055
 ViVa 2臺,sop://br4.gmtv.net:80/20285
 Z頻道,https://z88.ubtvfans.com/live/rx1/1130/e739576b1aff666f9fdddf5a90b2cf92/index.m3u8
-佛衛慈悲臺,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX6C9hvKUoubu
 信吉衛視,sop://br4.gmtv.net:80/20333
 信大電視,https://z88.ubtvfans.com/live/rx6/422/68859fe350eaa682d63751f3e7bf82e6/index.m3u8
 博斯無限2,https://tv.iill.top/litv/litv-longturn13
@@ -395,7 +394,6 @@ Z頻道,https://z88.ubtvfans.com/live/rx1/1130/e739576b1aff666f9fdddf5a90b2cf92/
 親子臺,sop://br4.gmtv.net:80/21101
 采昌影劇,https://tv.iill.top/litv/4gtv-4gtv049
 金光布袋戲,https://caonima.898757.xyz/l/c8vdeGnDoDirvE4WqwGRBOPs43d45Fyke5Dud1Hya9qLeoCLv_n11HWrjlNR74yz/index.m3u8
-電影原聲臺CMUSIC,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXVRx6uP8EKEH
 非凡商業,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=8
 高點綜臺,sop://br4.gmtv.net:80/20355
 親子臺 1,sop://br4.gmtv.net:80/20148
@@ -421,7 +419,6 @@ BBS佛教广播,http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w
 大爱电视国际,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 电影一台,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 卫视HD电影,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
-Thrill惊栗电影台,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
 CINEMAX台湾,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 HITS Movies,https://media-sync.onpod.ai/relay-003cba0577ef/s/9834.m3u8
 MOVIE MOVIE,https://media-sync.onpod.ai/relay-003cba0577ef/s/9837.m3u8
@@ -464,6 +461,9 @@ ROCK X Stream,https://media-sync.onpod.ai/relay-003cba0577ef/s/10689.m3u8
 TV5Monde,https://media-sync.onpod.ai/relay-003cba0577ef/s/10690.m3u8
 公视新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10691.m3u8
 彭博财经台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10692.m3u8
+Thrill惊栗电影台,https://ktpremium.world/live/80996723/20332/945566.m3u8
+佛衛慈悲臺,https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
+電影原聲臺CMUSIC,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 🌍 海外频道,#genre#
 KTV,https://tvbox.catvod.com/hsj1/live/hsj0ecac23c0ba1.flv?exp=1798182291&sig=a048776acd24a1e098a388cfc5c57a36f7b1b9ba65fb1c913b4bc9ce483af2ef
 Travel XP 4K,https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
@@ -9372,7 +9372,7 @@ TVB经典台·影视,https://cdn3.indevs.in/stream/live/tvbc/
 纬来戏剧台·影视,https://cdn.qd.je/163189/wlxj
 翡翠台·影视,http://php.jdshipin.com/TVOD/iptv.php?id=fct2
 臺灣戲劇臺·影视,http://62.210.89.250:24696/?id=06adf98c2b9ba80b
-金光布袋戲·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXK5YA9Qvn8kf
+金光布袋戲·影视,sop://br4.gmtv.net:80/20237
 靖天戲劇台·影视,http://www.336699.live:1935/blockfour/4gtv-4gtv058.stream/playlist.m3u8
 靖洋戲劇台·影视,https://cdn.qd.je/163189/jyxj
 黄金华剧台·影视,https://php.946985.filegear-sg.me/mytv265.php?id=TVO
@@ -9395,16 +9395,16 @@ TVB Plus·影视,https://cdn3.indevs.in/stream/tvb/tvbp/
 SUPER煲劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
 SUPER劇場·影视,p3p://focus169.org:35351/682cee6f00051d91c9780ee4019f2eb9
 黃金翡翠臺·影视,https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
-TVB粤语片台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94BzWq4HLe8eNM88JiaPah7y
+TVB粤语片台·影视,https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
 TVB戏曲台·影视,http://62.210.89.250:24696/?id=59c72c03089f983e
 东森洋片台·影视,http://120.84.96.28:808/hls/33/index.m3u8
 卫视中文·影视,p3p://focus169.org:35351/64252507000eefc4ea7228f32f390502
 好萊塢電影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/8e678565884cdebd00f8b3121b3b7ee1.m3u8
 卫视HD电影·影视,p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
-Thrill惊栗电影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX7JXYYT2rgz9
+Thrill惊栗电影台·影视,p3p://focus169.org:35351/644a0879000272f67a89b6687af342ae
 Axn HD·影视,http://185.227.34.179:8080/axn-black/index.m3u8
 Animax·影视,https://php.946985.filegear-sg.me/mytv265.php?id=CANI
-HITS Movies·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF94DrGFX6w2b7zDc6mgDEFVW3
+HITS Movies·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
 CHC电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 MOVIE MOVIE·影视,http://62.210.89.250:24696/?id=2c540a92f5b9f26a
 TVB煲剧台·影视,http://62.210.89.250:24696/?id=2f86e549481ee839
@@ -9414,20 +9414,20 @@ TVB粤语台·影视,http://62.210.89.250:24696/?id=e57f44d8e0697521
 靖天映畫台·影视,http://45.192.97.170:8880/play/1267.m3u8
 龍華電影台·影视,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 龍華洋片台·影视,https://8.fast.hidns.vip/163189/lhyp
-數位電影台·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcXUi7wJkSbKnc
+數位電影台·影视,http://62.210.89.250:24696/?id=35d51b31748375eb
 壹电影·影视,http://62.210.89.250:24696/?id=e7705a111edad7ee
 amc最愛電影·影视,http://62.210.89.250:24696/?id=217dbdfbb74260a4
-TVB奖门人·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPThgg1bJPj9
+TVB奖门人·影视,p3p://focus169.org:35351/682cef090004744fc97a684a01fa4654
 天映电影·影视,http://120.84.96.108:808/hls/85/index.m3u8
 CHC动作电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC家庭影院·影视,http://192.151.150.154/live/chcjt.m3u8
 CHC影迷电影·影视,http://192.151.150.154/live/chchd.m3u8
-TVB话当年·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqHxb39j3TweD
+TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 华丽翡翠台·影视,http://iptv.4666888.xyz/iptv2A.php?id=28
 TVBS欢乐台·影视,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
 TVBS精采台·影视,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
-KIX动作电影·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF947JxeK3nKCcX4xSWVUizm4V
+KIX动作电影·影视,p3p://focus169.org:35351/6413854d000785b1a59aaa2924fa1aa7
 EYE戏剧台·影视,http://62.210.89.250:24696/?id=9ae0f00da41c1186
 怀旧剧场·影视,http://173.208.212.130:8181/720p/hjjc.m3u8
 第一剧场·影视,http://110.72.84.64:808/hls/61/index.m3u8
