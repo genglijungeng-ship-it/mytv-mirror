@@ -66,7 +66,7 @@ Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/index.m3
 AstroRio,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 星空电影频道,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
 HCCTV1港澳版,https://media-sync.onpod.ai/relay-003cba0577ef/s/1661.m3u8
-经典香港电影,http://113.98.11.46:3000/625703337
+经典香港电影,http://101.200.33.140:8003/mg/xgdy/625703337
 TVB Drama,http://hk3.66678966.xyz/xh.php?id=tvb-drama
 华丽翡翠台「新加坡」,http://iptv.4666888.xyz/iptv2A.php?id=28
 天映經典「新加坡」,https://media-sync.onpod.ai/relay-003cba0577ef/s/2387.m3u8
@@ -9328,7 +9328,7 @@ NOW爆谷台·影视,http://hk3.66678966.xyz/xh.php?id=now-baogu-y
 爱尔达影视·影视,http://php.jdshipin.com:8880/smt.php?id=eltayingju_twn
 經典電影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=4
 纬来电影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
-经典香港电影·影视,http://113.98.11.46:3000/625703337
+经典香港电影·影视,http://101.200.33.140:8003/mg/xgdy/625703337
 美亚电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
 美亚电视C+·影视,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 采昌影劇·影视,https://tv.iill.top/litv/4gtv-4gtv049
