@@ -1266,6 +1266,8 @@ http://67.220.67.246:2347/livehttpplay?channel_id=20201
 https://media-sync.onpod.ai/relay-003cba0577ef/s/156.m3u8
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+https://hrtv.118138.xyz/hr/576O5Lqa55S15b2x.m3u8
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" vpn="1",美亚电影
 http://php.jdshipin.com/TVOD/iptv.php?id=meiya
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" vpn="1",美亚电影
@@ -3291,11 +3293,11 @@ http://182.136.123.146:4022/rtp/239.93.4.17:7042
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangsuweishi.png",江苏卫视4K
 http://114.250.19.62:55555/4K%E9%A2%91%E9%81%93/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
+http://xmzj.f3322.net:8188/rtp/239.94.0.111:5140
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
 http://njbobo.mycloudnas.com:4022/rtp/239.49.0.253:8000
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
 http://www.sjwyp.com:4022/rtp/239.254.200.187:6000
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
-http://xmzj.f3322.net:8188/rtp/239.94.0.111:5140
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
 http://www.893224162.xyz:8188/udp/239.94.0.111:5140
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
@@ -47110,8 +47112,10 @@ http://m.061899.xyz/mg/xgdy
 https://mg.cttv.vip/625703337
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影·影视
 https://mg.cttv.vip/migu.php?pid=625703337
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" vpn="1",美亚电影·影视
-http://62.210.89.250:24696/?id=dcaffc337e95821e
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
+https://hrtv.118138.xyz/hr/576O5Lqa55S15b2x.m3u8
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" vpn="1",美亚电影·影视
 http://php.jdshipin.com/TVOD/iptv.php?id=meiya
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" vpn="1",美亚电影·影视
