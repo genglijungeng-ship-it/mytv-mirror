@@ -188,7 +188,7 @@ wedotv Movies,https://ktpremium.world/live/80996723/20332/947918.m3u8
 民視新聞台,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 纬来电影台,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
 纬来综合台,https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
-美亚电影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
+美亚电影,http://dl.rivn.top/patv.php?action=play&id=live-6914
 華視,http://220.135.64.124:5050/of-4gtv-4gtv041/index.m3u8?proxy=true
 靖天卡通台,https://ktpremium.world/live/80996723/20332/515122.m3u8
 經典電影台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=4
@@ -210,7 +210,7 @@ WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist
 TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
 龙祥时代,http://hk3.66678966.xyz/xh.php?id=lstime
-AXN Asia Taiwan (1080p),http://php.jdshipin.com:8880/smt.php?id=axn_twn
+AXN Asia Taiwan (1080p),http://50.7.38.210:8072/axn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Animax Asia Taiwan,http://hk3.66678966.xyz/xh.php?id=animax
 Discovery Asia Taiwan (1080p),http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
 三立台湾台,https://ktpremium.world/live/80996723/20332/1003298.m3u8
@@ -2340,7 +2340,7 @@ CGTN法语,http://171.213.147.128:4022/rtp/239.94.1.66:5140
 CGTN西语,https://0472.org/hls/cgtnx.m3u8
 CGTN记录,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 CGTN阿语,https://0472.org/hls/cgtna.m3u8?3.24.160:5140
-CHC动作电影,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
+CHC动作电影,http://120.198.86.186:9901/tsfile/live/1047_1.m3u8
 CHC家庭影院,http://39.134.18.65/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/1.m3u8
 CHC影迷电影,http://62.210.89.250:24696/?id=433f917c656c31eb
 中国教育3,https://live.v1.mk/api/ghyx.php?id=CETV3HD_2000
@@ -9314,7 +9314,7 @@ NOW爆谷台·影视,http://hk3.66678966.xyz/xh.php?id=now-baogu
 經典電影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=4
 纬来电影台·影视,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
 经典香港电影·影视,http://101.200.33.140:8003/mg/xgdy/625703337
-美亚电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
+美亚电影·影视,http://dl.rivn.top/patv.php?action=play&id=live-6914
 美亚电视C+·影视,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 采昌影劇·影视,https://tv.iill.top/litv/4gtv-4gtv049
 靖天映画·影视,http://hk3.66678966.xyz/xh.php?id=jtyh
@@ -9367,7 +9367,7 @@ TVB戏曲台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-xiqu
 好萊塢電影·影视,http://hk3.66678966.xyz/xh.php?id=hollywood-movie
 卫视HD电影·影视,https://smt.goiptv.us.ci/weishimovie_twn/playlist.m3u8
 Thrill惊栗电影台·影视,http://hk3.66678966.xyz/xh.php?id=thrill
-Axn HD·影视,http://185.227.34.179:8080/axn-black/index.m3u8
+Axn HD·影视,http://50.7.38.210:8072/axn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Animax·影视,http://hk3.66678966.xyz/xh.php?id=animax
 HITS Movies·影视,http://hk3.66678966.xyz/xh.php?id=hits
 MOVIE MOVIE·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9837.m3u8
@@ -9383,7 +9383,7 @@ TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 amc最愛電影·影视,http://hk3.66678966.xyz/xh.php?id=amc-movie
 TVB奖门人·影视,http://hk3.66678966.xyz/xh.php?id=tvb-jmr
 天映电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
-CHC动作电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
+CHC动作电影·影视,http://120.198.86.186:9901/tsfile/live/1047_1.m3u8
 CHC家庭影院·影视,http://192.151.150.154/live/chcjt.m3u8
 CHC影迷电影·影视,http://192.151.150.154/live/chchd.m3u8
 TVB话当年·影视,p3p://focus169.org:35351/682cee56000894e5c977ae1f1b3c0289
