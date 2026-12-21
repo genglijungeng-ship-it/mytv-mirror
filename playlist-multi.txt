@@ -6505,8 +6505,8 @@ CCTV17,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv17
 重庆卫视4K,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227671/index.m3u8
 重庆卫视4K,http://112.86.202.37:8112/JSBC_iptv/C10000480@JSBC
 重庆卫视4K,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000014/index.m3u8
-贵州卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.106:8000
 贵州卫视4K,http://duanht.top:4000/rtp/239.49.1.106:8000
+贵州卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.106:8000
 贵州卫视4K,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226389/1/index.m3u8?fmt=ts2hls
 贵州卫视4K,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227674/index.m3u8
 贵州卫视4K,http://112.86.202.37:8112/JSBC_iptv/C10000484@JSBC
@@ -18544,7 +18544,6 @@ Suria,http://62.210.89.250:24696/?id=5158d29a4d685132
 广东体育,https://tvbox.catvod.com/hsj1/live/hsj86c9962f0ad7.flv?exp=1798182291&sig=19f840a73b76acd1146b38152e852cf18a6a75d9c29bb72d16d7a22305165f02
 广东体育,http://120.84.96.109:808/hls/22/index.m3u8
 广东体育,http://120.84.96.121:808/hls/170/index.m3u8
-广东4K,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 广州南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=c82f82d7a6beda92b2b1ce93753dcacb&txTime=18e4a381d46
 广州南国都市,https://cdn15.163189.xyz/163189/ngds
 广州南国都市,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
@@ -18655,6 +18654,7 @@ Suria,http://62.210.89.250:24696/?id=5158d29a4d685132
 广东珠江频道,http://183.239.108.37:1698/hls/13/index.m3u8
 广东珠江频道,http://120.84.96.109:808/hls/83/index.m3u8
 广东珠江频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ff93bd6abbf388bcb86d554ebabae2
+广东4K,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 广州南国,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
 广州南国都市4K,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
 广州南国都市4K,https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8
@@ -24824,7 +24824,6 @@ Axn HD·影视,http://88.212.15.50/live/test_axn/playlist.m3u8
 Axn HD·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9831.m3u8
 Animax·影视,https://php.946985.filegear-sg.me/mytv265.php?id=CANI
 Animax·影视,https://ri.shinori.my.id/pxx.php?shk_cid=bs15
-Animax·影视,http://62.210.89.250:24696/?id=76ee92ddc95e35e9
 Animax·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9833.m3u8
 HITS Movies·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
 HITS Movies·影视,p3p://focus169.org:35351/6413808800072695a588087e3cc239d1

@@ -2469,7 +2469,7 @@ CCTV17,http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&a
 天津卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.98:8000
 江西卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.102:8000
 重庆卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.104:8000
-贵州卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.106:8000
+贵州卫视4K,http://duanht.top:4000/rtp/239.49.1.106:8000
 轮播,#genre#
 三国演义,https://huyazhibo.de5.net/?id=11602081
 刘德华,http://cfss.cc/cdn/huya/11342424.flv
@@ -6452,7 +6452,6 @@ CNA International,https://freem3u.xyz/api/live/play.m3u8?vid=112
 Suria,http://50.7.38.210:8072/Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 广东,#genre#
 广东体育,http://218.13.139.26:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-广东4K,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 广州南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=c82f82d7a6beda92b2b1ce93753dcacb&txTime=18e4a381d46
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
 广州综合,http://r.jdshipin.com/snhya
@@ -6472,6 +6471,7 @@ Suria,http://50.7.38.210:8072/Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670
 广东卫视4K,http://107.150.60.122/live/gdws4k.m3u8
 广东新闻,http://218.13.139.26:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 广东珠江频道,http://8.137.121.66:20241/639731952
+广东4K,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 广州南国,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
 广州南国都市4K,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
 广州电视4K,http://8.138.7.223/tv/gd.php?id=gz4k
