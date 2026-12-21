@@ -97,9 +97,8 @@ NOW星影粤,http://live1.aesq.top:96/xhch/gat.php?id=now-superstars-y
 亚洲卫视,http://8.138.7.223/so/tool/live/20261104220500_00030.m3u8
 香港开电视,http://php.jdshipin.com:8880/TVOD/iptv.php?id=hoytv
 澳门卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708914.m3u8
-澳门澳亚卫视台,http://stream.mastvnet.com/MASTV/sd/live.m3u8
+澳亚卫视,http://stream.mastvnet.com/MASTV/sd/live.m3u8
 香港有线电视603,https://iptv807.com/?act=play&token=b722a3ce2c3a390f606ad59f93732609&tid=gt&id=12
-澳亚卫视,http://218.13.139.26:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 iNews新闻台,https://php.946985.filegear-sg.me/tvbnews.php?id=c
 星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
 环球电视,http://utv2.hqtvzb.com:9999/hls/world.m3u8
@@ -2292,7 +2291,6 @@ TVBE,http://live1.aesq.top:96/xhch/gat.php?id=tvbe
 TVBJ1,http://live1.aesq.top:96/xhch/gat.php?id=tvbj1
 TVB生活,http://live1.aesq.top:96/xhch/gat.php?id=tvb-life
 TVB体育,http://live1.aesq.top:96/xhch/gat.php?id=tvb-sports
-TVB翡翠剧集,http://live1.aesq.top:96/xhch/gat.php?id=tvb-drama
 TVB黄金翡翠,http://live1.aesq.top:96/xhch/gat.php?id=golden-jade
 TVB黄金华剧,http://live1.aesq.top:96/xhch/gat.php?id=tvb-chinese-drama
 TVB千禧经典,http://live1.aesq.top:96/xhch/gat.php?id=tvb-classic
@@ -9629,7 +9627,6 @@ TVB奖门人·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqPThgg1bJPj9
 CHC动作电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC家庭影院·影视,http://192.151.150.154/live/chcjt.m3u8
 CHC影迷电影·影视,http://192.151.150.154/live/chchd.m3u8
-TVB翡翠剧集·影视,https://cdn6.cc.cd/163189/tvbd
 TVB话当年·影视,tvbus://2mRzx6Fx6skxyd835rLVwkUNeF943PEiquJUyRqHxb39j3TweD
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 华丽翡翠台·影视,https://cdn.qd.je/163189/hlfct
