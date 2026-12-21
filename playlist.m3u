@@ -73,6 +73,8 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/2.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzhongwen.png",凤凰中文
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzhongwen.png",凤凰中文
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=1
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzhongwen.png",凤凰中文
 http://hk3.66678966.xyz/xh.php?id=fhzw
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzhongwen.png",凤凰中文
 https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
@@ -86,6 +88,8 @@ http://r.jdshipin.com/cCCzW
 http://50.7.38.210:8072/phoenixtv_hd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzhongwen.png",凤凰中文
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzixun.png",凤凰资讯
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=1
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzixun.png",凤凰资讯
 http://hk3.66678966.xyz/xh.php?id=fhzx
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangzixun.png",凤凰资讯
@@ -108,6 +112,8 @@ http://xmzj.f3322.net:8188/rtp/239.94.2.49:5140
 https://media-sync.onpod.ai/relay-003cba0577ef/s/4.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
 http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=1
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
 http://hk3.66678966.xyz/xh.php?id=tvb-fc
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
@@ -160,6 +166,8 @@ http://120.234.44.98:18180/TV00000000000000000035@HHZT
 https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mingzhutai.png",明珠台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/10.m3u8
+#EXTINF:-1 tvg-id="KIX" tvg-name="KIX" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/kix.png",KIX
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=4
 #EXTINF:-1 tvg-id="KIX" tvg-name="KIX" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/kix.png",KIX
 https://ktpremium.world/live/80996723/20332/910940.m3u8
 #EXTINF:-1 tvg-id="KIX" tvg-name="KIX" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/kix.png" vpn="1",KIX
@@ -541,6 +549,8 @@ http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
 #EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" vpn="1",HBO Family
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=8
+#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
 http://50.7.38.210:8072/Tlc/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" vpn="1",TLC
 https://tvbox.catvod.com/hsj1/live/hsj54782ab9300a.flv?exp=1798182291&sig=94ae63e8f215696a0103a548cc8e630e5a56bc9259ab20950d7fe4431ffa5678
@@ -570,6 +580,8 @@ https://tvbox.catvod.com/hsj1/live/hsj64b0cb8fc3ca.flv?exp=1798182291&sig=589c23
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO HD" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" vpn="1",HBO HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=8
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network
 http://50.7.38.210:8072/Cn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" vpn="1",Cartoon Network
@@ -616,6 +628,8 @@ http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" group-title="🇲🇾 马来西亚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB翡翠台.png",TVB Jade
 https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",Dmax
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=8
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" vpn="1",Dmax
 https://s6.hopslan.com/dmaxX/index.m3u8
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="🇲🇾 马来西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" vpn="1",Dmax
@@ -1093,6 +1107,8 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2841
 #EXTINF:-1 tvg-id="Thangathirai" tvg-name="Thangathirai" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/astrothangathirai.png" vpn="1",Thangathirai
 https://smt.giptv.indevs.in/Thangathirai/playlist.m3u8
 #EXTINF:-1 tvg-id="Thrill" tvg-name="Thrill" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/thrill.png",Thrill
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=1
+#EXTINF:-1 tvg-id="Thrill" tvg-name="Thrill" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/thrill.png",Thrill
 http://hk3.66678966.xyz/xh.php?id=thrill
 #EXTINF:-1 tvg-id="Thrill" tvg-name="Thrill" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/thrill.png",Thrill
 https://ktpremium.world/live/80996723/20332/945566.m3u8
@@ -1110,6 +1126,8 @@ http://96.44.160.246:9999/smt.php?id=Thrill
 https://test.946985.filegear-sg.me/proxy/68311ec6dc2a16c2
 #EXTINF:-1 tvg-id="Thrill" tvg-name="Thrill" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/thrill.png" vpn="1",Thrill
 http://aktv-stream.m16tv.cfd/stream/aktv3/thrill/AKTV.m3u8
+#EXTINF:-1 tvg-id="tvN" tvg-name="TvN" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvn.png",TvN
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=4
 #EXTINF:-1 tvg-id="tvN" tvg-name="TvN" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvn.png",TvN
 https://ktpremium.world/live/80996723/20332/1013757.m3u8
 #EXTINF:-1 tvg-id="tvN" tvg-name="TvN" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvn.png",TvN
@@ -1130,6 +1148,8 @@ https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/pla
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live148
 #EXTINF:-1 tvg-id="wedotv Movies" tvg-name="wedotv Movies" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wedotvmovies.png" vpn="1",wedotv Movies
 https://media-sync.onpod.ai/relay-003cba0577ef/s/140.m3u8
+#EXTINF:-1 tvg-id="东森幼幼 Yoyo TV" tvg-name="东森幼幼 Yoyo TV" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyouyouyoyotv.png",东森幼幼 Yoyo TV
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=118&s=11
 #EXTINF:-1 tvg-id="东森幼幼 Yoyo TV" tvg-name="东森幼幼 Yoyo TV" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyouyouyoyotv.png" vpn="1",东森幼幼 Yoyo TV
 http://php.jdshipin.com:8880/smt.php?id=yoyo_twn
 #EXTINF:-1 tvg-id="东森幼幼 Yoyo TV" tvg-name="东森幼幼 Yoyo TV" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyouyouyoyotv.png" vpn="1",东森幼幼 Yoyo TV
@@ -1260,6 +1280,8 @@ https://cdn.qd.je/163189/iqiyi
 http://php.jdshipin.com/smt.php?id=Qiyi
 #EXTINF:-1 tvg-id="爱奇艺 iQiyi" tvg-name="爱奇艺 iQiyi" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aiqiyi.png",爱奇艺 iQiyi
 sop://br4.gmtv.net:80/20469
+#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png",纬来电影台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
 #EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png",纬来电影台
 http://hk3.66678966.xyz/xh.php?id=videoland-movie
 #EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png",纬来电影台
@@ -10245,6 +10267,8 @@ https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 tvg-id="天映新加坡" tvg-name="天映新加坡" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingxinjiapo.png" vpn="1",天映新加坡
 http://cdn3.123.rr.kg/stream/live/typd/
 #EXTINF:-1 tvg-id="天映频道" tvg-name="天映频道" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingpindao.png",天映频道
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
+#EXTINF:-1 tvg-id="天映频道" tvg-name="天映频道" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingpindao.png",天映频道
 https://ktpremium.world/live/80996723/20332/25981.m3u8
 #EXTINF:-1 tvg-id="天映频道" tvg-name="天映频道" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingpindao.png",天映频道
 http://2.1ll.l.cd:80/gat.php?id=cccm-movie
@@ -10389,6 +10413,8 @@ https://globallive.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 #EXTINF:-1 tvg-id="澳视卫星" tvg-name="澳视卫星" group-title="香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/澳视卫星.png",澳视卫星
 https://media-sync.onpod.ai/relay-003cba0577ef/s/1222.m3u8
 #EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomentiyu.png",澳门体育
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=2
+#EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomentiyu.png",澳门体育
 https://cdn6.cc.cd/163189/amty
 #EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomentiyu.png",澳门体育
 https://live5.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
@@ -10398,6 +10424,8 @@ https://globallive.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 https://cdn.qd.je/163189/amty
 #EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomentiyu.png",澳门体育
 https://media-sync.onpod.ai/relay-003cba0577ef/s/1223.m3u8
+#EXTINF:-1 tvg-id="澳门综艺" tvg-name="澳门综艺" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenzongyi.png",澳门综艺
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=49&s=2
 #EXTINF:-1 tvg-id="澳门综艺" tvg-name="澳门综艺" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenzongyi.png",澳门综艺
 https://cdn6.cc.cd/163189/amzy
 #EXTINF:-1 tvg-id="澳门综艺" tvg-name="澳门综艺" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenzongyi.png",澳门综艺
@@ -10412,6 +10440,8 @@ http://cdn6.163189.xyz/163189/amzy
 https://media-sync.onpod.ai/relay-003cba0577ef/s/1224.m3u8
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/lotustv-live.m3u8
+#EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=2
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 https://tv.iill.top/mo/lhws
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
@@ -10428,6 +10458,8 @@ http://php.jdshipin.com:8880/smt.php?id=Qiyi
 http://96.44.160.246:9999/smt.php?id=Qiyi
 #EXTINF:-1 tvg-id="爱奇艺" tvg-name="爱奇艺" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aiqiyi.png",爱奇艺
 http://php.jdshipin.com/smt.php?id=Qiyi
+#EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaixijutai.png",纬来戏剧台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=4
 #EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaixijutai.png",纬来戏剧台
 http://php.jdshipin.com/TVOD/iptv.php?id=wlxj
 #EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaixijutai.png",纬来戏剧台
@@ -15916,6 +15948,8 @@ https://z88.ubtvfans.com/live/rx1/35/95b580d006ccfa063954e194114981bb/index.m3u8
 https://media-sync.onpod.ai/relay-003cba0577ef/s/2429.m3u8
 #EXTINF:-1 tvg-id="世新綜合" tvg-name="世新綜合" group-title="🌍 海外频道" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E4%B8%96%E6%96%B0%E7%BB%BC%E5%90%88.png",世新綜合
 http://61.58.60.230:9319/live/49.m3u8
+#EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenxiju.png",东森戏剧
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=117&s=11
 #EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenxiju.png" vpn="1",东森戏剧
 http://php.jdshipin.com:8880/smt.php?id=ettvdrama
 #EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenxiju.png",东森戏剧
@@ -20955,6 +20989,8 @@ https://cdn3.123.rr.kg/stream/live/tvbc/
 #EXTINF:-1 tvg-id="TVB经典台" tvg-name="TVB经典台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/qianxijingdiantai.png" vpn="1",TVB经典台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3548.m3u8
 #EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsendianying.png",东森电影
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=114&s=11
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsendianying.png",东森电影
 http://hk3.66678966.xyz/xh.php?id=ebc-movie
 #EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsendianying.png",东森电影
 https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
@@ -21180,6 +21216,8 @@ http://111.0.115.129:8081/live/000ztxw.m3u8
 http://341697390.r.fdccdn.net/live/tw_zhongtian_xw.m3u8
 #EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongtianxinwen.png" vpn="1",中天新闻
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3571.m3u8
+#EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongtianzonghe.png",中天综合
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=127&s=11
 #EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongtianzonghe.png" vpn="1",中天综合
 https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongtianzonghe.png",中天综合
@@ -21973,6 +22011,8 @@ http://pili-live-hdl.qhmywl.com:80/dsdtv/0916fef64c4baab95f7097d001e4c27e.m3u8
 #EXTINF:-1 tvg-id="爱尔达影视" tvg-name="爱尔达影视" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/elta.png",爱尔达影视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2043
 #EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyangpiantai.png",东森洋片台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=116&s=11
+#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyangpiantai.png",东森洋片台
 https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
 #EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyangpiantai.png",东森洋片台
 http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -22102,6 +22142,8 @@ p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
 http://pili-live-hdl.qhmywl.com:80/dsdtv/277056149034cc5fb133537bc411c2c9.m3u8
 #EXTINF:-1 tvg-id="卫视洋片台" tvg-name="卫视洋片台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/foxmovies.png",卫视洋片台
 http://pili-live-hdl.qhmywl.com:80/dsdtv/78c4edcada009192a9b1f8976b5692ab.m3u8
+#EXTINF:-1 tvg-id="八大第一台" tvg-name="八大第一台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badadiyitai.png",八大第一台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=109&s=11
 #EXTINF:-1 tvg-id="八大第一台" tvg-name="八大第一台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badadiyitai.png" vpn="1",八大第一台
 http://php.jdshipin.com:8880/smt.php?id=badafirst
 #EXTINF:-1 tvg-id="八大第一台" tvg-name="八大第一台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badadiyitai.png" vpn="1",八大第一台
@@ -22116,6 +22158,8 @@ http://96.44.160.246:9999/smt.php?id=badafirst
 http://pili-live-hdl.qhmywl.com:80/dsdtv/5e147a8d04ab43725d40e72fd7169952.m3u8
 #EXTINF:-1 tvg-id="八大第一台" tvg-name="八大第一台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badadiyitai.png" vpn="1",八大第一台
 http://www.yshmzmc.top/gtjm.php?id=live1043
+#EXTINF:-1 tvg-id="八大戏剧台" tvg-name="八大戏剧台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badaxijutai.jpg",八大戏剧台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=110&s=11
 #EXTINF:-1 tvg-id="八大戏剧台" tvg-name="八大戏剧台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badaxijutai.jpg" vpn="1",八大戏剧台
 https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
 #EXTINF:-1 tvg-id="八大戏剧台" tvg-name="八大戏剧台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badaxijutai.jpg" vpn="1",八大戏剧台
@@ -22167,6 +22211,8 @@ http://50.7.233.114:8278/afc_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="亚洲美食频道" tvg-name="亚洲美食频道" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/yazhoumeishipindao.png" vpn="1",亚洲美食频道
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9652.m3u8
 #EXTINF:-1 tvg-id="TLC旅游生活频道" tvg-name="TLC旅游生活频道" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tlcluyoushenghuopindao.png",TLC旅游生活频道
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=8
+#EXTINF:-1 tvg-id="TLC旅游生活频道" tvg-name="TLC旅游生活频道" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tlcluyoushenghuopindao.png",TLC旅游生活频道
 http://pili-live-hdl.qhmywl.com:80/dsdtv/2389cbac5b421dd5b069a232f3d321bc.m3u8
 #EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongshijingdian.png",中视经典
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
@@ -22192,6 +22238,8 @@ http://pili-live-hdl.qhmywl.com:80/dsdtv/d2e1d697b31906f91d7e19a5f06f64ed.m3u8
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3715.m3u8
 #EXTINF:-1 tvg-id="龙华动画" tvg-name="龙华动画" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/longhuadonghua.png",龙华动画
 http://pili-live-hdl.qhmywl.com:80/dsdtv/4a3c4fbd39ddf82979cf3ecf3cd942c8.m3u8
+#EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaiyuletai.png",纬来育乐台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=4
 #EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaiyuletai.png" vpn="1",纬来育乐台
 https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
 #EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaiyuletai.png" vpn="1",纬来育乐台
@@ -22202,6 +22250,8 @@ https://live.catvod.com/live.php?id=videolandyule
 https://live.catvod.com/live.php?id=videolandyule&token=29d66f02bb445a2069a8f31cbb216cf3f2cbf9de61528e66d4c52126be7431e7%3A1761182302%3ANTIuMjM0LjQzLjE3Nw%3D%3D
 #EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaiyuletai.png" vpn="1",纬来育乐台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3717.m3u8
+#EXTINF:-1 tvg-id="纬来日本台" tvg-name="纬来日本台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilairibentai.png",纬来日本台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=4
 #EXTINF:-1 tvg-id="纬来日本台" tvg-name="纬来日本台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilairibentai.png" vpn="1",纬来日本台
 http://php.jdshipin.com:8880/smt.php?id=videolandjapan
 #EXTINF:-1 tvg-id="纬来日本台" tvg-name="纬来日本台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilairibentai.png",纬来日本台
@@ -22212,6 +22262,8 @@ http://125.227.210.55:1083/VideoInput/play.ts
 https://pull-l3-cny.douyincdn.com/live/eadfa5859ed10931288456d303225404.m3u8
 #EXTINF:-1 tvg-id="纬来日本台" tvg-name="纬来日本台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilairibentai.png" vpn="1",纬来日本台
 https://smt.goiptv.us.ci/videolandjapan/playlist.m3u8
+#EXTINF:-1 tvg-id="纬来精彩台" tvg-name="纬来精彩台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaijingcaitai.jpg",纬来精彩台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=121&s=11
 #EXTINF:-1 tvg-id="纬来精彩台" tvg-name="纬来精彩台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaijingcaitai.jpg" vpn="1",纬来精彩台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3719.m3u8
 #EXTINF:-1 tvg-id="纬来精彩台" tvg-name="纬来精彩台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaijingcaitai.jpg" vpn="1",纬来精彩台
@@ -22791,6 +22843,8 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/3798.m3u8
 #EXTINF:-1 tvg-id="番薯台" tvg-name="番薯台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fanshutai.jpg",番薯台
 http://61.216.67.119:1935/TWHG/E1/chunklist_w705811302.m3u8
 #EXTINF:-1 tvg-id="AMC电影台" tvg-name="AMC电影台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/amcdianyingtai.png",AMC电影台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=4
+#EXTINF:-1 tvg-id="AMC电影台" tvg-name="AMC电影台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/amcdianyingtai.png",AMC电影台
 http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1784259957067
 #EXTINF:-1 tvg-id="AMC电影台" tvg-name="AMC电影台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/amcdianyingtai.png",AMC电影台
 http://122.117.71.103:8559/http/61.222.53.250:8092/upload/115/AMC_TS-1111_1.m3u8
@@ -23206,6 +23260,8 @@ http://88.212.7.14/live/history_hun/index.m3u8
 http://88.212.15.50/live/test_history/playlist.m3u8
 #EXTINF:-1 tvg-id="History" tvg-name="History" group-title="🇲🇾 马来西亚" tvg-logo="https://astrocontent.s3.amazonaws.com/Images/ChannelLogo/Pos/555_300.png" vpn="1",History
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+#EXTINF:-1 tvg-id="HITS" tvg-name="HITS" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_3854.png",HITS
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=4
 #EXTINF:-1 tvg-id="HITS" tvg-name="HITS" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_3854.png",HITS
 http://50.7.38.210:8072/Hits/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="HITS" tvg-name="HITS" group-title="🇲🇾 马来西亚" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_3854.png" vpn="1",HITS
@@ -47025,6 +47081,8 @@ https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 #EXTINF:-1 tvg-id="NOW爆谷台" tvg-name="NOW爆谷台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowbaogutai.png" vpn="1",NOW爆谷台·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 #EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsendianying.png",东森电影·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=114&s=11
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsendianying.png",东森电影·影视
 http://hk3.66678966.xyz/xh.php?id=ebc-movie
 #EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsendianying.png" vpn="1",东森电影·影视
 http://120.84.96.21:808/hls/32/index.m3u8
@@ -47177,6 +47235,8 @@ http://96.44.160.246:9999/smt.php?id=eltayingju_twn
 #EXTINF:-1 tvg-id="爱尔达影视" tvg-name="爱尔达影视·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/elta.png",爱尔达影视·影视
 http://pili-live-hdl.qhmywl.com:80/dsdtv/0916fef64c4baab95f7097d001e4c27e.m3u8
 #EXTINF:-1 tvg-id="經典電影台" tvg-name="經典電影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jingdiandianyingtai.png",經典電影台·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=4
+#EXTINF:-1 tvg-id="經典電影台" tvg-name="經典電影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jingdiandianyingtai.png",經典電影台·影视
 http://113.25.252.226:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="經典電影台" tvg-name="經典電影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jingdiandianyingtai.png",經典電影台·影视
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live021
@@ -47184,6 +47244,8 @@ https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live021
 http://lysj.aylzline.top:8899/rtp/225.1.2.167:11020
 #EXTINF:-1 tvg-id="經典電影台" tvg-name="經典電影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jingdiandianyingtai.png",經典電影台·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9759.m3u8
+#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png",纬来电影台·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
 #EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png",纬来电影台·影视
 http://hk3.66678966.xyz/xh.php?id=videoland-movie
 #EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png" vpn="1",纬来电影台·影视
@@ -47334,6 +47396,8 @@ http://php.jdshipin.com:8880/smt.php?id=sanlixiju_twn
 http://96.44.160.246:9999/smt.php?id=sanlixiju_twn
 #EXTINF:-1 tvg-id="三立戏剧台" tvg-name="三立戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/sanlixijutai.jpg" vpn="1",三立戏剧台·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9775.m3u8
+#EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenxiju.png",东森戏剧·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=117&s=11
 #EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenxiju.png" vpn="1",东森戏剧·影视
 https://cdn6.163189.xyz/163189/dsxj
 #EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenxiju.png" vpn="1",东森戏剧·影视
@@ -47356,6 +47420,8 @@ http://167.88.62.43:64008/0.t
 http://www.336699.live:1935/blockfour/4gtv-4gtv080.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/zhongshijingdian.png" vpn="1",中视经典·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9777.m3u8
+#EXTINF:-1 tvg-id="八大戏剧台" tvg-name="八大戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badaxijutai.jpg",八大戏剧台·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=110&s=11
 #EXTINF:-1 tvg-id="八大戏剧台" tvg-name="八大戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badaxijutai.jpg" vpn="1",八大戏剧台·影视
 https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
 #EXTINF:-1 tvg-id="八大戏剧台" tvg-name="八大戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/badaxijutai.jpg" vpn="1",八大戏剧台·影视
@@ -47406,6 +47472,8 @@ http://r.jdshipin.com/jUx8K
 http://62.210.89.250:24696/?id=eb592293f9b52038
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mingzhutai.png",明珠台·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9782.m3u8
+#EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaixijutai.png",纬来戏剧台·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=4
 #EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaixijutai.png",纬来戏剧台·影视
 https://cdn.qd.je/163189/wlxj
 #EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaixijutai.png",纬来戏剧台·影视
@@ -47704,6 +47772,8 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/9821.m3u8
 http://62.210.89.250:24696/?id=59c72c03089f983e
 #EXTINF:-1 tvg-id="TVB戏曲台" tvg-name="TVB戏曲台·影视" group-title="🎬 电影电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/戏曲.png" vpn="1",TVB戏曲台·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9822.m3u8
+#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyangpiantai.png",东森洋片台·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=116&s=11
 #EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyangpiantai.png" vpn="1",东森洋片台·影视
 http://120.84.96.28:808/hls/33/index.m3u8
 #EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/dongsenyangpiantai.png" vpn="1",东森洋片台·影视
@@ -47736,6 +47806,8 @@ https://z88.ubtvfans.com/live/rx1/37/e99b9288d24de4ba3379acd8560e55f4/index.m3u8
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9825.m3u8
 #EXTINF:-1 tvg-id="卫视HD电影" tvg-name="卫视HD电影·影视" group-title="🎬 电影电视剧" vpn="1",卫视HD电影·影视
 p3p://focus169.org:35351/6425253c0007ee60ea72f6307ae25fdd
+#EXTINF:-1 tvg-id="Thrill惊栗电影台" tvg-name="Thrill惊栗电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/thrill.png",Thrill惊栗电影台·影视
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=1
 #EXTINF:-1 tvg-id="Thrill惊栗电影台" tvg-name="Thrill惊栗电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/thrill.png",Thrill惊栗电影台·影视
 http://hk3.66678966.xyz/xh.php?id=thrill
 #EXTINF:-1 tvg-id="Thrill惊栗电影台" tvg-name="Thrill惊栗电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/thrill.png" vpn="1",Thrill惊栗电影台·影视
@@ -49353,6 +49425,8 @@ http://hk3.66678966.xyz/xh.php?id=tvb-kids
 #EXTINF:-1 tvg-id="hsj-10658" tvg-name="TVB 儿童台" group-title="香港" vpn="1",TVB 儿童台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/10658.m3u8
 #EXTINF:-1 tvg-name="KIX动作电影" group-title="香港",KIX动作电影
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=4
+#EXTINF:-1 tvg-name="KIX动作电影" group-title="香港",KIX动作电影
 https://ktpremium.world/live/80996723/20332/910940.m3u8
 #EXTINF:-1 tvg-name="KIX动作电影" group-title="香港",KIX动作电影
 http://hk3.66678966.xyz:8107/?id=hsj_001862
@@ -49389,6 +49463,8 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/10676.m3u8
 #EXTINF:-1 tvg-id="hsj-10677" tvg-name="Ginx TV电竞频道" group-title="台湾" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/GINXesport.png" vpn="1",Ginx TV电竞频道
 https://tvbox.catvod.com/hsj1/live/hsj7e85ee8c13e0.flv?exp=1798182291&sig=2ed001e0ebc5a5950db92beb39435e8c1d4fe3e449a2b866240c052786458201
 #EXTINF:-1 tvg-id="hsj-10680" tvg-name="HGTV" group-title="台湾" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HGTV.png",HGTV
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=8
+#EXTINF:-1 tvg-id="hsj-10680" tvg-name="HGTV" group-title="台湾" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HGTV.png",HGTV
 https://ktpremium.world/live/80996723/20332/26294.m3u8
 #EXTINF:-1 tvg-id="hsj-10680" tvg-name="HGTV" group-title="台湾" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HGTV.png",HGTV
 http://50.7.38.210:8072/HGTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -49413,6 +49489,8 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/10691.m3u8
 #EXTINF:-1 tvg-id="hsj-10692" tvg-name="彭博财经台" group-title="台湾" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/彭博财经.png" vpn="1",彭博财经台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/10692.m3u8
 #EXTINF:-1 tvg-name="Thrill惊栗电影台" group-title="台湾",Thrill惊栗电影台
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=1
+#EXTINF:-1 tvg-name="Thrill惊栗电影台" group-title="台湾",Thrill惊栗电影台
 http://hk3.66678966.xyz/xh.php?id=thrill
 #EXTINF:-1 tvg-name="Thrill惊栗电影台" group-title="台湾",Thrill惊栗电影台
 https://ktpremium.world/live/80996723/20332/945566.m3u8
@@ -49420,6 +49498,8 @@ https://ktpremium.world/live/80996723/20332/945566.m3u8
 http://hk3.66678966.xyz:8107/?id=hsj_000208
 #EXTINF:-1 tvg-name="佛衛慈悲臺" group-title="台湾",佛衛慈悲臺
 https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
+#EXTINF:-1 tvg-name="電影原聲臺CMUSIC" group-title="台湾",電影原聲臺CMUSIC
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=1
 #EXTINF:-1 tvg-name="電影原聲臺CMUSIC" group-title="台湾",電影原聲臺CMUSIC
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="電影原聲臺CMUSIC" group-title="台湾",電影原聲臺CMUSIC
