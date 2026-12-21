@@ -24445,6 +24445,7 @@ Astro iQiyi,http://50.7.233.114:8278/Qiyi/playlist.m3u8
 Astro iQiyi,https://lunerelay1.sylvester.heiyu.space/s/iqiyi/playlist.m3u8
 🎬 电影电视剧,#genre#
 AMC电影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=4
+AMC电影台·影视,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1784259957067
 AMC电影台·影视,http://122.117.71.103:8559/http/61.222.53.250:8092/upload/115/AMC_TS-1111_1.m3u8
 AMC电影台·影视,https://tv.iill.top/litv/4gtv-4gtv017
 AMC电影台·影视,https://cdn.qd.je/163189/amc
@@ -24457,9 +24458,12 @@ Catchplay电影台·影视,http://96.44.160.246:9999/smt.php?id=catchplay_twn
 Catchplay电影台·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2936
 Catchplay电影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9732.m3u8
 ELTA影剧·影视,http://hk3.66678966.xyz/xh.php?id=elta-drama
+ELTA影剧·影视,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
+ELTA影剧·影视,http://hk3.66678966.xyz:8107/?id=hsj_001398
 My Cinema Europe HD 我的歐洲電影·影视,https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 My Cinema Europe HD 我的歐洲電影·影视,https://www.caonizuzong.cc.cd/4gtv?id=litv-ftv10
 NOW星影粤·影视,http://hk3.66678966.xyz/xh.php?id=now-superstars-y
+NOW星影粤·影视,https://caonima.898757.xyz/l/Bj6nLC2E6PpfaWPB6aEvDNShIokqmpYGydya6VqlVPd10Bmrn3kvCY4NKtAbILG5/play
 NOW星影粤·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=2
 NOW星影粤·影视,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW星影粤·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9735.m3u8
@@ -24469,15 +24473,16 @@ NOW爆谷台·影视,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 东森电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=114&s=11
 东森电影·影视,http://hk3.66678966.xyz/xh.php?id=ebc-movie
-东森电影·影视,http://120.84.96.21:808/hls/32/index.m3u8
+东森电影·影视,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 东森电影·影视,http://162.19.247.76:22222/live/dsdyt/index.m3u8
 东森电影·影视,https://stream1.freetv.fun/8b9338c8431ac5c96988336ac78dc95497517655dff3a315ff079c6506588178.m3u8
 东森电影·影视,https://hls-gateway.vpstv.net/streams/476995.m3u8
 东森电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9737.m3u8
 中国电影·影视,http://hk3.66678966.xyz/xh.php?id=china-movie
+中国电影·影视,http://4837.66678966.xyz:27211/play/6a27b9babcd12719750308fd
+中国电影·影视,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
 中国电影·影视,http://lcx-olt.8866.org:8181/tsfile/live/1074_1.m3u8
 中国电影·影视,http://8.218.49.207/9999/翡翠.php?id=31
-中国电影·影视,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
 中国电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9738.m3u8
 凤凰电影·影视,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰电影·影视,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
@@ -24486,9 +24491,9 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 凤凰电影·影视,http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9739.m3u8
 卫视电影台·影视,https://smt.goiptv.us.ci/weishimovie_twn/playlist.m3u8
-壹电视电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=107&s=11
 壹电视电影·影视,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
 壹电视电影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/eb53b692ccbe8c836bc20be6734a9555.m3u8
+壹电视电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=107&s=11
 壹电视电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9741.m3u8
 天映新加坡·影视,https://cdn3.indevs.in/stream/live/typd/
 天映新加坡·影视,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
@@ -24520,6 +24525,8 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 天映頻道「马来西亚」·影视,https://cdn.qd.je/163189/typd2
 天映頻道「马来西亚」·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9748.m3u8
 天映频道·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
+天映频道·影视,https://ktpremium.world/live/80996723/20332/25981.m3u8
+天映频道·影视,http://2.1ll.l.cd:80/gat.php?id=cccm-movie
 天映频道·影视,https://cdn3.indevs.in/stream/live/typd/
 天映频道·影视,http://php.jdshipin.com:8880/smt.php?id=Celestial
 天映频道·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/636710.m3u8
@@ -24552,6 +24559,7 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 經典電影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9759.m3u8
 纬来电影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
 纬来电影台·影视,http://hk3.66678966.xyz/xh.php?id=videoland-movie
+纬来电影台·影视,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
 纬来电影台·影视,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 纬来电影台·影视,https://hls-gateway.vpstv.net/streams/477063.m3u8
 纬来电影台·影视,https://live.catvod.com/live.php?id=videolandmovie&token=a76bdc035b650a1c05ec1f7fb9f26ae2f5af7dd30a77937811b00e06d85b6954%3A1760491003%3ANTIuMTUwLjI5Ljk4
@@ -24594,8 +24602,8 @@ EYE TV戏剧台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/69a400e45b6fbd6
 EYE TV戏剧台·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2101
 TVB 星河粤·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=2
 TVB 星河粤·影视,https://cdn6.cc.cd/163189/tvbxh
-TVB 星河粤·影视,https://cdn.qd.je/163189/tvbxh
 TVB 星河粤·影视,https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
+TVB 星河粤·影视,https://cdn.qd.je/163189/tvbxh
 TVB 星河粤·影视,http://php.jdshipin.com:8880/smt.php?id=Xinhe
 TVB 星河粤·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9770.m3u8
 TVB剧集台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9771.m3u8
@@ -24606,10 +24614,13 @@ TVB剧集台·影视,https://cc.123.rr.kg/163189/tvbd
 TVB剧集台·影视,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
 TVB星河台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
 TVB星河台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-xinghe-y
+TVB星河台·影视,https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 TVB星河台·影视,https://cdn6.cc.cd/163189/tvbxh
 TVB星河台·影视,https://cdn.qd.je/163189/tvbxh
 TVB星河台·影视,http://120.198.84.146:9901/tsfile/live/1019_1.m3u8
 TVB经典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
+TVB经典台·影视,https://ktpremium.world/live/80996723/20332/25979.m3u8
+TVB经典台·影视,http://2.1ll.l.cd:80/gat.php?id=tvb-classic
 TVB经典台·影视,https://cdn3.indevs.in/stream/live/tvbc/
 TVB经典台·影视,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbc
 TVB经典台·影视,https://cdn3.123.rr.kg/stream/live/tvbc/
@@ -24625,13 +24636,16 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 三立戏剧台·影视,http://96.44.160.246:9999/smt.php?id=sanlixiju_twn
 三立戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9775.m3u8
 东森戏剧·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=117&s=11
-东森戏剧·影视,https://cdn6.163189.xyz/163189/dsxj
 东森戏剧·影视,http://php.jdshipin.com:8880/smt.php?id=ettvdrama
+东森戏剧·影视,http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+东森戏剧·影视,https://cdn6.163189.xyz/163189/dsxj
 东森戏剧·影视,https://cdn.qd.je/163189/dsxj
 东森戏剧·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=546
 东森戏剧·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/17cdea424a288175c834060c58b3bb4e.m3u8
 东森戏剧·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9776.m3u8
 中视经典·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
+中视经典·影视,http://50.7.38.210:8072/zhongshi_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+中视经典·影视,https://ktpremium.world/live/80996723/20332/726090.m3u8
 中视经典·影视,http://167.88.62.43:64008/0.ts
 中视经典·影视,http://167.88.62.43:64008/0.t
 中视经典·影视,http://www.336699.live:1935/blockfour/4gtv-4gtv080.stream/playlist.m3u8
@@ -24648,27 +24662,32 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 公视戏剧·影视,https://tv.iill.top/litv/4gtv-4gtv042
 公视戏剧·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9779.m3u8
 千禧經典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
+千禧經典台·影视,https://ktpremium.world/live/80996723/20332/945569.m3u8
 千禧經典台·影视,http://php.jdshipin.com:8880/smt.php?id=Tvbclassic
 千禧經典台·影视,http://php.jdshipin.com/smt.php?id=Tvbclassic
 千禧經典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9780.m3u8
 无线星河·影视,http://hk3.66678966.xyz/xh.php?id=tvb-xinghe-y
-无线星河·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9781.m3u8
+无线星河·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/6508.m3u8
 无线星河·影视,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
+无线星河·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9781.m3u8
 无线星河·影视,http://r.jdshipin.com/sXuuD
 无线星河·影视,http://r.jdshipin.com/Voac4
 明珠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-pear
+明珠台·影视,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8
+明珠台·影视,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台·影视,https://cdn3.indevs.in/stream/tvb/mzt/
 明珠台·影视,http://r.jdshipin.com/jUx8K
 明珠台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9782.m3u8
 纬来戏剧台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=4
+纬来戏剧台·影视,http://php.jdshipin.com/TVOD/iptv.php?id=wlxj
 纬来戏剧台·影视,https://cdn.qd.je/163189/wlxj
 纬来戏剧台·影视,https://cdn6.163189.xyz/163189/wlxj
-纬来戏剧台·影视,http://php.jdshipin.com/TVOD/iptv.php?id=wlxj
 纬来戏剧台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/82605f105052ccaef7bb5d55ebc1341d.m3u8
 纬来戏剧台·影视,http://www.zzrs888.top/tw5.php?id=?來戲劇
 纬来戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9783.m3u8
 翡翠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-fc
 翡翠台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=1
+翡翠台·影视,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/6.m3u8
 翡翠台·影视,http://php.jdshipin.com/TVOD/iptv.php?id=fct2
 翡翠台·影视,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
@@ -24689,12 +24708,14 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 靖洋戲劇台·影视,http://www.336699.live:1935/blockfour/4gtv-4gtv045.stream/playlist.m3u8
 靖洋戲劇台·影视,http://litv.zapi.us.kg/?id=4gtv-4gtv045
 黄金华剧台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-chinese-drama
+黄金华剧台·影视,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
 黄金华剧台·影视,https://php.946985.filegear-sg.me/mytv265.php?id=TVO
 黄金华剧台·影视,https://cdn.qd.je/163189/hjhjt
 黄金华剧台·影视,https://10.fast.hidns.vip/163189/hjhjt/
-黄金华剧台·影视,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
 黄金华剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9789.m3u8
 龙华戏剧·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=3
+龙华戏剧·影视,http://50.7.38.210:8072/lunghuaxiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+龙华戏剧·影视,https://8.fast.hidns.vip/163189/lhxj
 龙华戏剧·影视,http://free.xiptv.x10.bz/4gtv.php?id=litv-longturn18
 龙华戏剧·影视,http://cdn5.163189.xyz/163189/lhxj
 龙华戏剧·影视,https://cdn.qd.je/163189/lhxj
@@ -24705,9 +24726,9 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 龙华经典·影视,https://cdn.qd.je/163189.php?id=lhjd
 龙祥时代·影视,http://hk3.66678966.xyz/xh.php?id=lstime
 龙祥时代·影视,http://50.7.38.210:8072/cb7a1fec69/playlist.m3u8
+龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,http://www.stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
-龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9792.m3u8
 CINEMAX(TW)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 CINEMAX(TW)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -24735,6 +24756,7 @@ Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/index.m3u8
 Cinemax经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9796.m3u8
 HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
+HBO·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9797.m3u8
@@ -24748,18 +24770,21 @@ Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=40
 Cinemax·影视,http://211.23.95.147:18881/live/71_h265.ts
 HBO Family·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=15
 HBO Family·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
+HBO Family·影视,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Family·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO Family·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
 HBO Family·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 HBO Family·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
 HBO HD·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO HD·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO HD·影视,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO HD·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO HD·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO HD·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/77.m3u8
 HBO Hits·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=15
 HBO Hits·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
+HBO Hits·影视,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Hits·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
 HBO Hits·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO Hits·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
@@ -24767,6 +24792,7 @@ HBO Hits·影视,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/i
 HBO Hits·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/120.m3u8
 HBO Signature·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=15
 HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO Signature·影视,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Signature·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature·影视,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
@@ -24800,7 +24826,8 @@ TVB粤语片台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9818.m3
 TVB戏曲台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9821.m3u8
 TVB戏曲台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9822.m3u8
 东森洋片台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=116&s=11
-东森洋片台·影视,http://120.84.96.28:808/hls/33/index.m3u8
+东森洋片台·影视,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+东森洋片台·影视,http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 东森洋片台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/24b15906d2250c062c0f0b5339e166b2.m3u8
 东森洋片台·影视,http://live4play.uk/livehttpplay?channel_id=20080
 东森洋片台·影视,http://107.151.203.111:2209/135/hk.php?id=dsypt
@@ -24818,6 +24845,7 @@ TVB戏曲台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9822.m3u8
 卫视HD电影·影视,https://smt.goiptv.us.ci/weishimovie_twn/playlist.m3u8
 Thrill惊栗电影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=1
 Thrill惊栗电影台·影视,http://hk3.66678966.xyz/xh.php?id=thrill
+Thrill惊栗电影台·影视,https://ktpremium.world/live/80996723/20332/945566.m3u8
 Axn HD·影视,http://185.227.34.179:8080/axn-black/index.m3u8
 Axn HD·影视,http://92.114.85.87:8015/play/a00f/index.m3u8
 Axn HD·影视,http://88.212.15.50/live/test_axn/playlist.m3u8
@@ -24836,6 +24864,7 @@ CHC电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9836.m3u8
 MOVIE MOVIE·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9837.m3u8
 MOVIE MOVIE·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9838.m3u8
 TVB煲剧台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=1
+TVB煲剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9842.m3u8
 TVB煲剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9843.m3u8
 TVB剧场台·影视,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
 TVB剧场台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9846.m3u8
@@ -24857,15 +24886,19 @@ TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9854.m3u8
 龍華洋片台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/b7829653660ec5e84c70e7f3a01e1e6c.m3u8
 數位電影台·影视,http://4gtv.cnlive.club/channel/n79da43c0/index.m3u8?q=1784259957067
 數位電影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9860.m3u8
+壹电影·影视,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
+壹电影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/eb53b692ccbe8c836bc20be6734a9555.m3u8
 壹电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=107&s=11
 壹电影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9862.m3u8
 amc最愛電影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=4
+amc最愛電影·影视,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1784259957067
+amc最愛電影·影视,http://122.117.71.103:8559/http/61.222.53.250:8092/upload/115/AMC_TS-1111_1.m3u8
 amc最愛電影·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9864.m3u8
 TVB奖门人·影视,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
 TVB奖门人·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9866.m3u8
-天映电影·影视,http://120.84.96.108:808/hls/85/index.m3u8
-天映电影·影视,http://120.84.96.120:808/hls/85/index.m3u8
-天映电影·影视,http://120.84.96.133:808/hls/85/index.m3u8
+天映电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
+天映电影·影视,https://ktpremium.world/live/80996723/20332/25981.m3u8
+天映电影·影视,http://2.1ll.l.cd:80/gat.php?id=cccm-movie
 天映电影·影视,https://cdn.qd.je/163189/typd
 CHC动作电影·影视,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC动作电影·影视,http://198.204.228.26/live/chcdz.m3u8
@@ -24901,6 +24934,8 @@ TVBS精采台·影视,http://23.26.239.95:3599/xsj.php?id=tvbs-jc
 TVBS精采台·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/15379cc75ee0fb41ab2fb3a11f3d909f.m3u8
 TVBS精采台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9878.m3u8
 KIX动作电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=4
+KIX动作电影·影视,https://ktpremium.world/live/80996723/20332/910940.m3u8
+KIX动作电影·影视,http://hk3.66678966.xyz:8107/?id=hsj_001862
 EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 EYE戏剧台·影视,https://smt.goiptv.us.ci/eyetvxiju_twn/playlist.m3u8
 EYE戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9882.m3u8
