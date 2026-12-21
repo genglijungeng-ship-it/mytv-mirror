@@ -11549,17 +11549,11 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/1224.m3u8
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/lotustv-live.m3u8
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=2
-#EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
-https://h5cdn3.kylintv.tv/live/lotustv_iphone.m3u8
-#EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 https://tv.iill.top/mo/lhws
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 https://cntv.sbs/tv/lhws.php
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
 http://nettvpro.live/hls/lotustv.php
-#EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenlianhua.png",澳门莲花卫视
-https://media-sync.onpod.ai/relay-003cba0577ef/s/1225.m3u8
 #EXTINF:-1 tvg-id="爱奇艺" tvg-name="爱奇艺" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aiqiyi.png",爱奇艺
 http://cdn5.163189.xyz/163189/iqiyi
 #EXTINF:-1 tvg-id="爱奇艺" tvg-name="爱奇艺" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aiqiyi.png",爱奇艺
