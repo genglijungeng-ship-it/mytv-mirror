@@ -492,6 +492,7 @@ HCCTV1港澳版,http://php.jdshipin.com:8880/TVOD/iptv.php?id=cctv1
 HCCTV1港澳版,http://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 HCCTV1港澳版,https://cc.123.rr.kg/163189/cctv1
 HCCTV1港澳版,https://cdn.qd.je/163189/cctv1
+经典香港电影,http://go.bkpcp.top/mg/xgdy/625703337
 经典香港电影,http://101.200.33.140:8003/mg/xgdy/625703337
 经典香港电影,http://113.98.11.46:3000/mg/xgdy/625703337
 经典香港电影,http://mg.cttv.vip/625703337
@@ -18965,6 +18966,12 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 环球旅游,http://113.98.11.46:3000/958475356
 环球旅游,http://47.104.178.59:3566/958475356
 黑龙江,#genre#
+黑龙江卫视·黑龙江,http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视·黑龙江,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+黑龙江卫视·黑龙江,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+黑龙江卫视·黑龙江,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+黑龙江卫视·黑龙江,http://go.kdsvip.top/ysp/hljws
+黑龙江卫视·黑龙江,http://206.187.210.30/sf/yt.php?l=0&type=play&id=hljws
 超级电视剧,http://gslbserv.itv.cmvideo.cn:80/1000000004000024993/1.m3u8?channel-id=ystenlive&Contentid=1000000004000024993&livemode=1&stbId=toShengfen&mode=1
 超级电视剧,http://gslbserv.itv.cmvideo.cn:80/1000000006000268003/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268003&livemode=1&stbId=toShengfen&mode=1
 超级电视剧,http://gslbserv.itv.cmvideo.cn:80/2000000003000000032/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000032&livemode=1&stbId=toShengfen&mode=1
@@ -24644,6 +24651,7 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 纬来电影台·影视,https://live.catvod.com/live.php?id=videolandmovie&token=a76bdc035b650a1c05ec1f7fb9f26ae2f5af7dd30a77937811b00e06d85b6954%3A1760491003%3ANTIuMTUwLjI5Ljk4
 纬来电影台·影视,https://live.catvod.com/catvod_com.php?id=videolandmovie
 纬来电影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9760.m3u8
+经典香港电影·影视,http://go.bkpcp.top/mg/xgdy/625703337
 经典香港电影·影视,http://101.200.33.140:8003/mg/xgdy/625703337
 经典香港电影·影视,http://113.98.11.46:3000/mg/xgdy/625703337
 经典香港电影·影视,http://mg.cttv.vip/625703337

@@ -11650,6 +11650,18 @@ http://8.137.121.66:20241/958475356
 http://113.98.11.46:3000/958475356
 #EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" group-title="✪北方广电" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/huanqiulvyou.png",环球旅游
 http://47.104.178.59:3566/958475356
+#EXTINF:-1 tvg-id="黑龙江卫视·黑龙江" tvg-name="黑龙江卫视·黑龙江" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视·黑龙江
+http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="黑龙江卫视·黑龙江" tvg-name="黑龙江卫视·黑龙江" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视·黑龙江
+http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视·黑龙江" tvg-name="黑龙江卫视·黑龙江" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视·黑龙江
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视·黑龙江" tvg-name="黑龙江卫视·黑龙江" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视·黑龙江
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视·黑龙江" tvg-name="黑龙江卫视·黑龙江" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视·黑龙江
+http://go.kdsvip.top/ysp/hljws
+#EXTINF:-1 tvg-id="黑龙江卫视·黑龙江" tvg-name="黑龙江卫视·黑龙江" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/heilongjiangweishi.png",黑龙江卫视·黑龙江
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=hljws
 #EXTINF:-1 tvg-id="超级电视剧" tvg-name="超级电视剧" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/newtvchaojidianshiju.png",超级电视剧
 http://gslbserv.itv.cmvideo.cn:80/1000000004000024993/1.m3u8?channel-id=ystenlive&Contentid=1000000004000024993&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 tvg-id="超级电视剧" tvg-name="超级电视剧" group-title="黑龙江" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/newtvchaojidianshiju.png",超级电视剧
@@ -13192,6 +13204,8 @@ http://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 https://cc.123.rr.kg/163189/cctv1
 #EXTINF:-1 tvg-id="HCCTV1港澳版" tvg-name="HCCTV1港澳版" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_281.png",HCCTV1港澳版
 https://cdn.qd.je/163189/cctv1
+#EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影
+http://go.bkpcp.top/mg/xgdy/625703337
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影
 http://101.200.33.140:8003/mg/xgdy/625703337
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影
@@ -47490,6 +47504,8 @@ https://live.catvod.com/live.php?id=videolandmovie&token=a76bdc035b650a1c05ec1f7
 https://live.catvod.com/catvod_com.php?id=videolandmovie
 #EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaidianyingtai.png" vpn="1",纬来电影台·影视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/9760.m3u8
+#EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影·影视
+http://go.bkpcp.top/mg/xgdy/625703337
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影·影视
 http://101.200.33.140:8003/mg/xgdy/625703337
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影·影视
