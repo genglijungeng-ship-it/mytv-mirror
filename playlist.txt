@@ -57,7 +57,7 @@ TVB星河台,http://live1.aesq.top:96/xhch/gat.php?id=tvb-xinghe-y
 无线新闻,http://live1.aesq.top:96/xhch/gat.php?id=tvb-news
 凤凰电影,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 香港卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hkstv-live.m3u8
-星空卫视,http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
+星空卫视,http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
 星空音乐,http://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
 RTHK33,https://cdn6.cc.cd/163189/cctv1
 澳门Mac,https://cdn6.cc.cd/163189/as

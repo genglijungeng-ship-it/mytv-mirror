@@ -449,12 +449,11 @@ TVB星河台,http://120.198.84.146:9901/tsfile/live/1019_1.m3u8
 香港卫视,https://stream1.freetv.fun/xiang-gang-wei-shi-7.m3u8
 香港卫视,https://stream1.freetv.fun/79e4d77e2f29a2ca7f7cabbbe2ee02d32a4f2f7fb91ae94d0fb9573c9f94b4ab.ctv
 香港卫视,https://media-sync.onpod.ai/relay-003cba0577ef/s/1639.m3u8
-星空卫视,http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
-星空卫视,http://183.94.40.49:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
+星空卫视,http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
 星空卫视,http://60.208.16.27:1505/gudou.php?id=364&id=xingkong_1500
+星空卫视,http://182.143.114.170:40000/rtp/239.94.2.54:5140
+星空卫视,http://218.202.220.2:5000/nn_live.ts?id=STARTV
 星空卫视,http://182.245.29.132:8086/291/291.m3u8
-星空卫视,http://218.202.220.2:5000/nn_live.ts?id=STARTV#rtmp://58.200.131.2:1935/livetv/startv#rtmp://ivi.bupt.edu.cn:1935/livetv/startv
-星空卫视,https://media-sync.onpod.ai/relay-003cba0577ef/s/1640.m3u8
 星空音乐,http://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
 星空音乐,http://iot-mqqt.111yao.cn:8080/live/diyp_starmusic.m3u8
 星空音乐,https://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
