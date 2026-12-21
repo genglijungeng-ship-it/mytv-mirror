@@ -23532,11 +23532,11 @@ http://61.244.22.5/ch3/_definst_/ch3.live/playlist.m3u8
 http://live.ergt4rt.wang/gangaotai.php?id=23
 #EXTINF:-1 tvg-id="澳门卫视" tvg-name="澳门卫视" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aomenweishi.png" vpn="1",澳门卫视
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3758.m3u8
-#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="香港" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Aoya.png",澳视澳门
+#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aoshiaomen.png",澳视澳门
 http://218.13.139.26:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="香港" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Aoya.png",澳视澳门
+#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aoshiaomen.png",澳视澳门
 https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8
-#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="香港" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Aoya.png",澳视澳门
+#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/aoshiaomen.png",澳视澳门
 http://120.198.86.186:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="香港有线电视603" tvg-name="香港有线电视603" group-title="香港" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/icable6.png" vpn="1",香港有线电视603
 https://iptv807.com/?act=play&token=b722a3ce2c3a390f606ad59f93732609&tid=gt&id=12
