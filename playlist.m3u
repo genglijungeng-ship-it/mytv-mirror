@@ -13671,23 +13671,13 @@ http://39.134.65.149/PLTV/88888888/224/3221225734/1.m3u8
 #EXTINF:-1 tvg-id="大庆公共" tvg-name="大庆公共" group-title="黑龙江" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%A4%A7%E5%BA%86%E5%85%AC%E5%85%B1.png",大庆公共
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226525/index.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
-https://cdn6.cc.cd/163189/wxxw
+http://50.7.38.210:8072/inews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
 https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbnews-tvbanywhereus/playlist.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
-http://50.7.38.210:8072/inews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
 http://hk3.66678966.xyz:8107/?id=hsj_001367
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
-http://120.234.44.98:18180/TV00000000000000000034@HHZT
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
-https://cdn.qd.je/163189/wxxw
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
-https://cdn.qd.je/163189.php?id=wxxw
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/wuxianxinwen.png",无线新闻
 https://media-sync.onpod.ai/relay-003cba0577ef/s/1632.m3u8
 #EXTINF:-1 tvg-id="NBA1" tvg-name="NBA1" group-title="体育频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nba1.gif" vpn="1",NBA1
@@ -50136,16 +50126,14 @@ https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/chunklist_w492853137.
 https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 #EXTINF:-1 tvg-id="TVBS DRAMA" tvg-name="TVBS DRAMA" group-title="台湾" vpn="1",TVBS DRAMA
 http://2k.tstvs.com/live/047306b75f/b5a06cc482d6/500948.ts
+#EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png",TVB无线新闻
+http://50.7.38.210:8072/inews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" vpn="1",TVB无线新闻
 https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" vpn="1",TVB无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 #EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" vpn="1",TVB无线新闻
 http://r.jdshipin.com/CkuBd
-#EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" vpn="1",TVB无线新闻
-https://cdn.qd.je/163189.php?id=wxxw
-#EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" vpn="1",TVB无线新闻
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 #EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" group-title="香港" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" vpn="1",TVB无线新闻
 https://media-sync.onpod.ai/relay-003cba0577ef/s/10516.m3u8
 #EXTINF:-1 tvg-id="TVK2" tvg-name="TVK2" group-title="🌍 海外频道" tvg-logo="https://i.imgur.com/L36ptO2.png" vpn="1",TVK2
