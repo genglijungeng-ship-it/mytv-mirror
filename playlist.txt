@@ -104,7 +104,7 @@ Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 BSTV,https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 Celestial Movies,https://ktpremium.world/live/80996723/20332/73655.m3u8
 Mei Ah,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-NOW爆谷台,http://hk3.66678966.xyz/xh.php?id=now-baogu-y
+NOW爆谷台,http://2.1ll.l.cd:80/gat.php?id=now-baogu-y
 RTHK34,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
 RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 TVB Entertainment,http://50.7.234.10:8278/Tvbentertainment/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=6d92ec7578c4534e9f2155217cebbdd6
@@ -192,7 +192,7 @@ wedotv Movies,https://ktpremium.world/live/80996723/20332/947918.m3u8
 年代新闻,http://hk3.66678966.xyz/xh.php?id=era-news
 民視,https://ktpremium.world/live/80996723/20332/515015.m3u8
 民視新聞台,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
-纬来电影台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
+纬来电影台,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
 纬来综合台,https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
 美亚电影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
 華視,http://220.135.64.124:5050/of-4gtv-4gtv041/index.m3u8?proxy=true
@@ -220,7 +220,7 @@ AXN Asia Taiwan (1080p),http://php.jdshipin.com:8880/smt.php?id=axn_twn
 Animax Asia Taiwan,https://stream1.freetv.fun/animax-1.m3u8
 Discovery Asia Taiwan (1080p),http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
 三立台湾台,https://ktpremium.world/live/80996723/20332/1003298.m3u8
-东森戏剧,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=117&s=11
+东森戏剧,http://2.1ll.l.cd:80/gat.php?id=ebc-drama
 东森新闻,http://hk3.66678966.xyz/xh.php?id=ebc-news
 东森综合,https://ktpremium.world/live/80996723/20332/1003297.m3u8
 东森美洲卫视,http://38.64.72.148:80/hls/modn/list/2016/chunklist0.m3u8
@@ -228,7 +228,7 @@ Discovery Asia Taiwan (1080p),http://50.7.233.114:8278/discoverytwn_twn/playlist
 东森超视,https://ktpremium.world/live/80996723/20332/877045.m3u8
 中视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=3
 八大综合,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
-公视,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
+公视,http://2.1ll.l.cd:80/gat.php?id=pts
 大爱二台,http://50.7.38.210:8072/daai2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 靖天国际台,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
@@ -245,7 +245,7 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 豬哥亮歌廳秀,https://caonima.898757.xyz/l/wPRz1CMYOKdEX0ve_ABabWlp8A8nmGELpm9Nq8TNJfW5CPEsWoP8UsNU75nnWz_o/index.m3u8
 LiveABC互動英語頻道,https://ktpremium.world/live/80996723/20332/1119093.m3u8
 達文西頻道,http://www.336699.live:1935/blockfour/4gtv-4gtv018.stream/playlist.m3u8
-公视戏剧,http://hk3.66678966.xyz:8107/?id=hsj_001490
+公视戏剧,http://2.1ll.l.cd:80/gat.php?id=pts-drama
 东森电影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=114&s=11
 中国电影,http://hk3.66678966.xyz/xh.php?id=china-movie
 壹电视电影,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
@@ -460,7 +460,7 @@ HISTORY頻道,https://tvbox.catvod.com/hsj1/live/hsj9c226e9b36ff.flv?exp=1798182
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
 Pet Club TV (1080p),https://php.946985.filegear-sg.me/mytv265.php?id=PETC
 世新綜合,http://61.58.60.230:9319/live/49.m3u8
-动物星球,http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+动物星球,http://2.1ll.l.cd:80/gat.php?id=animal-planet
 博斯运动2,http://50.7.38.210:8072/bosisport2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 博斯魅力,http://hk3.66678966.xyz:8107/?id=hsj_001501
 唯心电视,https://tvbox.catvod.com/hsj1/live/hsj0e3f53fc178c.flv?exp=1798182291&sig=865e4b49e50aa524c89ba50806a288588a5e958a2a4cac4229963b7b929abd8f
@@ -9327,7 +9327,7 @@ NOW爆谷台·影视,http://hk3.66678966.xyz/xh.php?id=now-baogu-y
 民视影剧·影视,http://hk3.66678966.xyz/xh.php?id=ftv-drama
 爱尔达影视·影视,http://php.jdshipin.com:8880/smt.php?id=eltayingju_twn
 經典電影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=4
-纬来电影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
+纬来电影台·影视,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
 经典香港电影·影视,http://101.200.33.140:8003/mg/xgdy/625703337
 美亚电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
 美亚电视C+·影视,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
@@ -9342,10 +9342,10 @@ TVB星河台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&uk
 TVB经典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
 三立戏剧·影视,http://50.7.38.210:8072/sanlixiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 三立戏剧台·影视,http://50.7.38.210:8072/sanlixiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-东森戏剧·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=117&s=11
+东森戏剧·影视,http://2.1ll.l.cd:80/gat.php?id=ebc-drama
 中视经典·影视,http://hk3.66678966.xyz/xh.php?id=ctv-classic
 八大戏剧台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=110&s=11
-公视戏剧·影视,https://cdn.qd.je/163189/gsxj
+公视戏剧·影视,http://2.1ll.l.cd:80/gat.php?id=pts-drama
 千禧經典台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-classic
 无线星河·影视,http://hk3.66678966.xyz/xh.php?id=tvb-xinghe-y
 明珠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-pear
