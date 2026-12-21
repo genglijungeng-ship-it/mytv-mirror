@@ -1595,6 +1595,7 @@ HBO,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
+Cinemax,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
@@ -24564,12 +24565,14 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9792.m3u8
+CINEMAX(TW)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 CINEMAX(TW)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX(TW)·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX(TW)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 CINEMAX(TW)·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 CINEMAX(TW)·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9793.m3u8
 CINEMAX(TW)·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
+Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax Asia Taiwan (1080p)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
@@ -24591,6 +24594,7 @@ HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9797.m3u8
+Cinemax·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
@@ -24791,6 +24795,7 @@ HBO家庭·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://125.227.132.249:8080/hls/hbo_family/index.m3u8
 HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+CINEMAX台湾·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 CINEMAX台湾·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX台湾·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
