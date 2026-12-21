@@ -2461,8 +2461,8 @@ CCTV17,http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&a
 辽宁卫视4K,http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
 天津卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.97:8000
 江西卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.101:8000
-重庆卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.104:8000
-贵州卫视4K,http://duanht.top:4000/rtp/239.49.1.106:8000
+重庆卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.103:8000
+贵州卫视4K,http://duanht.top:4000/rtp/239.49.1.105:8000
 轮播,#genre#
 三国演义,https://huyazhibo.de5.net/?id=11602081
 刘德华,http://cfss.cc/cdn/huya/11342424.flv

@@ -3489,6 +3489,10 @@ http://duanht.top:4000/rtp/239.49.1.102:8000
 #EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226392/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
+http://njbobo.mycloudnas.com:4022/rtp/239.49.1.103:8000
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
+http://duanht.top:4000/rtp/239.49.1.103:8000
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
 http://njbobo.mycloudnas.com:4022/rtp/239.49.1.104:8000
 #EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
 http://duanht.top:4000/rtp/239.49.1.104:8000
@@ -3496,10 +3500,10 @@ http://duanht.top:4000/rtp/239.49.1.104:8000
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226369/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227671/index.m3u8
-#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
-http://112.86.202.37:8112/JSBC_iptv/C10000480@JSBC
-#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
-http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000014/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
+http://duanht.top:4000/rtp/239.49.1.105:8000
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
+http://njbobo.mycloudnas.com:4022/rtp/239.49.1.105:8000
 #EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
 http://duanht.top:4000/rtp/239.49.1.106:8000
 #EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
@@ -3508,10 +3512,6 @@ http://njbobo.mycloudnas.com:4022/rtp/239.49.1.106:8000
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226389/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227674/index.m3u8
-#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
-http://112.86.202.37:8112/JSBC_iptv/C10000484@JSBC
-#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/guizhouweishi.png",贵州卫视4K
-http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000012/index.m3u8
 #EXTINF:-1 tvg-id="三国演义" tvg-name="三国演义" group-title="轮播" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.png",三国演义
 https://huyazhibo.de5.net/?id=11602081
 #EXTINF:-1 tvg-id="三国演义" tvg-name="三国演义" group-title="轮播" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.png",三国演义
