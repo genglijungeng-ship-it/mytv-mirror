@@ -109,6 +109,8 @@ http://live2.aesq.top:96/xhch/gat.php?id=tvb-fc
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
 http://live3.aesq.top:96/xhch/gat.php?id=tvb-fc
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
 https://cdn6.cc.cd/163189/fct
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
 http://50.7.38.210:8072/jade_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -126,6 +128,8 @@ http://50.7.38.210:8072/Jade_xue/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369
 http://120.234.44.98:18180/TV00000000000000000032@HHZT
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png" vpn="1",翡翠台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/6.m3u8
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",翡翠台
+https://media-sync.onpod.ai/relay-003cba0577ef/s/7007.m3u8
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbplus.png",TVB Plus
 http://live1.aesq.top:96/xhch/gat.php?id=tvb-j2
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tvbplus.png",TVB Plus
@@ -1510,12 +1514,6 @@ http://live1.aesq.top:96/xhch/gat.php?id=fhhk
 http://live2.aesq.top:96/xhch/gat.php?id=fhhk
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/fenghuangxianggang.png",凤凰香港
 http://live3.aesq.top:96/xhch/gat.php?id=fhhk
-#EXTINF:-1 tvg-id="TVB翡翠" tvg-name="TVB翡翠" group-title="星火-不用翻墙" tvg-logo="",TVB翡翠
-http://live1.aesq.top:96/xhch/gat.php?id=tvb-fc
-#EXTINF:-1 tvg-id="TVB翡翠" tvg-name="TVB翡翠" group-title="星火-不用翻墙" tvg-logo="",TVB翡翠
-http://live2.aesq.top:96/xhch/gat.php?id=tvb-fc
-#EXTINF:-1 tvg-id="TVB翡翠" tvg-name="TVB翡翠" group-title="星火-不用翻墙" tvg-logo="",TVB翡翠
-http://live3.aesq.top:96/xhch/gat.php?id=tvb-fc
 #EXTINF:-1 tvg-id="TVB明珠" tvg-name="TVB明珠" group-title="星火-不用翻墙" tvg-logo="",TVB明珠
 http://live1.aesq.top:96/xhch/gat.php?id=tvb-pear
 #EXTINF:-1 tvg-id="TVB明珠" tvg-name="TVB明珠" group-title="星火-不用翻墙" tvg-logo="",TVB明珠
@@ -1638,12 +1636,6 @@ http://live1.aesq.top:96/xhch/gat.php?id=tvb-sports
 http://live2.aesq.top:96/xhch/gat.php?id=tvb-sports
 #EXTINF:-1 tvg-id="TVB体育" tvg-name="TVB体育" group-title="星火-不用翻墙" tvg-logo="",TVB体育
 http://live3.aesq.top:96/xhch/gat.php?id=tvb-sports
-#EXTINF:-1 tvg-id="TVB黄金翡翠" tvg-name="TVB黄金翡翠" group-title="星火-不用翻墙" tvg-logo="",TVB黄金翡翠
-http://live1.aesq.top:96/xhch/gat.php?id=golden-jade
-#EXTINF:-1 tvg-id="TVB黄金翡翠" tvg-name="TVB黄金翡翠" group-title="星火-不用翻墙" tvg-logo="",TVB黄金翡翠
-http://live2.aesq.top:96/xhch/gat.php?id=golden-jade
-#EXTINF:-1 tvg-id="TVB黄金翡翠" tvg-name="TVB黄金翡翠" group-title="星火-不用翻墙" tvg-logo="",TVB黄金翡翠
-http://live3.aesq.top:96/xhch/gat.php?id=golden-jade
 #EXTINF:-1 tvg-id="TVB黄金华剧" tvg-name="TVB黄金华剧" group-title="星火-不用翻墙" tvg-logo="",TVB黄金华剧
 http://live1.aesq.top:96/xhch/gat.php?id=tvb-chinese-drama
 #EXTINF:-1 tvg-id="TVB黄金华剧" tvg-name="TVB黄金华剧" group-title="星火-不用翻墙" tvg-logo="",TVB黄金华剧
@@ -34912,10 +34904,6 @@ https://live.goodiptv.club/api/yqgd.php?id=fyyy
 https://hls.cntv.lxdns.com/asp/hls/2000/0303000a/3/default/f0a47e155d32450daa1d36a04fd7d262/2000.m3u8
 #EXTINF:-1 tvg-id="飞碟电台" tvg-name="飞碟电台" group-title="地方台" tvg-logo="https://live.fanmingming.cn/radio/%E9%A3%9E%E7%A2%9F%E7%94%B5%E5%8F%B0.png",飞碟电台
 http://stream.rcs.revma.com/em90w4aeewzuv
-#EXTINF:-1 tvg-id="香港翡翠" tvg-name="香港翡翠" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",香港翡翠
-http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="香港翡翠" tvg-name="香港翡翠" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/feicuitai.png",香港翡翠
-https://media-sync.onpod.ai/relay-003cba0577ef/s/7007.m3u8
 #EXTINF:-1 tvg-id="驻马店公共频道" tvg-name="驻马店公共频道" group-title="河南" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E9%A9%BB%E9%A9%AC%E5%BA%97%E5%85%AC%E5%85%B1.png",驻马店公共频道
 https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8
 #EXTINF:-1 tvg-id="驻马店公共频道" tvg-name="驻马店公共频道" group-title="河南" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E9%A9%BB%E9%A9%AC%E5%BA%97%E5%85%AC%E5%85%B1.png",驻马店公共频道
