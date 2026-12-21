@@ -17526,8 +17526,6 @@ https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
 https://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
 #EXTINF:-1 tvg-id="香港佛陀" tvg-name="香港佛陀" group-title="香港" vpn="1",香港佛陀
 https://media-sync.onpod.ai/relay-003cba0577ef/s/2474.m3u8
-#EXTINF:-1 tvg-id="香港卫视文旅" tvg-name="香港卫视文旅" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangweishiwenlu.png" vpn="1",香港卫视文旅
-https://myun-hw-s3.myun.tv/melj80jz/lxx27bol/1551285536499984128.m3u8
 #EXTINF:-1 tvg-id="香港国际财经台" tvg-name="香港国际财经台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/xianggangguojicaijingtai.png" vpn="1",香港国际财经台
 https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
 #EXTINF:-1 tvg-id="香港有线新闻" tvg-name="香港有线新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/icablenews.png" vpn="1",香港有线新闻
