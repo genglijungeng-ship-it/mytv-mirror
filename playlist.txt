@@ -2465,6 +2465,7 @@ CCTV17,http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&a
 四川卫视4K,http://xmzj.f3322.net:8188/rtp/239.94.0.115:5140
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 北京卫视4K,http://xmzj.f3322.net:8188/rtp/239.94.0.111:5140
+辽宁卫视4K,http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
 轮播,#genre#
 三国演义,https://huyazhibo.de5.net/?id=11602081
 刘德华,http://cfss.cc/cdn/huya/11342424.flv

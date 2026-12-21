@@ -3358,6 +3358,10 @@ http://www.893224162.xyz:8188/udp/239.94.0.111:5140
 http://182.136.123.146:4022/rtp/239.93.5.111:8662
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/beijingweishi.png",北京卫视4K
 http://114.250.19.62:55555/4K%E9%A2%91%E9%81%93/BRTV%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
+http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
+http://114.250.19.62:55555/4K%E9%A2%91%E9%81%93/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
 #EXTINF:-1 tvg-id="三国演义" tvg-name="三国演义" group-title="轮播" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.png",三国演义
 https://huyazhibo.de5.net/?id=11602081
 #EXTINF:-1 tvg-id="三国演义" tvg-name="三国演义" group-title="轮播" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.png",三国演义
