@@ -316,7 +316,7 @@ JET综合台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=12345
 EYE TV旅游台,http://php.jdshipin.com:8880/smt.php?id=eyetvtravel_twn
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
 HBO,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
-Cinemax,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Family,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=15
 HBO HD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 HBO Signature,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=15
@@ -9354,12 +9354,12 @@ TVB经典台·影视,https://cdn3.indevs.in/stream/live/tvbc/
 龙华戏剧·影视,http://free.xiptv.x10.bz/4gtv.php?id=litv-longturn18
 龙华经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9791.m3u8
 龙祥时代·影视,http://50.7.38.210:8072/cb7a1fec69/playlist.m3u8
-CINEMAX(TW)·影视,sop://br4.gmtv.net:80/20771
-Cinemax Asia Taiwan (1080p)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+CINEMAX(TW)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/mono.m3u8
 HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
-Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Family·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=15
 HBO HD·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 HBO Hits·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=15
@@ -9412,7 +9412,7 @@ EYE戏剧台·影视,http://62.210.89.250:24696/?id=9ae0f00da41c1186
 SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
 HBO台湾·影视,https://streaming.onnethn.com/HBO/playlist.m3u8
 HBO家庭·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
-CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+CINEMAX台湾·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 🇸🇬 Astro频道,#genre#
 Astro Arena 2,http://50.7.38.210:8072/Arena2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro Oasis,https://tvbox.catvod.com/hsj1/live/hsj917e4cbf8f5b.flv?exp=1798182291&sig=8b00db066bd6510eaeac04e3e5fdcdc10cde953c657b72f027630d95b0c085b8

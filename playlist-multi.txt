@@ -1597,8 +1597,8 @@ HBO,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
-Cinemax,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 Cinemax,http://111.180.199.137:9895/php/twjd678-2.php?id=109
@@ -24566,11 +24566,14 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9792.m3u8
-CINEMAX(TW)·影视,sop://br4.gmtv.net:80/20771
+CINEMAX(TW)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+CINEMAX(TW)·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX(TW)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 CINEMAX(TW)·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
-CINEMAX(TW)·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
 CINEMAX(TW)·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9793.m3u8
+CINEMAX(TW)·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
+Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax Asia Taiwan (1080p)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax Asia Taiwan (1080p)·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 Cinemax Asia Taiwan (1080p)·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=109
@@ -24590,6 +24593,8 @@ HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9797.m3u8
+Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=109
@@ -24788,10 +24793,10 @@ HBO家庭·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://125.227.132.249:8080/hls/hbo_family/index.m3u8
 HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+CINEMAX台湾·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+CINEMAX台湾·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 CINEMAX台湾·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
-CINEMAX台湾·影视,p3p://focus169.org:35351/641380160003b61ca5864a4e3d49763a
-CINEMAX台湾·影视,p3p://focus169.org:35351/6413802a000969a0a58699e441aa3320
 🇸🇬 Astro频道,#genre#
 Astro Arena 2,http://50.7.38.210:8072/Arena2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro Arena 2,https://tvbox.catvod.com/hsj2/live/hsj682df75b2dc3.m3u8?exp=1798182306&sig=1b59330b4438136fb8cd0b362c7932f078d0af90d556260c8b544334080f5d39
