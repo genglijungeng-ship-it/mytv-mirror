@@ -3399,6 +3399,8 @@ http://114.250.19.62:55555/4K%E9%A2%91%E9%81%93/BRTV%E5%8C%97%E4%BA%AC%E5%8D%AB%
 #EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
 http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
 #EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
+http://njbobo.mycloudnas.com:4022/rtp/239.49.1.99:8000
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
 http://njbobo.mycloudnas.com:4022/rtp/239.49.1.100:8000
 #EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226349/1/index.m3u8?fmt=ts2hls
@@ -3406,8 +3408,6 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226349/1/index.m3u8?fmt=t
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227741/index.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
 http://112.86.202.37:8112/JSBC_iptv/C10000481@JSBC
-#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/liaoningweishi.png",辽宁卫视4K
-http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000013/index.m3u8
 #EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianjinweishi.png",天津卫视4K
 http://njbobo.mycloudnas.com:4022/rtp/239.49.1.97:8000
 #EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianjinweishi.png",天津卫视4K
@@ -3421,17 +3421,17 @@ http://duanht.top:4000/rtp/239.49.1.98:8000
 #EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianjinweishi.png",天津卫视4K
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226346/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
+http://njbobo.mycloudnas.com:4022/rtp/239.49.1.101:8000
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
+http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864K
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
+http://duanht.top:4000/rtp/239.49.1.101:8000
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
 http://njbobo.mycloudnas.com:4022/rtp/239.49.1.102:8000
 #EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
 http://duanht.top:4000/rtp/239.49.1.102:8000
 #EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226392/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227769/index.m3u8
-#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
-http://112.86.202.37:8112/JSBC_iptv/C10000482@JSBC
-#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/jiangxiweishi.png",江西卫视4K
-http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000015/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
 http://njbobo.mycloudnas.com:4022/rtp/239.49.1.104:8000
 #EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/chongqingweishi.png",重庆卫视4K
