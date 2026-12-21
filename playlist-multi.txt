@@ -6481,8 +6481,8 @@ CCTV17,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv17
 北京卫视4K,http://www.893224162.xyz:8188/udp/239.94.0.111:5140
 北京卫视4K,http://182.136.123.146:4022/rtp/239.93.5.111:8662
 北京卫视4K,http://114.250.19.62:55555/4K%E9%A2%91%E9%81%93/BRTV%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K
+辽宁卫视4K,http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
 辽宁卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.100:8000
-辽宁卫视4K,http://duanht.top:4000/rtp/239.49.1.100:8000
 辽宁卫视4K,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226349/1/index.m3u8?fmt=ts2hls
 辽宁卫视4K,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227741/index.m3u8
 辽宁卫视4K,http://112.86.202.37:8112/JSBC_iptv/C10000481@JSBC
