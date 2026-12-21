@@ -49348,6 +49348,8 @@ https://media-sync.onpod.ai/relay-003cba0577ef/s/10656.m3u8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=15
 #EXTINF:-1 tvg-id="hsj-10657" tvg-name="NOW sports 7" group-title="香港" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/now-sports-7-hk.png" vpn="1",NOW sports 7
 https://media-sync.onpod.ai/relay-003cba0577ef/s/10657.m3u8
+#EXTINF:-1 tvg-id="hsj-10658" tvg-name="TVB 儿童台" group-title="香港",TVB 儿童台
+http://hk3.66678966.xyz/xh.php?id=tvb-kids
 #EXTINF:-1 tvg-id="hsj-10658" tvg-name="TVB 儿童台" group-title="香港" vpn="1",TVB 儿童台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/10658.m3u8
 #EXTINF:-1 tvg-name="KIX动作电影" group-title="香港",KIX动作电影

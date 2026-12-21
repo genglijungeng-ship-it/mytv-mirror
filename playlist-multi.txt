@@ -826,6 +826,7 @@ NOW sports 3,http://219.76.112.16/hlslive/HLS_CH633/stream02-streamPlaylist.m3u8
 NOW sports 3,https://media-sync.onpod.ai/relay-003cba0577ef/s/10656.m3u8
 NOW sports 7,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=15
 NOW sports 7,https://media-sync.onpod.ai/relay-003cba0577ef/s/10657.m3u8
+TVB 儿童台,http://hk3.66678966.xyz/xh.php?id=tvb-kids
 TVB 儿童台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10658.m3u8
 KIX动作电影,https://ktpremium.world/live/80996723/20332/910940.m3u8
 KIX动作电影,http://hk3.66678966.xyz:8107/?id=hsj_001862
