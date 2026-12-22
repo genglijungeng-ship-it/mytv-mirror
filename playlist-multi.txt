@@ -1852,6 +1852,10 @@ HBO HD,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO HD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 HBO Signature,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature,http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
+HBO Signature,https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
+HBO Signature,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
+HBO Signature,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
@@ -1859,8 +1863,6 @@ HBO Signature,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 HBO Signature,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Signature,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO Signature,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
 HBO Signature,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 EYE TV戏剧台,http://96.44.160.246:9999/smt.php?id=eyetvxiju_twn
@@ -23757,6 +23759,10 @@ HBO Hits台湾版·影视,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc
 HBO Hits台湾版·影视,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
 HBO Signature台湾版,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版,http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版,https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
+HBO Signature台湾版,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
+HBO Signature台湾版,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature台湾版,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature台湾版,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature台湾版,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
@@ -23764,11 +23770,13 @@ HBO Signature台湾版,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature台湾版,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature台湾版,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 HBO Signature台湾版,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Signature台湾版,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO Signature台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
 HBO Signature台湾版,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版·影视,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版·影视,http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
+HBO Signature台湾版·影视,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
+HBO Signature台湾版·影视,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature台湾版·影视,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature台湾版·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature台湾版·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
@@ -23776,8 +23784,6 @@ HBO Signature台湾版·影视,https://125.227.132.249:8080/hls/hbo_signature/in
 HBO Signature台湾版·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature台湾版·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 HBO Signature台湾版·影视,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Signature台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO Signature台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
 HBO Signature台湾版·影视,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 HBO Family台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-family
 HBO Family台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
@@ -26151,6 +26157,10 @@ HBO Hits·影视,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825
 HBO Hits·影视,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
 HBO Signature·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature·影视,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature·影视,http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
+HBO Signature·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
+HBO Signature·影视,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
+HBO Signature·影视,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature·影视,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
@@ -26158,8 +26168,6 @@ HBO Signature·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 HBO Signature·影视,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Signature·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO Signature·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
 HBO Signature·影视,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 HBO TW·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO TW·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
