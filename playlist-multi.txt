@@ -1802,6 +1802,8 @@ HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
 HBO,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
+HBO台湾版,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO台湾版,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
 Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
@@ -25899,6 +25901,8 @@ HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9797.m3u8
 HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
+HBO台湾版·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO台湾版·影视,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
 Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
