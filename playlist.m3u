@@ -10392,6 +10392,14 @@ https://mursor.ottiptv.cc/bilibili/21623527
 https://live-source-play.xhscdn.com/live/570595610569090020.m3u8
 #EXTINF:-1 tvg-id="小红书·央视网《新闻直播》" tvg-name="小红书·央视网《新闻直播》" group-title="B站小红书",小红书·央视网《新闻直播》
 https://live-source-play.xhscdn.com/live/570595610569090020.flv
+#EXTINF:-1 tvg-id="抖音·总台央视新闻频道" tvg-name="抖音·总台央视新闻频道" group-title="B站小红书",抖音·总台央视新闻频道
+video://https://live.douyin.com/7713590233228380955
+#EXTINF:-1 tvg-id="抖音·总台央视新闻频道" tvg-name="抖音·总台央视新闻频道" group-title="B站小红书",抖音·总台央视新闻频道
+https://douyinn.pages.dev/douyin/7713590233228380955
+#EXTINF:-1 tvg-id="抖音·CCTV6电影频道" tvg-name="抖音·CCTV6电影频道" group-title="B站小红书",抖音·CCTV6电影频道
+video://https://live.douyin.com/7721569235436096282
+#EXTINF:-1 tvg-id="抖音·CCTV6电影频道" tvg-name="抖音·CCTV6电影频道" group-title="B站小红书",抖音·CCTV6电影频道
+https://douyinn.pages.dev/douyin/7721569235436096282
 #EXTINF:-1 tvg-id="小红书·参考消息" tvg-name="小红书·参考消息" group-title="B站小红书",小红书·参考消息
 https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 #EXTINF:-1 tvg-id="CHANNEL 5" tvg-name="CHANNEL 5" group-title="🇸🇬 新加坡频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/channel5.png",CHANNEL 5
