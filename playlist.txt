@@ -65,7 +65,7 @@ Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/index.m3
 AstroRio,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 星空电影频道,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
 HCCTV1港澳版,https://cdn6.cc.cd/163189/cctv1
-经典香港电影,http://8.134.101.151/jdxgdy
+经典香港电影,http://go.bkpcp.top/mg/xgdy/625703337
 TVB Drama,http://2.1ll.l.cd:80/gat.php?id=tvb-drama
 华丽翡翠台「新加坡」,http://iptv.4666888.xyz/iptv2A.php?id=28
 澳門衛星,https://cdn6.cc.cd/163189/as
@@ -169,7 +169,7 @@ NOW sports 7,https://media-sync.onpod.ai/relay-003cba0577ef/s/10657.m3u8
 TVB 儿童台,http://2.1ll.l.cd:80/gat.php?id=tvb-kids
 KIX动作电影,https://ktpremium.world/live/80996723/20332/910940.m3u8
 台湾,#genre#
-纬来体育台,http://api3.52tb.xyz/info?id=376&token=20221127jxwhhemby
+纬来体育台,http://php.jdshipin.com:8880/smt.php?id=videolandsport_twn
 Bloomberg TV,http://213.91.179.28:8000/play/a04m
 FRANCE24 英文台,https://caonima.898757.xyz/l/W8KetXma8wIxaxejj5MxT_OqKGBHu2V4_EFcboz4l-B78VXlgLFH0LLF3CPIYkjC/index.m3u8
 TVBS,https://ktpremium.world/live/80996723/20332/870537.m3u8
@@ -298,11 +298,11 @@ TLC旅游生活频道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&u
 纬来精彩台,http://php.jdshipin.com:8880/smt.php?id=videolandspecial_twn
 壹综合,https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
 博斯高球1台,https://ktpremium.world/live/80996723/20332/515133.m3u8
-博斯高球2台,https://ktpremium.world/live/80996723/20332/995217.m3u8
-博斯魅力网,http://pili-live-hdl.qhmywl.com:80/dsdtv/906ff5c1e590fdc0f41744077f56672a.m3u8
+博斯高球2台,https://caonima.898757.xyz/l/H_F4Q9qV0uoSKCm0iMG3ARkUY_Ab3gWxUCenrSjbHfPKIFvt10wWajAI4CT9I8fS/index.m3u8
+博斯魅力网,http://php.jdshipin.com:8880/smt.php?id=bosilife_twn
 博斯网球台,https://ktpremium.world/live/80996723/20332/995219.m3u8
-博斯运动一台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2083
-博斯运动二台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2084
+博斯运动一台,https://ktpremium.world/live/80996723/20332/515135.m3u8
+博斯运动二台,http://php.jdshipin.com:8880/smt.php?id=bosisport2_twn
 星卫娱乐,http://pili-live-hdl.qhmywl.com:80/dsdtv/4c3c2a7fe5ffc33e45bca04f983f02b0.m3u8
 星卫HD电影台,http://ff.apps1818.com:8880/live/84/c40270f65fe14b4be7df57dcc73d2210/index.m3u8
 JET综合台,http://211.23.95.147:18881/live/45_h265.ts
@@ -337,22 +337,22 @@ GOOD TV維他命施,http://live.streamingfast.net/osmflivech12.m3u8
 番薯台,http://61.216.67.119:1935/TWHG/E1/chunklist_w705811302.m3u8
 AMC电影台,https://cdn.qd.je/163189/amc
 CAT电影,https://litv.zapi.us.kg/?id=4gtv-4gtv077
-ELEVEN体育1,https://ktpremium.world/live/80996723/20332/910889.m3u8
+ELEVEN体育1,http://hk3.66678966.xyz/xh.php?id=dazn1
 ELEVEN体育2,https://ktpremium.world/live/80996723/20332/910890.m3u8
-ELEVEN体育3,https://stream1.freetv.fun/eltaai-er-da-ti-yu--3--wj-1.ctv
+ELEVEN体育3,http://php.jdshipin.com:8880/smt.php?id=dazn3_twn
 大立电视台,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 MOMO TV,http://www.336699.live:1935/blocksix/4gtv-live107.stream/playlist.m3u8
 SJTV,http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 MoMoTV-4K,rtmp://f13h.mine.nu/sat/tv761
 BabyFirst,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-华视教育体育文化台,http://125.227.210.55:3092/VideoInput/play.ts
+华视教育体育文化台,http://php.jdshipin.com:8880/smt.php?id=ctseducation_twn
 MTV Live,http://php.jdshipin.com:8880/smt.php?id=mtvhd_twn
 Catchplay电影台,http://php.jdshipin.com:8880/smt.php?id=catchplay_twn
 华艺中文台,http://211.23.95.147:18881/live/31_h265.ts
 壹新闻,https://stream1.freetv.fun/e65ee41cfc39047f3309a069584d3eafd58031f32a2c044a7154142f59cbe0a1.ctv
 靖天娱乐,https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
 DAZN 2,https://ktpremium.world/live/80996723/20332/932609.m3u8
-Elta體育4台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
+Elta體育4台,http://php.jdshipin.com:8880/smt.php?id=eltasport4_twn
 Elta MAX1台,sop://br4.gmtv.net:80/20258
 Elta MAX2台,sop://br4.gmtv.net:80/20259
 Elta MAX3台,sop://br4.gmtv.net:80/20260
@@ -375,7 +375,7 @@ ViVa 2臺,sop://br4.gmtv.net:80/20285
 Z頻道,https://z88.ubtvfans.com/live/rx1/1130/e739576b1aff666f9fdddf5a90b2cf92/index.m3u8
 信吉衛視,http://50.7.38.210:8072/huanyutaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 信大電視,https://z88.ubtvfans.com/live/rx6/422/68859fe350eaa682d63751f3e7bf82e6/index.m3u8
-博斯無限2,https://tv.iill.top/litv/litv-longturn13
+博斯無限2,https://caonima.898757.xyz/l/wBOQZRK_Y8-BrCrDz6GUTcEs1mICpxfybdDzL19ckYu1F99JTOVqNUdyiIIwXw7H/index.m3u8
 富立電視臺,sop://br4.gmtv.net:80/20791
 幸福空間居家,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=57&s=4
 影迷數位電影臺,http://4gtv.cnlive.club/channel/n79da43c0/index.m3u8?q=1784259957067
@@ -408,10 +408,10 @@ ROCK Entertainment,https://media-sync.onpod.ai/relay-003cba0577ef/s/10108.m3u8
 寰宇新聞台灣台,https://caonima.898757.xyz/l/_XQh5tbcBFhqZRZDC-1DEp9085p7SrIIrVdy9eaKetlgsTTdmIX4_dimXkA-QRx8/index.m3u8
 時尚運動X,https://media-sync.onpod.ai/relay-003cba0577ef/s/10269.m3u8
 TVBS DRAMA,http://2k.tstvs.com/live/047306b75f/b5a06cc482d6/500948.ts
-爱尔达体育 一,http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
+爱尔达体育 一,http://php.jdshipin.com:8880/smt.php?id=eltasport1_twn
 爱尔达体育 三,http://php.jdshipin.com:8880/smt.php?id=eltasport3_twn
 爱尔达体育 二,http://php.jdshipin.com:8880/smt.php?id=eltasport2_twn
-爱尔达体育 四,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
+爱尔达体育 四,http://php.jdshipin.com:8880/smt.php?id=eltasport4_twn
 ELTA日韩台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10661.m3u8
 韩国娱乐台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10664.m3u8
 ETtoday综合台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10668.m3u8
@@ -421,7 +421,7 @@ BBCcbeebies,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709
 CARTOONITO,https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 古典音乐台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10674.m3u8
 Mezzo Live HD,https://media-sync.onpod.ai/relay-003cba0577ef/s/10675.m3u8
-DAZN 3,https://media-sync.onpod.ai/relay-003cba0577ef/s/10676.m3u8
+DAZN 3,http://php.jdshipin.com:8880/smt.php?id=dazn3_twn
 Ginx TV电竞频道,https://tvbox.catvod.com/hsj1/live/hsj7e85ee8c13e0.flv?exp=1798182291&sig=2ed001e0ebc5a5950db92beb39435e8c1d4fe3e449a2b866240c052786458201
 HGTV,https://ktpremium.world/live/80996723/20332/26294.m3u8
 探索家庭健康,https://media-sync.onpod.ai/relay-003cba0577ef/s/10685.m3u8
@@ -2219,34 +2219,181 @@ MLB,http://62.210.89.250:24696/?id=46aef70da7e29901
 Premier Sports,https://tvbox.catvod.com/hsj1/live/hsj805fe8cf391e.flv?exp=1798182291&sig=971feafe8b661f7bd3311fc8354a468865c7e06273b76ac9097425b432e773e2
 W-Sport,https://tvbox.catvod.com/hsj1/live/hsjd9c6b272138d.flv?exp=1798182291&sig=04f9ba4d2be196c05add81d16e9ac6fa74052edbd876796100c831072b6ed6da
 星火-不用翻墙,#genre#
+凤凰中文,http://live1.aesq.top:96/xhch/gat.php?id=fhzw
+凤凰资讯,http://live1.aesq.top:96/xhch/gat.php?id=fhzx
+凤凰香港,http://live1.aesq.top:96/xhch/gat.php?id=fhhk
 TVB赛马,http://live1.aesq.top:96/xhch/gat.php?id=hkc18
+TVB无线新闻,http://live1.aesq.top:96/xhch/gat.php?id=tvb-news
+TVB娱乐新闻,http://live1.aesq.top:96/xhch/gat.php?id=tvb-ylxw
+NOW新闻,http://live1.aesq.top:96/xhch/gat.php?id=now-news
+HOY76,http://live1.aesq.top:96/xhch/gat.php?id=hoy76
+HOY77,http://live1.aesq.top:96/xhch/gat.php?id=hoy77
+HOY78,http://live1.aesq.top:96/xhch/gat.php?id=hoy78
+RHK31,http://live1.aesq.top:96/xhch/gat.php?id=rhk31
+RHK32,http://live1.aesq.top:96/xhch/gat.php?id=rhk32
+VIUTV,http://live1.aesq.top:96/xhch/gat.php?id=viutv
+VIUTV6,http://live1.aesq.top:96/xhch/gat.php?id=viutv6
 VIUTV剧集,http://live1.aesq.top:96/xhch/gat.php?id=viutv-drama
 TVB1,http://live1.aesq.top:96/xhch/gat.php?id=tvb1
+TVBE,http://live1.aesq.top:96/xhch/gat.php?id=tvbe
 TVBJ1,http://live1.aesq.top:96/xhch/gat.php?id=tvbj1
+TVB生活,http://live1.aesq.top:96/xhch/gat.php?id=tvb-life
+TVB体育,http://live1.aesq.top:96/xhch/gat.php?id=tvb-sports
+TVB千禧经典,http://live1.aesq.top:96/xhch/gat.php?id=tvb-classic
+TVB亚洲剧,http://live1.aesq.top:96/xhch/gat.php?id=tvb-asia-drama
+TVB奖门人,http://live1.aesq.top:96/xhch/gat.php?id=tvb-jmr
+TVB金曲,http://live1.aesq.top:96/xhch/gat.php?id=tvb-jq
 TVB综艺,http://live1.aesq.top:96/xhch/gat.php?id=tvb-zy
+TVB煲剧,http://live1.aesq.top:96/xhch/gat.php?id=tvb-bj
 TVB话当年,http://live1.aesq.top:96/xhch/gat.php?id=tvb-hdn
+TVB剧场,http://live1.aesq.top:96/xhch/gat.php?id=tvb-jc
+TVB少儿,http://live1.aesq.top:96/xhch/gat.php?id=tvb-kids
+TVB识食,http://live1.aesq.top:96/xhch/gat.php?id=tvb-ss
+TVB识叹,http://live1.aesq.top:96/xhch/gat.php?id=tvb-st
+TVB戏曲,http://live1.aesq.top:96/xhch/gat.php?id=tvb-xiqu
+TVB粤语片,http://live1.aesq.top:96/xhch/gat.php?id=tvb-yueyu
 NOW财经,http://live1.aesq.top:96/xhch/gat.php?id=now-finance
 NOW华剧,http://live1.aesq.top:96/xhch/gat.php?id=now-chinese-drama
 NOW剧集,http://live1.aesq.top:96/xhch/gat.php?id=now-drama
+NOW直播,http://live1.aesq.top:96/xhch/gat.php?id=now-live
+NOW爆谷,http://live1.aesq.top:96/xhch/gat.php?id=now-baogu-y
+NOW星影,http://live1.aesq.top:96/xhch/gat.php?id=now-superstars-y
+美亚电影,http://live1.aesq.top:96/xhch/gat.php?id=meiah-movies-y
+天映经典,http://live1.aesq.top:96/xhch/gat.php?id=cccm
+天映电影,http://live1.aesq.top:96/xhch/gat.php?id=cccm-movie
+中国电影,http://live1.aesq.top:96/xhch/gat.php?id=china-movie
 FGM电影,http://live1.aesq.top:96/xhch/gat.php?id=fgm-movie
+POPC,http://live1.aesq.top:96/xhch/gat.php?id=popc
+THRILL,http://live1.aesq.top:96/xhch/gat.php?id=thrill
 八度空间,http://live1.aesq.top:96/xhch/gat.php?id=bdkj
+华艺中文,http://live1.aesq.top:96/xhch/gat.php?id=hyzw
+创世电视,http://live1.aesq.top:96/xhch/gat.php?id=cstv
+澳视澳门,http://live1.aesq.top:96/xhch/gat.php?id=asam
+TVBS,http://live1.aesq.top:96/xhch/gat.php?id=tvbs
+TVBS新闻,http://live1.aesq.top:96/xhch/gat.php?id=tvbs-news
+中天新闻,http://live1.aesq.top:96/xhch/gat.php?id=cti-news
+寰宇新闻,http://live1.aesq.top:96/xhch/gat.php?id=global-news
+寰宇新闻台湾,http://live1.aesq.top:96/xhch/gat.php?id=global-news-tw
+东森新闻,http://live1.aesq.top:96/xhch/gat.php?id=ebc-news
+华视新闻,http://live1.aesq.top:96/xhch/gat.php?id=cts-news
+中视新闻,http://live1.aesq.top:96/xhch/gat.php?id=ctv-news
+三立新闻,http://live1.aesq.top:96/xhch/gat.php?id=settv-news
+非凡新闻,http://live1.aesq.top:96/xhch/gat.php?id=unique-news
+民视新闻,http://live1.aesq.top:96/xhch/gat.php?id=ftv-news
+台视新闻,http://live1.aesq.top:96/xhch/gat.php?id=ttv-news
+年代新闻,http://live1.aesq.top:96/xhch/gat.php?id=era-news
+镜新闻,http://live1.aesq.top:96/xhch/gat.php?id=mnews
+壹新闻,http://live1.aesq.top:96/xhch/gat.php?id=nexttv
+中视,http://live1.aesq.top:96/xhch/gat.php?id=ctv
+民视,http://live1.aesq.top:96/xhch/gat.php?id=ftv
+华视,http://live1.aesq.top:96/xhch/gat.php?id=cts
+公视,http://live1.aesq.top:96/xhch/gat.php?id=pts
+台视,http://live1.aesq.top:96/xhch/gat.php?id=ttv
+TVBS精彩,http://live1.aesq.top:96/xhch/gat.php?id=tvbs-jc
 TVBS台剧,http://live1.aesq.top:96/xhch/gat.php?id=tvbs-tj
+TVBS欢乐,http://live1.aesq.top:96/xhch/gat.php?id=tvbs-huanle
+TVBS亚洲,http://live1.aesq.top:96/xhch/gat.php?id=tvbs-asia
+中视精彩,http://live1.aesq.top:96/xhch/gat.php?id=ctv-jc
+中天娱乐,http://live1.aesq.top:96/xhch/gat.php?id=cti-yule
+中天综合,http://live1.aesq.top:96/xhch/gat.php?id=cti-metro
+台视综合,http://live1.aesq.top:96/xhch/gat.php?id=ttv-metro
+台视财经,http://live1.aesq.top:96/xhch/gat.php?id=ttv-finance
+东森电影,http://live1.aesq.top:96/xhch/gat.php?id=ebc-movie
+东森洋片,http://live1.aesq.top:96/xhch/gat.php?id=ebc-emovie
+东森综合,http://live1.aesq.top:96/xhch/gat.php?id=ebc-metro
+民视影剧,http://live1.aesq.top:96/xhch/gat.php?id=ftv-drama
+民视综艺,http://live1.aesq.top:96/xhch/gat.php?id=ftv-reality
+民视第1,http://live1.aesq.top:96/xhch/gat.php?id=ftv-first
+民视台湾,http://live1.aesq.top:96/xhch/gat.php?id=ftv-tw
+民视旅游,http://live1.aesq.top:96/xhch/gat.php?id=ftv-travel
+三立INEWS,http://live1.aesq.top:96/xhch/gat.php?id=settv-inews
+三立综合,http://live1.aesq.top:96/xhch/gat.php?id=settv-metro
+三立台湾,http://live1.aesq.top:96/xhch/gat.php?id=settv-taiwan
+八大第1,http://live1.aesq.top:96/xhch/gat.php?id=gtv-first
+八大精彩,http://live1.aesq.top:96/xhch/gat.php?id=gtv-jc
+八大娱乐,http://live1.aesq.top:96/xhch/gat.php?id=gtv-yule
+八大综合,http://live1.aesq.top:96/xhch/gat.php?id=gtv-metro
+八大综艺,http://live1.aesq.top:96/xhch/gat.php?id=gtv-reality
+八大戏剧,http://live1.aesq.top:96/xhch/gat.php?id=gtv-drama
+纬来体育,http://live1.aesq.top:96/xhch/gat.php?id=videoland-sport
+纬来戏剧,http://live1.aesq.top:96/xhch/gat.php?id=videoland-drama
 纬来娱乐,http://live1.aesq.top:96/xhch/gat.php?id=videoland-yule
+纬来电影,http://live1.aesq.top:96/xhch/gat.php?id=videoland-movie
+纬来精彩,http://live1.aesq.top:96/xhch/gat.php?id=videoland-jc
+纬来综合,http://live1.aesq.top:96/xhch/gat.php?id=videoland-metro
+靖天电影,http://live1.aesq.top:96/xhch/gat.php?id=jtdy
+靖天国际,http://live1.aesq.top:96/xhch/gat.php?id=jtgj
+靖天映画,http://live1.aesq.top:96/xhch/gat.php?id=jtyh
+靖天娱乐,http://live1.aesq.top:96/xhch/gat.php?id=jtyl
+靖天资讯,http://live1.aesq.top:96/xhch/gat.php?id=jtzx
+靖天综合,http://live1.aesq.top:96/xhch/gat.php?id=jtzh
+靖洋戏剧,http://live1.aesq.top:96/xhch/gat.php?id=jyxj
+壹电影,http://live1.aesq.top:96/xhch/gat.php?id=nexttv-movie
+龙祥时代,http://live1.aesq.top:96/xhch/gat.php?id=lstime
+龙华经典,http://live1.aesq.top:96/xhch/gat.php?id=ltv-classic
+龙华卡通,http://live1.aesq.top:96/xhch/gat.php?id=ltv-kt
+龙华偶像,http://live1.aesq.top:96/xhch/gat.php?id=ltv-idol
+龙华日韩,http://live1.aesq.top:96/xhch/gat.php?id=ltv-rihan
+龙华戏剧,http://live1.aesq.top:96/xhch/gat.php?id=ltv-drama
+龙华电影,http://live1.aesq.top:96/xhch/gat.php?id=ltv-movies
+龙华洋片,http://live1.aesq.top:96/xhch/gat.php?id=ltv-ie
+动物星球,http://live1.aesq.top:96/xhch/gat.php?id=animal-planet
+美食星球,http://live1.aesq.top:96/xhch/gat.php?id=food-planet
+亚洲旅游,http://live1.aesq.top:96/xhch/gat.php?id=asia-travel
+国家地理,http://live1.aesq.top:96/xhch/gat.php?id=natgeo
+韩国娱乐,http://live1.aesq.top:96/xhch/gat.php?id=kmtv
+客家电视,http://live1.aesq.top:96/xhch/gat.php?id=hakkatv
+原住民,http://live1.aesq.top:96/xhch/gat.php?id=ymtv
+非凡商业,http://live1.aesq.top:96/xhch/gat.php?id=unique-business
+年代MUCH,http://live1.aesq.top:96/xhch/gat.php?id=era-much
+ELTA日韩,http://live1.aesq.top:96/xhch/gat.php?id=elta-rihua
+ELTA体育1,http://live1.aesq.top:96/xhch/gat.php?id=elta-sport1
+ELTA体育2,http://live1.aesq.top:96/xhch/gat.php?id=elta-sport2
+ELTA体育3,http://live1.aesq.top:96/xhch/gat.php?id=elta-sport3
+ELTA体育4,http://live1.aesq.top:96/xhch/gat.php?id=elta-sport4
+ELTA影剧,http://live1.aesq.top:96/xhch/gat.php?id=elta-drama
+ELTA综合,http://live1.aesq.top:96/xhch/gat.php?id=elta-metro
+EYE旅游,http://live1.aesq.top:96/xhch/gat.php?id=eyetv-travel
+EYE戏剧,http://live1.aesq.top:96/xhch/gat.php?id=eyetv-drama
+MOMO亲子,http://live1.aesq.top:96/xhch/gat.php?id=momo-kids
+金光布袋戏,http://live1.aesq.top:96/xhch/gat.php?id=jgbdx
 综艺大赢家,http://live1.aesq.top:96/xhch/gat.php?id=zydyj
 娱乐百分百,http://live1.aesq.top:96/xhch/gat.php?id=ylbfb
 梦工场动漫,http://live1.aesq.top:96/xhch/gat.php?id=dreamworks
 DUCKTV儿童卡通,http://live1.aesq.top:96/xhch/gat.php?id=duchtv
 车迷TV,http://live1.aesq.top:96/xhch/gat.php?id=car-tv
+博斯高球1,http://live1.aesq.top:96/xhch/gat.php?id=bose-gq1
+猪哥亮歌厅秀,http://live1.aesq.top:96/xhch/gat.php?id=zglgt
 SKYSPORTSFOOTBALL,http://live1.aesq.top:96/xhch/gat.php?id=skysports-football
+CCTV4K,http://live1.aesq.top:96/xhch/tvch.php?id=cctv4k
+北京卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=bjws4k
+东方卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=dfws4k
+广东卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=gdws4k
+湖南卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=hunws4k
+江苏卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=jsws4k
+山东卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=sdws4k
+深圳卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=szws4k
+四川卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=scws4k
+浙江卫视4K,http://live1.aesq.top:96/xhch/tvch.php?id=zjws4k
 欢笑剧场4K,http://live1.aesq.top:96/xhch/tvch.php?id=hxjc4k
+广东4K,http://live1.aesq.top:96/xhch/tvch.php?id=gd4k
 河北4K,http://live1.aesq.top:96/xhch/tvch.php?id=heb4k
 苏州4K,http://live1.aesq.top:96/xhch/tvch.php?id=sz4k
+爱上4K,http://live1.aesq.top:96/xhch/tvch.php?id=as4k
 纯享4K,http://live1.aesq.top:96/xhch/tvch.php?id=cx4k
+咪咕4K,http://live1.aesq.top:96/xhch/tvch.php?id=mg4k
+咪视界4K,http://live1.aesq.top:96/xhch/tvch.php?id=msj4K
+CHC动作电影,http://live1.aesq.top:96/xhch/tvch.php?id=chcdz
+CHC家庭影院,http://live1.aesq.top:96/xhch/tvch.php?id=chcjt
+CHC影迷电影,http://live1.aesq.top:96/xhch/tvch.php?id=chcymdy
+重温经典,http://live1.aesq.top:96/xhch/tvch.php?id=cwjd
 1905国内电影,http://live1.aesq.top:96/xhch/tvch.php?id=1905-1
 1905国外电影,http://live1.aesq.top:96/xhch/tvch.php?id=1905-2
 峨眉电影,http://live1.aesq.top:96/xhch/tvch.php?id=emdy
 邵氏电影,http://live1.aesq.top:96/xhch/tvch.php?id=ssdy
 邵氏动作,http://live1.aesq.top:96/xhch/tvch.php?id=ssdz
+邵氏武侠,http://live1.aesq.top:96/xhch/tvch.php?id=sswx
+邵氏喜剧,http://live1.aesq.top:96/xhch/tvch.php?id=ssxj
 卫视,#genre#
 三沙卫视,https://tv1288.xyz/hainantv.php?proxy=1&id=ssws
 东南卫视,http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -9320,7 +9467,7 @@ NOW爆谷台·影视,http://2.1ll.l.cd:80/gat.php?id=now-baogu
 爱尔达影视·影视,http://2.1ll.l.cd:80/gat.php?id=elta-drama
 經典電影台·影视,http://113.25.252.226:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 纬来电影台·影视,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
-经典香港电影·影视,http://8.134.101.151/jdxgdy
+经典香港电影·影视,http://go.bkpcp.top/mg/xgdy/625703337
 美亚电影·影视,http://dl.rivn.top/patv.php?action=play&id=live-6914
 美亚电视C+·影视,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 采昌影劇·影视,https://tv.iill.top/litv/4gtv-4gtv049
