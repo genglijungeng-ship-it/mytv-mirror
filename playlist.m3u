@@ -12139,11 +12139,11 @@ https://live.ottiptv.cc/yy/1351762426
 #EXTINF:-1 tvg-id="神雕侠侣" tvg-name="神雕侠侣" group-title="YY一起看·国内直连" tvg-logo="https://downhdlogo.yy.com/hdlogo/100100/100/100/19/2291192155/u2291192155mqUYRkd.png",神雕侠侣
 https://www.goodiptv.club/yy/1351762426
 #EXTINF:-1 tvg-id="B站·老片回放《武林外传》" tvg-name="B站·老片回放《武林外传》" group-title="B站小红书",B站·老片回放《武林外传》
+video://https://live.bilibili.com/22102223
+#EXTINF:-1 tvg-id="B站·老片回放《武林外传》" tvg-name="B站·老片回放《武林外传》" group-title="B站小红书",B站·老片回放《武林外传》
 https://mursor.ottiptv.cc/bilibili/22102223
 #EXTINF:-1 tvg-id="B站·老片回放《武林外传》" tvg-name="B站·老片回放《武林外传》" group-title="B站小红书",B站·老片回放《武林外传》
 http://iptv77.iptv66.eu.org:35455/bilibili/22102223
-#EXTINF:-1 tvg-id="B站·老片回放《武林外传》" tvg-name="B站·老片回放《武林外传》" group-title="B站小红书",B站·老片回放《武林外传》
-video://https://live.bilibili.com/22102223
 #EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
 https://live.ottiptv.cc/bilibili/22342243
 #EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
@@ -12171,9 +12171,9 @@ https://live-source-play.xhscdn.com/live/570594593066231052.m3u8
 #EXTINF:-1 tvg-id="小红书·央视频《武林外传》" tvg-name="小红书·央视频《武林外传》" group-title="B站小红书",小红书·央视频《武林外传》
 https://live-source-play.xhscdn.com/live/570594593066231052.flv
 #EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
-https://mursor.ottiptv.cc/bilibili/21623527
-#EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
 video://https://live.bilibili.com/21623527
+#EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
+https://mursor.ottiptv.cc/bilibili/21623527
 #EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
 http://iptv77.iptv66.eu.org:35455/bilibili/21623527
 #EXTINF:-1 tvg-id="小红书·央视网《新闻直播》" tvg-name="小红书·央视网《新闻直播》" group-title="B站小红书",小红书·央视网《新闻直播》
