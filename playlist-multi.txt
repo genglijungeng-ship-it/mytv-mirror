@@ -1189,12 +1189,15 @@ WXTV,https://media-sync.onpod.ai/relay-003cba0577ef/s/1261.m3u8
 TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
 Supreme Master TV,https://media-sync.onpod.ai/relay-003cba0577ef/s/1264.m3u8
+龙祥时代,http://2.1ll.l.cd:80/gat.php?id=lstime
+龙祥时代,http://hk3.66678966.xyz/xh.php?id=lstime
 龙祥时代,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 龙祥时代,http://www.stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代,http://php.jdshipin.com:8880/smt.php?id=lstime
 龙祥时代,http://hk3.66678966.xyz:8107/?id=hsj_001896
 龙祥时代,http://50.7.38.210:8072/cb7a1fec69/playlist.m3u8
+龙祥时代,http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 龙祥时代,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代,https://media-sync.onpod.ai/relay-003cba0577ef/s/2408.m3u8
 AXN Asia Taiwan (1080p),http://php.jdshipin.com:8880/smt.php?id=axn_twn
@@ -6176,7 +6179,9 @@ cct4欧洲,http://go.bkpcp.top/mg/cctv4o
 cct4美洲,http://8.137.121.66:20241/608807416
 cct4美洲,http://mg.cttv.vip/608807416
 cct4美洲,http://go.bkpcp.top/mg/cctv4m
-CCTV-4K,http://www.520345.xyz:8188/rtp/239.69.1.111:10304
+CCTV-4K,http://liveop.cctv.cn/hls/4KHD/playlist.m3u8
+CCTV-4K,http://183.47.2.156:16883/udp/239.77.0.174:5146
+CCTV-4K,http://home.amucn.net:8800/udp/239.49.0.82:8000
 CCTV-4K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K
 CCTV-4K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K/2
 CCTV-4K,http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV4K/__op/default/__f/index.m3u8
@@ -6286,12 +6291,12 @@ CCTV中学生,https://www.freetv.top/migu/708869532.m3u8?migutoken=6c81e13830a98
 CCTV中学生,http://t.061899.xyz/tl/tl.php?id=zxs
 CCTV中学生,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225663/1/index.m3u8?fmt=ts2hls
 CCTV中学生,http://60.255.149.208/tslive/c214_scc_20190618_xmfr0n1n_original_r10/c214_scc_20190618_xmfr0n1n_original_r10.m3u8
-CCTV-8K,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235532/index.m3u8
 CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
-CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
+CCTV-8K,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+CCTV-8K,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235532/index.m3u8
 CCTV-8K,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226278/index.m3u8?servicetype=1
 CCTV-8K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV8K
-CCTV-8K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2020603421.m3u8
+CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
 国防军事,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 国防军事,http://httpdvb.slave.homed.hrtn.net/playurl?playtype=live&protocol=hls&accesstoken=R5D22D2B7U309E0093K7735BBEDIAC2DC601PBM3187915V10453Z6B7EDWE3620470C71&playtoken=ABCDEFGHIGK&programid=4200000093.m3u8
 CGTN俄罗斯语,http://120.76.248.139/live/bfgd/4200000309.m3u8
@@ -7003,18 +7008,18 @@ CCTV17,http://39.135.138.58:18890/ysten-businessmobile/live/HD-8000k-1080P-cctv1
 CCTV17,http://yulang132.cn:4022/rtp/239.3.1.151:8144
 CCTV17,http://www.sjwyp.com:4022/rtp/239.3.1.151:8144
 卫视4K,#genre#
-CCTV-4K,http://www.520345.xyz:8188/rtp/239.69.1.111:10304
+CCTV-4K,http://liveop.cctv.cn/hls/4KHD/playlist.m3u8
+CCTV-4K,http://183.47.2.156:16883/udp/239.77.0.174:5146
+CCTV-4K,http://home.amucn.net:8800/udp/239.49.0.82:8000
 CCTV-4K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K
 CCTV-4K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K/2
 CCTV-4K,http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV4K/__op/default/__f/index.m3u8
-CCTV-4K,http://baidu.live.cqccn.com/__cl/cg:live/__c/CCTV4K/__op/default/__f//index.m3u8
-CCTV-4K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2000266303.m3u8
-CCTV-8K,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235532/index.m3u8
 CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
-CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
+CCTV-8K,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+CCTV-8K,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235532/index.m3u8
 CCTV-8K,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226278/index.m3u8?servicetype=1
 CCTV-8K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV8K
-CCTV-8K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2020603421.m3u8
+CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MWIwOWIyZjQ3YjhlM2Y4ODQ2YjBjOWQ3NmQ5NmZjODU1Y2U3NmRjYTY4ZmYzYjlhNGE0MWM2MTYwYzQ1Zg/HNWSZGST.m3u8
 湖南卫视4K,http://yulang132.cn:4022/rtp/239.94.0.116:5140
 湖南卫视4K,http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K
@@ -19604,6 +19609,8 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 爱情喜剧,http://ott.mobaibox.com/PLTV/4/224/3221228685/index.m3u8
 爱情喜剧,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236179/index.m3u8
 爱情喜剧,http://gslbserv.itv.cmvideo.cn:80/2000000003000000010/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000010&livemode=1&stbId=toShengfen&mode=1
+黑龙江农业科教,https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
+黑龙江农业科教,http://shuangyashan.coccc.online:65000/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江农业科教,http://39.134.67.148/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226492/index.m3u8
 黑龙江农业科教,https://cn_all_iptv.myukj.cn/086/230000/00086/000/26242/index.m3u8
 黑龙江农业科教,http://mmitv.top/pltv/source.php?id=hljnykj&token=d0cba0dbb4e4
@@ -19851,7 +19858,6 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 齐齐哈尔新闻综合,https://rmplive.hljtv.com/live/qiqihaer.m3u8
 齐齐哈尔新闻综合,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226437
 齐齐哈尔新闻综合,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226437/index.m3u8
-双鸭山综合,http://live.qthnews.org.cn:1935/live/live2/800k/tzwj_video.m3u8
 双鸭山综合,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226529/index.m3u8
 双鸭山综合,http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226529/index.m3u8
 双鸭山综合,http://59.49.41.40/live.local10.ctlcdn.com/00000110240383_1/playlist.m3u8?CONTENTID=00000110240383_1
@@ -19866,15 +19872,12 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 哈尔滨生活,http://stream.hrbtv.net/shpd/sd/live.m3u8
 哈尔滨生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d854de4a5b3be12201e7d4b0865b3b&i=0
 甘南县综合,https://rmplive.hljtv.com/live/gannan.m3u8
-甘南县综合,https://stream.hrbtv.net/zxpd/sd/live.m3u8
 甘南县综合,rtmp://masterpull.hljtv.com/live/YbFyF4Jb
 甘南县综合,http://player.juyun.tv/camera/65362146.m3u8
 甘南综合,https://masterpull.hljtv.com/live/YbFyF4Jb.m3u8
 甘南综合,https://play.kankanlive.com/live/1711955176432990.m3u8
 甘南综合,http://pili-live-hls.hfmt.net/gntv/gnhytv.m3u8?zgand
 甘南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3d984bb4178f1e2ee6d799d1969455
-黑龙江公共,https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
-黑龙江公共,http://shuangyashan.coccc.online:65000/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江法治,https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
 黑龙江法治,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226330/index.m3u8
 绥化,https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8
@@ -19986,9 +19989,6 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 讷河综合,https://rmplive.hljtv.com/live/nehe.m3u8
 漠河综合,https://rmplive.hljtv.com/live/mohe.m3u8
 漠河综合,http://59.49.41.40/live.local10.ctlcdn.com/00000110240507_1/playlist.m3u8?CONTENTID=00000110240507_1
-黑龙江农业,https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
-黑龙江农业,https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8$官网内置解码线路
-黑龙江农业,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226242/index.m3u8
 齐齐哈尔经济法治,http://59.49.41.40/live.local10.ctlcdn.com/00000110240372_1/playlist.m3u8?CONTENTID=00000110240372_1
 齐齐哈尔经济法治,http://mmitv.top/pltv/source.php?id=qqhejjfz&token=d2a455539ece
 齐齐哈尔经济法治,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226555/index.m3u8
@@ -25364,11 +25364,15 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 龙华经典·影视,https://cdn.qd.je/163189/lhjd
 龙华经典·影视,https://cdn.qd.je/163189.php?id=lhjd
 龙华经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9791.m3u8
+龙祥时代·影视,http://2.1ll.l.cd:80/gat.php?id=lstime
+龙祥时代·影视,http://hk3.66678966.xyz/xh.php?id=lstime
 龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 龙祥时代·影视,http://www.stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://php.jdshipin.com:8880/smt.php?id=lstime
+龙祥时代·影视,http://hk3.66678966.xyz:8107/?id=hsj_001896
 龙祥时代·影视,http://50.7.38.210:8072/cb7a1fec69/playlist.m3u8
+龙祥时代·影视,http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9792.m3u8
 CINEMAX(TW)·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
