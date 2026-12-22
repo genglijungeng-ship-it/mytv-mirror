@@ -59,8 +59,8 @@ TVB星河台,http://hk3.66678966.xyz/xh.php?id=tvb-xinghe-y
 RTHK33,https://cdn6.cc.cd/163189/cctv1
 澳门Mac,https://cdn6.cc.cd/163189/as
 BOOMERANG,http://23.237.104.106:8080/USA_BOOMERANG/mono.m3u8
-Cinemax精选,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax经典,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax精选,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax经典,http://stagzplay.net:8072/Cinemax/playlist.m3u8
 Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/index.m3u8
 AstroRio,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 星空电影频道,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
@@ -309,11 +309,11 @@ JET综合台,http://211.23.95.147:18881/live/45_h265.ts
 国家地理悠人,http://pili-live-hdl.qhmywl.com:80/dsdtv/0293b493509468a0a896adea05ad5e30.m3u8
 EYE TV旅游台,http://php.jdshipin.com:8880/smt.php?id=eyetvtravel_twn
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
-HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
-HBO Family,http://stagzplay.net:8072/hbofamily/playlist.m3u8
+HBO,http://hk3.66678966.xyz/xh.php?id=hbo
+Cinemax,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+HBO Family,http://2.1ll.l.cd:80/gat.php?id=hbo-family
 HBO HD,http://hk3.66678966.xyz/xh.php?id=hbo
-HBO Signature,http://hk3.66678966.xyz/xh.php?id=hbo-hits
+HBO Signature,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 国兴卫视,http://pili-live-hdl.qhmywl.com:80/dsdtv/148acbf5aac2d7a9afc4b6ab6e8f05ec.m3u8
 ET综合台,http://pili-live-hdl.qhmywl.com:80/dsdtv/f6e19af652637cfde3c0f5d34822b4b5.m3u8
@@ -8256,16 +8256,16 @@ NHK総合,http://62.210.89.250:24696/?id=555fa67e237d3927
 「斗鱼」跑跑卡丁车,https://cdn.ttvb.eu.org/douyu/7722576
 「斗鱼」跑跑卡丁车•手游,https://cdn.ttvb.eu.org/douyu/6672862
 HBO台湾版,#genre#
-HBO台湾版,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
-HBO台湾版·影视,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
-HBO Hits台湾版,http://stagzplay.net:8072/hbohits_twn/playlist.m3u8
-HBO Hits台湾版·影视,http://stagzplay.net:8072/hbohits_twn/playlist.m3u8
+HBO台湾版,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO Hits台湾版,http://hk3.66678966.xyz/xh.php?id=hbo-signature
+HBO Hits台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
 HBO Signature台湾版,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-HBO Family台湾版,http://stagzplay.net:8072/hbofamily/playlist.m3u8
-HBO Family台湾版·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
-Cinemax台湾版,http://stagzplay.net:8072/cinemax_twn/playlist.m3u8
-Cinemax台湾版·影视,http://stagzplay.net:8072/cinemax_twn/playlist.m3u8
+HBO Family台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+Cinemax台湾版,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax台湾版·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
 新疆,#genre#
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8
 兵团七师胡杨河新闻综合,https://liveout.btzx.com.cn/ybtkau/078syl.m3u8
@@ -9511,17 +9511,17 @@ ViuTVsix·影视,http://hk3.66678966.xyz/xh.php?id=viutv6
 龙华戏剧·影视,https://8.fast.hidns.vip/163189/lhxj
 龙华经典·影视,http://2.1ll.l.cd:80/gat.php?id=ltv-classic
 龙祥时代·影视,http://2.1ll.l.cd:80/gat.php?id=lstime
-CINEMAX(TW)·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
-Cinemax精选·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax经典·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-HBO Family·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
+CINEMAX(TW)·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax Asia Taiwan (1080p)·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax精选·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax经典·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+HBO·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+Cinemax·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+HBO Family·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO Hits·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
-HBO Signature·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO TW·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Signature·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO TW·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 TVB Plus·影视,http://hk3.66678966.xyz/xh.php?id=tvb-plus
 电影一台·影视,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 SUPER煲劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
@@ -9566,9 +9566,9 @@ EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 都市剧场·影视,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
-HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO家庭·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
-CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+HBO台湾·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO家庭·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+CINEMAX台湾·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
 🇸🇬 Astro频道,#genre#
 Astro Arena 2,https://tvbox.catvod.com/hsj2/live/hsj682df75b2dc3.m3u8?exp=1798182306&sig=1b59330b4438136fb8cd0b362c7932f078d0af90d556260c8b544334080f5d39
 Astro Oasis,https://tvbox.catvod.com/hsj1/live/hsj917e4cbf8f5b.flv?exp=1798182291&sig=8b00db066bd6510eaeac04e3e5fdcdc10cde953c657b72f027630d95b0c085b8

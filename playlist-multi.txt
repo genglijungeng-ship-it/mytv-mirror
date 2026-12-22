@@ -474,18 +474,22 @@ BOOMERANG,http://23.237.104.106:8080/USA_BOOMERANG/tracks-v1a1/mono.m3u8
 BOOMERANG,http://41.205.93.154/BOOMERANG/index.m3u8
 BOOMERANG,http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 BOOMERANG,https://media-sync.onpod.ai/relay-003cba0577ef/s/1645.m3u8
-Cinemax精选,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax精选,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax精选,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax精选,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax精选,http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
 Cinemax精选,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 Cinemax精选,http://23.237.104.106:8080/USA_MOREMAX/tracks-v1a1/index.m3u8
 Cinemax精选,https://media-sync.onpod.ai/relay-003cba0577ef/s/1646.m3u8
-Cinemax经典,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax经典,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax精选,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax精选,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax经典,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax经典,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax经典,http://23.237.104.106:8080/USA_5STARMAX/mono.m3u8
 Cinemax经典,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m3u8
 Cinemax经典,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax经典,https://media-sync.onpod.ai/relay-003cba0577ef/s/1647.m3u8
+Cinemax经典,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax经典,http://hk3.66678966.xyz/xh.php?id=cinemax
 Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/index.m3u8
 Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/mono.m3u8
 Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/mono.m3u8
@@ -956,13 +960,15 @@ My Cinema Europe HD 我的歐洲電影,https://www.caonizuzong.cc.cd/4gtv?id=lit
 人間衛視,https://media-sync.onpod.ai/relay-003cba0577ef/s/93.m3u8
 HBO Hits,http://hk3.66678966.xyz/xh.php?id=hbo-signature
 HBO Hits,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
+HBO Hits,http://stagzplay.net:8072/hbohits_twn/playlist.m3u8
+HBO Hits,http://www.stagzplay.net:8072/hbohits_twn/playlist.m3u8
 HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
 HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO Hits,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
 HBO Hits,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
 HBO Hits,https://media-sync.onpod.ai/relay-003cba0577ef/s/120.m3u8
 HBO Hits,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Hits,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=15
+HBO Hits,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
 TVBS精采台,http://2.1ll.l.cd:80/gat.php?id=tvbs-jc
 TVBS精采台,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
 TVBS精采台,http://hk3.66678966.xyz/xh.php?id=tvbs-jc
@@ -1791,29 +1797,42 @@ MOMO亲子台,http://58.99.33.9:1935/liveedge2/live_24_1.stream/chunklist2083437
 MOMO亲子台,http://23.26.239.95:3599/xsj.php?id=momo-kids
 MOMO亲子台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3735.m3u8
 MOMO亲子台,http://pili-live-hdl.qhmywl.com:80/dsdtv/0c795e6e7f8e067dd4110a57375a71b9.m3u8
-HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO,http://2.1ll.l.cd:80/gat.php?id=hbo
+HBO,http://stagzplay.net:8072/Hbo/playlist.m3u8
+HBO,http://www.stagzplay.net:8072/Hbo/playlist.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
 HBO,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
-HBO,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
-Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax,http://hk3.66678966.xyz/xh.php?id=cinemax
+HBO,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO,http://www.stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+Cinemax,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 Cinemax,http://111.180.199.137:9895/php/twjd678-2.php?id=109
 Cinemax,http://111.180.199.137:9895/php/twjd678-2.php?id=40
 Cinemax,http://211.23.95.147:18881/live/71_h265.ts
 Cinemax,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
-Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax,http://stagzplay.net:8072/cinemax_twn/playlist.m3u8
+Cinemax,http://www.stagzplay.net:8072/cinemax_twn/playlist.m3u8
+Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
+HBO Family,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO Family,http://50.7.233.114:8278/hbofamily/playlist.m3u8
+HBO Family,https://smart.pendy.dpdns.org/Smart.php?id=hbofamily
 HBO Family,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO Family,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
-HBO Family,http://hk3.66678966.xyz/xh.php?id=hbo-family
-HBO Family,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
+HBO Family,http://96.44.160.246:9999/smt.php?id=Hbofamily
 HBO Family,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 HBO Family,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
 HBO Family,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -1821,6 +1840,7 @@ HBO Family,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO Family,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO Family,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
 HBO Family,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
+HBO Family,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO Family,http://50.7.38.210:8072/hbofamily/playlist.m3u8
 HBO HD,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO HD,http://2.1ll.l.cd:80/gat.php?id=hbo
@@ -1830,16 +1850,18 @@ HBO HD,https://media-sync.onpod.ai/relay-003cba0577ef/s/77.m3u8
 HBO HD,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO HD,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO HD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
-HBO Signature,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO Signature,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
+HBO Signature,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
-HBO Signature,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
-HBO Signature,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Signature,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=15
+HBO Signature,http://hk3.66678966.xyz/xh.php?id=hbo-hits
+HBO Signature,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
+HBO Signature,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 EYE TV戏剧台,http://96.44.160.246:9999/smt.php?id=eyetvxiju_twn
 EYE TV戏剧台,https://smt.giptv.indevs.in/eyetvxiju_twn/playlist.m3u8
@@ -23685,35 +23707,141 @@ NHK総合,http://62.210.89.250:24696/?id=6c553ddc61b23d94
 「斗鱼」跑跑卡丁车•手游,https://cdn.ttvb.eu.org/douyu/6672862
 「斗鱼」跑跑卡丁车•手游,https://douyuu.pages.dev/douyu/6672862
 HBO台湾版,#genre#
+HBO台湾版,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo
+HBO台湾版,http://stagzplay.net:8072/Hbo/playlist.m3u8
+HBO台湾版,http://www.stagzplay.net:8072/Hbo/playlist.m3u8
+HBO台湾版,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+HBO台湾版,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+HBO台湾版,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
+HBO台湾版,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
+HBO台湾版,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO台湾版,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
 HBO台湾版,http://www.stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO台湾版,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO台湾版,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
+HBO台湾版·影视,http://stagzplay.net:8072/Hbo/playlist.m3u8
+HBO台湾版·影视,http://www.stagzplay.net:8072/Hbo/playlist.m3u8
+HBO台湾版·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+HBO台湾版·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+HBO台湾版·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
+HBO台湾版·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
+HBO台湾版·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO台湾版·影视,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
 HBO台湾版·影视,http://www.stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO台湾版·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO台湾版·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO Hits台湾版,http://hk3.66678966.xyz/xh.php?id=hbo-signature
+HBO Hits台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
 HBO Hits台湾版,http://stagzplay.net:8072/hbohits_twn/playlist.m3u8
 HBO Hits台湾版,http://www.stagzplay.net:8072/hbohits_twn/playlist.m3u8
+HBO Hits台湾版,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+HBO Hits台湾版,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Hits台湾版,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
+HBO Hits台湾版,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
+HBO Hits台湾版,https://media-sync.onpod.ai/relay-003cba0577ef/s/120.m3u8
+HBO Hits台湾版,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Hits台湾版,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
+HBO Hits台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
+HBO Hits台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
 HBO Hits台湾版·影视,http://stagzplay.net:8072/hbohits_twn/playlist.m3u8
 HBO Hits台湾版·影视,http://www.stagzplay.net:8072/hbohits_twn/playlist.m3u8
+HBO Hits台湾版·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+HBO Hits台湾版·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Hits台湾版·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
+HBO Hits台湾版·影视,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
+HBO Hits台湾版·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/120.m3u8
+HBO Hits台湾版·影视,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Hits台湾版·影视,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
 HBO Signature台湾版,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature台湾版,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
+HBO Signature台湾版,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO Signature台湾版,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
+HBO Signature台湾版,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
+HBO Signature台湾版,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
+HBO Signature台湾版,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Signature台湾版,http://hk3.66678966.xyz/xh.php?id=hbo-hits
+HBO Signature台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
 HBO Signature台湾版,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature台湾版·影视,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版·影视,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature台湾版·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
+HBO Signature台湾版·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO Signature台湾版·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
+HBO Signature台湾版·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
+HBO Signature台湾版·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
+HBO Signature台湾版·影视,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Signature台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
+HBO Signature台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
 HBO Signature台湾版·影视,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+HBO Family台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO Family台湾版,http://50.7.233.114:8278/hbofamily/playlist.m3u8
+HBO Family台湾版,https://smart.pendy.dpdns.org/Smart.php?id=hbofamily
 HBO Family台湾版,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO Family台湾版,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
+HBO Family台湾版,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
+HBO Family台湾版,http://96.44.160.246:9999/smt.php?id=Hbofamily
+HBO Family台湾版,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+HBO Family台湾版,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
+HBO Family台湾版,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Family台湾版,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
+HBO Family台湾版,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
+HBO Family台湾版,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO Family台湾版,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
+HBO Family台湾版,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO Family台湾版,http://50.7.38.210:8072/hbofamily/playlist.m3u8
+HBO Family台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family台湾版·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO Family台湾版·影视,http://50.7.233.114:8278/hbofamily/playlist.m3u8
+HBO Family台湾版·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbofamily
 HBO Family台湾版·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO Family台湾版·影视,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
+HBO Family台湾版·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
+HBO Family台湾版·影视,http://96.44.160.246:9999/smt.php?id=Hbofamily
+HBO Family台湾版·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+HBO Family台湾版·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
+HBO Family台湾版·影视,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Family台湾版·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
+HBO Family台湾版·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
+HBO Family台湾版·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO Family台湾版·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
+HBO Family台湾版·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO Family台湾版·影视,http://50.7.38.210:8072/hbofamily/playlist.m3u8
+Cinemax台湾版,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax台湾版,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax台湾版,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Cinemax台湾版,http://111.180.199.137:9895/php/twjd678-1.php?id=58
+Cinemax台湾版,http://111.180.199.137:9895/php/twjd678-2.php?id=109
+Cinemax台湾版,http://111.180.199.137:9895/php/twjd678-2.php?id=40
+Cinemax台湾版,http://211.23.95.147:18881/live/71_h265.ts
+Cinemax台湾版,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
+Cinemax台湾版,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax台湾版,http://stagzplay.net:8072/cinemax_twn/playlist.m3u8
 Cinemax台湾版,http://www.stagzplay.net:8072/cinemax_twn/playlist.m3u8
+Cinemax台湾版,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax台湾版,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax台湾版,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax台湾版,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
+Cinemax台湾版·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax台湾版·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax台湾版·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Cinemax台湾版·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
+Cinemax台湾版·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=109
+Cinemax台湾版·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=40
+Cinemax台湾版·影视,http://211.23.95.147:18881/live/71_h265.ts
+Cinemax台湾版·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
+Cinemax台湾版·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax台湾版·影视,http://stagzplay.net:8072/cinemax_twn/playlist.m3u8
 Cinemax台湾版·影视,http://www.stagzplay.net:8072/cinemax_twn/playlist.m3u8
+Cinemax台湾版·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax台湾版·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax台湾版·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
 新疆,#genre#
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8
@@ -25919,64 +26047,88 @@ ViuTVsix·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/44.m3u8
 龙祥时代·影视,http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 龙祥时代·影视,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
 龙祥时代·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9792.m3u8
-CINEMAX(TW)·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-CINEMAX(TW)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+CINEMAX(TW)·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+CINEMAX(TW)·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 CINEMAX(TW)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 CINEMAX(TW)·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 CINEMAX(TW)·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
 CINEMAX(TW)·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9793.m3u8
-CINEMAX(TW)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX(TW)·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+CINEMAX(TW)·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+CINEMAX(TW)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+CINEMAX(TW)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax Asia Taiwan (1080p)·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax Asia Taiwan (1080p)·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax Asia Taiwan (1080p)·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax Asia Taiwan (1080p)·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 Cinemax Asia Taiwan (1080p)·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=109
 Cinemax Asia Taiwan (1080p)·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=40
 Cinemax Asia Taiwan (1080p)·影视,http://211.23.95.147:18881/live/71_h265.ts
-Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-Cinemax精选·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax精选·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax精选·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax精选·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/tracks-v1a1/index.m3u8
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/tracks-v1a1/mono.m3u8
 Cinemax精选·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9795.m3u8
-Cinemax经典·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax经典·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax精选·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax精选·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax经典·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax经典·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/mono.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/index.m3u8
 Cinemax经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9796.m3u8
-HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax经典·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax经典·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 HBO·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
+HBO·影视,http://stagzplay.net:8072/Hbo/playlist.m3u8
+HBO·影视,http://www.stagzplay.net:8072/Hbo/playlist.m3u8
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
-HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9797.m3u8
-HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
-Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-Cinemax·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
+HBO·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO·影视,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO·影视,http://www.stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+Cinemax·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+Cinemax·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 Cinemax·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 Cinemax·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
 Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=109
 Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=40
 Cinemax·影视,http://211.23.95.147:18881/live/71_h265.ts
-Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
 Cinemax·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax·影视,http://stagzplay.net:8072/cinemax_twn/playlist.m3u8
+Cinemax·影视,http://www.stagzplay.net:8072/cinemax_twn/playlist.m3u8
+Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+Cinemax·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
+HBO Family·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO Family·影视,http://50.7.233.114:8278/hbofamily/playlist.m3u8
+HBO Family·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbofamily
 HBO Family·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO Family·影视,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
-HBO Family·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
-HBO Family·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
+HBO Family·影视,http://96.44.160.246:9999/smt.php?id=Hbofamily
 HBO Family·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 HBO Family·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
 HBO Family·影视,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Family·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO Family·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO Family·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO Family·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
+HBO Family·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO Family·影视,http://50.7.38.210:8072/hbofamily/playlist.m3u8
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO HD·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
@@ -25988,30 +26140,40 @@ HBO HD·影视,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 HBO HD·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 HBO Hits·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
 HBO Hits·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
+HBO Hits·影视,http://stagzplay.net:8072/hbohits_twn/playlist.m3u8
+HBO Hits·影视,http://www.stagzplay.net:8072/hbohits_twn/playlist.m3u8
 HBO Hits·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
 HBO Hits·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
 HBO Hits·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbohits_twn
 HBO Hits·影视,https://liveorigin01.hbogoasia.com:8443/origin/live/main/HITS/index.m3u8
 HBO Hits·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/120.m3u8
 HBO Hits·影视,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Hits·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=15
-HBO Signature·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO Signature·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
+HBO Hits·影视,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
+HBO Signature·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature·影视,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+HBO Signature·影视,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
 HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
-HBO Signature·影视,http://159.69.66.238/hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 HBO Signature·影视,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Signature·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=15
-HBO TW·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO TW·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Signature·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
+HBO Signature·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-hits
+HBO Signature·影视,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
 HBO TW·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO TW·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
+HBO TW·影视,http://stagzplay.net:8072/Hbo/playlist.m3u8
+HBO TW·影视,http://www.stagzplay.net:8072/Hbo/playlist.m3u8
 HBO TW·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO TW·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
-HBO TW·影视,http://61.221.81.93:8078/hls/23/80/hbo.m3u8
-HBO TW·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
+HBO TW·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
+HBO TW·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
+HBO TW·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO TW·影视,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO TW·影视,http://www.stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO TW·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO TW·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
 TVB Plus·影视,http://hk3.66678966.xyz/xh.php?id=tvb-plus
 TVB Plus·影视,http://167.88.62.43:64012/0.ts
 TVB Plus·影视,https://cdn3.indevs.in/stream/tvb/tvbp/
@@ -26207,30 +26369,44 @@ EYE戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9882.m3u8
 都市剧场·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9886.m3u8
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
-HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO台湾·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO台湾·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO台湾·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
+HBO台湾·影视,http://stagzplay.net:8072/Hbo/playlist.m3u8
+HBO台湾·影视,http://www.stagzplay.net:8072/Hbo/playlist.m3u8
 HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
-HBO台湾·影视,http://61.221.81.93:8078/hls/23/80/hbo.m3u8
-HBO台湾·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
+HBO台湾·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
+HBO台湾·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
+HBO台湾·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO台湾·影视,http://stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO台湾·影视,http://www.stagzplay.net:8072/hbohd_twn/playlist.m3u8
+HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO家庭·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO家庭·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO家庭·影视,http://50.7.233.114:8278/hbofamily/playlist.m3u8
+HBO家庭·影视,https://smart.pendy.dpdns.org/Smart.php?id=hbofamily
 HBO家庭·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO家庭·影视,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
-HBO家庭·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
-HBO家庭·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO家庭·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
+HBO家庭·影视,http://96.44.160.246:9999/smt.php?id=Hbofamily
 HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+HBO家庭·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
+HBO家庭·影视,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO家庭·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO家庭·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
+HBO家庭·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
 HBO家庭·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
-HBO家庭·影视,https://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO家庭·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO家庭·影视,http://50.7.38.210:8072/hbofamily/playlist.m3u8
-CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-CINEMAX台湾·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+CINEMAX台湾·影视,http://stagzplay.net:8072/Cinemax/playlist.m3u8
+CINEMAX台湾·影视,http://www.stagzplay.net:8072/Cinemax/playlist.m3u8
 CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 CINEMAX台湾·影视,http://111.180.199.137:9895/php/twjd678-1.php?id=58
-CINEMAX台湾·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CINEMAX台湾·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
+CINEMAX台湾·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
+CINEMAX台湾·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 🇸🇬 Astro频道,#genre#
 Astro Arena 2,https://tvbox.catvod.com/hsj2/live/hsj682df75b2dc3.m3u8?exp=1798182306&sig=1b59330b4438136fb8cd0b362c7932f078d0af90d556260c8b544334080f5d39
 Astro Arena 2,http://62.210.89.250:24696/?id=b25841cf4b9f8bdb
