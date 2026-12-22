@@ -5197,6 +5197,10 @@ http://yulang132.cn:4022/rtp/239.3.1.151:8144
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="央视高码率" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv17-epg.png",CCTV17
 http://www.sjwyp.com:4022/rtp/239.3.1.151:8144
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
+http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
+http://duanht.top:4000/rtp/239.49.0.82:8000
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
 http://home.amucn.net:8800/udp/239.49.0.82:8000
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
 http://113.96.179.241/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8
@@ -5204,10 +5208,6 @@ http://113.96.179.241/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8
 http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
 http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV4K/__op/default/__f/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
-http://liveop.cctv.cn/hls/4KHD/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
-http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K/2
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
@@ -5217,9 +5217,9 @@ http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2020603421.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://180.105.201.156:9981/%E5%A4%AE%E8%A7%86/CCTV8K
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221228165/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hunanweishi.png",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MWIwOWIyZjQ3YjhlM2Y4ODQ2YjBjOWQ3NmQ5NmZjODU1Y2U3NmRjYTY4ZmYzYjlhNGE0MWM2MTYwYzQ1Zg/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hunanweishi.png",湖南卫视4K
@@ -13170,6 +13170,10 @@ http://8.137.121.66:20241/608807416
 http://mg.cttv.vip/608807416
 #EXTINF:-1 tvg-id="cct4美洲" tvg-name="cct4美洲" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv4america.png",cct4美洲
 http://go.bkpcp.top/mg/cctv4m
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
+http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
+http://duanht.top:4000/rtp/239.49.0.82:8000
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
 http://home.amucn.net:8800/udp/239.49.0.82:8000
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
@@ -25303,7 +25307,9 @@ http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2020603421.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://180.105.201.156:9981/%E5%A4%AE%E8%A7%86/CCTV8K
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221228165/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K

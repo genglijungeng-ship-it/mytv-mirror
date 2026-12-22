@@ -2526,7 +2526,7 @@ CETV4,http://171.213.147.128:4022/rtp/239.94.1.20:5140
 CGTN纪录,http://home.airengine.net:9003/rtp/228.1.1.205:4220
 cct4欧洲,http://8.137.121.66:20241/608807419
 cct4美洲,http://8.137.121.66:20241/608807416
-CCTV-4K,http://home.amucn.net:8800/udp/239.49.0.82:8000
+CCTV-4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
 CETV-3,https://tvbox.catvod.com/hsj1/live/hsj631799d2054d.flv?exp=1798182291&sig=5f126018e60b9601b7ad5a369fc5a467cbe61840c72b588c8c0254c23e63e100
 中国教育1台,http://gslbserv.itv.cmvideo.cn:80/5000000011000288015/1.m3u8?channel-id=bestzb&Contentid=5000000011000288015&livemode=1&stbId=toShengfen&mode=1
 中国教育4台,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8
@@ -2596,7 +2596,7 @@ CCTV15,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV16,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 CCTV17,http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 卫视4K,#genre#
-CCTV-4K,http://home.amucn.net:8800/udp/239.49.0.82:8000
+CCTV-4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
 CCTV-8K,http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f/index.m3u8
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MWIwOWIyZjQ3YjhlM2Y4ODQ2YjBjOWQ3NmQ5NmZjODU1Y2U3NmRjYTY4ZmYzYjlhNGE0MWM2MTYwYzQ1Zg/HNWSZGST.m3u8
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
