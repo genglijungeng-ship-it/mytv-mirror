@@ -310,7 +310,6 @@ JET综合台,http://211.23.95.147:18881/live/45_h265.ts
 EYE TV旅游台,http://php.jdshipin.com:8880/smt.php?id=eyetvtravel_twn
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
 HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO台湾版,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
 Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
 HBO Family,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO HD,http://hk3.66678966.xyz/xh.php?id=hbo
@@ -8256,6 +8255,9 @@ NHK総合,http://62.210.89.250:24696/?id=555fa67e237d3927
 「斗鱼」火影忍者,https://cdn.ttvb.eu.org/douyu/1997723
 「斗鱼」跑跑卡丁车,https://cdn.ttvb.eu.org/douyu/7722576
 「斗鱼」跑跑卡丁车•手游,https://cdn.ttvb.eu.org/douyu/6672862
+HBO台湾版,#genre#
+HBO台湾版,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO台湾版·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
 新疆,#genre#
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8
 兵团七师胡杨河新闻综合,https://liveout.btzx.com.cn/ybtkau/078syl.m3u8
@@ -9504,7 +9506,6 @@ Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax精选·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax经典·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO台湾版·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
 Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 HBO Family·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
