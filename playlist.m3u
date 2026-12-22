@@ -11217,11 +11217,11 @@ video://https://live.bilibili.com/22102223
 #EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
 http://173.208.234.146/live/lbwlwz.m3u8
 #EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
+video://https://live.bilibili.com/22342243
+#EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
 https://mursor.ottiptv.cc/bilibili/22342243
 #EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
 http://iptv77.iptv66.eu.org:35455/bilibili/22342243
-#EXTINF:-1 tvg-id="B站·鲜花舍快看放映厅《武林外传》" tvg-name="B站·鲜花舍快看放映厅《武林外传》" group-title="B站小红书",B站·鲜花舍快看放映厅《武林外传》
-video://https://live.bilibili.com/22342243
 #EXTINF:-1 tvg-id="小红书·新华网" tvg-name="小红书·新华网" group-title="B站小红书",小红书·新华网
 https://live-source-play.xhscdn.com/live/570587618609967904.m3u8
 #EXTINF:-1 tvg-id="小红书·新华网" tvg-name="小红书·新华网" group-title="B站小红书",小红书·新华网
@@ -11236,18 +11236,30 @@ https://live-source-play.xhscdn.com/live/570594593066231052.m3u8
 https://live-source-play.xhscdn.com/live/570594593066231052.flv
 #EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
 https://mursor.ottiptv.cc/bilibili/21623527
+#EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
+video://https://live.bilibili.com/21623527
+#EXTINF:-1 tvg-id="B站·央视频" tvg-name="B站·央视频" group-title="B站小红书",B站·央视频
+http://iptv77.iptv66.eu.org:35455/bilibili/21623527
 #EXTINF:-1 tvg-id="小红书·央视网《新闻直播》" tvg-name="小红书·央视网《新闻直播》" group-title="B站小红书",小红书·央视网《新闻直播》
 https://live-source-play.xhscdn.com/live/570595610569090020.m3u8
 #EXTINF:-1 tvg-id="小红书·央视网《新闻直播》" tvg-name="小红书·央视网《新闻直播》" group-title="B站小红书",小红书·央视网《新闻直播》
 https://live-source-play.xhscdn.com/live/570595610569090020.flv
 #EXTINF:-1 tvg-id="抖音·总台央视新闻频道" tvg-name="抖音·总台央视新闻频道" group-title="B站小红书",抖音·总台央视新闻频道
-video://https://live.douyin.com/7713590233228380955
+https://douyinn.pages.dev/douyin/339638082961?type=flv
 #EXTINF:-1 tvg-id="抖音·总台央视新闻频道" tvg-name="抖音·总台央视新闻频道" group-title="B站小红书",抖音·总台央视新闻频道
-https://douyinn.pages.dev/douyin/7713590233228380955
+https://douyinn.pages.dev/douyin/339638082961
+#EXTINF:-1 tvg-id="抖音·总台央视新闻频道" tvg-name="抖音·总台央视新闻频道" group-title="B站小红书",抖音·总台央视新闻频道
+https://media-sync.onpod.ai/relay-003cba0577ef/douyin/339638082961?type=flv
+#EXTINF:-1 tvg-id="抖音·总台央视新闻频道" tvg-name="抖音·总台央视新闻频道" group-title="B站小红书",抖音·总台央视新闻频道
+video://https://live.douyin.com/339638082961
 #EXTINF:-1 tvg-id="抖音·CCTV6电影频道" tvg-name="抖音·CCTV6电影频道" group-title="B站小红书",抖音·CCTV6电影频道
-video://https://live.douyin.com/7721569235436096282
+https://douyinn.pages.dev/douyin/232551178364?type=flv
 #EXTINF:-1 tvg-id="抖音·CCTV6电影频道" tvg-name="抖音·CCTV6电影频道" group-title="B站小红书",抖音·CCTV6电影频道
-https://douyinn.pages.dev/douyin/7721569235436096282
+https://douyinn.pages.dev/douyin/232551178364
+#EXTINF:-1 tvg-id="抖音·CCTV6电影频道" tvg-name="抖音·CCTV6电影频道" group-title="B站小红书",抖音·CCTV6电影频道
+https://media-sync.onpod.ai/relay-003cba0577ef/douyin/232551178364?type=flv
+#EXTINF:-1 tvg-id="抖音·CCTV6电影频道" tvg-name="抖音·CCTV6电影频道" group-title="B站小红书",抖音·CCTV6电影频道
+video://https://live.douyin.com/232551178364
 #EXTINF:-1 tvg-id="小红书·参考消息" tvg-name="小红书·参考消息" group-title="B站小红书",小红书·参考消息
 https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 #EXTINF:-1 tvg-id="CHANNEL 5" tvg-name="CHANNEL 5" group-title="🇸🇬 新加坡频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/channel5.png",CHANNEL 5
