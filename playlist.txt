@@ -2490,7 +2490,6 @@ CCTV17,http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&a
 邵氏武侠,http://173.208.234.146/live/sswx.m3u8
 雍正王朝,https://live.ottiptv.cc/yy/1459714870
 黄百鸣,http://173.208.234.146/live/vlhbm.m3u8
-老片回放《武林外传》,https://mursor.ottiptv.cc/bilibili/22342243
 哈哈炫动,https://tvbox.catvod.com/hsj1/live/hsj26630224733b.flv?exp=1798182291&sig=f30ac26da81cc1e771c171ed6a0df54986659a61ed791c18d609f4ace359a48d
 梨园频道,http://mg.cttv.vip/961930369
 经典电影,http://120.238.84.45:9901/tsfile/live/1040_1.m3u8
@@ -6420,6 +6419,13 @@ YY果国际电影频道,https://live.ottiptv.cc/yy/1382627144
 英叔之古墓狂魔,https://live.ottiptv.cc/yy/1354930894
 笑傲江湖吕颂贤版,https://live.ottiptv.cc/yy/1507704566
 新三国~24h经典好剧,https://live.ottiptv.cc/yy/1354744544
+B站小红书,#genre#
+老片回放《武林外传》,https://mursor.ottiptv.cc/bilibili/22102223
+鲜花舍快看放映厅《武林外传》,http://173.208.234.146/live/lbwlwz.m3u8
+新华网,https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
+快看,https://live-source-play.xhscdn.com/live/570590352136131712.m3u8
+央视频,https://mursor.ottiptv.cc/bilibili/21623527
+参考消息,https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 🇸🇬 新加坡频道,#genre#
 CHANNEL 5,http://180.180.243.239/streams/3/hls
 CHANNEL 8,https://cc.123.rr.kg/163189/ch8
@@ -6499,10 +6505,6 @@ AMC Thrillers,http://caonima.898757.xyz/l/CWzZ6qAUk738TB9RXH6cqZLFL0w2lht-E6jmbx
 AMC en Español,https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 The Walking Dead Universe,https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
 好萊塢電影,http://hk3.66678966.xyz/xh.php?id=hollywood-movie
-小红书直播,#genre#
-新华网,https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
-央视频,https://mursor.ottiptv.cc/bilibili/21623527
-参考消息,https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 抖音直播,#genre#
 大司马,https://douyinn.pages.dev/douyin/627858614?type=flv
 一条小团团OvO,https://douyinn.pages.dev/douyin/tuantuanxhchibb?type=flv

@@ -6775,10 +6775,6 @@ CCTV17,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv17
 雍正王朝,https://mursor.ottiptv.cc/yy/1356043620
 雍正王朝,https://live.ottiptv.cc/yy/1356043620
 黄百鸣,http://173.208.234.146/live/vlhbm.m3u8
-老片回放《武林外传》,https://mursor.ottiptv.cc/bilibili/22342243
-老片回放《武林外传》,http://iptv77.iptv66.eu.org:35455/bilibili/22342243
-老片回放《武林外传》,http://173.208.234.146/live/lbwlwz.m3u8
-老片回放《武林外传》,video://https://live.bilibili.com/22342243
 哈哈炫动,https://tvbox.catvod.com/hsj1/live/hsj26630224733b.flv?exp=1798182291&sig=f30ac26da81cc1e771c171ed6a0df54986659a61ed791c18d609f4ace359a48d
 哈哈炫动,http://183.207.255.188/live/program/live/xdkt/1300000/mnf.m3u8
 哈哈炫动,http://223.109.53.49/liveplay-kk.rtxapp.com/live/program/live/hhxdhd/4000000/mnf.m3u8
@@ -18631,6 +18627,20 @@ YY果国际电影频道,https://goodiptv.club/yy/1382627144
 英叔之古墓狂魔,https://live.ottiptv.cc/yy/1354930894
 笑傲江湖吕颂贤版,https://live.ottiptv.cc/yy/1507704566
 新三国~24h经典好剧,https://live.ottiptv.cc/yy/1354744544
+B站小红书,#genre#
+老片回放《武林外传》,https://mursor.ottiptv.cc/bilibili/22102223
+老片回放《武林外传》,http://iptv77.iptv66.eu.org:35455/bilibili/22102223
+老片回放《武林外传》,video://https://live.bilibili.com/22102223
+鲜花舍快看放映厅《武林外传》,http://173.208.234.146/live/lbwlwz.m3u8
+鲜花舍快看放映厅《武林外传》,https://mursor.ottiptv.cc/bilibili/22342243
+鲜花舍快看放映厅《武林外传》,http://iptv77.iptv66.eu.org:35455/bilibili/22342243
+鲜花舍快看放映厅《武林外传》,video://https://live.bilibili.com/22342243
+新华网,https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
+新华网,https://live-source-play.xhscdn.com/live/570563983759709923.flv
+快看,https://live-source-play.xhscdn.com/live/570590352136131712.m3u8
+快看,https://live-source-play.xhscdn.com/live/570590352136131712.flv
+央视频,https://mursor.ottiptv.cc/bilibili/21623527
+参考消息,https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 🇸🇬 新加坡频道,#genre#
 CHANNEL 5,http://180.180.243.239/streams/3/hls
 CHANNEL 5,https://cdn.qd.je/163189/ch5
@@ -18913,11 +18923,6 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 好萊塢電影,http://23.26.239.95:3599/xsj.php?id=hollywood-movie
 好萊塢電影,https://z88.ubtvfans.com/live/rx1/37/e99b9288d24de4ba3379acd8560e55f4/index.m3u8
 好萊塢電影,http://125.227.210.55:4049/VideoInput/play.ts
-小红书直播,#genre#
-新华网,https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
-新华网,https://live-source-play.xhscdn.com/live/570563983759709923.flv
-央视频,https://mursor.ottiptv.cc/bilibili/21623527
-参考消息,https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 抖音直播,#genre#
 大司马,https://douyinn.pages.dev/douyin/627858614?type=flv
 大司马,https://douyinn.pages.dev/douyin/627858614

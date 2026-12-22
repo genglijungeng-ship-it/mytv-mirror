@@ -10360,14 +10360,32 @@ https://mursor.ottiptv.cc/huya/11352964
 https://live.ottiptv.cc/yy/1351762426
 #EXTINF:-1 tvg-id="神雕侠侣" tvg-name="神雕侠侣" group-title="YY一起看·国内直连" tvg-logo="https://downhdlogo.yy.com/hdlogo/100100/100/100/19/2291192155/u2291192155mqUYRkd.png",神雕侠侣
 https://www.goodiptv.club/yy/1351762426
-#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="轮播",老片回放《武林外传》
-https://mursor.ottiptv.cc/bilibili/22342243
-#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="轮播",老片回放《武林外传》
-http://iptv77.iptv66.eu.org:35455/bilibili/22342243
-#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="轮播",老片回放《武林外传》
+#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="B站小红书",老片回放《武林外传》
+https://mursor.ottiptv.cc/bilibili/22102223
+#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="B站小红书",老片回放《武林外传》
+http://iptv77.iptv66.eu.org:35455/bilibili/22102223
+#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="B站小红书",老片回放《武林外传》
+video://https://live.bilibili.com/22102223
+#EXTINF:-1 tvg-id="鲜花舍快看放映厅《武林外传》" tvg-name="鲜花舍快看放映厅《武林外传》" group-title="B站小红书",鲜花舍快看放映厅《武林外传》
 http://173.208.234.146/live/lbwlwz.m3u8
-#EXTINF:-1 tvg-id="老片回放《武林外传》" tvg-name="老片回放《武林外传》" group-title="轮播",老片回放《武林外传》
+#EXTINF:-1 tvg-id="鲜花舍快看放映厅《武林外传》" tvg-name="鲜花舍快看放映厅《武林外传》" group-title="B站小红书",鲜花舍快看放映厅《武林外传》
+https://mursor.ottiptv.cc/bilibili/22342243
+#EXTINF:-1 tvg-id="鲜花舍快看放映厅《武林外传》" tvg-name="鲜花舍快看放映厅《武林外传》" group-title="B站小红书",鲜花舍快看放映厅《武林外传》
+http://iptv77.iptv66.eu.org:35455/bilibili/22342243
+#EXTINF:-1 tvg-id="鲜花舍快看放映厅《武林外传》" tvg-name="鲜花舍快看放映厅《武林外传》" group-title="B站小红书",鲜花舍快看放映厅《武林外传》
 video://https://live.bilibili.com/22342243
+#EXTINF:-1 tvg-id="新华网" tvg-name="新华网" group-title="B站小红书",新华网
+https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
+#EXTINF:-1 tvg-id="新华网" tvg-name="新华网" group-title="B站小红书",新华网
+https://live-source-play.xhscdn.com/live/570563983759709923.flv
+#EXTINF:-1 tvg-id="快看" tvg-name="快看" group-title="B站小红书",快看
+https://live-source-play.xhscdn.com/live/570590352136131712.m3u8
+#EXTINF:-1 tvg-id="快看" tvg-name="快看" group-title="B站小红书",快看
+https://live-source-play.xhscdn.com/live/570590352136131712.flv
+#EXTINF:-1 tvg-id="央视频" tvg-name="央视频" group-title="B站小红书",央视频
+https://mursor.ottiptv.cc/bilibili/21623527
+#EXTINF:-1 tvg-id="参考消息" tvg-name="参考消息" group-title="B站小红书",参考消息
+https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 #EXTINF:-1 tvg-id="CHANNEL 5" tvg-name="CHANNEL 5" group-title="🇸🇬 新加坡频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/channel5.png",CHANNEL 5
 http://180.180.243.239/streams/3/hls
 #EXTINF:-1 tvg-id="CHANNEL 5" tvg-name="CHANNEL 5" group-title="🇸🇬 新加坡频道" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/channel5.png",CHANNEL 5
@@ -11084,10 +11102,6 @@ https://amc-amcpresents-1-us.plex.wurl.tv/playlist.m3u8
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TCM Latin America Chile" tvg-name="TCM Latin America Chile" group-title="🇺🇸 美国电影" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tcm.png" vpn="1",TCM Latin America Chile
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="新华网" tvg-name="新华网" group-title="小红书直播",新华网
-https://live-source-play.xhscdn.com/live/570563983759709923.m3u8
-#EXTINF:-1 tvg-id="新华网" tvg-name="新华网" group-title="小红书直播",新华网
-https://live-source-play.xhscdn.com/live/570563983759709923.flv
 #EXTINF:-1 tvg-id="大司马" tvg-name="大司马" group-title="抖音直播" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/avatar-douyin-627858614.png",大司马
 https://douyinn.pages.dev/douyin/627858614?type=flv
 #EXTINF:-1 tvg-id="大司马" tvg-name="大司马" group-title="抖音直播" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/avatar-douyin-627858614.png",大司马
@@ -17752,10 +17766,6 @@ http://62.210.89.250:24696/?id=5505e5ac7b7b2435
 http://caonima.898757.xyz/l/7aCIXfseW2BJK6shpHjOIotSwhL9dQ4TpaFBsiebX3L9zqH72oaH1YNEBS2tLsIV/play
 #EXTINF:-1 tvg-id="時代劇TV (FAST)" tvg-name="時代劇TV (FAST)" group-title="🇯🇵 日本频道" tvg-logo="https://php.946985.filegear-sg.me/logo/時代劇TV (FAST).png" vpn="1",時代劇TV (FAST)
 https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
-#EXTINF:-1 tvg-id="央视频" tvg-name="央视频" group-title="小红书直播",央视频
-https://mursor.ottiptv.cc/bilibili/21623527
-#EXTINF:-1 tvg-id="参考消息" tvg-name="参考消息" group-title="小红书直播",参考消息
-https://live-source-play.xhscdn.com/live/570559637169222798.m3u8
 #EXTINF:-1 tvg-id="恩宠" tvg-name="恩宠" group-title="YY一起看·国内直连",恩宠
 https://live.ottiptv.cc/yy/1382736886
 #EXTINF:-1 tvg-id="恩宠" tvg-name="恩宠" group-title="YY一起看·国内直连",恩宠
