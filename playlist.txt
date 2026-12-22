@@ -65,7 +65,7 @@ Animal lPlanet,http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/index.m3
 AstroRio,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 星空电影频道,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
 HCCTV1港澳版,https://cdn6.cc.cd/163189/cctv1
-经典香港电影,http://go.bkpcp.top/mg/xgdy/625703337
+经典香港电影,http://8.134.101.151/jdxgdy
 TVB Drama,http://2.1ll.l.cd:80/gat.php?id=tvb-drama
 华丽翡翠台「新加坡」,http://iptv.4666888.xyz/iptv2A.php?id=28
 澳門衛星,https://cdn6.cc.cd/163189/as
@@ -309,7 +309,7 @@ JET综合台,http://211.23.95.147:18881/live/45_h265.ts
 国家地理悠人,http://pili-live-hdl.qhmywl.com:80/dsdtv/0293b493509468a0a896adea05ad5e30.m3u8
 EYE TV旅游台,http://php.jdshipin.com:8880/smt.php?id=eyetvtravel_twn
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
-HBO,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
 HBO Family,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO HD,http://hk3.66678966.xyz/xh.php?id=hbo
@@ -9314,7 +9314,7 @@ NOW爆谷台·影视,http://2.1ll.l.cd:80/gat.php?id=now-baogu
 爱尔达影视·影视,http://2.1ll.l.cd:80/gat.php?id=elta-drama
 經典電影台·影视,http://113.25.252.226:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 纬来电影台·影视,http://2.1ll.l.cd:80/gat.php?id=videoland-movie
-经典香港电影·影视,http://go.bkpcp.top/mg/xgdy/625703337
+经典香港电影·影视,http://8.134.101.151/jdxgdy
 美亚电影·影视,http://dl.rivn.top/patv.php?action=play&id=live-6914
 美亚电视C+·影视,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 采昌影劇·影视,https://tv.iill.top/litv/4gtv-4gtv049
@@ -9349,13 +9349,13 @@ CINEMAX(TW)·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax Asia Taiwan (1080p)·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 Cinemax精选·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax经典·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-HBO·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 HBO Family·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO Hits·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
 HBO Signature·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
-HBO TW·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO TW·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 TVB Plus·影视,http://hk3.66678966.xyz/xh.php?id=tvb-plus
 电影一台·影视,p3p://focus169.org:35351/68107e33000568555a624e1d359e237c
 SUPER煲劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=SSIT
@@ -9400,7 +9400,7 @@ EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 都市剧场·影视,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
-HBO台湾·影视,http://hk3.66678966.xyz/xh.php?id=hbo
+HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO家庭·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 🇸🇬 Astro频道,#genre#

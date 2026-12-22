@@ -1,5 +1,6 @@
 香港,#genre#
 HOY TV,https://caonima.898757.xyz/l/1FqZrwt5R5xpWDUoYYNi25DpsG9_s9_8UWBxnbpBDhFnZnF9CECnDAM_Am0kYkoc/index.m3u8
+HOY TV,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
 HOY TV,http://2.1ll.l.cd:80/gat.php?id=hoy77
 HOY TV,http://r.jdshipin.com/sFw4S
 HOY TV,https://cdn6.cc.cd/163189/hoy
@@ -73,6 +74,7 @@ HOY TV,https://media-sync.onpod.ai/relay-003cba0577ef/s/3757.m3u8
 凤凰资讯,http://50.7.38.210:8072/phoenixinfo_hd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 凤凰资讯,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=1
 翡翠台,http://hk3.66678966.xyz/xh.php?id=tvb-fc
+翡翠台,http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,http://112.92.129.96:9898/hls/91/index.m3u8
 翡翠台,http://2.1ll.l.cd:80/gat.php?id=tvb-fc
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -100,6 +102,8 @@ TVB Plus,https://stream1.freetv.fun/6ade45822dc9265d4aba6c1854bfd6a2635b13d96624
 TVB Plus,https://media-sync.onpod.ai/relay-003cba0577ef/s/8.m3u8
 TVB Plus,http://50.7.38.210:8072/j2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 明珠台,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8
+明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+明珠台,http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台,http://112.92.129.96:9898/hls/110/index.m3u8
 明珠台,http://2.1ll.l.cd:80/gat.php?id=tvb-pear
 明珠台,http://hk3.66678966.xyz/xh.php?id=tvb-pear
@@ -229,6 +233,7 @@ NOW ROCK,https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
 NOW ROCK,https://amg01076-amg01076c3-mytvsuper-apac-7835.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s-mytvsuperapac/playlist.m3u8
 NOW ROCK,https://media-sync.onpod.ai/relay-003cba0577ef/s/42.m3u8
 ViuTV,http://hk3.66678966.xyz/xh.php?id=viutv
+ViuTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 ViuTV,http://2.1ll.l.cd:80/gat.php?id=viutv
 ViuTV,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476937.m3u8
@@ -241,6 +246,7 @@ ViuTV,https://stream1.freetv.fun/855fcf2cb6242c3bbf91d073a966eefcecb239f58f03460
 ViuTV,http://50.7.38.210:8072/viu1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 ViuTV,https://media-sync.onpod.ai/relay-003cba0577ef/s/43.m3u8
 ViuTVsix,http://hk3.66678966.xyz/xh.php?id=viutv6
+ViuTVsix,https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
 ViuTVsix,http://2.1ll.l.cd:80/gat.php?id=viutv6
 ViuTVsix,http://php.jdshipin.com:8880/smt.php?id=viusix_twn
 ViuTVsix,http://110.235.82.60:8001/bysid/96
@@ -268,6 +274,7 @@ HOY国际财经台,https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
 HOY国际财经台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3556.m3u8
 HOY国际财经台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=2
 HOY资讯台,http://2.1ll.l.cd:80/gat.php?id=hoy78
+HOY资讯台,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 HOY资讯台,http://hk3.66678966.xyz/xh.php?id=hoy78
 HOY资讯台,https://caonima.898757.xyz/l/PijlqFTbmKIvS6j048H07GXvfCqqYWShuV9Svxzp8JHH2eISIJ4FbtWW5gTVBAtN/index.m3u8
 HOY资讯台,https://pull-mpeg-hs-cny-f5.douyincdn.com/live/78-JnKVKEMw8yU50cwzKOFgUxE7hYrBceFuzomx0jsrHFjqgCRgG57TmM4zmNijuIZCrq1AZBPY267dj61t.flv
@@ -287,12 +294,14 @@ HOY资讯台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/70
 HOY资讯台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3557.m3u8
 HOY资讯台,http://50.7.38.210:8072/hoycaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 NOW新闻台,https://ktpremium.world/live/80996723/20332/1013765.m3u8
+NOW新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 NOW新闻台,https://fast.hidns.vip/163189/now
 NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 NOW新闻台,http://219.76.112.16/hlslive/HLS_CH332/stream02-streamPlaylist.m3u8
 NOW新闻台,https://stream1.freetv.fun/9dec549cbac511cacca85d2e5738d965955eadcb5b4fe5974ae97fdf4733ae72.ctv
 NOW新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/124.m3u8
 Thrill,http://2.1ll.l.cd:80/gat.php?id=thrill
+Thrill,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
 Thrill,http://hk3.66678966.xyz/xh.php?id=thrill
 Thrill,https://ktpremium.world/live/80996723/20332/945566.m3u8
 Thrill,http://php.jdshipin.com:8880/smt.php?id=Thrill
@@ -438,6 +447,7 @@ TVB星河台,https://media-sync.onpod.ai/relay-003cba0577ef/s/6508.m3u8
 凤凰电影,http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
 凤凰电影,https://media-sync.onpod.ai/relay-003cba0577ef/s/1638.m3u8
 香港卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hkstv-live.m3u8
+香港卫视,http://8.134.101.151/hks
 香港卫视,http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 香港卫视,http://115.29.242.38:9008/relay/hkstv-live.m3u8
@@ -501,6 +511,7 @@ HCCTV1港澳版,http://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 HCCTV1港澳版,https://cc.123.rr.kg/163189/cctv1
 HCCTV1港澳版,https://cdn.qd.je/163189/cctv1
 HCCTV1港澳版,https://media-sync.onpod.ai/relay-003cba0577ef/s/1661.m3u8
+经典香港电影,http://8.134.101.151/jdxgdy
 经典香港电影,http://go.bkpcp.top/mg/xgdy/625703337
 经典香港电影,http://101.200.33.140:8003/mg/xgdy/625703337
 经典香港电影,http://113.98.11.46:3000/mg/xgdy/625703337
@@ -578,6 +589,7 @@ TVBE,http://4ksuper.live/play/live.php?mac=00:1A:79:50:63:9E&extension=ts&stream
 TVBE,https://media-sync.onpod.ai/relay-003cba0577ef/s/3563.m3u8
 TVBE,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=2
 TVB娱乐新闻,https://cdn6.cc.cd/163189/ylxw
+TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 TVB娱乐新闻,http://hk3.66678966.xyz/xh.php?id=tvb-ylxw
 TVB娱乐新闻,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻,http://php.jdshipin.com:8880/smt.php?id=Tvbentertainment
@@ -633,6 +645,7 @@ iNews新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3789.m3u8
 耀才财经,http://202.69.67.66:443/webcast/bshdlive-mobile/playlist.m3u8
 耀才财经,http://live.ergt4rt.wang/gangaotai.php?id=19
 港台电视31,http://hk3.66678966.xyz:8107/?id=hsj_001330
+港台电视31,https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
 港台电视31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 港台电视31,http://120.234.44.98:18180/TV00000000000000000019@HHZT
 港台电视31,http://api.kkitv.itv888.vip:8080/streams/au9u4ktua3t/index.m3u8
@@ -669,6 +682,7 @@ iNews新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3789.m3u8
 港台电视32,https://media-sync.onpod.ai/relay-003cba0577ef/s/46.m3u8
 港台电视32,http://50.7.38.210:8072/rhk32_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 天映经典,https://media-sync.onpod.ai/relay-003cba0577ef/s/9743.m3u8
+天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 天映经典,http://hk3.66678966.xyz/xh.php?id=cccm
 天映经典,http://2.1ll.l.cd:80/gat.php?id=cccm
 天映经典,https://ktpremium.world/live/80996723/20332/945567.m3u8
@@ -795,6 +809,7 @@ TVB金曲台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9844.m3u8
 TVB剧场台,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
 TVB剧场台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9845.m3u8
 TVB识食台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9847.m3u8
+TVB识食台,https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
 TVB识叹台,https://media-sync.onpod.ai/relay-003cba0577ef/s/9848.m3u8
 TVB识叹台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=1
 TVB体育台,http://2.1ll.l.cd:80/gat.php?id=tvb-sports
@@ -903,6 +918,7 @@ NOW sports 3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=12345
 NOW sports 7,https://media-sync.onpod.ai/relay-003cba0577ef/s/10657.m3u8
 NOW sports 7,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=15
 TVB 儿童台,http://2.1ll.l.cd:80/gat.php?id=tvb-kids
+TVB 儿童台,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
 TVB 儿童台,http://hk3.66678966.xyz/xh.php?id=tvb-kids
 TVB 儿童台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10658.m3u8
 KIX动作电影,https://ktpremium.world/live/80996723/20332/910940.m3u8
@@ -961,6 +977,7 @@ HBO Hits,https://media-sync.onpod.ai/relay-003cba0577ef/s/120.m3u8
 HBO Hits,http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Hits,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=15
 TVBS精采台,http://2.1ll.l.cd:80/gat.php?id=tvbs-jc
+TVBS精采台,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
 TVBS精采台,http://hk3.66678966.xyz/xh.php?id=tvbs-jc
 TVBS精采台,https://ktpremium.world/live/80996723/20332/515128.m3u8
 TVBS精采台,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
@@ -985,6 +1002,7 @@ wedotv Movies,https://media-sync.onpod.ai/relay-003cba0577ef/s/140.m3u8
 中天亚洲台,https://smt.giptv.indevs.in/ctiasia_twn/playlist.m3u8
 中天亚洲台,https://media-sync.onpod.ai/relay-003cba0577ef/s/142.m3u8
 中視新聞,http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
+中視新聞,http://8.134.101.151/ctvnews
 中視新聞,http://2.1ll.l.cd:80/gat.php?id=ctv-news
 中視新聞,http://hk3.66678966.xyz/xh.php?id=ctv-news
 中視新聞,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
@@ -1014,6 +1032,7 @@ wedotv Movies,https://media-sync.onpod.ai/relay-003cba0577ef/s/140.m3u8
 民視,https://media-sync.onpod.ai/relay-003cba0577ef/s/152.m3u8
 民視,http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 民視新聞台,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+民視新聞台,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 民視新聞台,http://2.1ll.l.cd:80/gat.php?id=ftv-news
 民視新聞台,http://hk3.66678966.xyz/xh.php?id=ftv-news
 民視新聞台,http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
@@ -1172,6 +1191,7 @@ TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
 Supreme Master TV,https://media-sync.onpod.ai/relay-003cba0577ef/s/1264.m3u8
 龙祥时代,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
+龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 龙祥时代,http://www.stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代,http://php.jdshipin.com:8880/smt.php?id=lstime
 龙祥时代,http://hk3.66678966.xyz:8107/?id=hsj_001896
@@ -1215,6 +1235,8 @@ Discovery Asia Taiwan (1080p),http://pili-live-hdl.qhmywl.com:80/dsdtv/f325e0ce8
 东森戏剧,http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 东森戏剧,https://media-sync.onpod.ai/relay-003cba0577ef/s/2432.m3u8
 东森新闻,http://2.1ll.l.cd:80/gat.php?id=ebc-news
+东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
+东森新闻,http://8.134.101.151/ebcnews
 东森新闻,http://hk3.66678966.xyz/xh.php?id=ebc-news
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 东森新闻,http://220.134.196.147:9514/index.m3u8
@@ -1291,6 +1313,8 @@ Discovery Asia Taiwan (1080p),http://pili-live-hdl.qhmywl.com:80/dsdtv/f325e0ce8
 靖天国际台,https://media-sync.onpod.ai/relay-003cba0577ef/s/2472.m3u8
 靖天国际台,http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
+三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+三立新闻,http://8.134.101.151/inews
 三立新闻,http://8.138.7.223/tv/inews
 三立新闻,http://220.135.64.124:5050/iNEWS/index.m3u8?proxy=true
 三立新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
@@ -1299,6 +1323,8 @@ Discovery Asia Taiwan (1080p),http://pili-live-hdl.qhmywl.com:80/dsdtv/f325e0ce8
 三立新闻,https://media-sync.onpod.ai/relay-003cba0577ef/s/2543.m3u8
 三立新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=8
 华视新闻,http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
+华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
+华视新闻,http://8.134.101.151/ctsnews
 华视新闻,http://hk3.66678966.xyz/xh.php?id=cts-news
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 华视新闻,http://8.138.7.223/tv/ctsnews
@@ -1307,6 +1333,8 @@ Discovery Asia Taiwan (1080p),http://pili-live-hdl.qhmywl.com:80/dsdtv/f325e0ce8
 华视新闻,http://hdtv.ub1818.com/ublive/index_10.m3u8
 华视新闻,https://media-sync.onpod.ai/relay-003cba0577ef/s/2839.m3u8
 TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+TVBS新闻,http://8.134.101.151/tvbsnews
 TVBS新闻,http://2.1ll.l.cd:80/gat.php?id=tvbs-news
 TVBS新闻,http://61.221.215.25:8800/hls/9/index.m3u8
 TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
@@ -1468,6 +1496,7 @@ LiveABC互動英語頻道,https://media-sync.onpod.ai/relay-003cba0577ef/s/2963.
 中天娱乐,https://media-sync.onpod.ai/relay-003cba0577ef/s/3570.m3u8
 中天娱乐,http://50.7.38.210:8072/ctient/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 中天新闻,http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
+中天新闻,http://8.134.101.151/ztxw
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新闻,http://2.1ll.l.cd:80/gat.php?id=cti-news
 中天新闻,http://hk3.66678966.xyz/xh.php?id=cti-news
@@ -1508,6 +1537,7 @@ LiveABC互動英語頻道,https://media-sync.onpod.ai/relay-003cba0577ef/s/2963.
 台视,http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 台视,http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 台视新闻,http://2.1ll.l.cd:80/gat.php?id=ttv-news
+台视新闻,http://8.134.101.151/ttvnews
 台视新闻,http://hk3.66678966.xyz/xh.php?id=ttv-news
 台视新闻,https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
@@ -1590,6 +1620,7 @@ LiveABC互動英語頻道,https://media-sync.onpod.ai/relay-003cba0577ef/s/2963.
 靖天日本台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3695.m3u8
 靖天日本台,http://pili-live-hdl.qhmywl.com:80/dsdtv/031b3e399e9530310abc135a0b19a8ac.m3u8
 靖天资讯台,http://www.336699.live:1935/blockfour/4gtv-4gtv065.stream/playlist.m3u8
+靖天资讯台,https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
 靖天资讯台,http://106.107.177.216:5000/litv/4gtv-4gtv065
 靖天资讯台,http://litv.zapi.us.kg/?id=4gtv-4gtv065
 靖天资讯台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3696.m3u8
@@ -1763,12 +1794,13 @@ MOMO亲子台,http://58.99.33.9:1935/liveedge2/live_24_1.stream/chunklist2083437
 MOMO亲子台,http://23.26.239.95:3599/xsj.php?id=momo-kids
 MOMO亲子台,https://media-sync.onpod.ai/relay-003cba0577ef/s/3735.m3u8
 MOMO亲子台,http://pili-live-hdl.qhmywl.com:80/dsdtv/0c795e6e7f8e067dd4110a57375a71b9.m3u8
+HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO,http://2.1ll.l.cd:80/gat.php?id=hbo
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO,https://media-sync.onpod.ai/relay-003cba0577ef/s/3736.m3u8
-HBO,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax,http://hk3.66678966.xyz/xh.php?id=cinemax
@@ -1946,6 +1978,7 @@ ELTA影剧,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
 ELTA影剧,http://hk3.66678966.xyz:8107/?id=hsj_001398
 ELTA影剧,https://media-sync.onpod.ai/relay-003cba0577ef/s/10660.m3u8
 ELTA综合,https://media-sync.onpod.ai/relay-003cba0577ef/s/3927.m3u8
+ELTA综合,https://hrtv.118138.xyz/hr/54ix5bCU6L6-57u85ZCI.m3u8
 MOMO綜合臺,https://media-sync.onpod.ai/relay-003cba0577ef/s/3928.m3u8
 CLASSICA 古典樂,https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv059&token=xiatianshigou
 CLASSICA 古典樂,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv059
@@ -1981,6 +2014,7 @@ Z頻道,https://media-sync.onpod.ai/relay-003cba0577ef/s/3942.m3u8
 金光布袋戲,https://caonima.898757.xyz/l/c8vdeGnDoDirvE4WqwGRBOPs43d45Fyke5Dud1Hya9qLeoCLv_n11HWrjlNR74yz/index.m3u8
 金光布袋戲,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live144
 非凡商業,https://tv.iill.top/litv/4gtv-4gtv048
+非凡商業,https://hrtv.118138.xyz/hr/6Z2e5Yeh5ZWG5Lia.m3u8
 非凡商業,http://111.180.199.137:9895/php/twjd678-1.php?id=46
 非凡商業,http://111.180.199.137:9895/php/twjd678-2.php?id=97
 非凡商業,https://media-sync.onpod.ai/relay-003cba0577ef/s/3957.m3u8
@@ -2093,6 +2127,7 @@ TV5Monde,https://media-sync.onpod.ai/relay-003cba0577ef/s/10690.m3u8
 公视新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10691.m3u8
 彭博财经台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10692.m3u8
 Thrill惊栗电影台,http://2.1ll.l.cd:80/gat.php?id=thrill
+Thrill惊栗电影台,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
 Thrill惊栗电影台,http://hk3.66678966.xyz/xh.php?id=thrill
 Thrill惊栗电影台,https://ktpremium.world/live/80996723/20332/945566.m3u8
 Thrill惊栗电影台,http://hk3.66678966.xyz:8107/?id=hsj_000208
@@ -5508,6 +5543,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 湖北卫视,http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
 湖北卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dd3a718160c14c43379c81794b83f1&i=0
 湖南卫视,http://218.13.139.26:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南卫视,http://113.9.185.28:808/hls/43/index.m3u8
 湖南卫视,http://62.210.89.250:24696/?id=f27a257a0e0a19a5
 湖南卫视,https://tvbox.catvod.com/hsj1/live/hsje26eb951ba8a.m3u8?exp=1798182291&sig=241d26638e64c630dcb439a21022b44436c360b838a96f95be73190626541f8c
 湖南卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.31:8180
@@ -5572,6 +5608,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 吉林卫视,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fdf2d874e2dae5ad663ca711fcdb4b&i=0
 黑龙江卫视,http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视,http://113.9.185.28:808/hls/19/index.m3u8
 黑龙江卫视,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
@@ -5670,12 +5707,14 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 广东卫视美洲版,https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
 央视,#genre#
 CCTV1,http://218.13.139.26:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV1,http://113.9.185.28:808/hls/1/index.m3u8
 CCTV1,http://home.airengine.net:9003/rtp/228.1.1.28:8008
 CCTV1,https://tvbox.catvod.com/hsj1/live/hsj61675fd732bd.m3u8?exp=1798182291&sig=f92c0ecc29f0e121fdeb532f5e4cfe53832300c0bdf02e69d7b9110bf4272e99
 CCTV1,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
 CCTV1,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8
 CCTV1,http://50.7.38.210:8072/cctv1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV2,http://218.13.139.26:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV2,http://113.9.185.28:808/hls/2/index.m3u8
 CCTV2,http://39.135.133.170/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
 CCTV2,http://home.airengine.net:9003/rtp/228.1.1.24:8084
@@ -5683,6 +5722,7 @@ CCTV2,https://tvbox.catvod.com/hsj1/live/hsjde41b92ed761.m3u8?exp=1798182291&sig
 CCTV2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=439dcd9bb3ac783c3a48b4da24befa&i=0
 CCTV2,http://50.7.38.210:8072/cctv2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV3,http://218.13.139.26:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV3,http://113.9.185.28:808/hls/3/index.m3u8
 CCTV3,http://home.airengine.net:9003/rtp/228.1.1.191:8002
 CCTV3,https://tvbox.catvod.com/hsj1/live/hsj270f81c7d822.m3u8?exp=1798182291&sig=5280c30d844b1d9f388ec7779bb8c3b1c18ad7590ef4016a607a4b00d705f60b
 CCTV3,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
@@ -5690,12 +5730,14 @@ CCTV3,http://mg.cttv.vip/624878271
 CCTV3,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bc9088f161af778cd9d6a8a6886514&i=0
 CCTV3,http://50.7.38.210:8072/cctv3/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV4,http://218.13.139.26:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4,http://113.9.185.28:808/hls/4/index.m3u8
 CCTV4,http://home.airengine.net:9003/rtp/228.1.1.25:8092
 CCTV4,https://tvbox.catvod.com/hsj1/live/hsj3f350fee7af4.m3u8?exp=1798182291&sig=9d17ba0237b02c691253c8c4937b56f192217a9ecd4b646d0dfc9232074c804a
 CCTV4,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
 CCTV4,http://mg.cttv.vip/631780421
 CCTV4,http://50.7.38.210:8072/cctv4/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV5,http://218.13.139.26:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5,http://113.9.185.28:808/hls/5/index.m3u8
 CCTV5,http://home.airengine.net:9003/rtp/228.1.1.192:8002
 CCTV5,https://tvbox.catvod.com/hsj1/live/hsj0002d9fb0d48.m3u8?exp=1798182291&sig=e8c2842d4df7e894ee5a31a8222642e7b22b9570f20a3d2ea16644e8e008cf19
 CCTV5,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
@@ -5703,6 +5745,7 @@ CCTV5,http://120.40.39.246:352/newlive/live/hls/5/live.m3u8
 CCTV5,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=26a464a5746d98ac3741f243a649d9&i=0
 CCTV5,http://50.7.38.210:8072/cctv5/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV5+,http://218.13.139.26:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5+,http://113.9.185.28:808/hls/18/index.m3u8
 CCTV5+,http://home.airengine.net:9003/rtp/228.1.1.23:8004
 CCTV5+,https://tvbox.catvod.com/hsj1/live/hsj366b54772cc8.m3u8?exp=1798182291&sig=66a3800403672becda30df45d352aa89be556f3ce56af91294eb79af166db494
 CCTV5+,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
@@ -5710,6 +5753,7 @@ CCTV5+,http://183.129.255.66:8480/hls/6/index.m3u8
 CCTV5+,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5e1907d1f4ab89cd4a9ba1ad5fa576&i=0
 CCTV5+,http://50.7.38.210:8072/cctv5plus/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV6,http://218.13.139.26:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6,http://113.9.185.28:808/hls/6/index.m3u8
 CCTV6,http://62.210.89.250:24696/?id=735f20a8a7c71fea
 CCTV6,https://tvbox.catvod.com/hsj1/live/hsj0c4487ed20b5.m3u8?exp=1798182291&sig=7897e988e2a61ad9ef465fd17efefb45f1907892b88dc2d2601b422ec49e551e
 CCTV6,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
@@ -5717,6 +5761,7 @@ CCTV6,http://mg.cttv.vip/624878396
 CCTV6,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=54190354660e1d150ca729a3e735e1&i=0
 CCTV6,http://50.7.38.210:8072/cctv6/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV7,http://218.13.139.26:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV7,http://113.9.185.28:808/hls/7/index.m3u8
 CCTV7,http://home.airengine.net:9003/rtp/228.1.1.26:8104
 CCTV7,https://tvbox.catvod.com/hsj1/live/hsj44aa4837adba.m3u8?exp=1798182291&sig=c58a72ae08454a3258a75f15c9aa9051b725dafbb26f63bf92be73c94be55fae
 CCTV7,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
@@ -5724,6 +5769,7 @@ CCTV7,http://www.frankgb.cn:4022/udp/239.49.0.126:8000
 CCTV7,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bcf23911e39544b8b9e951aec125bf&i=0
 CCTV7,http://50.7.38.210:8072/cctv7/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV8,http://218.13.139.26:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV8,http://113.9.185.28:808/hls/8/index.m3u8
 CCTV8,http://62.210.89.250:24696/?id=6de1337fe592beb7
 CCTV8,https://tvbox.catvod.com/hsj1/live/hsj03f384d15e96.m3u8?exp=1798182291&sig=8a43a995fbbd6b4f2943d30c16ea21e0baa80404f3c024e0dad02b8d019c9617
 CCTV8,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
@@ -5731,6 +5777,7 @@ CCTV8,http://mg.cttv.vip/624878356
 CCTV8,http://122.136.195.178:8085/hls/8/index.m3u8
 CCTV8,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fe9b01d278ece755d7a142050d51c5&i=0
 CCTV9,http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9,http://113.9.185.28:808/hls/9/index.m3u8
 CCTV9,http://home.airengine.net:9003/rtp/228.1.1.27:8112
 CCTV9,https://tvbox.catvod.com/hsj1/live/hsj864bf38fbe6d.m3u8?exp=1798182291&sig=ac50eb2cb1049960004ce5961d878793f6f7cee4d009d8f815e3d7681a1c4bb2
 CCTV9,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
@@ -5738,6 +5785,7 @@ CCTV9,http://www.frankgb.cn:4022/udp/239.49.8.53:9814
 CCTV9,http://219.147.245.238:25480/newlive/live/hls/10/live.m3u8
 CCTV9,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4c4169dae9c3f9e71efa9b8d58e712&i=0
 CCTV10,http://218.13.139.26:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV10,http://113.9.185.28:808/hls/10/index.m3u8
 CCTV10,http://home.airengine.net:9003/rtp/228.1.1.29:8116
 CCTV10,https://tvbox.catvod.com/hsj1/live/hsjca55de69acf3.m3u8?exp=1798182291&sig=de5bfca2a6eccf8218811cbc3140f1129b51e58b4e300b55601a431e560978f1
 CCTV10,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8
@@ -5745,6 +5793,7 @@ CCTV10,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV10,http://mg.cttv.vip/624878405
 CCTV10,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eed82864525bb7a6c9d44db57580d8&i=0
 CCTV11,http://218.13.139.26:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV11,http://113.9.185.28:808/hls/11/index.m3u8
 CCTV11,http://home.airengine.net:9003/rtp/228.1.1.182:8120
 CCTV11,https://tvbox.catvod.com/hsj1/live/hsjb9cef1911837.m3u8?exp=1798182291&sig=a4ea2b1751ebe737b94f22ad73e46feddc9702bfa83b7ac4ac24f6b04d1ac636
 CCTV11,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8
@@ -5752,6 +5801,7 @@ CCTV11,http://mg.cttv.vip/667987558
 CCTV11,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=51a03368cff7e13e2155b678da0cbd&i=0
 CCTV11,http://50.7.38.210:8072/cctv11/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV12,http://218.13.139.26:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12,http://113.9.185.28:808/hls/12/index.m3u8
 CCTV12,http://home.airengine.net:9003/rtp/228.1.1.30:8124
 CCTV12,https://tvbox.catvod.com/hsj1/live/hsj9e8e2afec690.m3u8?exp=1798182291&sig=7f71ba849142d3b050fbfc8de0c3e91fae97381d1ea6d13a3cbf5dec40ce2ae2
 CCTV12,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
@@ -5759,6 +5809,7 @@ CCTV12,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV12,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=68aace6f3e158c9801960d5a8c8b0a&i=0
 CCTV12,http://50.7.38.210:8072/cctv12/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV13,http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13,http://113.9.185.28:808/hls/13/index.m3u8
 CCTV13,http://home.airengine.net:9003/rtp/228.1.1.212:8128
 CCTV13,https://tvbox.catvod.com/hsj1/live/hsj3b7b3b2ab9d2.m3u8?exp=1798182291&sig=802e2cfad1c83b460b3f5ef933b1c1693f83f61a8010f7affe067f74e5141197
 CCTV13,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
@@ -5767,6 +5818,7 @@ CCTV13,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV13,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0d3cbafaf725371ba0e8065f147f23&i=0
 CCTV13,http://50.7.38.210:8072/cctv13/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV14,http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV14,http://113.9.185.28:808/hls/14/index.m3u8
 CCTV14,http://home.airengine.net:9003/rtp/228.1.1.31:8132
 CCTV14,https://tvbox.catvod.com/hsj1/live/hsja5d9bdcbf576.m3u8?exp=1798182291&sig=d691679d3a05bcf03eca3e7bb132700aa81491edd745ca8fac65b8c8916752d8
 CCTV14,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
@@ -5774,6 +5826,7 @@ CCTV14,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV14,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=515626ef69612ce20fa499d045a0a5&i=0
 CCTV14,http://50.7.38.210:8072/cctv14/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV15,http://218.13.139.26:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV15,http://113.9.185.28:808/hls/15/index.m3u8
 CCTV15,http://home.airengine.net:9003/rtp/228.1.1.183:8136
 CCTV15,https://tvbox.catvod.com/hsj1/live/hsje27c4c195239.m3u8?exp=1798182291&sig=3b79b0c206a4530c4635e43e6a2a8a9a898280e4d84841942fb0c314eaf84c9a
 CCTV15,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8
@@ -5781,6 +5834,7 @@ CCTV15,http://mg.cttv.vip/673168223
 CCTV15,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=51ec7fcce455289fe0a85d62080c35&i=0
 CCTV15,http://50.7.38.210:8072/cctv15/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV16,http://183.129.255.66:8480/hls/17/index.m3u8
+CCTV16,http://113.9.185.28:808/hls/16/index.m3u8
 CCTV16,https://tvbox.catvod.com/hsj1/live/hsj2d64f0db8bc4.m3u8?exp=1798182291&sig=a89f8ed5ad7783a50d5c19a4443acd35dbd82948b6c2a1a5e5eaa236febe9653
 CCTV16,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 CCTV16,http://www.frankgb.cn:4022/udp/239.49.8.31:8000
@@ -5788,6 +5842,7 @@ CCTV16,http://gmxw.7766.org:808/hls/169/index.m3u8
 CCTV16,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=96d90722cdb02d87df3b6c4a470148&i=0
 CCTV16,http://50.7.38.210:8072/cctv16/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV17,http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV17,http://113.9.185.28:808/hls/17/index.m3u8
 CCTV17,http://home.airengine.net:9003/rtp/228.1.1.181:8144
 CCTV17,https://tvbox.catvod.com/hsj1/live/hsj68947d5562d9.m3u8?exp=1798182291&sig=b983715b2aa406f9f2310449fc8446a2472b382d4818fe050f7c418edb901423
 CCTV17,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
@@ -6590,30 +6645,35 @@ CCTV17,http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv17
 北京卫视4K,http://182.136.123.146:4022/rtp/239.93.5.111:8662
 北京卫视4K,http://114.250.19.62:55555/4K%E9%A2%91%E9%81%93/BRTV%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K
 辽宁卫视4K,http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K
+辽宁卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.115:7980
 辽宁卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.99:8000
 辽宁卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.100:8000
 辽宁卫视4K,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226349/1/index.m3u8?fmt=ts2hls
 辽宁卫视4K,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227741/index.m3u8
 辽宁卫视4K,http://112.86.202.37:8112/JSBC_iptv/C10000481@JSBC
 天津卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.97:8000
+天津卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.118:7980
 天津卫视4K,http://xmzj.f3322.net:8188/rtp/239.94.0.130:5140
 天津卫视4K,http://www.893224162.xyz:8188/udp/239.94.0.130:5140
 天津卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.98:8000
 天津卫视4K,http://duanht.top:4000/rtp/239.49.1.98:8000
 天津卫视4K,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226346/1/index.m3u8?fmt=ts2hls
 江西卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.101:8000
+江西卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.117:7980
 江西卫视4K,http://223.10.162.139:8138/%E5%8D%AB%E8%A7%86/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864K
 江西卫视4K,http://duanht.top:4000/rtp/239.49.1.101:8000
 江西卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.102:8000
 江西卫视4K,http://duanht.top:4000/rtp/239.49.1.102:8000
 江西卫视4K,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226392/1/index.m3u8?fmt=ts2hls
 重庆卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.103:8000
+重庆卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.116:7980
 重庆卫视4K,http://duanht.top:4000/rtp/239.49.1.103:8000
 重庆卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.104:8000
 重庆卫视4K,http://duanht.top:4000/rtp/239.49.1.104:8000
 重庆卫视4K,http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226369/1/index.m3u8?fmt=ts2hls
 重庆卫视4K,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227671/index.m3u8
 贵州卫视4K,http://duanht.top:4000/rtp/239.49.1.105:8000
+贵州卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.114:7980
 贵州卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.105:8000
 贵州卫视4K,http://duanht.top:4000/rtp/239.49.1.106:8000
 贵州卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.106:8000
@@ -18988,6 +19048,7 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 环球旅游,http://47.104.178.59:3566/958475356
 黑龙江,#genre#
 黑龙江卫视·黑龙江,http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视·黑龙江,http://113.9.185.28:808/hls/19/index.m3u8
 黑龙江卫视·黑龙江,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 黑龙江卫视·黑龙江,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 黑龙江卫视·黑龙江,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
@@ -24617,6 +24678,7 @@ NOW爆谷台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&uk
 壹电视电影·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/eb53b692ccbe8c836bc20be6734a9555.m3u8
 壹电视电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=107&s=11
 天映经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9743.m3u8
+天映经典·影视,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 天映经典·影视,http://hk3.66678966.xyz/xh.php?id=cccm
 天映经典·影视,http://2.1ll.l.cd:80/gat.php?id=cccm
 天映经典·影视,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
@@ -24673,6 +24735,7 @@ NOW爆谷台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&uk
 纬来电影台·影视,https://live.catvod.com/catvod_com.php?id=videolandmovie
 纬来电影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9760.m3u8
 纬来电影台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
+经典香港电影·影视,http://8.134.101.151/jdxgdy
 经典香港电影·影视,http://go.bkpcp.top/mg/xgdy/625703337
 经典香港电影·影视,http://101.200.33.140:8003/mg/xgdy/625703337
 经典香港电影·影视,http://113.98.11.46:3000/mg/xgdy/625703337
@@ -24798,6 +24861,7 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 无线星河·影视,http://r.jdshipin.com/sXuuD
 无线星河·影视,http://r.jdshipin.com/Voac4
 明珠台·影视,http://218.13.139.26:9901/tsfile/live/0107_1.m3u8
+明珠台·影视,http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台·影视,http://112.92.129.96:9898/hls/110/index.m3u8
 明珠台·影视,http://2.1ll.l.cd:80/gat.php?id=tvb-pear
 明珠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-pear
@@ -24814,6 +24878,7 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 纬来戏剧台·影视,http://www.zzrs888.top/tw5.php?id=?來戲劇
 纬来戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9783.m3u8
 翡翠台·影视,http://hk3.66678966.xyz/xh.php?id=tvb-fc
+翡翠台·影视,http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台·影视,http://112.92.129.96:9898/hls/91/index.m3u8
 翡翠台·影视,http://2.1ll.l.cd:80/gat.php?id=tvb-fc
 翡翠台·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=1
@@ -24862,6 +24927,7 @@ TVB经典台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9773.m3u8
 龙华经典·影视,https://cdn.qd.je/163189.php?id=lhjd
 龙华经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9791.m3u8
 龙祥时代·影视,http://stagzplay.net:8072/cb7a1fec69/playlist.m3u8
+龙祥时代·影视,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 龙祥时代·影视,http://www.stagzplay.net:8072/cb7a1fec69/playlist.m3u8
 龙祥时代·影视,http://php.jdshipin.com:8880/smt.php?id=lstime
 龙祥时代·影视,http://50.7.38.210:8072/cb7a1fec69/playlist.m3u8
@@ -24897,12 +24963,13 @@ Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/index.m3u8
 Cinemax经典·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9796.m3u8
+HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 HBO·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9797.m3u8
-HBO·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
 Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
@@ -24948,6 +25015,8 @@ HBO Signature·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
 HBO Signature·影视,https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 HBO Signature·影视,http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Signature·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=15
+HBO TW·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO TW·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO TW·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO TW·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
 HBO TW·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
@@ -25070,6 +25139,7 @@ TVB奖门人·影视,http://hk3.66678966.xyz/xh.php?id=tvb-jmr
 TVB奖门人·影视,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
 TVB奖门人·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9866.m3u8
 天映电影·影视,https://ktpremium.world/live/80996723/20332/25981.m3u8
+天映电影·影视,https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
 天映电影·影视,http://2.1ll.l.cd:80/gat.php?id=cccm-movie
 天映电影·影视,https://cdn.qd.je/163189/typd
 天映电影·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
@@ -25108,6 +25178,7 @@ TVBS欢乐台·影视,http://125.227.210.55:3047/VideoInput/play.ts
 TVBS欢乐台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9877.m3u8
 TVBS欢乐台·影视,http://50.7.234.10:8278/tvbshuanle_twn/playlist.m3u8?tid=MF7F5665582956655829&ct=19396&tsum=846d88a5b09c6665d486a53023447353
 TVBS精采台·影视,http://2.1ll.l.cd:80/gat.php?id=tvbs-jc
+TVBS精采台·影视,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
 TVBS精采台·影视,http://hk3.66678966.xyz/xh.php?id=tvbs-jc
 TVBS精采台·影视,http://www.336699.live:1935/blocksix/4gtv-live086.stream/chunklist.m3u8
 TVBS精采台·影视,https://tv.iill.top/litv/4gtv-4gtv067
@@ -25147,6 +25218,8 @@ EYE戏剧台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9882.m3u8
 都市剧场·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9886.m3u8
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
+HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO台湾·影视,http://50.7.38.210:8072/Hbo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO台湾·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO台湾·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
 HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
