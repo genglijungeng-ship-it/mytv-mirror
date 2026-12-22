@@ -1810,16 +1810,18 @@ Cinemax,http://211.23.95.147:18881/live/71_h265.ts
 Cinemax,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13505.ts
 Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Family,http://stagzplay.net:8072/hbofamily/playlist.m3u8
+HBO Family,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO Family,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO Family,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO Family,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
+HBO Family,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
+HBO Family,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HBO Family,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO Family,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO Family,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
-HBO Family,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 HBO Family,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
-HBO Family,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
-HBO Family,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Family,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=15
+HBO Family,http://50.7.38.210:8072/hbofamily/playlist.m3u8
 HBO HD,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO HD,http://2.1ll.l.cd:80/gat.php?id=hbo
 HBO HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
@@ -25965,15 +25967,17 @@ Cinemax·影视,http://111.180.199.137:9895/php/twjd678-2.php?id=40
 Cinemax·影视,http://211.23.95.147:18881/live/71_h265.ts
 Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax·影视,http://50.7.38.210:8072/Cinemax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HBO Family·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
+HBO Family·影视,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO Family·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO Family·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
-HBO Family·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
-HBO Family·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
-HBO Family·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
 HBO Family·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 HBO Family·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/3831.m3u8
 HBO Family·影视,http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO Family·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=15
+HBO Family·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
+HBO Family·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
+HBO Family·影视,http://125.227.132.249:8080/hls/hbo_family/index.m3u8
+HBO Family·影视,http://50.7.38.210:8072/hbofamily/playlist.m3u8
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO HD·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
 HBO HD·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
@@ -26211,14 +26215,16 @@ HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e
 HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 HBO台湾·影视,http://61.221.81.93:8078/hls/23/80/hbo.m3u8
 HBO台湾·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
+HBO家庭·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
+HBO家庭·影视,http://www.stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO家庭·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
 HBO家庭·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
+HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
 HBO家庭·影视,http://php.jdshipin.com:8880/smt.php?id=Hbofamily
 HBO家庭·影视,https://smt.goiptv.us.ci/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://smt.giptv.indevs.in/Hbofamily/playlist.m3u8
 HBO家庭·影视,https://125.227.132.249:8080/hls/hbo_family/index.m3u8
-HBO家庭·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476973.m3u8
-HBO家庭·影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=15
+HBO家庭·影视,http://50.7.38.210:8072/hbofamily/playlist.m3u8
 CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 CINEMAX台湾·影视,http://hk3.66678966.xyz/xh.php?id=cinemax
 CINEMAX台湾·影视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732

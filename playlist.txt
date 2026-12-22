@@ -311,7 +311,7 @@ EYE TV旅游台,http://php.jdshipin.com:8880/smt.php?id=eyetvtravel_twn
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
 HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax,http://2.1ll.l.cd:80/gat.php?id=cinemax
-HBO Family,http://hk3.66678966.xyz/xh.php?id=hbo-family
+HBO Family,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO HD,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO Signature,http://hk3.66678966.xyz/xh.php?id=hbo-hits
 EYE TV戏剧台,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
@@ -9517,7 +9517,7 @@ Cinemax精选·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 Cinemax经典·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 HBO·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Cinemax·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
-HBO Family·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
+HBO Family·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO Hits·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
 HBO Signature·影视,http://hk3.66678966.xyz/xh.php?id=hbo-hits
@@ -9567,7 +9567,7 @@ EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
 SUPER單元劇·影视,https://php.946985.filegear-sg.me/mytv265.php?id=STVM
 HBO台湾·影视,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-HBO家庭·影视,http://hk3.66678966.xyz/xh.php?id=hbo-family
+HBO家庭·影视,http://stagzplay.net:8072/hbofamily/playlist.m3u8
 CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 🇸🇬 Astro频道,#genre#
 Astro Arena 2,https://tvbox.catvod.com/hsj2/live/hsj682df75b2dc3.m3u8?exp=1798182306&sig=1b59330b4438136fb8cd0b362c7932f078d0af90d556260c8b544334080f5d39
