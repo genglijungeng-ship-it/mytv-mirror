@@ -24320,8 +24320,6 @@ http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV8K
 http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2020603421.m3u8
 #EXTINF:-1 tvg-id="MoMoTV-4K" tvg-name="MoMoTV-4K" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/momotv.png" vpn="1",MoMoTV-4K
 rtmp://f13h.mine.nu/sat/tv761
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="NOW爆谷台" tvg-name="NOW爆谷台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowbaogutai.png",NOW爆谷台
 http://2.1ll.l.cd:80/gat.php?id=now-baogu
 #EXTINF:-1 tvg-id="NOW爆谷台" tvg-name="NOW爆谷台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowbaogutai.png",NOW爆谷台

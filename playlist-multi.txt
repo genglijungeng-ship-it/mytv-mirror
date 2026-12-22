@@ -6292,7 +6292,6 @@ CCTV-8K,http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
 CCTV-8K,http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226278/index.m3u8?servicetype=1
 CCTV-8K,http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV8K
 CCTV-8K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2020603421.m3u8
-CCTV-8K,http://192.151.150.154/live/cctv8k.m3u8
 国防军事,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 国防军事,http://httpdvb.slave.homed.hrtn.net/playurl?playtype=live&protocol=hls&accesstoken=R5D22D2B7U309E0093K7735BBEDIAC2DC601PBM3187915V10453Z6B7EDWE3620470C71&playtoken=ABCDEFGHIGK&programid=4200000093.m3u8
 CGTN俄罗斯语,http://120.76.248.139/live/bfgd/4200000309.m3u8
