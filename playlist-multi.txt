@@ -4367,6 +4367,7 @@ Aura,http://50.7.38.210:8072/Aura/playlist.m3u8?tid=mc2ccf10825296&ct=1172267036
 Aura,http://50.7.233.114:8278/Aura/playlist.m3u8
 Aura,sop://br4.gmtv.net:80/21034
 Astro AEC,https://tvbox.catvod.com/hsj1/live/hsj2248c71cb562.flv?exp=1798182291&sig=977b6c1f5d7b1c368315260feb21d3905b932424998b4c6cb94ff516907091bb
+Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro AEC,http://xsmt.ccwu.cc/xsmt/smt.php?id=38
 Astro AEC,https://smt.giptv.indevs.in/AEC/playlist.m3u8
 Astro AEC,https://smt.goiptv.us.ci/AEC/playlist.m3u8
