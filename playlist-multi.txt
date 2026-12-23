@@ -1880,6 +1880,7 @@ HBO Signature,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 HBO Signature,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8912.ts
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
@@ -2162,9 +2163,9 @@ DAZN 3,https://media-sync.onpod.ai/relay-003cba0577ef/s/10676.m3u8
 Ginx TV电竞频道,https://tvbox.catvod.com/hsj1/live/hsj7e85ee8c13e0.flv?exp=1798182291&sig=2ed001e0ebc5a5950db92beb39435e8c1d4fe3e449a2b866240c052786458201
 HGTV,https://ktpremium.world/live/80996723/20332/26294.m3u8
 HGTV,https://mediapackage-sky-hgtv-source.fullscreen.nz/index_5.m3u8
-HGTV,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304508.ts
 HGTV,https://media-sync.onpod.ai/relay-003cba0577ef/s/10680.m3u8
 HGTV,http://50.7.38.210:8072/HGTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+HGTV,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304506.ts
 探索家庭健康,https://media-sync.onpod.ai/relay-003cba0577ef/s/10685.m3u8
 CNEX纪实频道,https://media-sync.onpod.ai/relay-003cba0577ef/s/10687.m3u8
 ROCK Action,http://hk3.66678966.xyz/xh.php?id=rock-action
@@ -2441,6 +2442,7 @@ DISCOVERY ASIA,http://62.210.89.250:24696/?id=bdf032ecbd65d81b
 DISCOVERY ASIA,http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 DISCOVERY ASIA,sop://br4.gmtv.net:80/20056
 DISCOVERY SCIENCE,sop://br4.gmtv.net:80/20785
+DISCOVERY SCIENCE,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13509.ts
 DW NEWS,http://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
 DW NEWS,sop://br4.gmtv.net:80/20061
 EARTH TV,sop://br4.gmtv.net:80/20364
@@ -2450,7 +2452,9 @@ ESPN,http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 ESPN,http://38.211.118.56:50002/play/a0fa/index.m3u8
 ESPN,http://181.78.211.244:8005/play/a08q/index.m3u8
 ESPN,sop://br4.gmtv.net:80/20078
+ESPN,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598914.ts
 FOX NEWS,https://tvbox.catvod.com/hsj1/live/hsjb3a556dec8dd.flv?exp=1798182291&sig=5b6b76ce33170a7cb9092f6c4b5f2e7e5853a3ea42259c2942945049c8ed6c2a
+FOX NEWS,http://xdplus.site:8880/live/Ferrao76/WCDNR/479338.ts
 FOX NEWS,http://50.7.38.210:8072/foxnews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 FOX NEWS,sop://br4.gmtv.net:80/20763
 FOX WEST,sop://br4.gmtv.net:80/20701
@@ -2486,7 +2490,6 @@ TNT,http://45.171.64.30:6060/play/a03i/index.m3u8
 TNT,http://181.78.211.244:8005/play/a09g/index.m3u8
 TNT,http://31.148.5.241/kanal_19/index.m3u8
 TNT,sop://br4.gmtv.net:80/20721
-TNT,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594021.ts
 TV LAND,sop://br4.gmtv.net:80/10100
 USA NETWORK,sop://br4.gmtv.net:80/10012
 USA NETWORK,http://138.121.15.230:9002/USA/index.m3u8
@@ -3640,7 +3643,6 @@ SABC News,https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/chunk
 SALAAM TV IRAN,https://iptv.salaamtv.org/salaam/playlist2/index.m3u8?HasBahCa.m3u8
 SAT.1 Gold,https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
 SBT News,https://sbtnews.maissbt.com/3.m3u8
-SBT News,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1129619.ts
 SC Currents,https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8
 SEA TV,https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 SK 1,http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
@@ -3942,7 +3944,6 @@ Magyar Mozi TV,http://88.212.7.14/live/mozi/index.m3u8
 Mozi+,http://88.212.7.14/live/mozi_plusz/index.m3u8
 Moziverzum,http://88.212.7.14/live/moziverzum/index.m3u8
 Telecine Action,http://46.151.196.223:14326/
-Telecine Action,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24533.ts
 俄罗斯First Music (Opt-3),http://rtmp.one.by:1200
 斯洛伐克TV 8,http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
 美国MTV LIVE,http://23.237.104.106:8080/USA_MTV_LIVE/tracks-v1a1/mono.m3u8
@@ -4200,6 +4201,7 @@ Sony HD,https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df5
 Sony HD,http://38.96.178.205/SONYHD/index.m3u8
 Sony HD,http://170.83.16.50/SONY_CHANNEL/index.m3u8
 Sony HD,https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+Sony HD,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13584.ts
 Sony HD,http://50.7.38.210:8072/SetOne/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 TVB Jade,https://tvbox.catvod.com/hsj1/live/hsjf49beab157b5.flv?exp=1798182291&sig=deaffe53b852bee9594f6647d628086c9c2cf138a89da85243a291a7e8adef9c
 TVB Jade,http://r.jdshipin.com/qClQf
@@ -4481,6 +4483,7 @@ History,http://213.91.179.28:8000/play/a0c1
 History,http://88.212.7.14/live/history_hun/index.m3u8
 History,http://88.212.15.50/live/test_history/playlist.m3u8
 History,http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+History,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304497.ts
 History,http://50.7.38.210:8072/History/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HITS,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=4
 HITS,https://tvbox.catvod.com/hsj1/live/hsj8ea3bbffcaa0.flv?exp=1798182291&sig=0624d37c4f282e07189e864319ea046d0989dd5afa5dc6adf594783d4b425ffa
@@ -4493,7 +4496,6 @@ Lifetime,https://tvbox.catvod.com/hsj1/live/hsj45101c0de4cd.flv?exp=1798182291&s
 Lifetime,http://138.121.15.230:9002/LIFETIME/index.m3u8
 Lifetime,https://streaming.onnethn.com/LIFETIME/index.m3u8
 Lifetime,http://170.83.16.50/LIFETIME/index.m3u8
-Lifetime,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8943.ts
 Lifetime,http://50.7.233.114:8278/Lifetime/playlist.m3u8
 Animax,https://tvbox.catvod.com/hsj1/live/hsje2da998a0ef4.flv?exp=1798182291&sig=836e839ed35c61dc4fa3de6f9a68099619419a4416e08e38c5c65644f6c31b18
 Animax,https://php.946985.filegear-sg.me/mytv265.php?id=CANI
@@ -5169,7 +5171,6 @@ NBC Sports,https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 NFL Network,http://caonima.898757.xyz/l/fbl7BU5y6TBI-uK71e6nie1D2va0Sl1icAHPrhchmG4anH2QAHsAE2NfPvIrtyUS/play
 NFL Network,https://tv.iill.top/beesport/NFL_Network_Live_TV
 NFL Network,https://z88.ubtvfans.com/live/rx3/1189/74892c1bb2985d39d399e24e368468b8/index.m3u8
-NFL Network,http://xdplus.site:8880/live/Ferrao76/WCDNR/678374.ts
 NHL Network,http://caonima.898757.xyz/l/Ei4rPis56hP8gFOJFYGg3yuVrkLDGOHCe-XWKaCAFWZoZ7h4crjmkdsbkG-iwqQt/play
 NHL Network,https://nhl-firetv.amagi.tv/playlist.m3u8
 NHL Network,http://xdplus.site:8880/live/Ferrao76/WCDNR/667545.ts
@@ -5275,7 +5276,7 @@ wedotv Auta,https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/
 Africa 24 Sport,https://edge11.vedge.infomaniak.com/livecast/ik:africa24sport/chunklist_w1029070158.m3u8
 American Ninja Warrior,http://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
 Dong Nai TV 2,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
-ESPN 2 (United States),http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13519.ts
+ESPN 2 (United States),http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598918.ts
 HTV Sports (1080i),https://dethich.pw/htvthethao/index.m3u8
 MLB,http://62.210.89.250:24696/?id=46aef70da7e29901
 Premier Sports,https://tvbox.catvod.com/hsj1/live/hsj805fe8cf391e.flv?exp=1798182291&sig=971feafe8b661f7bd3311fc8354a468865c7e06273b76ac9097425b432e773e2
@@ -5873,14 +5874,14 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 三沙卫视,http://www.zlizi.cn:4023/rtp/239.76.253.74:9000
 三沙卫视,http://www.zlizi.cn:4023/rtp/239.76.246.74:1234
 三沙卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.3.10:9578
-三沙卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cd6b10aef51197e5911dc17108b6a3&i=0
+三沙卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2601a1f398ffab88a07593cd7b3544&i=0
 东南卫视,http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://nas.alber2025.top:8188/rtp/239.3.1.156:8148
 东南卫视,https://tvbox.catvod.com/hsj1/live/hsj42d32ef88f32.m3u8?exp=1798182291&sig=6b4378e199e9a37a2dadc705e46034c8b14fb0822ad599b926089b59c9a221dc
 东南卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.132:8708
 东南卫视,http://192.151.150.154/live/dnwshd.m3u8
 东南卫视,http://www.frankgb.cn:4022/udp/239.49.8.112:8000
-东南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=36088dc119af9e70a8cd227edb8e78&i=0
+东南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b7c82fcca3a739535b867c482f75e5&i=0
 东方卫视,http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,http://120.238.94.82:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
@@ -5888,7 +5889,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 东方卫视,https://tvbox.catvod.com/hsj1/live/hsj7df36ea48854.m3u8?exp=1798182291&sig=1ecdc65fd4a8ef45b717d2e406be3ac8affebe879cb4a390a7e6c74c20ab278a
 东方卫视,http://www.frankgb.cn:4022/udp/239.49.8.17:9606
 东方卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.28:8162
-东方卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a95cb82f8c1eecdc3927ca4c33e963&i=0
+东方卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2a2053a2e30be7f2eef6ecda78f18f&i=0
 云南卫视,http://www.dajitui.net:18888/rtp/239.254.200.68:8108
 云南卫视,http://120.238.94.82:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 云南卫视,https://tvbox.catvod.com/hsj1/live/hsje7300fcfd9af.m3u8?exp=1798182291&sig=44a6055041e3954771b7a8f56de3b42f36085f57296681e5741a34ae8b15cd8f
@@ -5896,27 +5897,27 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 云南卫视,http://www.frankgb.cn:4022/udp/239.49.0.177:8000
 云南卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.61:8360
 云南卫视,http://183.129.255.66:8480/hls/40/index.m3u8
-云南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=57ce0213ab7fc86b789b65a82c10e3&i=0
+云南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=214b3013e0bcaf53d86d8556a0b4dd&i=0
 兵团卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
 兵团卫视,http://www.frankgb.cn:4022/udp/239.49.1.58:8000
 兵团卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.228:9356
 兵团卫视,http://www.zlizi.cn:4023/rtp/239.76.245.232:1234
 兵团卫视,http://www.zlizi.cn:4023/rtp/239.76.252.232:9000
-兵团卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=52ca45720921691cd0875e601cc2f1&i=0
+兵团卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3b87e4548857968e6f7dc86e3d9699&i=0
 内蒙古卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 内蒙古卫视,https://tvbox.catvod.com/hsj1/live/hsj7a5b23230584.m3u8?exp=1798182291&sig=5be44a89d41d6a345392ca4215a1041925e43cf2819fba8b36900303b9b270a2
 内蒙古卫视,http://www.zlizi.cn:4023/rtp/239.76.252.106:9000
 内蒙古卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.226:9344
 内蒙古卫视,http://219.147.245.238:25480/newlive/live/hls/45/live.m3u8
 内蒙古卫视,http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
-内蒙古卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=922ab6636534987b4246edd7cbf5ea&i=0
+内蒙古卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5f4cf662fb565f89bb180de4a82101&i=0
 农林卫视,http://206.187.210.30/sf/yt.php?l=0&type=play&id=snnl
 农林卫视,https://tvbox.catvod.com/hsj1/live/hsj80307f5d32e5.flv?exp=1798182291&sig=96f6ae54d32bcf0e578ba0294240e621d049f92cfdc74d02fe3456af41798c42
 农林卫视,http://120.76.248.139/live/bfgd/4200000122.m3u8
 农林卫视,http://itv.ahau.edu.cn/sxtvs-nl.m3u8
 农林卫视,http://110.72.84.44:808/hls/18/index.m3u8
 农林卫视,http://110.72.84.47:808/hls/18/index.m3u8
-农林卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=078a0465fe565c24b1ba4b0a7d802c
+农林卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1a6f9bca234415844947a6650f77d8
 北京卫视,http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://120.238.94.82:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s1.m3u8
@@ -5924,7 +5925,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 北京卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.32:8186
 北京卫视,http://www.frankgb.cn:4022/udp/239.49.8.11:9414
 北京卫视,http://120.40.39.246:352/newlive/live/hls/37/live.m3u8
-北京卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8b3192265fad689314417caf2c00f8&i=0
+北京卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4805385bfab5418e94e1800a642611&i=0
 厦门卫视,http://125.93.74.27:9002/tsfile/live/0129_1.m3u8
 厦门卫视,http://go.kdsvip.top/ysp/xmws
 厦门卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.11:8060
@@ -5932,7 +5933,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 厦门卫视,http://47.122.125.40:6666/hls/xmtv.m3u8
 厦门卫视,http://60.174.40.117:85/tsfile/live/0129_1.m3u8?key=txiptv
 厦门卫视,http://[2409:8087:1:20:20::26]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226542/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0HuqirkTe1cAUljwazjNGw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNMvSOYesmmWPPy5i3xS4Rsb%2CEND
-厦门卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2319ec10082c4f3182b05a8456482b&i=0
+厦门卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=db3fa7198061b6367aafcebebca7c8&i=0
 四川卫视,http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://120.238.94.82:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://113.9.185.28:808/hls/40/index.m3u8
@@ -5940,7 +5941,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 四川卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.251:9494
 四川卫视,http://www.frankgb.cn:4022/udp/239.49.8.110:8000
 四川卫视,http://219.147.245.238:25480/newlive/live/hls/85/live.m3u8
-四川卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fb895223a86027cdbc14bd85d5788c&i=0
+四川卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7c9d984d716d01a14bc37d9d14c153&i=0
 大湾区卫视,http://173.208.234.146/live/nfws.m3u8
 大湾区卫视,http://120.238.94.82:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 大湾区卫视,http://gd.wsd.gd.cn:1698/hls/15/index.m3u8
@@ -5948,21 +5949,21 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 大湾区卫视,http://mg.cttv.vip/608917627
 大湾区卫视,http://183.239.108.37:1698/hls/15/index.m3u8
 大湾区卫视,http://220.231.188.194:8088/hls/31/index.m3u8
-大湾区卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=000752d55cd212c8735aa4025e4781&i=0
+大湾区卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2d2541d068d149db7799be560b01dc&i=0
 天津卫视,http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 天津卫视,http://113.9.185.28:808/hls/39/index.m3u8
 天津卫视,https://tvbox.catvod.com/hsj1/live/hsj3afc66dfdd01.m3u8?exp=1798182291&sig=a36619d2a10cd72ab40ea04d2d1be905a35f14237c2614059a693dcb866566a2
 天津卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.180:9068
 天津卫视,http://www.frankgb.cn:4022/udp/239.49.8.35:8620
 天津卫视,http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-天津卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bb4853d46a9db76f9f711031da5df5&i=0
+天津卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c353f69d697150674c3328906b1ac0&i=0
 宁夏卫视,https://tvbox.catvod.com/hsj1/live/hsjc0b34815cad7.m3u8?exp=1798182291&sig=5a45d5e5660e3565e0fa0d2aa01133580e73e8a39d1b58a147af59e1e8c48453
 宁夏卫视,http://120.238.94.82:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.56:8330
 宁夏卫视,http://www.frankgb.cn:4022/udp/239.49.1.60:8000
 宁夏卫视,http://www.zlizi.cn:4023/rtp/239.76.245.107:1234
 宁夏卫视,http://www.zlizi.cn:4023/rtp/239.76.252.107:9000
-宁夏卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6d6998ee6410bfeb7945cb45d658d3&i=0
+宁夏卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bdae814d3c83747c69c7a1379b32b1&i=0
 安徽卫视,http://218.13.139.26:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 安徽卫视,http://120.238.94.82:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 安徽卫视,http://113.9.185.28:808/hls/33/index.m3u8
@@ -5970,7 +5971,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 安徽卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.248:9476
 安徽卫视,http://221.7.175.154:8445/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 安徽卫视,http://219.147.245.238:25480/newlive/live/hls/88/live.m3u8
-安徽卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=69d570c9cfb505908f47bb986604dd&i=0
+安徽卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2af89965b1fdb57f434a71c3056b46&i=0
 山东卫视,http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视,http://120.238.94.82:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视,http://jxyxnk.x3322.net:4022/udp/239.252.219.228:5140
@@ -5978,13 +5979,13 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 山东卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.119:8708
 山东卫视,http://219.147.245.238:25480/newlive/live/hls/92/live.m3u8
 山东卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-山东卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fa847452c0d92530866cfd347a4db1&i=0
+山东卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3251359712a7bf977a19b98ac940f7&i=0
 山西卫视,https://tvbox.catvod.com/hsj1/live/hsj78253b1a0218.m3u8?exp=1798182291&sig=74bc11af9365418c621662cb005fd66064b05277e6d4c7865087b55acda803f4
 山西卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.224:9332
 山西卫视,http://120.198.84.146:9901/tsfile/live/1088_1.m3u8
 山西卫视,http://219.147.245.238:25480/newlive/live/hls/43/live.m3u8
 山西卫视,http://221.7.175.154:8445/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3e9ed4fd8bbd5afcf3dcbb79dc0093&i=0
+山西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=69931793b7d3ff3468fbe17406591c&i=0
 广东卫视,http://218.13.139.26:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视,http://120.238.94.82:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视,http://jxyxnk.x3322.net:4022/udp/239.252.219.213:5140
@@ -5992,27 +5993,27 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 广东卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.33:8192
 广东卫视,http://58.56.162.102:4466/newlive/live/hls/25/live.m3u8
 广东卫视,http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3202d1917739d63bf7340758bb6a9a&i=0
+广东卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f62a9b7ad24a07c212b8184d1259e4&i=0
 广西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 广西卫视,https://tvbox.catvod.com/hsj1/live/hsj500b43c474f1.m3u8?exp=1798182291&sig=69b6465dafd5afac0c3fdea808a7b4f0b8101d8d01b288e9ec6d90685531522b
 广西卫视,http://www.frankgb.cn:4022/udp/239.49.8.10:8000
 广西卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.48:8282
 广西卫视,http://192.151.150.154/live/gxwshd.m3u8
 广西卫视,http://222.223.41.27:8888/hls/46/index.m3u8
-广西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=218c9c273c14f1b111108e4e6b5087&i=0
+广西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bfc6631659252dfba72814b4aa3d6d&i=0
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
 延边卫视,http://srs.iyb983.cn/video/CYS/index.m3u8
 延边卫视,https://stream2.jlntv.cn/jlyb/sd/live.m3u8
 延边卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227045/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eq0D3NdTUN7FuRzr8eJsbQA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 延边卫视,http://tvgslb.hn.chinamobile.com:8089/180000001001/32023031709181220216556910725802/main.m3u8
 延边卫视,http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8
-延边卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=74657b4c8774f0c7b0e489a9e498e2
+延边卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8b0923307b64deb37694a0827bae2a
 新疆卫视,https://tvbox.catvod.com/hsj1/live/hsj96d821c9ba57.m3u8?exp=1798182291&sig=08adff6470bce942f96a4b8cdfabc1e8a7e09b2de6c8acd075d4b92b8bb57372
 新疆卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.227:9350
 新疆卫视,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
 新疆卫视,http://219.147.245.238:25480/newlive/live/hls/50/live.m3u8
 新疆卫视,http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
-新疆卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=19939183b5d767924849c15616c66c&i=0
+新疆卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f76f8f1e3fc0db5749e9dba7dbb7e2&i=0
 江苏卫视,http://218.13.139.26:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 江苏卫视,http://120.238.94.82:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
 江苏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
@@ -6020,14 +6021,14 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 江苏卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.30:8174
 江苏卫视,http://219.147.245.238:25480/newlive/live/hls/101/live.m3u8
 江苏卫视,http://222.223.41.27:8888/hls/29/index.m3u8
-江苏卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f2edbf57d4f4addd0eaaa08b88da72&i=0
+江苏卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cce5f27f4454865b42298013392872&i=0
 江西卫视,http://nas.alber2025.top:8188/rtp/239.3.1.123:8164
 江西卫视,https://tvbox.catvod.com/hsj1/live/hsjc1de1496ebfc.m3u8?exp=1798182291&sig=817d0030ad22dcc0db9e6ab6fa1a8110f7178b7c4ece29cbea069aa3a115e937
 江西卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.182:9080
 江西卫视,http://www.frankgb.cn:4022/udp/239.49.8.111:8000
 江西卫视,http://219.147.245.238:25480/newlive/live/hls/89/live.m3u8
 江西卫视,http://183.129.255.66:8480/hls/44/index.m3u8
-江西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7f55b6207180f849a2a05a03cf4c22&i=0
+江西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=45d2c2a49d13e9a49290ab9bda7f83&i=0
 河南卫视,http://113.9.185.28:808/hls/49/index.m3u8
 河南卫视,http://120.238.94.82:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视,https://tvbox.catvod.com/hsj1/live/hsj2c33a1ba853b.m3u8?exp=1798182291&sig=5c554a3ebb88a18f5e16203fab307b17c35b357494dcd7c86724c6b6b3fce605
@@ -6035,7 +6036,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 河南卫视,http://219.147.245.238:25480/newlive/live/hls/91/live.m3u8
 河南卫视,http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视,http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
-河南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b9721f1a52822f60417ca158546a43&i=0
+河南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=76ee0137454629f49c24ee04043b96&i=0
 浙江卫视,http://218.13.139.26:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视,http://120.238.94.82:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
@@ -6043,14 +6044,14 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 浙江卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.29:8168
 浙江卫视,http://www.frankgb.cn:4022/udp/239.49.8.20:9618
 浙江卫视,http://219.147.245.238:25480/newlive/live/hls/100/live.m3u8
-浙江卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f943e84b5ce1c7f78e997c9ab7435a&i=0
+浙江卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c094864b6b30e6af4e65cd755200f3&i=0
 海南卫视,http://www.dajitui.net:18888/rtp/239.254.201.125:6288
 海南卫视,https://tvbox.catvod.com/hsj1/live/hsj7b27b282e4f7.m3u8?exp=1798182291&sig=76ee3a43a09e3825055dc0cbbaaf98dcc7faa7df54f4d1f9585683a6f821551a
 海南卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.42:8246
 海南卫视,http://www.frankgb.cn:4022/udp/239.49.8.83:8000
 海南卫视,http://219.147.245.238:25480/newlive/live/hls/42/live.m3u8
 海南卫视,http://mg.cttv.vip/947472502
-海南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0dbb017bad9c152893346e92719513&i=0
+海南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c25426efc995cc042f75697d0d96bb&i=0
 深圳卫视,http://218.13.139.26:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视,http://120.238.94.82:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视,http://www.dajitui.net:18888/rtp/239.254.200.50:8020
@@ -6058,7 +6059,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 深圳卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.3.46:9794
 深圳卫视,http://www.frankgb.cn:4022/udp/239.49.8.15:9430
 深圳卫视,http://183.129.255.66:8480/hls/34/index.m3u8
-深圳卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=917a376048743c136044f42b128e44&i=0
+深圳卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=79bbf7ad7cbd68db63ca9b6ae99feb&i=0
 湖北卫视,http://218.13.139.26:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视,http://120.238.94.82:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
@@ -6066,7 +6067,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 湖北卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.120:8714
 湖北卫视,http://www.frankgb.cn:4022/udp/239.49.8.8:9632
 湖北卫视,http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
-湖北卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ef6321819745633f06b71ca6ae3d06&i=0
+湖北卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2df8892020d395601e4c88c185072a&i=0
 湖南卫视,http://218.13.139.26:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://113.9.185.28:808/hls/43/index.m3u8
@@ -6075,21 +6076,21 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 湖南卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.31:8180
 湖南卫视,http://www.frankgb.cn:4022/udp/239.49.8.12:9418
 湖南卫视,http://219.147.245.238:25480/newlive/live/hls/102/live.m3u8
-湖南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=87c51e58c23cdc96fd3812909f809e&i=0
+湖南卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=35655d254656a765e59e61984e9148&i=0
 甘肃卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 甘肃卫视,https://tvbox.catvod.com/hsj1/live/hsj59307e8a221a.m3u8?exp=1798182291&sig=292583bdc6efb74d0130df1b38501e3abf3537d8c407e7a2f18660ffd6bd647f
 甘肃卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.225:9338
 甘肃卫视,http://www.frankgb.cn:4022/udp/239.49.0.250:8000
 甘肃卫视,http://www.zlizi.cn:4023/rtp/239.76.253.94:9000
 甘肃卫视,http://219.147.245.238:25480/newlive/live/hls/47/live.m3u8
-甘肃卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=de2b93cf8710b62c8f2085a227f036&i=0
+甘肃卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ea7a93a92b1cd779aebe4aadbfa673&i=0
 贵州卫视,https://tvbox.catvod.com/hsj1/live/hsj8c04db955fab.m3u8?exp=1798182291&sig=d3df358dd1215acd5690e5721c4d1af368627c08d585d41b02b0a5ba0811ec8f
 贵州卫视,http://120.238.94.82:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://www.frankgb.cn:4022/udp/239.49.8.49:8000
 贵州卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.159:8942
 贵州卫视,http://221.7.175.154:8445/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://222.223.41.27:8888/hls/39/index.m3u8
-贵州卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9174c8d75a985cd90b8b7df13888b2&i=0
+贵州卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6882d6d7dfe3bc5be395d25e47518d&i=0
 辽宁卫视,http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://120.238.94.82:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://fb4wd00001.f3322.net:1111/rtp/232.0.0.126:1234
@@ -6098,7 +6099,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 辽宁卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.181:9074
 辽宁卫视,http://www.frankgb.cn:4022/udp/239.49.8.48:8000
 辽宁卫视,http://120.40.39.246:352/newlive/live/hls/35/live.m3u8
-辽宁卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ff0bf7d551a1cfb4e8f2d513335522&i=0
+辽宁卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7a5ce5db8e148f5ae501c85cffdc74&i=0
 重庆卫视,http://218.13.139.26:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://120.238.94.82:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
@@ -6106,20 +6107,20 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 重庆卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.250:9488
 重庆卫视,http://www.frankgb.cn:4022/udp/239.49.8.57:9830
 重庆卫视,http://219.147.245.238:25480/newlive/live/hls/94/live.m3u8
-重庆卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ef211c00094f5afb6e8c69e0e9f387&i=0
+重庆卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cf4a8944be67c9ac7fffc9f4a22816&i=0
 陕西卫视,http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视,https://tvbox.catvod.com/hsj1/live/hsj8fa74f322dc7.m3u8?exp=1798182291&sig=31101950b9243129535bb2f4c8ffa4a73d32a9d33955511c5283163985f454a4
 陕西卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.38:8222
 陕西卫视,http://www.zlizi.cn:4023/rtp/239.76.254.76:9000
 陕西卫视,http://219.147.245.238:25480/newlive/live/hls/44/live.m3u8
-陕西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a07da520603a72fb451aa1382b2dd3&i=0
+陕西卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7d7ffcb25bb618870c25bf5834daca&i=0
 青海卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 青海卫视,https://tvbox.catvod.com/hsj1/live/hsj3ce9c8fd9129.m3u8?exp=1798182291&sig=de2f3af10027cb2989fcfc09ed976f2d02bf5eb0974109862b347494cd009b94
 青海卫视,http://www.frankgb.cn:4022/udp/239.49.0.81:8000
 青海卫视,http://www.zlizi.cn:4023/rtp/239.76.254.132:9000
 青海卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.60:8354
 青海卫视,http://219.147.245.238:25480/newlive/live/hls/48/live.m3u8
-青海卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3714e8551c3e955b396564fe129d14&i=0
+青海卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8c407ff7d9afb61ad06aeae1670db8&i=0
 河北卫视,http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://120.238.94.82:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
@@ -6127,14 +6128,14 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 河北卫视,http://www.frankgb.cn:4022/udp/239.49.8.114:8000
 河北卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.57:8336
 河北卫视,http://mg.cttv.vip/962042070
-河北卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=112d03a4fa4bd10e49f62cd308e189&i=0
+河北卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e9c74b8bc02b18e888155cd14b7c07&i=0
 吉林卫视,http://218.13.139.26:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 吉林卫视,https://tvbox.catvod.com/hsj1/live/hsj8581b700a27a.m3u8?exp=1798182291&sig=f9afc01fb585802cbfe1a4c5d2a28e1e75330dabb1361ff90536bbb6775e93aa
 吉林卫视,http://www.frankgb.cn:4022/udp/239.49.8.113:8000
 吉林卫视,http://mg.cttv.vip/947472500
 吉林卫视,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-吉林卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=522c72db249b81b86856097aba31f8&i=0
+吉林卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0e1c138b8b5c789432320dfa25c59c&i=0
 黑龙江卫视,http://113.9.185.28:808/hls/19/index.m3u8
 黑龙江卫视,http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
@@ -6148,14 +6149,14 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 西藏卫视,http://www.zlizi.cn:4023/rtp/239.76.245.108:1234
 西藏卫视,http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
 西藏卫视,http://www.zlizi.cn:4023/rtp/239.76.252.108:9000
-西藏卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ecc26cf4566474a3e2d8493aca74cb&i=0
+西藏卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7653cec0b9f52f6ff72229e155ccc6&i=0
 海峡卫视,http://e1.woc.iiiya.cn:18888/rtp/239.61.2.151:8894
 海峡卫视,http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
 海峡卫视,http://woc.iiiya.cn:18888/rtp/239.61.2.151:8894
 海峡卫视,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.151:8894
 海峡卫视,http://mg.cttv.vip/849119120
 海峡卫视,http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227198/index.m3u8
-海峡卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eba6812b9086fc53a03207d8a47a00
+海峡卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d07e1852acad6680a838bcd227a3b9
 中国农林卫视,http://58.210.97.102:1234/956904896
 中国农林卫视,http://8.137.121.66:20241/956904896
 中国农林卫视,https://iptv.raind.fun/956904896
@@ -6178,7 +6179,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 四川康巴卫视,http://39.135.133.181:80/wh7f454c46tw520478973_-729833268/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225660/index.m3u8
 青海安多卫视,http://39.135.138.58:18890/PLTV/88888888/224/3221226195/index.m3u8
 青海安多卫视,http://39.135.133.157:80/wh7f454c46tw641299427_-199207547/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8
-青海安多卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9b0becaa8704b26a17e70617d138a9
+青海安多卫视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6e788aab5c9c390671d5c8f219c98e
 康巴卫视,http://182.136.123.146:4022/udp/239.93.4.212:8344
 康巴卫视,http://110.185.237.164:8888/hls/30/index.m3u8
 康巴卫视,http://[2409:8087:3428:20:500::1009]:6610/PLTV/88888888/224/3221225856/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
@@ -6192,7 +6193,7 @@ NOW财经,http://23.26.239.95:3599/xsj.php?id=now-finance
 河北都市,http://1.94.31.214/php/hebei.php?id=hbds
 河北都市,https://radio.pull.hebtv.com/live/hebnczx.m3u8
 河北都市,http://api3.52tb.xyz/info?id=481&token=20221127jxwhhemby
-河北都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=afe601a0650c2f2fcbe08258400f10&i=0
+河北都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=07956401b489be6814b256559f6595&i=0
 南方卫视,http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 南方卫视,http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 南方卫视,http://39.135.138.58:18890/PLTV/88888888/224/3221226203/index.m3u8
@@ -6250,7 +6251,7 @@ CCTV2,http://218.13.139.26:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&au
 CCTV2,http://39.135.133.170/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
 CCTV2,https://tvbox.catvod.com/hsj1/live/hsjde41b92ed761.m3u8?exp=1798182291&sig=f6b4e537f96cfa794ff33320dd2bff95a9f4417515c261c0265572668d92f2b3
-CCTV2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=95e54b266aa20733a89d25001f3a2a&i=0
+CCTV2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=40fa6cead562c07fe155922c037e51&i=0
 CCTV2,http://50.7.38.210:8072/cctv2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 CCTV3,http://120.238.94.82:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6259,7 +6260,7 @@ CCTV3,http://218.13.139.26:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&au
 CCTV3,https://tvbox.catvod.com/hsj1/live/hsj270f81c7d822.m3u8?exp=1798182291&sig=5280c30d844b1d9f388ec7779bb8c3b1c18ad7590ef4016a607a4b00d705f60b
 CCTV3,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
 CCTV3,http://mg.cttv.vip/624878271
-CCTV3,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=53f1811ed942b8e6472cacb095bac5&i=0
+CCTV3,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0690fa6e981232671499bca0149d82&i=0
 CCTV3,http://50.7.38.210:8072/cctv3/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 CCTV4,http://120.238.94.82:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6278,7 +6279,7 @@ CCTV5,http://home.airengine.net:9003/rtp/228.1.1.192:8002
 CCTV5,https://tvbox.catvod.com/hsj1/live/hsj0002d9fb0d48.m3u8?exp=1798182291&sig=e8c2842d4df7e894ee5a31a8222642e7b22b9570f20a3d2ea16644e8e008cf19
 CCTV5,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 CCTV5,http://120.40.39.246:352/newlive/live/hls/5/live.m3u8
-CCTV5,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=65d808c688764f2468fcfb1718afa2&i=0
+CCTV5,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f92852c964c3e6813b04746577396e&i=0
 CCTV5,http://50.7.38.210:8072/cctv5/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV5+,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 CCTV5+,http://120.238.94.82:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6287,7 +6288,7 @@ CCTV5+,http://218.13.139.26:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&a
 CCTV5+,https://tvbox.catvod.com/hsj1/live/hsj366b54772cc8.m3u8?exp=1798182291&sig=66a3800403672becda30df45d352aa89be556f3ce56af91294eb79af166db494
 CCTV5+,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
 CCTV5+,http://183.129.255.66:8480/hls/6/index.m3u8
-CCTV5+,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=572e5c0c1e024696b3d22548345dbf&i=0
+CCTV5+,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b6491fdcf2664facc82f4d50e2343b&i=0
 CCTV5+,http://50.7.38.210:8072/cctv5plus/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV6,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 CCTV6,http://120.238.94.82:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6296,7 +6297,7 @@ CCTV6,http://218.13.139.26:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&au
 CCTV6,https://tvbox.catvod.com/hsj1/live/hsj0c4487ed20b5.m3u8?exp=1798182291&sig=7897e988e2a61ad9ef465fd17efefb45f1907892b88dc2d2601b422ec49e551e
 CCTV6,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 CCTV6,http://mg.cttv.vip/624878396
-CCTV6,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=15c047544f83bf13bbe6aa5c538584&i=0
+CCTV6,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4f347ee3a3b143dffcfa7b435d2bc8&i=0
 CCTV6,http://50.7.38.210:8072/cctv6/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV7,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 CCTV7,http://120.238.94.82:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6306,7 +6307,7 @@ CCTV7,http://home.airengine.net:9003/rtp/228.1.1.26:8104
 CCTV7,https://tvbox.catvod.com/hsj1/live/hsj44aa4837adba.m3u8?exp=1798182291&sig=c58a72ae08454a3258a75f15c9aa9051b725dafbb26f63bf92be73c94be55fae
 CCTV7,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
 CCTV7,http://www.frankgb.cn:4022/udp/239.49.0.126:8000
-CCTV7,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3098cfced220b8426cbad9ba12002b&i=0
+CCTV7,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fc0e9e8a90652ab85d06277072afb5&i=0
 CCTV7,http://50.7.38.210:8072/cctv7/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV8,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 CCTV8,http://120.238.94.82:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6316,7 +6317,7 @@ CCTV8,https://tvbox.catvod.com/hsj1/live/hsj03f384d15e96.m3u8?exp=1798182291&sig
 CCTV8,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
 CCTV8,http://mg.cttv.vip/624878356
 CCTV8,http://122.136.195.178:8085/hls/8/index.m3u8
-CCTV8,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=11103a594b847d35c7df7eaa26fa2b&i=0
+CCTV8,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7de12dc7dd13140ef1690ab2f9d8ac&i=0
 CCTV9,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 CCTV9,http://120.238.94.82:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://113.9.185.28:808/hls/9/index.m3u8
@@ -6326,7 +6327,7 @@ CCTV9,https://tvbox.catvod.com/hsj1/live/hsj864bf38fbe6d.m3u8?exp=1798182291&sig
 CCTV9,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
 CCTV9,http://www.frankgb.cn:4022/udp/239.49.8.53:9814
 CCTV9,http://219.147.245.238:25480/newlive/live/hls/10/live.m3u8
-CCTV9,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5d847177de8c32820d6230e68b70e2&i=0
+CCTV9,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=880f955ab992db10d874bdf6462c97&i=0
 CCTV10,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 CCTV10,http://120.238.94.82:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://113.9.185.28:808/hls/10/index.m3u8
@@ -6336,7 +6337,7 @@ CCTV10,https://tvbox.catvod.com/hsj1/live/hsjca55de69acf3.m3u8?exp=1798182291&si
 CCTV10,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8
 CCTV10,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8
 CCTV10,http://mg.cttv.vip/624878405
-CCTV10,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4125aed5ea62d304fa09a09680dcb8&i=0
+CCTV10,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ddf0e90f2f5d78911fc656a51728a8&i=0
 CCTV11,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 CCTV11,http://120.238.94.82:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://113.9.185.28:808/hls/11/index.m3u8
@@ -6345,7 +6346,7 @@ CCTV11,http://home.airengine.net:9003/rtp/228.1.1.182:8120
 CCTV11,https://tvbox.catvod.com/hsj1/live/hsjb9cef1911837.m3u8?exp=1798182291&sig=a4ea2b1751ebe737b94f22ad73e46feddc9702bfa83b7ac4ac24f6b04d1ac636
 CCTV11,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8
 CCTV11,http://mg.cttv.vip/667987558
-CCTV11,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=78000c7bd870286b551f042c1f485b&i=0
+CCTV11,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2fcebafb5d88a0d8aeb777ed26fa97&i=0
 CCTV11,http://50.7.38.210:8072/cctv11/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV12,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 CCTV12,http://120.238.94.82:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6355,7 +6356,7 @@ CCTV12,http://home.airengine.net:9003/rtp/228.1.1.30:8124
 CCTV12,https://tvbox.catvod.com/hsj1/live/hsj9e8e2afec690.m3u8?exp=1798182291&sig=7f71ba849142d3b050fbfc8de0c3e91fae97381d1ea6d13a3cbf5dec40ce2ae2
 CCTV12,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
 CCTV12,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8
-CCTV12,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=684451f6b3bc8568331661489b9f01&i=0
+CCTV12,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ee493d3fcb171e5b1d864894be31f4&i=0
 CCTV12,http://50.7.38.210:8072/cctv12/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
@@ -6367,7 +6368,7 @@ CCTV13,https://tvbox.catvod.com/hsj1/live/hsj3b7b3b2ab9d2.m3u8?exp=1798182291&si
 CCTV13,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
 CCTV13,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
 CCTV13,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226571/index.m3u8
-CCTV13,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d08d249dc6b9e006a451b9027cc684&i=0
+CCTV13,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3283d018221706ac48d7007a96f924&i=0
 CCTV13,http://50.7.38.210:8072/cctv13/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV14,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV14,http://120.238.94.82:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6377,7 +6378,7 @@ CCTV14,http://home.airengine.net:9003/rtp/228.1.1.31:8132
 CCTV14,https://tvbox.catvod.com/hsj1/live/hsja5d9bdcbf576.m3u8?exp=1798182291&sig=d691679d3a05bcf03eca3e7bb132700aa81491edd745ca8fac65b8c8916752d8
 CCTV14,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
 CCTV14,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226591/index.m3u8
-CCTV14,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=95c5df3b04fec8ad408b715b00127e&i=0
+CCTV14,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6b7dcfc19d743e8159730e5a7fa863&i=0
 CCTV14,http://50.7.38.210:8072/cctv14/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV15,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 CCTV15,http://120.238.94.82:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6387,14 +6388,14 @@ CCTV15,http://home.airengine.net:9003/rtp/228.1.1.183:8136
 CCTV15,https://tvbox.catvod.com/hsj1/live/hsje27c4c195239.m3u8?exp=1798182291&sig=3b79b0c206a4530c4635e43e6a2a8a9a898280e4d84841942fb0c314eaf84c9a
 CCTV15,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8
 CCTV15,http://mg.cttv.vip/673168223
-CCTV15,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0a077a128f628cc816fb069d5390df&i=0
+CCTV15,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=32d999c49cabcf75a657d03a7d459f&i=0
 CCTV15,http://50.7.38.210:8072/cctv15/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV16,http://113.9.185.28:808/hls/16/index.m3u8
 CCTV16,https://tvbox.catvod.com/hsj1/live/hsj2d64f0db8bc4.m3u8?exp=1798182291&sig=a89f8ed5ad7783a50d5c19a4443acd35dbd82948b6c2a1a5e5eaa236febe9653
 CCTV16,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 CCTV16,http://www.frankgb.cn:4022/udp/239.49.8.31:8000
 CCTV16,http://gmxw.7766.org:808/hls/169/index.m3u8
-CCTV16,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ebb981ed46a643e17fbc83e4ccca89&i=0
+CCTV16,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f5bd98bcbb704304e2cd5704633720&i=0
 CCTV16,http://50.7.38.210:8072/cctv16/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV17,http://120.238.94.82:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6403,7 +6404,7 @@ CCTV17,http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&a
 CCTV17,https://tvbox.catvod.com/hsj1/live/hsj68947d5562d9.m3u8?exp=1798182291&sig=b983715b2aa406f9f2310449fc8446a2472b382d4818fe050f7c418edb901423
 CCTV17,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
 CCTV17,http://www.frankgb.cn:4022/udp/239.49.8.52:9810
-CCTV17,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=529aa144cd4d35fdc29b24ace60961&i=0
+CCTV17,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d9a7306fd66d693af94d9499bf8c20&i=0
 CCTV17,http://50.7.38.210:8072/cctv17/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 CCTV世界地理,http://jyb7928.host:8066/udp/239.1.1.99:8099
 CCTV世界地理,http://173.208.212.130:8181/720p/sjdl.m3u8
@@ -6559,7 +6560,7 @@ CHC影迷电影,http://39.134.18.68/PLTV/88888888/224/3221232382/index.m3u8
 优漫卡通,http://39.134.65.5:80/wh7f454c46tw1733608636_1684221022/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225656/index.m3u8?icpid=88888888&RTS=1554599506&from=1&hms_devid=4
 优漫卡通,http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225656/index.m3u8
 优漫卡通,http://m-tvlmedia.public.bcs.ysten.com/ysten-business/live/youmankaton/1.m3u8
-优漫卡通,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=195218f16c8162a9d95d29cc53e2f1
+优漫卡通,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e0113d5172de7e92ab4d5e0a5d63aa
 北京卡酷少儿,http://nas.alber2025.top:8188/rtp/239.3.1.189:8000
 北京卡酷少儿,http://204.12.221.218:8181/3m1080p/btvkk.m3u8
 北京卡酷少儿,http://125.93.74.27:9002/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -6579,7 +6580,7 @@ CHC影迷电影,http://39.134.18.68/PLTV/88888888/224/3221232382/index.m3u8
 嘉佳卡通,https://tvbox.catvod.com/hsj1/live/hsj39e1e17649a7.flv?exp=1798182291&sig=9f2b158601317c735c272c6cbc9fceb13bc0949fdd1f2d8cbfc45f8e162baf67
 嘉佳卡通,http://mg.cttv.vip/614952364
 嘉佳卡通,http://61.138.128.226:19901/tsfile/live/1019_1.m3u8
-嘉佳卡通,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4547ed934fed9028803af996d232f0&i=0
+嘉佳卡通,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0bc260322357aefc17f53d76977818&i=0
 国学频道,http://www.sjwyp.com:4022/rtp/239.254.200.107:6255
 国学频道,http://198.204.228.26/live/gxpd.m3u8
 国学频道,http://192.151.150.154/live/gxpd.m3u8
@@ -6603,7 +6604,7 @@ CCTV1港澳版,http://e3.woc.iiiya.cn:18888/rtp/239.61.3.60:9878
 CCTV1港澳版,http://e3.woc.iiiya.cn:18888/rtp/239.61.3.61:9884
 CCTV1港澳版,http://107.150.60.122/live/cctv1hd.m3u8
 CCTV1港澳版,http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
-CCTV1港澳版,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ce1293105043c3a56895a174f48595&i=0
+CCTV1港澳版,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=50669bfb80809de0ac243a054a2792&i=0
 重温经典,http://221.7.175.154:8445/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 重温经典,http://120.76.248.139/live/bfgd/4200000636.m3u8
 重温经典,http://183.129.255.66:8480/hls/50/index.m3u8
@@ -6840,7 +6841,7 @@ CCTV4欧洲,https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 CCTV4欧洲,http://mg.cttv.vip/608807419
 CCTV4欧洲,http://113.98.11.46:3000/608807419
 CCTV4欧洲,http://123.117.173.7:8118/rtp/239.3.1.213:4220
-CCTV4欧洲,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ebce8013026bcd88805d2eada2b5e9&i=0
+CCTV4欧洲,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fe5bcace4671c984dc5c92dd824c19&i=0
 CCTV4美洲,http://www.sjwyp.com:4022/rtp/239.254.201.206:4220
 CCTV4美洲,https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 CCTV4美洲,http://mg.cttv.vip/608807416
@@ -19758,21 +19759,21 @@ Suria,http://50.7.38.210:8072/Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670
 广州南国都市,https://cn_all_iptv.myukj.cn/086/440000/00000/00C/?id=99
 广州南国都市,https://live.lalifeier.eu.org/gztv/shenghuo.m3u8?t=1744579346&key=758c44d3fe4af6293a2ad6fa342ca88b
 广州南国都市,https://iptv807.com/?act=play&tid=itv&id=97
-广州南国都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=17f32036edff16201b3c08e92ff796&i=0
+广州南国都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1c36e5fea207b0242cff5709967fe8&i=0
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
 广州新闻,http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
 广州新闻,https://cdn.qd.je/163189/gzxw
 广州新闻,http://149.129.100.78/gztv.php?id=xinwen
 广州新闻,https://cn_all_iptv.myukj.cn/086/440000/00000/00C/?id=72
 广州新闻,http://192.168.10.1:5678/gudou.php?id=gznews_1500
-广州新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=426ca1ca9d0ef3c71273541272940a&i=0
+广州新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7ca5f258efdf45a3782e9944d43e5b&i=0
 广州综合,http://r.jdshipin.com/snhya
 广州综合,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 广州综合,http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
 广州综合,http://116.20.32.193:54321/udp/239.253.43.71:5146
 广州综合,http://120.77.205.62:8087/rtp/239.253.43.66:5146
 广州综合,http://php.jdshipin.com:8880/gztv.php?id=zhonghe
-广州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0b4b75846c80aeafd8235c3f7e2dd0&i=0
+广州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6d4f51b329e64d6d109ef24e1005c7&i=0
 广东影视,http://220.231.188.194:8088/hls/32/index.m3u8
 广东影视,http://120.238.94.82:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 广东影视,http://www.yahao.host:4022/udp/239.77.0.217:5146
@@ -19830,10 +19831,10 @@ Suria,http://50.7.38.210:8072/Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670
 东莞生活资讯,http://php.jdshipin.com:8880/0769.php?id=shzx
 东莞生活资讯,http://116.20.32.193:54321/udp/239.253.43.103:5146
 东莞生活资讯,http://116.20.32.193:54321/udp/239.253.43.105:5146
-东莞生活资讯,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=75a5c98756a2ed271e59e96f04752a
+东莞生活资讯,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=983d89a3494df76ad507afa8a6087a
 东莞综合,https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
 东莞综合,http://dslive.grtn.cn/dgzh/sd/live.m3u8
-东莞综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e2207149ab0f855356d1a27ee15606
+东莞综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ff80d9c20215d9fea2adf3881aaaec
 广东4K超高清,http://183.11.239.36:808/hls/9/index.m3u8
 广东4K超高清,http://61.145.188.90:60033/udp/239.77.1.237:5146
 广东4K超高清,http://61.145.188.90:60033/udp/239.77.0.245:5146
@@ -19865,13 +19866,13 @@ Suria,http://50.7.38.210:8072/Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670
 广东珠江频道,http://120.198.84.146:9901/tsfile/live/1012_1.m3u8
 广东珠江频道,http://183.239.108.37:1698/hls/13/index.m3u8
 广东珠江频道,http://120.84.96.109:808/hls/83/index.m3u8
-广东珠江频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8b60f589333edf02f149fa46ea6c15
+广东珠江频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8cba05bfb9b1ea860e110b3ae9553c
 广东4K,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 广州南国,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
 广州南国都市4K,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
 广州南国都市4K,https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8
 广州南国都市4K,http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
-广州南国都市4K,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=803174a647a6ce032d2f3fb4955f3a
+广州南国都市4K,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=649b9dce437fe12b5be8cc96ff2082
 广州电视4K,http://8.138.7.223/tv/gd.php?id=gz4k
 惠州1,http://120.198.95.220:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&down=1
 惠州1,http://60.208.16.27:1505/gudou.php?id=364&id=2314
@@ -19933,6 +19934,7 @@ Starz West,http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 Starz Comedy,http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 Starz Comedy,http://bgdc.live:25461/catrinamcdermott/catrinamcdermott/14917
 Starz Comedy,https://z88.ubtvfans.com/live/rx3/1118/cba707ea004d6d7a04b017a378e0c660/index.m3u8
+Starz Comedy,http://xdplus.site:8880/live/Ferrao76/WCDNR/47726.ts
 TCM Latin America South,http://45.171.64.30:6060/play/a014/index.m3u8
 TCM Latin America South,https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 Sony Movies (United States),https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
@@ -20465,7 +20467,7 @@ The Walking Dead Universe,https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlis
 甘南综合,https://masterpull.hljtv.com/live/YbFyF4Jb.m3u8
 甘南综合,https://play.kankanlive.com/live/1711955176432990.m3u8
 甘南综合,http://pili-live-hls.hfmt.net/gntv/gnhytv.m3u8?zgand
-甘南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=76cdbdb7d856ddb65271fcc60bcd5d
+甘南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=76073d5be5d59f67c88dc4f7b6ba83
 黑龙江法治,https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
 黑龙江法治,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226330/index.m3u8
 绥化,https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8
@@ -20847,7 +20849,7 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 济阳综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001030/index.m3u8
 济阳综合,http://1.94.31.214/php/qilu.php?id=jnjyzh
 济阳综合,http://150.138.8.143/00/SNM/CHANNEL00001030/index.m3u8
-济阳综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=91270f73650126b7fe9453abad99f5
+济阳综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a9b3692c7241b012e2ec5f2a1a6bec
 平阴综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001050/index.m3u8
 平阴综合,http://1.94.31.214/php/qilu.php?id=jnpyzh
 平阴综合,http://150.138.8.143/00/SNM/CHANNEL00001050/index.m3u8
@@ -20855,13 +20857,13 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 河东综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001109/index.m3u8
 河东综合,http://150.138.8.143/00/SNM/CHANNEL00001109/index.m3u8
 河东综合,http://1.94.31.214/php/qilu.php?id=lyhdzh
-河东综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f2d22ab095d96b5986facfb58c4541
+河东综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=64554d9119dde743b0095c731e6530
 临沭综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001094/index.m3u8
 临沭综合,http://1.94.31.214/php/qilu.php?id=lyls1
-临沭综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2d6addbdc1150d3fd9a78740d455e8
+临沭综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2fc45020b2c3dc5fb62114f8b9ad39
 沂南综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001096/index.m3u8
 沂南综合,http://1.94.31.214/php/qilu.php?id=lyynzh
-沂南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=af82a69164323ea5e0024cc4db8ff1
+沂南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b04c63e7875543bb9f546a99421ed0
 沂南红色影视,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001097/index.m3u8
 沂南红色影视,http://1.94.31.214/php/qilu.php?id=lyynys
 山东文旅,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000337/index.m3u8
@@ -20875,16 +20877,17 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 商河综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001008/index.m3u8
 商河综合,http://1.94.31.214/php/qilu.php?id=jnshzh
 商河综合,http://150.138.8.143/00/SNM/CHANNEL00001008/index.m3u8
+商河综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b3af0c8634e2838cd2be07f99a1ea8
 章丘综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001073/index.m3u8
 章丘综合,http://1.94.31.214/php/qilu.php?id=jnzqzh
-章丘综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=88eeb7542f2ea5818e17236d615329
+章丘综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=50c367c700849c8bbc896e77bfc43b
 广饶综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001043/index.m3u8
 广饶综合,http://1.94.31.214/php/qilu.php?id=dygrzh
 广饶综合,http://150.138.8.143/00/SNM/CHANNEL00001043/index.m3u8
 鱼台生活,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001108/index.m3u8
 鱼台生活,http://1.94.31.214/php/qilu.php?id=jiytsh
 鱼台生活,http://150.138.8.143/00/SNM/CHANNEL00001108/index.m3u8
-鱼台生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f37ecf3eefab03bf0c640e31af5514
+鱼台生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dc96f07ca3816e79555ef1620fa3f6
 邹城综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001038/index.m3u8
 邹城综合,http://150.138.8.143/00/SNM/CHANNEL00001038/index.m3u8
 华数精彩影视,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002012/index.m3u8
@@ -20907,7 +20910,7 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 东平综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001001/index.m3u8
 东平综合,http://1.94.31.214/php/qilu.php?id=tadpzh
 东平综合,http://150.138.8.143/00/SNM/CHANNEL00001001/index.m3u8
-东平综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eaf1cbc0bc7be4c8b5dfa64af035a7
+东平综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c9a4c286c7c0f59d2342a0404c273d
 东阿综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001093/index.m3u8
 东阿综合,http://150.138.8.143/00/SNM/CHANNEL00001093/index.m3u8
 临沂综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000120/index.m3u8
@@ -20922,7 +20925,7 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 兖州新闻,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001051/index.m3u8
 兖州新闻,http://1.94.31.214/php/qilu.php?id=jiyzxw
 兖州新闻,http://150.138.8.143/00/SNM/CHANNEL00001051/index.m3u8
-兖州新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=10d7dc54015c7de908270a6acfd5f3
+兖州新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e1f8aa6fa82099db1479baa6f5dec2
 单县综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001079/index.m3u8
 单县综合,http://150.138.8.143/00/SNM/CHANNEL00001079/index.m3u8
 单县综合,http://1.94.31.214/php/qilu.php?id=hzsxzh
@@ -20936,7 +20939,7 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 夏津公共,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001070/index.m3u8
 夏津公共,http://1.94.31.214/php/qilu.php?id=dzxjgg
 夏津公共,http://150.138.8.143/00/SNM/CHANNEL00001070/index.m3u8
-夏津公共,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d42a1a26934df97d8b0a41de878122
+夏津公共,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0009cf2b68018fbc0b4c44d5a0a29c
 宁阳综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001071/index.m3u8
 宁阳综合,http://1.94.31.214/php/qilu.php?id=tany1
 宁阳综合,http://150.138.8.143/00/SNM/CHANNEL00001071/index.m3u8
@@ -20960,25 +20963,25 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 无棣综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001024/index.m3u8
 无棣综合,http://150.138.8.143/00/SNM/CHANNEL00001024/index.m3u8
 无棣综合,http://1.94.31.214/php/qilu.php?id=bzwdzh
-无棣综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b27e82f54059e65697e385e296054b
+无棣综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=55a5bced505f5ef3ed7791a1e90086
 曲阜综合,http://1.94.31.214/php/qilu.php?id=jiqfxw
 曲阜综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001052/index.m3u8
 曲阜综合,http://150.138.8.143/00/SNM/CHANNEL00001052/index.m3u8
 武城综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001059/index.m3u8
 武城综合,http://150.138.8.143/00/SNM/CHANNEL00001059/index.m3u8
 武城综合,http://1.94.31.214/php/qilu.php?id=dzwczh
-武城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e69bd20503782e2839779075a48a1e
+武城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d246775658d848e5e4405803a48c4c
 武城综艺影视,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001060/index.m3u8
 武城综艺影视,http://1.94.31.214/php/qilu.php?id=dzwczy
 沂水综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001098/index.m3u8
 沂水综合,http://1.94.31.214/php/qilu.php?id=lyys1
 沂水综合,http://150.138.8.143/00/SNM/CHANNEL00001098/index.m3u8
-沂水综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4965fba8925a022a98c18391f60bd5
+沂水综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e4c1c873456413df233a57e4a5d9d4
 沾化综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001035/index.m3u8
 沾化综合,http://150.138.8.143/00/SNM/CHANNEL00001035/index.m3u8
 泰安综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000269/index.m3u8
 泰山,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001114/index.m3u8
-泰山,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8bd4008d0e3d42433b0810a872c5b6
+泰山,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=08d22e04947807000fd7a8972ee49b
 济宁高新,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001101/index.m3u8
 济宁高新,http://150.138.8.143/00/SNM/CHANNEL00001101/index.m3u8
 淄博影视,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001037/index.m3u8
@@ -20991,10 +20994,10 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 禹城综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001061/index.m3u8
 禹城综合,http://1.94.31.214/php/qilu.php?id=dzyczh
 禹城综合,http://150.138.8.143/00/SNM/CHANNEL00001061/index.m3u8
-禹城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=aea649bc623e7ca95c6e29de689ed3
+禹城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c331c8cad583df462c82bff29d1af4
 禹城综艺,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001062/index.m3u8
 禹城综艺,http://150.138.8.143/00/SNM/CHANNEL00001062/index.m3u8
-禹城综艺,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4f9bbe32a65b49369f38a38336fd7b
+禹城综艺,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4a64428cea1c890afb7a384112df43
 聊城民生,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000251/index.m3u8
 聊城民生,http://150.138.8.143/00/SNM/CHANNEL00000251/index.m3u8
 聊城综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000250/index.m3u8
@@ -21005,11 +21008,11 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 茌平综合,http://150.138.8.143/00/SNM/CHANNEL00001048/index.m3u8
 茌平综合,http://jsylivealone302.iqilu.com/live/chiping_tv01.m3u8
 茌平综合,http://jsylivealone302.iqilu.com/live/chiping_tv01/index.m3u8
-茌平综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=60ce5a462dc5dd03534dccd2a655c4
+茌平综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3fe307113eeb2d79c2e3a8de0eee64
 莘县综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001047/index.m3u8
 莘县综合,http://1.94.31.214/php/qilu.php?id=lcsxzh
 莘县综合,http://150.138.8.143/00/SNM/CHANNEL00001047/index.m3u8
-莘县综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=18b5f47e555bbceade96244cc6567d
+莘县综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4b8a0356ea85b6ff6ebba9a9ccfe92
 蒙阴综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001031/index.m3u8
 蒙阴综合,http://150.138.8.143/00/SNM/CHANNEL00001031/index.m3u8
 邹平综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001058/index.m3u8
@@ -21019,7 +21022,7 @@ IPTV鉴赏,http://114.254.36.150:8888/rtp/239.3.1.82:4120
 郓城新闻,http://150.138.8.143/00/SNM/CHANNEL00001041/index.m3u8
 陵城综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001082/index.m3u8
 陵城综合,http://150.138.8.143/00/SNM/CHANNEL00001082/index.m3u8
-陵城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bb6e66cc5d6eb10f8a3910b47331e6
+陵城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fa2ada5e0ae1b597286e6c06b557a8
 鱼台综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001107/index.m3u8
 鱼台综合,http://1.94.31.214/php/qilu.php?id=jiytxw
 齐河综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001056/index.m3u8
@@ -21070,14 +21073,14 @@ QTV-6,http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playl
 夏津综合频道,http://1.94.31.214/php/qilu.php?id=dzxjzh
 夏津综合频道,http://150.138.8.143/00/SNM/CHANNEL00001069/index.m3u8
 夏津综合频道,rtmp://alivealone.litenews.cn/223/3063a8992d0845ffa3f793d334a388a5
-夏津综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=68d662991aef8a6ff369e6f381710e
+夏津综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bd2d5edb721ccb4c1ad900e8313969
 威海环翠综合,http://1.94.31.214/php/qilu.php?id=whhczh
 宁津综合频道,http://144.255.31.42:6688/udp/239.21.2.50:5002
 宁津综合频道,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001003/index.m3u8
 宁津综合频道,http://1.94.31.214/php/qilu.php?id=dznjzh
 宁津综合频道,http://150.138.8.143/00/SNM/CHANNEL00001003/index.m3u8
 宁阳2,http://144.255.31.42:6688/udp/239.21.1.144:5002
-宁阳2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2a55ef23fe4d0930510d500d8ce386
+宁阳2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b12eb3d2d1b7569b70107eb6eee957
 安丘综合频道,http://144.255.31.42:6688/udp/239.21.2.13:5002
 山东教育频道,http://144.255.31.42:6688/udp/239.21.1.169:5002
 山东教育频道,http://mg.cttv.vip/609154353
@@ -21092,7 +21095,7 @@ QTV-6,http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playl
 惠民综合,http://144.255.31.42:6688/udp/239.21.1.181:5002
 惠民综合,http://150.138.8.143/00/SNM/CHANNEL00001009/index.m3u8
 惠民综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001009/index.m3u8
-惠民综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c03ef9840902cba623e381831a0b76
+惠民综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a287e9db16ec29cd585cdd49b8d08c
 新泰乡村频道,http://144.255.31.42:6688/udp/239.21.1.248:5002
 新泰乡村频道,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001066/index.m3u8
 新泰乡村频道,http://150.138.8.143/00/SNM/CHANNEL00001066/index.m3u8
@@ -21102,7 +21105,7 @@ QTV-6,http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playl
 梁山综合频道,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001075/index.m3u8
 梁山综合频道,http://1.94.31.214/php/qilu.php?id=jilszh
 梁山综合频道,http://150.138.8.143/00/SNM/CHANNEL00001075/index.m3u8
-梁山综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=072b2a55ecb68b2b5c6ac5c03c06f3
+梁山综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6206ac247a7a1a82ed3eb9b3a7000e
 济南影视,http://144.255.31.42:6688/udp/239.21.1.65:5002
 济南影视,http://139.129.231.228/rtp/239.21.1.65:5002
 济南影视,http://222.175.159.226:808/hls/202334/index.m3u8
@@ -21118,7 +21121,7 @@ QTV-6,http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playl
 潍坊科教文旅,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000218/index.m3u8
 潍坊高新区,http://1.94.31.214/php/qilu.php?id=wfgxq
 潍坊高新区,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001106/index.m3u8
-潍坊高新区,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ef6905f654455e074dda1e741f86c2
+潍坊高新区,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b253047e56b7202cdc32ed91452575
 综合1,http://39.77.158.179:4002/rtp/239.253.254.245:8000
 综合1,http://39.77.24.223:4002/rtp/239.253.254.245:8000
 综合2,http://39.77.158.179:4002/rtp/239.253.254.246:8000
@@ -21252,17 +21255,17 @@ SiTV魅力足球,http://140.207.241.3:8080/live/program/live/mlyyhd/4000000/mnf.
 河南法治,https://tv1288.xyz/hntv.php?id=hmfz
 河南法治,http://124.77.81.21:1905/hntv-147
 河南法治,http://www.cdnstv.com:6398/hls/1112/index.m3u8
-河南法治,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=49b8b00d229f52bb317bf75e1ba7e0&i=0
+河南法治,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=45251f17ccb8ff79c38b2bff53997e&i=0
 河南电视剧,http://39.165.39.49:85/tsfile/live/1111_1.m3u8?key=txiptv&playlive=0&authid=0
 河南电视剧,http://124.77.81.21:1905/hntv-148
 河南电视剧,https://tv1288.xyz/hntv.php?id=hndsj
 河南电视剧,http://www.cdnstv.com:6398/hls/1113/index.m3u8
-河南电视剧,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=297817490ff58d6d91bcf07f100ed2&i=0
+河南电视剧,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9ae5757bf510c90eb5d8dcf5087386&i=0
 河南都市,http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0
 河南都市,http://v4d.xiepeiru.top:1123/iptv/hm/HeNanDuShi
 河南都市,https://live.lalifeier.eu.org/hntv/hnds.m3u8?t=1744363691&key=dbfb7bcb316bdb3ebc0ef4ee271fa827
 河南都市,https://live.lalifeier.eu.org/hntv/hnds.m3u8?t=1746393735&key=15d3cc47dac12d622b6ca5af30779f06
-河南都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=27349bdef670efbd9960d65838f06b&i=0
+河南都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2666c4b3329f3d2119b754d1ea8707&i=0
 洛阳新闻综合,https://cn_all_iptv.myukj.cn/086/410000/00086/000/7017/index.m3u8?fmt=ts2hls
 洛阳新闻综合,https://live.lytv.com.cn/live/LYTV1.m3u8
 济源新闻综合,https://tv1288.xyz/hntv.php?id=jy1
@@ -21323,13 +21326,13 @@ SiTV魅力足球,http://140.207.241.3:8080/live/program/live/mlyyhd/4000000/mnf.
 河南民生,https://cn_all_iptv.myukj.cn/086/410000/00086/000/6913/index.m3u8?fmt=ts2hls
 河南民生,https://live.lalifeier.eu.org/hntv/hnms.m3u8?t=1745796321&key=5f28534538b48cf3d6dc58909f8897f3
 河南民生,https://live.lalifeier.eu.org/hntv/hnms.m3u8?t=1746307365&key=4ca269e387096c8e47a0ee8ffd77e387
-河南民生,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f48514a6a490316833335e04fbc76b&i=0
+河南民生,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f71cf1572419d85e4aa016ba23b6bb&i=0
 郑州3文体旅游,http://171.8.138.124:8800/rtp/239.16.10.156:2000
 郑州4豫剧频道,http://171.8.138.124:8800/rtp/239.16.10.157:2000
 郑州教育频道,https://livezzutv.chinamcache.com/zb02/zb02.m3u8?auth_key=1694413413-0-0-fdccf5824fa42b4a2e285f73e7d2d12b
 驻马店公共频道,https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8
 驻马店公共频道,http://tvlive.zmdtvw.cn/live/5927138998607870056/index.m3u8
-驻马店公共频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0650d993cb7b2ef1eb1738f57c5a0a
+驻马店公共频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=595ab466149159e651746b39a892ae
 驻马店科教频道,https://p2hs.vzan.com/slowlive/321018633543177423/live.m3u8
 驻马店科教频道,http://tvlive.zmdtvw.cn/live/8395198981051753732/index.m3u8
 河南卫视4K,http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
@@ -21692,13 +21695,13 @@ SiTV魅力足球,http://140.207.241.3:8080/live/program/live/mlyyhd/4000000/mnf.
 延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
 延边2,http://live.cloud.yanews.cn/video/s10001-YATV-2/index.m3u8
 延边2,http://live.cloud.yanews.cn/video/s10001-YATV-2/index.m3u8?zjild
-延边2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e42676c48438025a7f2e4e555484e3
+延边2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=12a6148ca6a180934305a2ec73f55f
 柳河综合,http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
 柳河综合,http://stream5.jlntv.cn/lh/sd/live.m3u8
 柳河综合,http://stream5.jlntv.cn/lh/playlist.m3u8
 柳河综合,http://stream5.jlntv.cn/lh/sd/live.m3u8?_upt=db16d5e41702758050
 柳河综合,http://stream3.jlntv.cn:80/aac_lhgb/sd/live.m3u8
-柳河综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f73b06199a0c5671e6afac1aeb3187
+柳河综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8030f7fd546a88149d27eebb2fc3af
 桦甸综合,http://stream10.jlntv.cn/huadian/playlist.m3u8
 桦甸综合,http://stream10.jlntv.cn/huadian/sd/live.m3u8
 桦甸综合,http://stream10.jlntv.cn/huadian/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
@@ -21712,7 +21715,7 @@ SiTV魅力足球,http://140.207.241.3:8080/live/program/live/mlyyhd/4000000/mnf.
 通化县综合,http://stream5.jlntv.cn/thx/playlist.m3u8
 通化县综合,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 通化县综合,http://stream3.jlntv.cn:80/aac_thxgb/playlist.m3u8
-通化县综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c945e0ae19461fd8b4523ddb39e959
+通化县综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=854484a70bca44b83172592bd6d4d1
 长影频道,http://htkj.5vn.cn:9004/hls/74/index.m3u8
 长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 长影频道,http://119.54.1.202:58000/hls/28/index.m3u8
@@ -21773,7 +21776,7 @@ SiTV魅力足球,http://140.207.241.3:8080/live/program/live/mlyyhd/4000000/mnf.
 汪清综合,http://stream5.jlntv.cn/wq/sd/live.m3u8?_upt=eb80947d1699080781
 汪清综合,http://stream5.jlntv.cn/wq/sd/live.m3u8
 汪清综合,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=e3b65b&tk=6949f8ce7202
-汪清综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dffd85788e889b005565cc0b91e71a
+汪清综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8418eaa47f472af35ac9dca467a4fa
 辉南新闻综合,http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 辉南新闻综合,http://stream5.jlntv.cn/hn/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 辉南新闻综合,http://stream5.jlntv.cn/hn/sd/live.m3u8
@@ -21788,7 +21791,7 @@ SiTV魅力足球,http://140.207.241.3:8080/live/program/live/mlyyhd/4000000/mnf.
 长春综合,http://139.213.240.6:4203/rtp/239.0.2.45:5670
 长春综合,http://139.213.240.6:4203/rtp/239.0.2.1:5670
 白城洮南综合,http://stream5.jlntv.cn/tn/playlist.m3u8
-白城洮南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=402018d6e8a50602dc3579ec59c2d6
+白城洮南综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=60639242ff79eb2f3b5ecdec2a1c8f
 吉林生活频道,http://mg.cttv.vip/968553133
 吉林生活频道,http://113.98.11.46:3000/968553133
 吉林生活频道,http://8.137.121.66:20241/968553133
@@ -22474,7 +22477,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 湖州新闻综合,https://cn_all_iptv.myukj.cn/086/330000/00086/000/35527/index.m3u8?fmt=ts2hls
 湖州新闻综合,http://live2.hzitv.cn/tslslive/zyys888/hls/live_sd.m3u8
 湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
-湖州新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a0e4148397151ea2300b9a9b58858d
+湖州新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4447d61dc1633755533828d7eefa27
 瑞安新闻综合,http://play-sh-21.quklive.com/live/1681269183807252.m3u8?auth_key=2033114999-67ff99bfbe1b4577b013750618ffce6b-0-454401c27452e83159ca9466ef742db2
 绍兴新闻综合,https://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8
 绍兴新闻综合,http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8?zzhed#http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8#http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed#http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
@@ -22568,7 +22571,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 四川科教频道,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 四川科教频道,http://183.222.15.202:88/udp/239.93.0.35:5140
 四川科教频道,http://3017ugjo.live2.danghongyun.com/live/hls/4dc0e927160647a2bd585cb5495810be/3c2126c925204cddb74a3534b97e2765-1.m3u8
-四川科教频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=beb685ff517ac196f412da53e2ee95
+四川科教频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=de9e0d57a0fd36ee61ffcf41ae5dd6
 四川乡村频道,http://182.151.211.171:808/hls/57/index.m3u8
 四川乡村频道,http://op.nicker.top:5022/udp/239.93.5.97:7820
 四川乡村频道,http://112.192.72.17:8484/rtp/239.0.0.8:5140
@@ -22586,7 +22589,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 乐至综合频道,http://175.155.106.72:89/live1/live1.m3u8?zsicd
 乐至综合频道,http://rmlive.lzxrmtzx.com:89/live1/live1.m3u8
 乐至综合频道,http://8.218.49.207:9999/小果.php?id=lezhixwzh_4000&Cf.m3u8
-乐至综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=05c3f5c4eee8326e7fb50d86399236
+乐至综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1168dc9dd9c5fc47430a5838b6741d
 井研综合频道,http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 仁寿综合频道,https://play.scrstv.com.cn/TV/xwzh.m3u8?auth_key=1724660870-0-0-a245e661caf0188f84e8e486754a80ce
 仁寿综合频道,http://play.scrstv.com/TV/xwzh.m3u8
@@ -22629,22 +22632,23 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 大英新闻综合,http://zb.dyxrmt.cn:10086/hls/P6nlSMxSg/playlist.m3u8
 大英新闻综合,https://php.ntnas.top/api/sxg.php?id=dyxwzhH265_4000
 天全新闻频道,https://m3u8channel-tq.yunxya.com/nmip-media/channellive/channel100634/playlist.m3u8
-天全新闻频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=729fc95f43b91237fb2f1784c2efbc
+天全新闻频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=970cd821ffb597bd1ffcc21d1633ce
 安岳新闻综合,https://aytvpull.ayrmt.com/live/zystream_1781506770.m3u8
 宣汉新闻综合,http://livexuanhan.chinamcache.com/live/push1.m3u8
+宣汉新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8ffe22733c162af8edbd2f89fd4e90
 富顺综合频道,http://pili-live-hls.145.i2863.com/i2863-145/live_145_906964.m3u8
 崇州综合频道,https://livesec.mudu.tv/watch/x6h90s.m3u8?auth_key=1718591057-413387-0-d86b69d055411656b69ef6be0fc89497
 广安公共,http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
 广安公共,http://live.aptvapp.com/sxg.php?id=gagg_2000
 广安公共,https://php.ntnas.top/api/sxg.php?id=gagg_2000
-广安公共,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4fbce906e09c50fd74c71c63eb5a64
+广安公共,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=354357390a9bf4ee91a3d06c94d15e
 广安文旅乡村,http://live1.gatv.com.cn:85/live/GGPD.m3u8
 广安文旅乡村,http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 广安文旅乡村,http://live1.gatv.com.cn:90/live/GGPD.m3u8
 广安新闻综合,http://live1.gatv.com.cn:85/live/XWZH.m3u8
 广安新闻综合,http://live1.gatv.com.cn:90/live/XWZH.m3u8
 广安新闻综合,https://php.ntnas.top/api/sxg.php?id=gaxwzh_2000
-广安新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ee628b83f355a9f9f90382d71bced3
+广安新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2394249ec4d6f3c941df9fdec6745a
 开江新闻综合,https://lmt.kjzx.net:98/live1/live1.m3u8
 开江新闻综合,http://live.aptvapp.com/sxg.php?id=kjxwzh_2000
 开江新闻综合,https://php.ntnas.top/api/sxg.php?id=kjxwzh_2000
@@ -22684,11 +22688,12 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 犍为新闻综合,https://p8.vzan.com/8376/040469647975556195/live.m3u8?zbid=8376&tpid=172902065
 犍为新闻综合,http://live.aptvapp.com/sxg.php?id=qwxwzh_2000
 珙县综合频道,http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
+珙县综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f164c780c1c6c7caae70d8f9b0eed8
 盐边综合频道,http://live.ybrmt.cn/ybtv/sd/live.m3u8
 石棉综合频道,https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8
 筠连综合频道,https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
 筠连综合频道,http://118.122.78.172:89/live1/live1.m3u8
-筠连综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3e2fc7f98c3f4041e72e6654fbb5ba
+筠连综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ab3f8761238962027fe50bf448f05d
 精彩影视,http://112.192.72.17:8484/rtp/239.0.0.26:5140
 精彩影视,http://112.27.5.218:9901/tsfile/live/faacts/1040_1.m3u8
 精彩影视,http://39.77.158.179:4002/rtp/239.253.254.142:8000
@@ -22733,11 +22738,11 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 青川新闻综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 青川新闻综合,http://qcfile.qcrmt.com:80/nmip-media/channellive/channel100933/playlist.m3u8
 青川新闻综合,https://m3u8.channel.dzsm.com/cms/videos/nmip-media/channellive/channel11/playlist.m3u8
-青川新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=011e8a64f65c31fc14b36d2ed88697
+青川新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1cbf10059091c654a4c28fc2fec7b7
 青神综合频道,http://lmt.scqstv.cn/live1/live1.m3u8
 青神综合频道,http://lmt.scqstv.com/live1/live1.m3u8
 黑水新闻综合,http://live.schstv.com:90/live/xwzh.m3u8
-黑水新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=5fb265a4f84c2135e23f8d0a4308e7
+黑水新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9650be5f414f4d17a6139d490524a0
 湖北,#genre#
 荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd
 荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
@@ -22749,7 +22754,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 恩施文旅,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
 恩施文旅,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=3319694126-0-0-1ba863f6b32d03b00e53bd9ec9d9df5d&extra_key=wAQ9vlCHeL4fzuS3VjIlG2QJKgNspzImYTSsqRkepGDZZXn6UrGPU5kHyU7VOGAGcL13G9UT61GYPrlBgj7-SDOEE_ASvl968tOCgOiZgNlhxgba89zK3AuKiTxpo7LTKXpwh5eNw_LobzUelMLOUg
 恩施文旅,http://123.14.89.92:3333/relay/gdy-1811-3179.m3u8
-恩施文旅,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ea02832aff3f9480c29faac2f80cd4
+恩施文旅,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=95022ebc5b0977393e8a092d211466
 恩施综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3343948639-0-0-2013033e7387b223462cf589f42165be&extra_key=4dFR5nbE7e2wlPVt9fGW3I9dMs_6vOMmMulksfXRVMRZ3McWXFl1B_KcjKTbOtI9v7tGfC2nyigdP5WWERhRbM_nvplj2wnihrjeodS3JaBXawhq5XkOojpCQYLTbZhvBqhEhsWBDE8UyWGd-NcD3diruTU0EWem6iYqOFvYAhE
 恩施综合,http://123.14.89.92:3333/relay/gdy-3724-3179.m3u8
 武汉一台新闻综合,https://ls.qingting.fm/live/20198/64k.m3u8
@@ -22774,7 +22779,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 长阳综合频道,https://changyang-live21.cjyun.org/10114/s10114-cy1t.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-69b7adceccbc5ea8f2cc6f34b34171af
 麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
 麻城综合,http://119.36.30.199:8888/mctv1.m3u8
-麻城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=99e003b6ad5ac9355dd15f2a7a2c26
+麻城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f65cc5d8b4be64527dea96e1b0a666
 黄石新闻综合,https://huangshifb-live21.cjyun.org/10200/s10200-huangshitv01.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-881db406245fb25ab51e962f0b5b23a1
 黄石新闻综合,http://123.14.89.92:3333/relay/gdy-3031-3065.m3u8
 内蒙古,#genre#
@@ -22832,7 +22837,7 @@ HTV-4,https://freem3u.xyz/api/live/play.m3u8?vid=9
 呼伦贝尔文化旅游,https://cn_all_iptv.myukj.cn/086/150000/00000/00A/?id=20
 呼伦贝尔新闻综合,http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
 呼伦贝尔新闻综合,https://cn_all_iptv.myukj.cn/086/150000/00000/00A/?id=19
-呼伦贝尔新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6ae1fd8429a5b9febea28c221741e9
+呼伦贝尔新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=862698ab7fc83d4e1fe6df173eb317
 呼和浩特新闻综合,http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
 呼和浩特新闻综合,https://cn_all_iptv.myukj.cn/086/150000/00000/00A/?id=35
 察右中旗,http://123.179.63.234:4022/rtp/239.29.1.106:5000
@@ -23249,7 +23254,7 @@ NHK総合,http://62.210.89.250:24696/?id=6c553ddc61b23d94
 河南新闻频道,http://sdray.gicp.net:8822/rtp/239.16.10.124:2000
 河南新闻频道,http://39.165.39.49:19901/tsfile/live/1112_1.m3u8
 河南新闻频道,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226544/1.m3u8
-河南新闻频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=857b29eb2ec7be0662f634bd3f3b78&i=0
+河南新闻频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b50ea98baf1dd508ea11c954266b2b&i=0
 河南民生频道,http://sdray.gicp.net:8822/rtp/239.16.20.165:11650
 河南民生频道,http://sdray.gicp.net:8822/rtp/239.16.10.121:2000
 河南民生频道,http://171.8.138.124:8800/rtp/239.16.20.165:11650
@@ -23425,10 +23430,10 @@ NHK総合,http://62.210.89.250:24696/?id=6c553ddc61b23d94
 烟台影视频道,http://live.yantaitv.cn/live/e9f1d9045d474c31884d13fa4ffbbd16/a4a9b3704d854756907845107cc56129-1.m3u8
 禹城综艺频道,http://115.29.208.41:34567/sd.php?id=dzyczy
 菏泽1,http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
-菏泽1,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3e3cdd5c2af021eee8e66f6c164750
+菏泽1,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8b8a1e83ebbe236eb29e18c85b6e8f
 菏泽2,http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
 菏泽2,http://144.255.31.42:6688/udp/239.21.2.18:5002
-菏泽2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2ee98d342e9415a2522926728ad82c
+菏泽2,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=eac206fe7b0624ac3155e1b26ad677
 青州文化旅游,http://115.29.208.41:34567/sd.php?id=wfqzwh
 青州文化旅游,http://1.94.31.214/php/qilu.php?id=wfqzwh
 青州文化旅游,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001057/index.m3u8
@@ -23832,6 +23837,7 @@ HBO Signature台湾版,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m
 HBO Signature台湾版,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature台湾版,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature台湾版,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature台湾版,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8912.ts
 HBO Signature台湾版,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature台湾版,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature台湾版,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
@@ -23852,6 +23858,7 @@ HBO Signature台湾版·影视,http://www.stagzplay.net:8072/hbosignature_twn/pl
 HBO Signature台湾版·影视,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature台湾版·影视,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature台湾版·影视,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature台湾版·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8912.ts
 HBO Signature台湾版·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature台湾版·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature台湾版·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
@@ -23949,15 +23956,13 @@ Cinemax台湾版·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
 塔城二套,http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 奇台综合频道,http://117.146.76.46:9090/stream1/m2e2000.m3u8
 奎屯汉语综合,http://218.84.12.186:8001/hls/main/playlist.m3u8
-奎屯汉语综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a9bf632e22a0bd72959c4621211a04
+奎屯汉语综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f952f5cf99789f500b883332cb54ef
 巴音郭楞州教育,https://tvout.loulannews.com/bztv/4.m3u8?auth_key=1776679213-0-0-555047a122363c702a7fadbe494fdb0a
 巴音郭楞州维吾尔语,https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
 巴音郭楞州综合,https://tvout.loulannews.com/bztv/1.m3u8?auth_key=1776679135-0-0-4ecf6a96e21b085b7c9ff97e7f07f9d1
 巴音郭楞州蒙语,https://tvout.loulannews.com/bztv/2.m3u8?auth_key=1776679180-0-0-dd777b72a7ed5965e073fb59db4d40fb
 布尔津哈语综合,https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
-布尔津哈语综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e9d749133d515fab935db7d0eb5a57
 布尔津汉语综合,https://st-video.xjmty.com/fs/livedit/6fc961a3e0f06313/c9338510613c6394.m3u8
-布尔津汉语综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=83c28bf934823b4ecfe33958a0ab49
 新疆｜奎屯汉语综合,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
 玛纳斯综合频道,http://218.84.127.245:1026/hls/main1/playlist.m3u8
 福海汉语综合,http://222.81.86.42:8060/hls/ch3/ch3.m3u8
@@ -24306,6 +24311,7 @@ tvN Movie,https://smt.goiptv.us.ci/Tvnmovie/playlist.m3u8
 tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
 tvN Movie,http://50.7.38.210:8072/Tvnmovie/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Studio Universal,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+Studio Universal,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9115.ts
 BET x Tyler Perry Comedy,http://caonima.898757.xyz/l/LpFxJmDpdYWZPPxI11UFQTKqYiuP-PwchZdGEKByQOSkBLMP_KozW_DQtvLUmjCv/play
 BET x Tyler Perry Comedy,http://d3vmpkkd3o2grv.cloudfront.net/playlist.m3u8
 BET x Tyler Perry Comedy,https://d3vmpkkd3o2grv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0l5146z4a61ea/d781f4e4-9c34-4042-977e-42e40289ad73/0.m3u8
@@ -24887,12 +24893,12 @@ IPTV4,http://106.59.3.189:55555/rtp/239.200.200.71:8012
 IPTV4,http://116.20.32.193:54321/udp/239.77.1.56:5146
 云南娱乐频道,http://106.59.3.189:55555/rtp/239.200.200.13:8848
 云南娱乐频道,https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
-云南娱乐频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a791d7ed44a0d2410dba2219b4244b
+云南娱乐频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4287daacd8f8bdba1ad95e23628553
 云南影视频道,http://106.59.3.189:55555/rtp/239.200.200.15:8856
-云南影视频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d3cceec7d565e8e325a05508ac3eb9
+云南影视频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a7f95de1e01cb0d80fa8e2d04f836b
 云南都市频道,http://106.59.3.189:55555/rtp/239.200.200.12:8844
 云南都市频道,https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-云南都市频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ff0cdcdab528b0d0f3e1abfa48c64a
+云南都市频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b0db3a336459bab78f3d7e2f15a067
 昭通一套,http://hwapi.yntv.net/ew265l/5fkqnm.m3u8
 昭通一套,http://hwapi.yntv.net/9nwc4s/y7445b.m3u8
 昭通一套,http://182.245.29.132:8086/334/334.m3u8
@@ -24936,7 +24942,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 丰宁综合,https://jwcdnqx.hebyun.com.cn/live/fengningzonghe/1500k/tzwj_video.m3u8
 临朐新闻综合,http://1.94.31.214/php/qilu.php?id=wflqxw
 临沭生活,http://1.94.31.214/php/qilu.php?id=lyls2
-临沭生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=93c8f8a0b2a10e564b17aa05fff9f0
+临沭生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0d948aa8bc51a2ee4bac6b23a314f8
 之江记录,http://125.123.141.122:44022/rtp/233.50.202.25:5140
 乐陵城市生活,http://1.94.31.214/php/qilu.php?id=dzllcs
 乐陵城市生活,rtmp://alivealone.litenews.cn/267/e578295190e1495eb70d9ef855176eaa
@@ -24948,7 +24954,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 五华台,http://120.198.84.146:9901/tsfile/live/1006_1.m3u8
 五莲文化旅游,http://1.94.31.214/php/qilu.php?id=rzwlwh
 井研新闻综合,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
-井研新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1be863351faa4007c09cb28025cb6f
+井研新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0242122b1ddd11fafb656be1ab8de2
 任城影视娱乐,http://1.94.31.214/php/qilu.php?id=jircys
 任城新闻综合,http://1.94.31.214/php/qilu.php?id=jircxw
 优漫卡通频道,http://47.104.178.59:3566/626064703
@@ -24980,11 +24986,11 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 南通新闻综合,http://mg.cttv.vip/955227985
 南通新闻综合,http://xch819.cn:7788/955227985
 博山图文,http://1.94.31.214/php/qilu.php?id=zbbstw
-博山图文,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=996e3607248e1f55d18ad14dd558a3
+博山图文,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=56509338dba2430f28a76e38f70872
 博山新闻,http://1.94.31.214/php/qilu.php?id=zbbsxw
-博山新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0377d91a3789decbd484ff446969c6
+博山新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=aee50c400f50a97fd59508218852f6
 双滦新闻,https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8
-双滦新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=93111e7bc42f4a794a9ac58562eb70
+双滦新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1626af67fc13f3f2e325af144db000
 古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
 古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
 句容党建,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
@@ -24995,13 +25001,13 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 名山综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 名山综合,http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
 名山综合,https://m3u8channel-ms.yunxya.com:443/nmip-media/audiolive/audio100580/playlist.m3u8
-名山综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=331e031923494308a68a58968bf290
+名山综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8c0de925bdc324e0d98682a07cb739
 名山综合,rtmp://tv.yunxya.com:1937/channellive/mingshan
 吴江新闻综合,https://30515.hlsplay.aodianyun.com/lms_30515/tv_channel_239.m3u8?auth_key=4849225473-0-0-ccc3233d52ea78642c7045805f46ea58&extra_key=kuPfWJHmelFzV3-zoreYDOH4OVvUscNtgFUPukN0LjrE7j9GbJe-1SiVIo_invs13HOTHPShIbZWuurqH8qWSk1Ouqm4Z10UlHpsUzS1j4nZoIRkEzTmKDOrVq3vGwbvmvC6qDLIKmmLHfFxL7WJeMpZZlN8MDPUoCW9CYoMIW0
 吴江新闻综合,https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
 唐人卫视频道,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 商河影视,http://1.94.31.214/php/qilu.php?id=jnshys
-商河影视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b5c8f7dc6677eb97db013d05d25ac9
+商河影视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=54aaf9d6c68f20015c0603e75c687f
 商河影视,rtmp://alivealone.litenews.cn/261/18aef04fdb68469da1c11028d80b69c8
 嘉善新闻综合,http://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
 嘉善新闻综合,https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
@@ -25024,7 +25030,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 安丘综合,http://1.94.31.214/php/qilu.php?id=wfaqzh
 安丘综合,http://150.138.8.143/00/SNM/CHANNEL00001015/index.m3u8
 安丘综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001015/index.m3u8
-安丘综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fe519f94743deecc96b15ca4c0dd33
+安丘综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8a6b26e93768343827d99244cf47f0
 定襄综合,http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd
 定襄综合,http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8
 宜兴新闻综合,http://8.137.121.66:20241/955227996
@@ -25036,7 +25042,6 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 宜昌综合,http://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 宜昌综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-宜昌综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=a619974b8b4e8819996d0058cd7bf8
 宿迁新闻综合,http://xch819.cn:7788/639731832
 宿迁新闻综合,http://mg.cttv.vip/639731832
 宿迁新闻综合,http://113.98.11.46:3000/639731832
@@ -25047,13 +25052,12 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 山歌,http://120.198.95.220:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&down=1
 岱岳TV,http://1.94.31.214/php/qilu.php?id=tady
 峄城综合,http://1.94.31.214/php/qilu.php?id=zzyczh
-峄城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dfeb5bbd5ee595078c9000d17825d8
+峄城综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=49e7d856e88eb5a0969f1cc0bca74f
 崂山TV,http://1.94.31.214/php/qilu.php?id=qdls
 嵊州新闻综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 嵊州新闻综合,https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 嵊州新闻综合,https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 嵊州新闻综合,https://hlsv2.quklive.com/live/1626935015913208/index.m3u8
-嵊州新闻综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=607b8b7c2bc839cbebad1b98ad3eaf
 巴东综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3522.m3u8?auth_key=4860354782-0-0-0bc026e554be331e11f9118a5507dbd6&extra_key=du5v5yekM-ggopdZ_sngtTZ65Uth9WDHICSAwr25ENDQIdlV3Yd2lHeLSlp5B8KLBoWG0nmJUj1QO75vWPg_oNJJLOYxRTOV57psEWQI4qKLGvWzL9PBysSluKuq-Ux9lJltJgQb5lWNdWOKYZiLcxSGG_008O5kq4mJC8KOxeo
 巴东综合,http://123.14.89.92:3333/relay/gdy-3522-3179.m3u8
 平度新闻综合,http://1.94.31.214/php/qilu.php?id=qdpdxw
@@ -25065,7 +25069,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 广安乡村,https://live1.gatv.com.cn:90/live/GGPD.m3u8
 广安武胜综合,http://wspull.wsxrmt.com.cn/live/fb899c55019310000893a7cd00000000.flv?wsSecret=312eb7e98d0f3649eca9b034d3cfa858&wsTime=2019657600
 广德生活,https://live.gdtv.ah.cn/live/newsTV.m3u8
-广德生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4f140ec7c50166d8dc19cf3b98a6b6
+广德生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e60ed64db6f21e844f2b3e9d16b237
 广饶科教文艺,http://1.94.31.214/php/qilu.php?id=dygrkj
 徐水区,https://jwcdnqx.hebyun.com.cn/live/jiyunxushui123/1500k/tzwj_video.m3u8
 悟道法师讲经,https://tw3.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
@@ -25077,12 +25081,12 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
 新沂新闻,http://stream.yishuweb.cn:1935/live/live1/playlist.m3u8
 无棣综艺,http://1.94.31.214/php/qilu.php?id=bzwdzy
-无棣综艺,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=352fcfe82d8537e49b0dabc92ac4bb
+无棣综艺,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bd521ddbacf6f31d81cc8f81eb75a5
 日喀则汉语综合,https://console.rkzrm.cn:20323/4.m3u8
 昌乐综合,http://1.94.31.214/php/qilu.php?id=wfclzh
 昌乐综合,http://150.138.8.143/00/SNM/CHANNEL00001033/index.m3u8
 昌乐综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001033/index.m3u8
-昌乐综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6c47443ba20d8bc389db4350f2a438
+昌乐综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=cd551fc801cd839100fa9265ffecd2
 晋城公共,http://live.jinnews.com.cn/ggpd/sd/live.m3u8?zshanxd
 晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8?zshanxd
 晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8
@@ -25090,14 +25094,14 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 智勋勋勋勋（晚上9点半开播） - 接单！,https://pull-hls-f11.douyinliving.com/thirdgame/stream-120582749881369409_uhd.m3u8?expire=1797434893&sign=6f4a8851a1668e0cf8a3550acfc2ae68&arch_hrchy=s2&exp_hrchy=s1&s_anchor=1&major_anchor_level=vip&t_id=037-2026120923281321342ACCF60853BF8D6E-WiiRhR
 曲阜新闻综合,http://1.94.31.214/php/qilu.php?id=jiqfxw
 曹县综合,http://1.94.31.214/php/qilu.php?id=hzcxzh
-曹县综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2ff131bca6a163fcee51c7b79a7803
+曹县综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=58b11a5442c6eccb800e86e047dafa
 松阳综合频道,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed
 柳河,http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
 栖霞综合,http://1.94.31.214/php/qilu.php?id=ytqxzh
 栖霞综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001055/index.m3u8
-栖霞综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=926a5ac79b5b664192d1484df0a74c
+栖霞综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9d62b4314bdd8adc4ffe2e358b7385
 栖霞苹果,http://1.94.31.214/php/qilu.php?id=ytqxpg
-栖霞苹果,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ba23fd6572fdd331cea9a7624edc08
+栖霞苹果,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=03dc83e07017ab9a4f63ed10f76948
 桦甸,http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
 梅河口综合,http://stream3.jlntv.cn:80/aac_mhkgb/playlist.m3u8
 梅河口综合,http://stream4.jlntv.cn/mhk/sd/live.m3u8?zjild
@@ -25111,12 +25115,12 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8
 汾西综合,http://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
 沂水生活,http://1.94.31.214/php/qilu.php?id=lyys2
-沂水生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6993ca189fb60e94f794a4daf096f9
+沂水生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=23ade7d6969b05279025ec5b702801
 沂源生活,http://1.94.31.214/php/qilu.php?id=zbyysh
 沪州科技,https://www.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
 河东影视,http://1.94.31.214/php/qilu.php?id=lyhdys
 河东影视,http://jsylivealone302.iqilu.com/live/hedong_tv01/index.m3u8
-河东影视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3eb753efed64df77c5b800f07fb36d
+河东影视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=67d9640a91221f116feb8d508838c2
 河东影视,rtmp://alivealone.litenews.cn/191/21838cacf6bb48efbc3bee9c7ca5ecd5
 泰山TV,http://1.94.31.214/php/qilu.php?id=tats
 泰州新闻综合,http://8.134.101.151/tzxwzh
@@ -25149,7 +25153,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 溧水新闻综合,http://8.137.121.66:20241/639737327
 溧水新闻综合,http://xch819.cn:7788/639737327
 滕州综合,http://1.94.31.214/php/qilu.php?id=zztzzh
-滕州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=87c2cff304177eebbe2dc57e45f939
+滕州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7f6579673ff2aa124c23bf7a91678a
 滦平县,https://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 滨城TV,http://1.94.31.214/php/qilu.php?id=bzbctv
 滨海新闻综合,http://1.94.31.214/php/qilu.php?id=wfbhxw
@@ -25209,7 +25213,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 熊猫频道9,http://113.98.11.46:3000/609169226
 牟平综合,http://1.94.31.214/php/qilu.php?id=ytmpzh
 牟平综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001076/index.m3u8
-牟平综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=858ab7ca1d66d9383baf313abb8b0a
+牟平综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d69a66f033834c760a9405be03731a
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
 珲春新闻,http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
@@ -25228,7 +25232,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 祁门综合,rtmp://tv.qmxrmt.com/chan/ch1
 祁门综合,rtmp://tv.qmxrmt.com/chan/ch1?zanhd
 章丘公共,http://1.94.31.214/php/qilu.php?id=jnzqgg
-章丘公共,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=dab1dcd553b5bf7efbbe45efb72d9a
+章丘公共,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e3ad8a7f705ef459d788cd04fed464
 纪录,http://88.212.7.14/live/discovery_hungary/index.m3u8
 纪录,http://102.129.186.182:81/discovery/index.m3u8
 纪录,http://213.91.179.28:8000/play/a044
@@ -25242,16 +25246,16 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 美国中文电台,http://radiokest.serverroom.us:6670/;?type=http&nocache=3295
 肃宁,http://jwplay.hebyun.com.cn/live/sndst01/1500k/tzwj_video.m3u8
-肃宁,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1be20a7ecde7af069257710a932b96
+肃宁,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=324aaf1153fa91c2dc5f681e4cbf6d
 肥城生活,http://1.94.31.214/php/qilu.php?id=tafcsh
-肥城生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b404c7881fdef4fd2ed8ace642c5f6
+肥城生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=77ce19974b897b497596ea1fe27390
 肥城生活,rtmp://alivealone.litenews.cn/51/a0a622ce69e5489bac69dacc457bfa7b
 胶州生活,http://1.94.31.214/php/qilu.php?id=qdjzsh
-胶州生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=affdc4e10663c253d04ec74939e1a8
+胶州生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=91c58ebd5df61d96ea44d04eefbe3f
 胶州综合,http://1.94.31.214/php/qilu.php?id=qdjzzh
 胶州综合,http://150.138.8.143/00/SNM/CHANNEL00001074/index.m3u8
 胶州综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001074/index.m3u8
-胶州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ec4d6d6d7db23a5ae72fc10e21ea68
+胶州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4bc59a204b548d39472c3465676b31
 舒兰新闻,http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
 苍南综合,http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed
 荆门公共,http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
@@ -25260,21 +25264,21 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 莒县综合,http://150.138.8.143/00/SNM/CHANNEL00001014/index.m3u8
 莒县综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001014/index.m3u8
 莱州综合,http://1.94.31.214/php/qilu.php?id=ytlzzh
-莱州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c0a89584214ab1fab81275e6888f58
+莱州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3cc1297b26d0e35103f80dc85c4ff8
 莱西生活,http://1.94.31.214/php/qilu.php?id=qdlxsh
-莱西生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f91907e76d809d3a217af2d0295bda
+莱西生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d3106ed87303cf1b73ef61c4a5d567
 莱西综合,http://1.94.31.214/php/qilu.php?id=qdlxzh
 莱西综合,http://150.138.8.143/00/SNM/CHANNEL00001067/index.m3u8
 莱西综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001067/index.m3u8
-莱西综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=621125a2580647db512dc58b50e12f
+莱西综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f2f403dbf5b7995ffb262dd541b3f8
 莱阳民生综艺,http://1.94.31.214/php/qilu.php?id=ytlyms
 莱阳综合,http://1.94.31.214/php/qilu.php?id=ytlyzh
-莱阳综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8994e1c596ec9ade25d20f2aea1bf9
+莱阳综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3f4ccbf24d8e70a2f1a2aad7767b16
 营山,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel101492/playlist.m3u8
 营山,http://live.aptvapp.com/sxg.php?id=ysxw_2000
 营山,https://php.ntnas.top/api/sxg.php?id=ysxw_2000
 营山,http://8.218.49.207:9999/小果.php?id=ysxw_2000&Cf.m3u8
-营山,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e7f7205c3cf1c69254e11ec64a1759
+营山,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=df70b375a4e455c2c54b4d56469c09
 萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 萧山新闻综合,https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 萧山新闻综合,https://stream1.freetv.fun/xiao-shan-xin-wen-zong-he-1.m3u8
@@ -25302,7 +25306,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 通化综合,http://139.213.240.6:4203/rtp/239.0.2.158:5670
 遂宁蓬溪新闻综合,http://pxpull.pengxiyun.cn/live/03c29776018f10002512b07f00000000.flv?wsSecret=877689e6c85cd2f605fb24acd551c0c1&wsTime=2019657600
 邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
-邢台生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0cdc28b6783af4a88689499308e243
+邢台生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c5e0d683dd18b304960fb6b4c1009f
 郓城综艺,http://1.94.31.214/php/qilu.php?id=hzyczy
 郯城2套,http://1.94.31.214/php/qilu.php?id=lytc2
 郯城综合,http://1.94.31.214/php/qilu.php?id=lytc1
@@ -25312,9 +25316,9 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 都市剧场,http://iptv4.dnwx.vip:8888/udp/239.252.219.225:5140
 都市剧场,http://139.213.240.6:4204/rtp/239.0.2.186:5670?fifo_size=44620&overrun_nonfatal=1&timeout=5000000
 金乡生活,http://1.94.31.214/php/qilu.php?id=jijxsh
-金乡生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b546ebba8091d54d2ca1e5c1a8fc7d
+金乡生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=2b34787bd5d53223945834c4513ce4
 金乡综合,http://1.94.31.214/php/qilu.php?id=jijxzh
-金乡综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f1cb69925421eb607402b2542abb0d
+金乡综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e8b6a636056fc52983ad64c046c03d
 金鹰纪实,http://120.198.86.251:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰纪实,http://caonima.898757.xyz/l/HZa75Bl50zhR5O7zyRAcS-1FI1-A_zdpccolQ1Snqh22wbtxHah34ua4lPFsirQL/index.m3u8
 金鹰纪实,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/JYJSMPP360.m3u8
@@ -25336,7 +25340,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 长子综合,http://live.njgdmm.com/changzhi/cztv2.m3u8
 长子综合,rtmp://zzlive.zzc-media.com/live/xwzh
 长清新闻,http://1.94.31.214/php/qilu.php?id=jncqxw
-长清新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ed0a568b2d857c69410c1f0972063b
+长清新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=f32fcd7c40ba2d59e70ad40af39fc3
 阳信新闻综合,http://1.94.31.214/php/qilu.php?id=bzyxxw
 阿坝新闻综合,http://apppull.aba-news.com.cn/live/be5325350190100009f6751d00000000/playlist.m3u8?wsSecret=35d0fb48b07a2c3c051b8c050e1ef7d9&wsTime=2019657600
 阿坝新闻综合,http://apppull.aba-news.com.cn/live/be5325350190100009f6751d00000000.flv?wsSecret=ddd23d18b26744116ef3e201de2c9683&wsTime=2019657600
@@ -25350,7 +25354,7 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 青州综合,http://139.129.231.228/rtp/239.21.1.232:5002
 青州综合,http://sdqz.chinashadt.com:2036/live/stream:1.stream/playlist.m3u8?shandd#http://sdqz.chinashadt.com:2036/live/stream:1.stream/playlist.m3u8#rtmp://sdqz.chinashadt.com:2036/live/stream:1.stream
 青州综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001042/index.m3u8
-青州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b83f07b8953f709a1a5bf6ea02cb83
+青州综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e1958455ba49ba2bc5c59d73f56736
 青田电视,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
 靖宇,http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
 频道出现异常,http://cfss.cc/cdn/dy/cctv6media..flv
@@ -25362,17 +25366,17 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 高密综合,http://150.138.8.143/00/SNM/CHANNEL00001089/index.m3u8
 高密综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001089/index.m3u8
 高青影视,http://1.94.31.214/php/qilu.php?id=zbgqys
-高青影视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b4001d7022ffd38d9114b0710987d8
+高青影视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d890352f0fb5df58f53e5ec19576a9
 高青综合,http://1.94.31.214/php/qilu.php?id=zbgqzh
 高青综合,http://150.138.8.143/00/SNM/CHANNEL00001023/index.m3u8
 高青综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001023/index.m3u8
-高青综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ca4c6ea5ce9e2e7c89d975007781d4
+高青综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=274b7c3551b56ec0fdd29970147de9
 鱼台新闻,http://1.94.31.214/php/qilu.php?id=jiytxw
-鱼台新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=bd27f7305ecb9df4062904de2aa55f
+鱼台新闻,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=274d37f03db8ec951b995380d63735
 黄岛生活,http://1.94.31.214/php/qilu.php?id=qdhdsh
 黄岛生活,http://150.138.8.143/00/SNM/CHANNEL00001087/index.m3u8
 黄岛生活,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001087/index.m3u8
-黄岛生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8c8015af7e5e01b206732a47b1e834
+黄岛生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=d30a2c56410eb9d84ca9a9a54a9438
 黄岛综合,http://1.94.31.214/php/qilu.php?id=qdhdzh
 黄岛综合,http://150.138.8.143/00/SNM/CHANNEL00001086/index.m3u8
 黄岛综合,http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001086/index.m3u8
@@ -25392,13 +25396,12 @@ Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
 龙华电影,http://cdn5.163189.xyz/163189/lhdy
 龙口生活,http://1.94.31.214/php/qilu.php?id=ytlksh
-龙口生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=ebc37bfb91c9ec1889ba1f778c020e
+龙口生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=af698dbf8377c9e1eb759a67acc403
 龙口生活,rtmp://wslivealone.iqilu.com/longkou/longkou_tv02
 龙口综合,http://1.94.31.214/php/qilu.php?id=ytlkzh
-龙口综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=8cb59a7d3236bbc6fa0862b4d3371f
+龙口综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=7f9024d2ed107f67477ca92b53be3c
 龙泉综合,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed
 龙泉综合,http://live.aptvapp.com/sxg.php?id=lqxw_2000
-龙泉综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=6fba19d59c3a8badae1bb6bfe9d110
 4K乐享超清,http://183.222.206.14:8096/udp/239.94.1.162:5140
 BTV体育,http://114.241.110.52:85/tsfile/live/25/1025_1.m3u8?key=txiptv
 BTV影视,http://114.241.110.52:85/tsfile/live/19/1019_1.m3u8?key=txiptv
@@ -25442,7 +25445,7 @@ Smart知识,http://62.210.89.250:24696/?id=02685c2a155652e2
 天津都市,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv4
 天津都市,http://60.30.67.45:8834/udp/225.1.1.128:5002
 天津都市,http://192.151.150.154/live/tjtv4.m3u8
-天津都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=3bcfed880839b29cc6835e64c3af6b
+天津都市,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=e6916f0e4b4133f7cde3a657c31f38
 天翼高清4K,http://223.167.230.155:4022/rtp/233.18.204.201:5140
 央视文化,http://120.238.84.45:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0
 好莱坞电影,http://hk3.66678966.xyz/xh.php?id=hollywood-movie
@@ -25597,7 +25600,7 @@ PPTV-2,http://121.10.7.16:4000/rtp/239.77.1.184:5146
 上海东方财经,http://esxi.juzhijian.com:8822/rtp/239.16.20.64:10640
 亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
 亳州农村,https://cn_all_iptv.myukj.cn/086/340000/00000/00A/129:6904
-亳州农村,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=c2503b780251c8bda2284b7b13e144
+亳州农村,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0a25195979a30e6f0f786d32dd56d5
 亳州新闻频道,http://zbbf2.ahbztv.com/live/416.m3u8
 六安公共,http://ls.qingting.fm/live/1794199.m3u8
 六安新闻综合,http://ls.qingting.fm/live/267.m3u8
@@ -25607,7 +25610,7 @@ PPTV-2,http://121.10.7.16:4000/rtp/239.77.1.184:5146
 安庆经济生活,https://aq-live.media.xinhuamm.net/r/ed093a3514bd4174b1dbd5af8a8e0a9c.m3u8?auth_key=2341308528-0-0-1d8df1d541b495f33875e247c9300fc1
 安庆经济生活,http://124.112.189.52:4022/rtp/238.1.78.118:6816
 安庆经济生活,http://120.210.193.151:8006/120000001002/XMTaqjjsh/1.m3u8
-安庆经济生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=933ccea5c167cd3516f4b8fe22fbd8
+安庆经济生活,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4421a1fad31f44bc569768e8013331
 安徽农业科教,http://124.112.189.52:4022/rtp/238.1.79.40:4432
 安徽农业科教,https://live.lalifeier.eu.org/ahtv/ahnykj.m3u8?t=1744579346&key=27ef3d35502533605679b9438b8cf9dc
 安徽农业科教,https://cn_all_iptv.myukj.cn/086/340000/00000/00B/40:4432
@@ -25621,7 +25624,7 @@ PPTV-2,http://121.10.7.16:4000/rtp/239.77.1.184:5146
 安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 安徽导视,https://livehls1.appcoo.com/liveshopping/949E0A98C9D0C311/6D925141BC1F8C28/index.m3u8
 安徽导视,http://120.210.193.151:8006/120000001002/XMTah_gddspd/index.m3u8
-安徽导视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=fbd1bb6d68f9741f9a5c0fe3fd00b2
+安徽导视,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=276680af86095abad2425ed838973a
 安徽经济生活,http://124.112.189.52:4022/rtp/238.1.79.44:4464
 安徽经济生活,http://112.27.5.218:9901/tsfile/live/1031_1.m3u8
 安徽经济生活,http://124.112.240.242:4022/rtp/238.1.79.44:4464
@@ -25741,17 +25744,17 @@ PPTV-2,http://121.10.7.16:4000/rtp/239.77.1.184:5146
 垫江综合频道,http://dianjianglive.cbg.cn:8010/hls/stream/dxxwp33w.m3u8
 大足综合频道,https://yypull.cbg.cn/applive/dazulive01/playlist.m3u8
 巴南综合频道,http://live.cqbntv.com/bnmc/tv0709.m3u8
-巴南综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=b784b53a068a8c0bedea84fc326602
+巴南综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=9ba6be7f4c4dda969d0741c3ec39c2
 永川综合频道,https://yypull.cbg.cn/applive/yctv01/playlist.m3u8
 江津新闻综合,http://222.179.155.21:1935/ch1.m3u8
 涪陵电视台,http://183.64.215.48:1002/1.m3u8
 璧山综合频道,http://222.179.42.129:8181/hls1.m3u8
-璧山综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=02aaa4a885d3409e1a8a03f87a801b
+璧山综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=05d743f790aeb9c12e26819bc956f9
 荣昌综合频道,http://183.64.181.25:40023/rongchang01.m3u8
-荣昌综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=4c9f324a41f2a34256bbb13714a3c3
+荣昌综合频道,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=acc6856902405909e4e56a99fa2db5
 重庆｜璧山综合,http://222.179.42.129:8181/hls1.m3u8?zzhongqd
 铜梁综合,http://183.64.174.171:40123/ch1.m3u8?zzhongqd
-铜梁综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=1fcd33c88460ceb2b771ab6cd22899
+铜梁综合,http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=161a984b3639da69ae385edc1c3a02
 海南,#genre#
 海南广播电视总台少儿频道,https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20vbWlndT9pZD05NjIwNjc1MjMmdG9rZW49OGE2ZDYzNzJmYzk5ZjMzOTMxZWU0Mzk3ODcxMTY1ODE&tk=307343c8ca4261dea8c13d9c0df698ac
 海南广播电视总台少儿频道,http://123.207.224.130:123/hainan/hainan.php?id=sepd
@@ -26295,6 +26298,7 @@ HBO Signature·影视,http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3
 HBO Signature·影视,http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature·影视,http://www.stagzplay.net:8072/Hbosignature/playlist.m3u8
 HBO Signature·影视,http://159.69.66.238/hbosignature/playlist.m3u8
+HBO Signature·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8912.ts
 HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
 HBO Signature·影视,https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
 HBO Signature·影视,https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
@@ -26576,6 +26580,8 @@ TV OKEY,http://62.210.89.250:24696/?id=d6ca85e22ab103d1
 Zee Cinema,https://tvbox.catvod.com/hsj1/live/hsjd6ce6087a954.flv?exp=1798182291&sig=8c1a71dfa980bbca878cb5b5f261d4f6a5f67420d25bdc111d8617a4ec630a1f
 Zee Cinema,http://62.210.89.250:24696/?id=27d10a1ff04ead9a
 Zee Cinema,http://50.7.38.210:8072/Zeecinemahd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+⚽ 北美体育,#genre#
+Billiard TV,http://xdplus.site:8880/live/Ferrao76/WCDNR/501178.ts
 🇺🇸 美国频道,#genre#
 Crime & Investigation,http://caonima.898757.xyz/l/hxP1cNrxzK8kWbR4BZS_Pe5dTWFqUOWarFMPcPiva8m216G4pzcENk0Vk6akZhiR/play
 Crime & Investigation,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/mpegts
