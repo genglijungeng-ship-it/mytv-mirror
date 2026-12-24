@@ -5611,27 +5611,37 @@ http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV4K
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1318.png",CCTV-4K
 http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV4K/__op/default/__f/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://bytedance.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f//index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://113.96.179.241/liveali-tp4k.cctv.cn/live/8K36M/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV8K
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://ucdn.sd.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://27.222.3.214/liveali-tp4k.cctv.cn/live/8K36M/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221228165/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://hls.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://tvgslb.hn.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://dsj.motem.top:8880/gaoma/cctv8k_36m.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221228165/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221228165/index.m3u8
+http://180.105.201.156:9981/%E5%A4%AE%E8%A7%86/CCTV8K
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/ott.mobaibox.com/PLTV/4/224/3221228165/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235532/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226278/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://kjsp.aikan.miguvideo.com/PLTV/88888888/224/3221233652/index.m3u8
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 https://stream1.freetv.fun/cctv8k-3.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://fn.tmde.top:35455/nptv/cctv8k.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hunanweishi.png",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MWIwOWIyZjQ3YjhlM2Y4ODQ2YjBjOWQ3NmQ5NmZjODU1Y2U3NmRjYTY4ZmYzYjlhNGE0MWM2MTYwYzQ1Zg/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hunanweishi.png",湖南卫视4K
@@ -24471,17 +24481,29 @@ http://62.210.89.250:24696/?id=a9708ad2a8958a58
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-name="Mei Ah" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiah.png" vpn="1",Mei Ah
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://bytedance.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f//index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://113.96.179.241/liveali-tp4k.cctv.cn/live/8K36M/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://223.10.162.139:8138/%E5%A4%AE%E8%A7%86/CCTV8K
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://ucdn.sd.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221228165/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://tvgslb.hn.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221228165/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/ott.mobaibox.com/PLTV/4/224/3221228165/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
+http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235532/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/cctv8k.png",CCTV-8K

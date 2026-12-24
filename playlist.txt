@@ -2532,7 +2532,7 @@ CCTV4美洲,http://www.sjwyp.com:4022/rtp/239.254.201.206:4220
 CCTV发现之旅,http://107.150.60.122/live/fxzl.m3u8
 CCTV老故事,http://204.12.221.218:8181/3m1080p/lgs.m3u8
 CCTV中学生,http://k.061899.xyz/k.php?id=zxs
-CCTV-8K,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+CCTV-8K,http://bytedance.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f//index.m3u8
 国防军事,http://httpdvb.slave.homed.hrtn.net/playurl?playtype=live&protocol=hls&accesstoken=R5D22D2B7U309E0093K7735BBEDIAC2DC601PBM3187915V10453Z6B7EDWE3620470C71&playtoken=ABCDEFGHIGK&programid=4200000093.m3u8
 CGTN俄罗斯语,http://120.76.248.139/live/bfgd/4200000309.m3u8
 CGTN英语,http://112.109.206.234:9999/rtp/239.255.40.5:8208
@@ -2580,7 +2580,7 @@ CCTV16,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 卫视4K,#genre#
 CCTV-4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
-CCTV-8K,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221228165/index.m3u8
+CCTV-8K,http://bytedance.live.cqccn.com/__cl/cg:live/__c/CCTV8K/__op/default/__f//index.m3u8
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MWIwOWIyZjQ3YjhlM2Y4ODQ2YjBjOWQ3NmQ5NmZjODU1Y2U3NmRjYTY4ZmYzYjlhNGE0MWM2MTYwYzQ1Zg/HNWSZGST.m3u8
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 东方卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.69:8000
