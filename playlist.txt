@@ -54,7 +54,7 @@ TVB星河台,http://2.1ll.l.cd:80/gat.php?id=tvb-xinghe-y
 澳門資訊,https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 无线新闻,https://caonima.898757.xyz/l/Rm6p4JexE7V95DuLpBfbwpj3rbOE2z5D371Nfy07tG93sigLKmvkvY5FYCoKbtI2/index.m3u8
 凤凰电影,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
-香港卫视,https://tv.ygo233.top/proxy/hkstv-live.m3u8
+香港卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hkstv-live.m3u8
 星空卫视,http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
 星空音乐,http://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
 RTHK33,https://cdn6.cc.cd/163189/cctv1
@@ -105,8 +105,6 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 TVB Entertainment,https://caonima.898757.xyz/l/Wx8keRNbLs7okaXQtGmQ6tGcFmf6yZb3Z26gQ9Ri1KdOT624cZvfbJTEQRjr6meA/index.m3u8
 BBC News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv8/b=827008/a=pa4/b=128000/main.m3u8
 Pickleball Now,https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
-新時代 1,http://167.88.62.43:64026/0.ts
-新時代 2,http://167.88.62.43:64022/0.ts
 有線18臺,http://r.jdshipin.com/Nr5jq
 NOW NEWS,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 黃金翡翠臺,https://caonima.898757.xyz/l/j2RCbkKxO3DST8QIwNXnYMEEfLDo6zmudKcmWmOD1I-ZTbnKbrE1X9AQRriTdFnZ/index.m3u8
@@ -165,6 +163,8 @@ NOW sports 3,http://219.76.112.16/hlslive/HLS_CH633/stream02-streamPlaylist.m3u8
 NOW sports 7,https://media-sync.onpod.ai/relay-003cba0577ef/s/10657.m3u8
 TVB 儿童台,http://2.1ll.l.cd:80/gat.php?id=tvb-kids
 KIX动作电影,http://hk3.66678966.xyz:8107/?id=hsj_001862
+新時代 2,http://167.88.62.43:64022/0.ts
+新時代 1,http://167.88.62.43:64026/0.ts
 ROCK Extreme,https://www.mpd.cc.cd/mytv265.php?id=RKEX
 Love Nature 4K,https://www.mpd.cc.cd/mytv265.php?id=LN4
 無線衛星亞洲台,https://www.mpd.cc.cd/mytv265.php?id=CTS1
@@ -358,7 +358,7 @@ MOMO綜合臺,https://media-sync.onpod.ai/relay-003cba0577ef/s/3928.m3u8
 CLASSICA 古典樂,https://caonima.898757.xyz/l/kYcx9JpRujQSx6nm3XrjNdpDInFLLt_pwSYC5PnUNSinx-1jHzO_B9hKIq-97bpA/index.m3u8
 CN卡通,https://media-sync.onpod.ai/relay-003cba0577ef/s/3937.m3u8
 Z頻道,https://z88.ubtvfans.com/live/rx1/1130/e739576b1aff666f9fdddf5a90b2cf92/index.m3u8
-信吉衛視,http://50.7.38.210:8072/huanyutaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+信吉衛視,http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
 信大電視,https://z88.ubtvfans.com/live/rx6/422/68859fe350eaa682d63751f3e7bf82e6/index.m3u8
 博斯無限2,https://caonima.898757.xyz/l/wBOQZRK_Y8-BrCrDz6GUTcEs1mICpxfybdDzL19ckYu1F99JTOVqNUdyiIIwXw7H/index.m3u8
 幸福空間居家,http://iptv.4666888.xyz/iptv2A.php?id=47
@@ -402,7 +402,6 @@ CARTOONITO,https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/
 古典音乐台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10674.m3u8
 Mezzo Live HD,https://caonima.898757.xyz/l/PCouo6NLcmnt9F4sYs9U8RHbORQqkeWV8CF2VsZfNaS5NnwuWK-ZvP6HfqND7-FD/index.m3u8
 DAZN 3,http://php.jdshipin.com:8880/smt.php?id=dazn3_twn
-Ginx TV电竞频道,https://tvbox.catvod.com/hsj1/live/hsj7e85ee8c13e0.flv?exp=1798182291&sig=2ed001e0ebc5a5950db92beb39435e8c1d4fe3e449a2b866240c052786458201
 HGTV,https://caonima.898757.xyz/l/zXW6vvqtZI6AAhBIf2AMGbsdKib7JpT-IgEPvgB9EEX2qjJZVs-DU9k0WsFlf45Z/index.m3u8
 探索家庭健康,https://media-sync.onpod.ai/relay-003cba0577ef/s/10685.m3u8
 CNEX纪实频道,https://media-sync.onpod.ai/relay-003cba0577ef/s/10687.m3u8
@@ -411,7 +410,7 @@ ROCK X Stream,https://media-sync.onpod.ai/relay-003cba0577ef/s/10689.m3u8
 TV5Monde,https://media-sync.onpod.ai/relay-003cba0577ef/s/10690.m3u8
 公视新闻台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10691.m3u8
 彭博财经台,https://media-sync.onpod.ai/relay-003cba0577ef/s/10692.m3u8
-Thrill惊栗电影台,https://ktpremium.world/live/80996723/20332/945566.m3u8
+Thrill惊栗电影台,http://hk3.66678966.xyz:8107/?id=hsj_000208
 佛衛慈悲臺,https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
 電影原聲臺CMUSIC,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 国会频道2,http://220.135.64.124:5050/of-4gtv-4gtv085/index.m3u8?proxy=true
@@ -1747,7 +1746,7 @@ Astro SuperSport Plus 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
 Astro SuperSport Plus 5,http://50.7.233.114:8278/Assp5/playlist.m3u8
 HBO Hits,http://php.jdshipin.com:8880/smt.php?id=hbohits_twn
 HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
-Cinemax,https://tvbox.catvod.com/hsj1/live/hsj2c6c4e097705.flv?exp=1798182291&sig=c9f8c719b489f1e3cf323f65b63351a72746de4297729522901a747dc4e405de
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
 TVB Xing He,https://tvbox.catvod.com/hsj1/live/hsj9157a2d7bbcf.flv?exp=1798182291&sig=ec5da8f69445d72c42c337dbdde5cb16248dd05e7da06fc3443d248c6da37baa
 AEC,https://caonima.898757.xyz/l/ezHy4e1r5bJzUrsFJCukKNcGwcCmgh62sBxNN8bvi83CExcTlT9AiwOL-MF4bGrj/index.m3u8
 AOD 311,sop://br4.gmtv.net:80/23419
@@ -9445,7 +9444,7 @@ Catchplay电影台·影视,http://php.jdshipin.com:8880/smt.php?id=catchplay_twn
 ELTA影剧·影视,http://2.1ll.l.cd:80/gat.php?id=elta-drama
 My Cinema Europe HD 我的歐洲電影·影视,https://caonima.898757.xyz/l/qfJXLe_2Fn7xOUg55bxLyPOewlAk1eY3ktOzLFBvKvseiEQz84Y8IIGNpouQstdq/index.m3u8
 NOW星影粤·影视,http://hk3.66678966.xyz/xh.php?id=now-superstars-y
-NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
+NOW爆谷台·影视,http://2.1ll.l.cd:80/gat.php?id=now-baogu-y
 东森电影·影视,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 中国电影·影视,http://2.1ll.l.cd:80/gat.php?id=china-movie
 凤凰电影·影视,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -9454,7 +9453,6 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 天映经典·影视,https://caonima.898757.xyz/l/3_bJNhzdM2DKxxjZdhKoYU7TFYMwBY5V0uRBd89n0TZRh3JG95GTnf9d84Q7ucyr/index.m3u8
 天映频道·影视,https://ktpremium.world/live/80996723/20332/25981.m3u8
 好莱电影·影视,http://50.7.233.114:8278/hollywoodmovies_twn/playlist.m3u8
-影迷數位電影臺·影视,http://4gtv.cnlive.club/channel/n79da43c0/index.m3u8?q=1784259957067
 星光影视·影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
 星卫HD电影台·影视,http://ff.apps1818.com:8880/live/84/c40270f65fe14b4be7df57dcc73d2210/index.m3u8
 星空电影频道·影视,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
@@ -9468,7 +9466,7 @@ NOW爆谷台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9736.m3u8
 采昌影劇·影视,https://tv.iill.top/litv/4gtv-4gtv049
 靖天映画·影视,https://caonima.898757.xyz/l/hCayqw4sAV4nTMDkAGRtfiy5dnKGPBUT7ABY-0533eJjCIuoDGPOEhQUmKOTtLLn/index.m3u8
 靖天电影·影视,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
-龙华影剧·影视,http://hk3.66678966.xyz:8107/?id=hsj_001601
+龙华影剧·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/d2e1d697b31906f91d7e19a5f06f64ed.m3u8
 EYE TV戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 TVB 星河粤·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9770.m3u8
 TVB剧集台·影视,http://cdn5.163189.xyz/163189/tvbd
@@ -9505,7 +9503,7 @@ HBO Family·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
 HBO HD·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO Hits·影视,http://hk3.66678966.xyz/xh.php?id=hbo-signature
 HBO Signature·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
-HBO TW·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
+HBO TW·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 TVB Plus·影视,https://caonima.898757.xyz/l/5bkhjwsr_C5rxneOOxpwOm-q-dvPOjrutVzoYg9SlZ2gq5Au8_kRXZM8p0fiyq1T/index.m3u8
 SUPER煲劇·影视,https://caonima.898757.xyz/l/q5oiWTKCc8JDtEgq5rVwfjnLm4mx3tEyheTmLUac7ak3ng16vKAu-IgzWsipp1tH/index.m3u8
 SUPER劇場·影视,https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id=STVM
@@ -9528,12 +9526,12 @@ TVB粤语台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9853.m3u8
 靖天映畫台·影视,https://cdn12.178.indevs.in/163189/jtyh
 龍華電影台·影视,https://caonima.898757.xyz/l/g3EKxoFYxKfvfsCrXgUxD5UNVJBBI5uDAtrutryU2kEdfpzYrkEjj4FooTTcXSQC/index.m3u8
 龍華洋片台·影视,https://caonima.898757.xyz/l/6HJE8FiIgXWfzHTqtTXMf94-z8fQltPzaFWaXEmicG-tGeDkvABmMVNC70w2BA-R/index.m3u8
-數位電影台·影视,http://4gtv.cnlive.club/channel/n79da43c0/index.m3u8?q=1784259957067
+數位電影台·影视,https://media-sync.onpod.ai/relay-003cba0577ef/s/9860.m3u8
 壹电影·影视,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
-amc最愛電影·影视,https://cdn.qd.je/163189/amc
+amc最愛電影·影视,https://caonima.898757.xyz/l/8Gkqc-1Kw2uHAqiKapaZ_kQqY7sBbKWE0yBjRS-9Znl2RH7L0x7n8wosXbx6wOIv/index.m3u8
 TVB奖门人·影视,https://caonima.898757.xyz/l/9wAPe45uXeBXSSBUiGHM6lfar-Av7tht3jbvhBOoAa4UDyvvL0ulPKZUqyCFw-Bk/index.m3u8
 天映电影·影视,https://ktpremium.world/live/80996723/20332/25981.m3u8
-CHC动作电影·影视,http://gd.wsd.gd.cn:1698/hls/99/index.m3u8
+CHC动作电影·影视,http://120.198.86.186:9901/tsfile/live/1047_1.m3u8
 CHC家庭影院·影视,http://192.151.150.154/live/chcjt.m3u8
 CHC影迷电影·影视,http://192.151.150.154/live/chchd.m3u8
 华数动作影院·影视,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -9547,7 +9545,7 @@ EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 风云剧场·影视,http://173.208.212.130:8181/720p/fyjc.m3u8
 都市剧场·影视,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
-HBO台湾·影视,http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8902.ts
+HBO台湾·影视,http://hk3.66678966.xyz/xh.php?id=hbo
 HBO家庭·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
 CINEMAX台湾·影视,http://2.1ll.l.cd:80/gat.php?id=cinemax
 🇸🇬 Astro频道,#genre#
