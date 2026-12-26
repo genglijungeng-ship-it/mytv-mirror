@@ -34218,6 +34218,14 @@ http://qcfile.qcrmt.com:80/nmip-media/channellive/channel100933/playlist.m3u8
 https://m3u8.channel.dzsm.com/cms/videos/nmip-media/channellive/channel11/playlist.m3u8
 #EXTINF:-1 tvg-id="青川新闻综合" tvg-name="青川新闻综合" group-title="四川" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E9%9D%92%E5%B7%9D%E7%BB%BC%E5%90%88.png",青川新闻综合
 http://smzb.bypbwxx.top/zhibo/lvdou/zhibojm.php?token=0dd0c1f3c8b9240ef0cc4a96cccfa6
+#EXTINF:-1 tvg-id="剑阁综合" tvg-name="剑阁综合" group-title="四川",剑阁综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
+#EXTINF:-1 tvg-id="广元综合" tvg-name="广元综合" group-title="四川",广元综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
+#EXTINF:-1 tvg-id="广元公共" tvg-name="广元公共" group-title="四川",广元公共
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
+#EXTINF:-1 tvg-id="朝天综合" tvg-name="朝天综合" group-title="四川",朝天综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
 #EXTINF:-1 tvg-id="青州综合" tvg-name="青州综合" group-title="地方台",青州综合
 http://1.94.31.214/php/qilu.php?id=wfqzzh
 #EXTINF:-1 tvg-id="青州综合" tvg-name="青州综合" group-title="地方台",青州综合
