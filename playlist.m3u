@@ -213,6 +213,8 @@ https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mingzhutai.png",明珠台
 https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mingzhutai.png",明珠台
+tvbus://3VV4pi6QZDjQ31wZFiXhbinsDvpeJ9ThyFqrH4sNJ4ji2VPDd7
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mingzhutai.png",明珠台
 http://2.1ll.l.cd:80/gat.php?id=tvb-pear
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mingzhutai.png",明珠台
 http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
