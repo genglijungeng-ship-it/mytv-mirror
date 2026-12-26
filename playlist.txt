@@ -2352,7 +2352,7 @@ CCTV16,http://39.134.67.102:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/32212
 CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 卫视4K,#genre#
 CCTV-4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
-CCTV-8K,http://ai.xiaoshudiao.top:10086/rtp/239.10.0.134:5140
+CCTV-8K,http://8.134.101.151/cctv8k
 湖南卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.67:8000
 浙江卫视4K,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
 东方卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.69:8000
@@ -2393,8 +2393,8 @@ News98新闻,http://stream.rcs.revma.com/55tyxsy4qtzuv
 RTI中央廣播電臺,https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
 VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 Z农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
-[兄弟连联赛] 双人斗地主擂台赛，胜者为王 · 蓝光,https://baizhan.445569.xyz/live/1537202578
-[小野猫m野似温柔猫] 入坑不亏，这么可爱的主播,https://baizhan.445569.xyz/live/1537202882
+[兄弟连联赛] 双人斗地主擂台赛 胜者为王 · 蓝光,https://baizhan.445569.xyz/live/1537202578
+[小野猫m野似温柔猫] 入坑不亏 这么可爱的主播,https://baizhan.445569.xyz/live/1537202882
 [直播最前线] 2026JJ斗地主双骄杯第一季 · 蓝光,https://baizhan.445569.xyz/live/1537248675
 三农,http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
 上虞文化影院,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
@@ -3133,7 +3133,7 @@ si神来了系列  好怕怕,video://https://www.huya.com/11352903
 杰森·斯坦森:郭达是你吗,video://https://www.huya.com/21059588
 【许氏三杰】快来 就差你了,video://https://www.huya.com/11602033
 各位观众 请看！！！,video://https://www.huya.com/11342399
-王宝强经典电影！,video://https://www.huya.com/30080251
+人狠话不多 王宝强经典电影！,video://https://www.huya.com/30080251
 【敢死队】肌肉改变世界,video://https://www.huya.com/23864973
 不挤电影院也能笑着过春节！,video://https://www.huya.com/11352897
 怪兽宇宙电影！哥斯拉大战金刚,video://https://www.huya.com/29982674
@@ -3159,8 +3159,8 @@ si神来了系列  好怕怕,video://https://www.huya.com/11352903
 巨石强森系列:真肌肉就是爽,video://https://www.huya.com/21059581
 国外超好看经典电影！不看要后悔了,video://https://www.huya.com/30080155
 家人们我笑麻了,video://https://www.huya.com/21059615
-真正的硬汉007，铁打的詹姆斯邦德！,video://https://www.huya.com/21059585
-兰博老矣，尚能饭否,video://https://www.huya.com/26355849
+真正的硬汉007 铁打的詹姆斯邦德！,video://https://www.huya.com/21059585
+兰博老矣 尚能饭否,video://https://www.huya.com/26355849
 【叶师傅】我要打十个,video://https://www.huya.com/23829543
 皇家师姐系列 看美女打架,video://https://www.huya.com/11601955
 古墓系列·去冒险吧！,video://https://www.huya.com/11352913
@@ -3181,14 +3181,14 @@ I'll be back,video://https://www.huya.com/20985841
 英雄纪元碰撞：从蝙蝠洞到斯塔克大厦24小时穿越,video://https://www.huya.com/11601980
 窝在沙发看憨豆！笑到打鸣！,video://https://www.huya.com/20969133
 千万不要一个人看！敢看到最后的都是狠人！,video://https://www.huya.com/20985839
-国产搞笑喜剧，哪个戳爆你笑点,video://https://www.huya.com/21059559
+国产搞笑喜剧 哪个戳爆你笑点,video://https://www.huya.com/21059559
 港片经典系列 不看浑身难受,video://https://www.huya.com/29982660
-吴镇宇电影的疯批名场面，哪个让你汗毛倒竖？,video://https://www.huya.com/23865096
+吴镇宇电影的疯批名场面 哪个让你汗毛倒竖？,video://https://www.huya.com/23865096
 电锯锤子备好 等一个有缘人,video://https://www.huya.com/11601969
 血浆炸弹 嗜血芭蕾 准备好了没2,video://https://www.huya.com/21241803
 人类清除计划你再次证明熊孩子真的是能坑死爹,video://https://www.huya.com/23749074
-勇踏前人未至之境,video://https://www.huya.com/30080232
-狄仁杰系列电影，悬疑烧脑的探案故事,video://https://www.huya.com/30080229
+星际迷航  勇踏前人未至之境,video://https://www.huya.com/30080232
+狄仁杰系列电影 悬疑烧脑的探案故事,video://https://www.huya.com/30080229
 sha生·能过审是奇迹,video://https://www.huya.com/11352876
 特效炸裂！超新科幻电影大合集熬夜也要看！,video://https://www.huya.com/23746486
 经典史诗电影 角斗士 天国王朝,video://https://www.huya.com/20969119
@@ -3203,17 +3203,17 @@ sha生·能过审是奇迹,video://https://www.huya.com/11352876
 全世界都钟爱的盗墓电影鼻祖,video://https://www.huya.com/11601981
 蛇蝎萝莉 暗黑正太 天生坏种,video://https://www.huya.com/26355802
 清明节晚上别出门 待在家里看片片,video://https://www.huya.com/20985852
-校园热血电影，不比古惑仔差,video://https://www.huya.com/11352934
+校园热血电影 不比古惑仔差,video://https://www.huya.com/11352934
 扣人心弦海外悬疑大片 结局超乎想象,video://https://www.huya.com/21059530
 异形 VS 铁血战士,video://https://www.huya.com/11602047
-燃到起鸡皮疙瘩！体育电影名场面，一次性看个够！,video://https://www.huya.com/23864480
+燃到起鸡皮疙瘩！体育电影名场面 一次性看个够！,video://https://www.huya.com/23864480
 最新惊悚电影来啦 一个人不敢看,video://https://www.huya.com/20985789
 情人节：港片教你追女仔,video://https://www.huya.com/11602043
 经典烧脑探案推理电影合集 快上车!,video://https://www.huya.com/30080172
 硬汉动作片！肾上腺素狂飙,video://https://www.huya.com/29465873
-拳拳到肉，男人公认的 “爽片天花板”！,video://https://www.huya.com/30080147
+拳拳到肉 男人公认的 “爽片天花板”！,video://https://www.huya.com/30080147
 黑色幽默 荒诞世界,video://https://www.huya.com/30080159
-空降的英雄，肌肉科技梦男,video://https://www.huya.com/26355780
+空降的英雄 肌肉科技梦男,video://https://www.huya.com/26355780
 国产科幻 从拓荒到崛起的逆袭之路,video://https://www.huya.com/20985801
 战争并不是一场游戏,video://https://www.huya.com/20969127
 毒液三部曲合集！,video://https://www.huya.com/29982604
@@ -3224,20 +3224,20 @@ hentai一览 连环sha手,video://https://www.huya.com/30080185
 男人的科幻盛宴！穿梭时空经典穿越一次看个够！,video://https://www.huya.com/29465892
 从菜鸟到拳王！你想不想变强？,video://https://www.huya.com/20969100
 最新动作大片 速来领取你的下饭小菜,video://https://www.huya.com/23728651
-关于复仇电影-以牙还牙，以血还血,video://https://www.huya.com/29982645
+关于复仇电影-以牙还牙 以血还血,video://https://www.huya.com/29982645
 看得我欲罢不能·人要有敬畏之心,video://https://www.huya.com/20985864
 烧脑电影合集 糟糕要长出脑子了,video://https://www.huya.com/11342437
 致命女人联盟：从黑寡妇到小丑女24小时暴击,video://https://www.huya.com/30080157
-绝境求生电影，实在太过刺激！,video://https://www.huya.com/20985793
+绝境求生电影 实在太过刺激！,video://https://www.huya.com/20985793
 最新泡菜国大片 复仇动作搞笑一网打尽,video://https://www.huya.com/26355838
 大家好 我曾小咸又回来啦,video://https://www.huya.com/11336726
 [李云龙] 劳资的意太利炮呢！,video://https://www.huya.com/30080238
 大女主魏璎珞杀疯了,video://https://www.huya.com/26355864
-江湖风云再起，小小镖局暗藏乾坤！,video://https://www.huya.com/11352874
+江湖风云再起 小小镖局暗藏乾坤！,video://https://www.huya.com/11352874
 最喜欢的一版韦小宝,video://https://www.huya.com/23650774
 身世神秘的范闲书写人生传奇,video://https://www.huya.com/11352960
 真正的战士 火蓝刀锋,video://https://www.huya.com/20985796
-yang光的快乐生活，轻松一夏的必看喜剧！,video://https://www.huya.com/11602085
+yang光的快乐生活 轻松一夏的必看喜剧！,video://https://www.huya.com/11602085
 [情满四合院] 你准备好感受那份年代情感了吗？,video://https://www.huya.com/11342426
 【超级交通站】抗ri情景喜剧,video://https://www.huya.com/11342433
 搞笑的一家人,video://https://www.huya.com/11342402
@@ -3245,110 +3245,110 @@ yang光的快乐生活，轻松一夏的必看喜剧！,video://https://www.huya
 胡八一胖子沙漠古城找鬼洞,video://https://www.huya.com/11352871
 许三多军营成长史,video://https://www.huya.com/11342430
 【缅怀最经典张飞】桃园结义三兄弟,video://https://www.huya.com/11602081
-108好汉，梁山再会,video://https://www.huya.com/26355860
+108好汉 梁山再会,video://https://www.huya.com/26355860
 半部士兵突击半部冲出亚马逊,video://https://www.huya.com/21241783
 我懿症发作啦,video://https://www.huya.com/29465868
 夏雪夏雨夏冰雹,video://https://www.huya.com/11352872
 摸金校尉造访龙岭！,video://https://www.huya.com/29465863
-[民兵葛二蛋] 草根英雄逆袭记，笑中带泪的抗战传奇,video://https://www.huya.com/11602072
+[民兵葛二蛋] 草根英雄逆袭记 笑中带泪的抗战传奇,video://https://www.huya.com/11602072
 炊事班de故事3·柴米油盐,video://https://www.huya.com/19524135
-《云南虫谷》奔跑吧，胡八一!,video://https://www.huya.com/11352898
+《云南虫谷》奔跑吧 胡八一!,video://https://www.huya.com/11352898
 齐天大圣来也,video://https://www.huya.com/11352937
-天不生我李淳罡，剑道万古如长夜,video://https://www.huya.com/11336592
-靳东马伊琍袁泉三人纠葛,video://https://www.huya.com/11352916
+天不生我李淳罡 剑道万古如长夜,video://https://www.huya.com/11336592
+我的前半生  靳东马伊琍袁泉三人纠葛,video://https://www.huya.com/11352916
 [洗冤录] 解开每一具尸体的未了之愿,video://https://www.huya.com/29465851
 俺老孙来也 通通闪开,video://https://www.huya.com/20985836
-治愈系电视剧，看了真的超级放松啊,video://https://www.huya.com/26355800
+治愈系电视剧 看了真的超级放松啊,video://https://www.huya.com/26355800
 与古代神探共赴推理盛宴,video://https://www.huya.com/11342425
-经典已成绝响，这么好的剧应该值9分啊,video://https://www.huya.com/29982690
+经典已成绝响 这么好的剧应该值9分啊,video://https://www.huya.com/29982690
 天地争霸美猴王 这个唐僧是最好的唐僧了吧,video://https://www.huya.com/29465859
 狄仁杰：元芳 你怎么看？,video://https://www.huya.com/11352958
 刑事侦缉档案,video://https://www.huya.com/29465856
 盗墓笔记 重启征程心无惧,video://https://www.huya.com/29465897
-高分谍战剧[风筝]，送你上路的是你的同志,video://https://www.huya.com/30080225
+高分谍战剧[风筝] 送你上路的是你的同志,video://https://www.huya.com/30080225
 在哪儿跌倒的还得在哪儿爬起来,video://https://www.huya.com/11602088
 5个性格各异鲜明的女人,video://https://www.huya.com/29982666
 03版天龙八部 胡军林志颖刘亦菲,video://https://www.huya.com/20985816
 《寻秦记》 不看亏大了！,video://https://www.huya.com/30080146
-倚天屠龙刀，江湖共此时,video://https://www.huya.com/21241819
+倚天屠龙刀 江湖共此时,video://https://www.huya.com/21241819
 神貂侠侣·再看陈晓&陈妍希相识,video://https://www.huya.com/11352964
 吕颂贤版塑造了最好的令狐冲~,video://https://www.huya.com/20985791
-乡村爱情，安排~,video://https://www.huya.com/30080255
+乡村爱情 安排~,video://https://www.huya.com/30080255
 芦苇微微&一笑奈何,video://https://www.huya.com/26355857
 黄磊海清再演夫妻！小欢喜里的中年父母生存实录,video://https://www.huya.com/21241816
 特种兵之火凤凰: 女特种兵也很强！,video://https://www.huya.com/29982636
-鉴证实录 早期的港剧，堪称经典,video://https://www.huya.com/21241769
+鉴证实录 早期的港剧 堪称经典,video://https://www.huya.com/21241769
 [扫黑风暴] 正义与黑暗的终极较量,video://https://www.huya.com/11342404
-阔别十年，你是我的荣耀,video://https://www.huya.com/11352920
+阔别十年 你是我的荣耀,video://https://www.huya.com/11352920
 旋风十一人 胡歌带你踢足球,video://https://www.huya.com/23903142
 赳赳老秦 共赴国难,video://https://www.huya.com/11602077
 东北一家人,video://https://www.huya.com/21059634
-大师兄，师傅被妖怪抓走了！,video://https://www.huya.com/29465860
-小别离的真相：当年骂过的爸妈，居然全是对的？！,video://https://www.huya.com/29465848
+大师兄 师傅被妖怪抓走了！,video://https://www.huya.com/29465860
+小别离的真相：当年骂过的爸妈 居然全是对的？！,video://https://www.huya.com/29465848
 [漫长的季节] 你愿意一同揭开这个秘密吗？,video://https://www.huya.com/11342393
 隋唐演义: 半路杀出个程咬金~,video://https://www.huya.com/30080219
-刑侦剧天花板！靠表情破案，比普通刑侦剧带感 10 倍,video://https://www.huya.com/20969130
+刑侦剧天花板！靠表情破案 比普通刑侦剧带感 10 倍,video://https://www.huya.com/20969130
 黄金圣母烂好人 刘三好,video://https://www.huya.com/29465861
-现在还好吗?,video://https://www.huya.com/30080241
+那年看[还珠格格]的你 现在还好吗?,video://https://www.huya.com/30080241
 杨家兄妹的时代传奇,video://https://www.huya.com/26355854
-星汉灿烂，幸甚至哉！吴磊赵露思疑商夫妇不要太甜,video://https://www.huya.com/11336591
+星汉灿烂 幸甚至哉！吴磊赵露思疑商夫妇不要太甜,video://https://www.huya.com/11336591
 刘老根 再难重现的经典好剧,video://https://www.huya.com/23652426
 校园神剧: 一起同过窗,video://https://www.huya.com/30080228
-光荣时代，张译变身公安激浊扬清,video://https://www.huya.com/30080193
-[全职高手] 叶修，十年荣耀多少过往！,video://https://www.huya.com/11352901
+光荣时代 张译变身公安激浊扬清,video://https://www.huya.com/30080193
+[全职高手] 叶修 十年荣耀多少过往！,video://https://www.huya.com/11352901
 正阳门下小女人 优质年代剧,video://https://www.huya.com/30080151
 [87版红楼梦] 这才是林黛玉！,video://https://www.huya.com/30080221
 案发现场 死人会说话,video://https://www.huya.com/20432231
 三影帝 火线三兄弟,video://https://www.huya.com/23863882
 《公主嫁到》剧情多上头？情节爽感拉满！,video://https://www.huya.com/20969101
-[怒晴湘西] 探秘湘西千年古墓，揭秘怒晴鸡与六翅蜈蚣的惊世对决,video://https://www.huya.com/11602075
+[怒晴湘西] 探秘湘西千年古墓 揭秘怒晴鸡与六翅蜈蚣的惊世对决,video://https://www.huya.com/11602075
 《巾帼枭雄》最狠名场面！柴九这句台词封神了？,video://https://www.huya.com/21059550
 怒海潜沙 秦岭神树,video://https://www.huya.com/11342415
 闪灵探案 小时候被吓得不轻,video://https://www.huya.com/26355801
 良心医疗剧 主打的就是一个真实,video://https://www.huya.com/11352890
-军民联合抗日，承受战争苦难,video://https://www.huya.com/11352910
+军民联合抗日 承受战争苦难,video://https://www.huya.com/11352910
 [活佛济公1-3] 经典古装喜剧,video://https://www.huya.com/26355765
 台式言情还是值得重温的,video://https://www.huya.com/21059617
 一天一天贴近你的心 你开心我安心,video://https://www.huya.com/20985803
 僵尸道长-满足你的想象,video://https://www.huya.com/23865148
-特战荣耀，燕破岳军旅成长,video://https://www.huya.com/30080252
-九阴真经的终极 BUG，金庸到死都不敢写！,video://https://www.huya.com/20969099
+特战荣耀 燕破岳军旅成长,video://https://www.huya.com/30080252
+九阴真经的终极 BUG 金庸到死都不敢写！,video://https://www.huya.com/20969099
 嬴驷刚登基就遇内乱！大秦这局能逆风翻盘吗？,video://https://www.huya.com/20985829
 看姜子牙如何手撕商纣王 封神榜才是天花板,video://https://www.huya.com/20432237
-[亲爱的热爱的] 杨紫&李现，爱情与电竞的完美碰撞！,video://https://www.huya.com/29982671
+[亲爱的热爱的] 杨紫&李现 爱情与电竞的完美碰撞！,video://https://www.huya.com/29982671
 反套路穿越 江华好帅,video://https://www.huya.com/22360453
 汉武大帝缔造千秋伟业,video://https://www.huya.com/21241762
 爷青回！铠甲勇士名场面连播：炎龙侠变身台词 DNA 动了！,video://https://www.huya.com/20432235
-鞋儿破，帽儿破，身上的袈裟破,video://https://www.huya.com/29982613
+鞋儿破 帽儿破 身上的袈裟破,video://https://www.huya.com/29982613
 贞观就要有贞观的样子,video://https://www.huya.com/11602054
 大长今到底有多火,video://https://www.huya.com/29982616
 渣男金燕西！,video://https://www.huya.com/21059553
 【僵尸】临兵斗者皆阵列在前,video://https://www.huya.com/21059571
 二刷大秦崛起！白起长平之战名场面封神时刻,video://https://www.huya.com/21241790
 孙俪 职场大女主,video://https://www.huya.com/21241800
-画像师檀健次，一笔一画勾勒罪犯真容，一帧一秒揭开罪案迷雾,video://https://www.huya.com/11601962
+画像师檀健次 一笔一画勾勒罪犯真容 一帧一秒揭开罪案迷雾,video://https://www.huya.com/11601962
 温柔贤惠和野蛮泼辣的小媳妇,video://https://www.huya.com/23734246
 学警首部曲,video://https://www.huya.com/29982657
 白眉大侠演坏人啦！！！！！！,video://https://www.huya.com/11352975
-回到开端，进入循环……,video://https://www.huya.com/11342397
+回到开端 进入循环……,video://https://www.huya.com/11342397
 为什么说周迅之后再无九儿？《红高粱》答案在这,video://https://www.huya.com/20969131
 结尾的简单直接败给潜伏了,video://https://www.huya.com/21059620
-经典港剧再现！《刑侦》四季连播，全是童年难忘的回忆！,video://https://www.huya.com/23358441
+经典港剧再现！《刑侦》四季连播 全是童年难忘的回忆！,video://https://www.huya.com/23358441
 看過很多遍 特喜欢张卫健。,video://https://www.huya.com/26355831
-给警察戴绿帽子，强行给腹黑男漂白毁三观,video://https://www.huya.com/11352914
+给警察戴绿帽子 强行给腹黑男漂白毁三观,video://https://www.huya.com/11352914
 天气不如预期但要走总要飞,video://https://www.huya.com/11601961
-一代女相成长记,video://https://www.huya.com/29982670
-万人迷+结婚狂，初代涩女郎,video://https://www.huya.com/26355794
+陆贞传奇  一代女相成长记,video://https://www.huya.com/29982670
+万人迷+结婚狂 初代涩女郎,video://https://www.huya.com/26355794
 贫嘴读书人的幸福生活,video://https://www.huya.com/21059622
-年度好剧，荡气回肠,video://https://www.huya.com/21059558
+年度好剧 荡气回肠,video://https://www.huya.com/21059558
 高分谍战剧【隐秘而伟大】,video://https://www.huya.com/11352880
 小时候真的很喜欢天天有喜,video://https://www.huya.com/23865025
 网游超人曾日华来咯,video://https://www.huya.com/26355823
 侠肝义胆 重情重义,video://https://www.huya.com/24843509
 打工毒蛇姐妹花儿,video://https://www.huya.com/21059564
 laughing哥很拉风,video://https://www.huya.com/20985845
-致我最爱的港版西游记，致我的童年,video://https://www.huya.com/23829447
-李连杰经典武打片，拳拳到肉！重回经典！！,video://https://www.huya.com/30631746
+致我最爱的港版西游记 致我的童年,video://https://www.huya.com/23829447
+李连杰经典武打片 拳拳到肉！重回经典！！,video://https://www.huya.com/30631746
 雍正王朝 皇位之争,video://https://www.huya.com/30829449
 赵本山 宋小宝 搞笑喜剧,video://https://www.huya.com/30832594
 在世界末日时的求生指南,video://https://www.huya.com/30080195
@@ -3358,22 +3358,22 @@ laughing哥很拉风,video://https://www.huya.com/20985845
 滚滚长江东逝水,video://https://www.huya.com/11352944
 英叔 林正英 僵尸 恐怖鬼片,video://https://www.huya.com/30439645
 经典高分怀旧港剧！僵尸片系列,video://https://www.huya.com/30506250
-云长，我不能走啊。新三国，既生瑜何生亮,video://https://www.huya.com/22680044
+云长 我不能走啊。新三国 既生瑜何生亮,video://https://www.huya.com/22680044
 神断狄仁杰 元芳你怎么看,video://https://www.huya.com/30219264
-国语版柯南，点到哪集看哪集,video://https://www.huya.com/30080148
+国语版柯南 点到哪集看哪集,video://https://www.huya.com/30080148
 是真男人就来挑战极限！,video://https://www.huya.com/29982632
 蜡笔小新来喽~,video://https://www.huya.com/30658920
 前任1～前任2～前任3,video://https://www.huya.com/30870282
-跑男1-4季，gogogo出发咯~,video://https://www.huya.com/29465875
+跑男1-4季 gogogo出发咯~,video://https://www.huya.com/29465875
 神剧征服 不气盛能叫年轻人吗,video://https://www.huya.com/30311494
 成~龙动作爆笑喜剧 ~经典电影,video://https://www.huya.com/30653660
 圣母传 懿症大爆发,video://https://www.huya.com/30080227
 重案六组,video://https://www.huya.com/23482266
 爆笑综艺[五哈]1-4季来了~,video://https://www.huya.com/30080247
 家有儿女 杨紫成长记,video://https://www.huya.com/30664021
-暗黑萝莉岳绮罗回归,video://https://www.huya.com/30080233
+无心fa师2  暗黑萝莉岳绮罗回归,video://https://www.huya.com/30080233
 “亮剑双雄”的演员组合 经典国产剧,video://https://www.huya.com/21241786
-芈月传 大秦女强人，历史上第一位太后,video://https://www.huya.com/30311525
+芈月传 大秦女强人 历史上第一位太后,video://https://www.huya.com/30311525
 大盛魁 草原商贸帝国的兴衰史,video://https://www.huya.com/30292086
 苏有朋版张无忌如何抉择？,video://https://www.huya.com/11342403
 康熙大帝的传奇一生,video://https://www.huya.com/11352940
@@ -3381,8 +3381,8 @@ laughing哥很拉风,video://https://www.huya.com/20985845
 康熙帝微服出巡,video://https://www.huya.com/11342418
 重温春晚爆笑经典小品,video://https://www.huya.com/11602068
 西游记2,video://https://www.huya.com/29465859
-[封神榜] 是命运操控英雄，还是英雄改写命,video://https://www.huya.com/29465849
-国立哥的五十年婚姻风雨，真相原来是..,video://https://www.huya.com/24648646
+[封神榜] 是命运操控英雄 还是英雄改写命,video://https://www.huya.com/29465849
+国立哥的五十年婚姻风雨 真相原来是..,video://https://www.huya.com/24648646
 中元节 重看阴阳路系列,video://https://www.huya.com/27318871
 王牌综艺搞笑指数爆表！进来笑到不能停！,video://https://www.huya.com/29982625
 齐天大圣帅到掉渣,video://https://www.huya.com/11352937
@@ -4278,9 +4278,9 @@ Yuki,video://https://www.huya.com/23663418
 【奇光】黑虎阿福乌鸦坐飞机,video://https://www.douyu.com/12560807
 【奇光】谁的青春没有终极系列,video://https://www.douyu.com/11849873
 【铁甲人】一起see那些年的经典,video://https://www.douyu.com/1274132
-幸福的童年治愈一生，不幸的童年用一生治愈,video://https://www.douyu.com/1487654
+幸福的童年治愈一生 不幸的童年用一生治愈,video://https://www.douyu.com/1487654
 【贝贝】二营长你的意大利炮呢~开炮哈~,video://https://www.douyu.com/431460
-【女神金】沙发分你一半，一起来追剧！,video://https://www.douyu.com/747764
+【女神金】沙发分你一半 一起来追剧！,video://https://www.douyu.com/747764
 【冰】平安顺遂~~~,video://https://www.douyu.com/74374
 【神 剧】的直播间,video://https://www.douyu.com/3439096
 家有诤子&nbsp;&nbsp;不败其家,video://https://www.douyu.com/6911044
@@ -4297,7 +4297,7 @@ Yuki,video://https://www.huya.com/23663418
 懒猫 美食家 点播,video://https://www.douyu.com/260322
 范闲：第二部什么时候可以播？,video://https://www.douyu.com/7812810
 【蓝翔】。,video://https://www.douyu.com/7459925
-正常开播，欢迎欢迎,video://https://www.douyu.com/319576
+正常开播 欢迎欢迎,video://https://www.douyu.com/319576
 【萌小鬼】剧,video://https://www.douyu.com/3928
 【回首往事】仨房间画面同步显示,video://https://www.douyu.com/1569773
 【牛叔】N分钟带你看完大片,video://https://www.douyu.com/2758565
@@ -4306,7 +4306,7 @@ Yuki,video://https://www.huya.com/23663418
 【倍速播放】快乐会加倍！,video://https://www.douyu.com/4105989
 大星与海绵方块,video://https://www.douyu.com/3949681
 【电视剧】本直播间由天使点播提供技术支持,video://https://www.douyu.com/7623292
-开心锤锤，开心快乐每一天！,video://https://www.douyu.com/9018297
+开心锤锤 开心快乐每一天！,video://https://www.douyu.com/9018297
 【动漫】超燃 怀旧 经典,video://https://www.douyu.com/1174353
 神探狄仁杰,video://https://www.douyu.com/12655359
 全网最清晰林正英僵尸道长,video://https://www.douyu.com/7356023
@@ -4568,7 +4568,7 @@ dy荒野建造,video://https://www.douyu.com/10039437
 360战舰世界-【重播】2026战舰世界日暨玩家嘉年华,video://https://www.douyu.com/9211451
 3秒爱上学习V,video://https://www.douyu.com/9541736
 5毒士,video://https://www.douyu.com/9406600
-757户外-休息几天，准备下个赛季，随缘播~,video://https://www.douyu.com/757122
+757户外-休息几天 准备下个赛季 随缘播~,video://https://www.douyu.com/757122
 77吃不饱oo-极品娇妻谁处,video://https://www.douyu.com/12868606
 77说电影,video://https://www.douyu.com/9444320
 80it电脑网-郑州80it：双11电脑活动开启,video://https://www.douyu.com/434213
@@ -4583,7 +4583,7 @@ Acer丶宏正,video://https://www.douyu.com/10670244
 Aegis丶Lin-PUBG爆破模式12月2日即将上线！；,video://https://www.douyu.com/1909897
 Alielie【南波家族】-CN Nuguri 来也！,video://https://www.douyu.com/10890779
 Angela小兔,video://https://www.douyu.com/9617766
-Aony丶空-钻粉狂欢卡，前在播游戏：星际战甲,video://https://www.douyu.com/527461
+Aony丶空-钻粉狂欢卡 前在播游戏：星际战甲,video://https://www.douyu.com/527461
 Audi是徐帆嗷-全平台最能唠的一男的,video://https://www.douyu.com/983950
 AuriceQwQ-过嫩牛五方蘸肉酱 吃芋泥而不懒,video://https://www.douyu.com/5681268
 BIU一雷哥-这游戏挺好玩啊！,video://https://www.douyu.com/5095833
@@ -4603,7 +4603,7 @@ DMC葡萄鹏-无限PVP部落Mars 今天刷会荣誉,video://https://www.douyu.co
 DM丶神木-僵尸局数首胜秘境钻粉房管车位,video://https://www.douyu.com/5228371
 DNF才艺-金秋打造增幅强化碰瓷辟邪玉,video://https://www.douyu.com/11390993
 DRG小小阳-巅峰第一启动 12828847,video://https://www.douyu.com/12828847
-DS丶淄博陈大少-下午3点，欢乐麻将真好玩！,video://https://www.douyu.com/691696
+DS丶淄博陈大少-下午3点 欢乐麻将真好玩！,video://https://www.douyu.com/691696
 DS女老诗,video://https://www.douyu.com/563536
 DY北北鸭-现7300亿豪喂高手有车位,video://https://www.douyu.com/8465869
 DY近视-尽我所能给你带去快乐,video://https://www.douyu.com/8833128
@@ -4651,7 +4651,7 @@ Michael说大片,video://https://www.douyu.com/8841881
 Minimumsea最小的海-双倍~120钻解锁圣女DMON吧唧,video://https://www.douyu.com/3691980
 MordonFreeman是谁,video://https://www.douyu.com/9524579
 MrGemini-Gemini：陪伴型主播！！,video://https://www.douyu.com/36252
-Nico布布子-布布❤我爱直播，全球唯一预言家~！,video://https://www.douyu.com/9023150
+Nico布布子-布布❤我爱直播 全球唯一预言家~！,video://https://www.douyu.com/9023150
 Nino学长,video://https://www.douyu.com/9525473
 OE档案,video://https://www.douyu.com/6725858
 OneDay小海绵-据说很可爱啊,video://https://www.douyu.com/5513809
@@ -4677,7 +4677,7 @@ TSSS映画,video://https://www.douyu.com/9749339
 TUOK肖恩,video://https://www.douyu.com/9392433
 Tangz阿汤-每天都有进步吗,video://https://www.douyu.com/9645822
 TiAmo七安-从来不缺从头开始的勇气,video://https://www.douyu.com/11747071
-Today依然暖暖-（直❤️播）上班费命，休息费钱,video://https://www.douyu.com/4902516
+Today依然暖暖-（直❤️播）上班费命 休息费钱,video://https://www.douyu.com/4902516
 Tyloo骄阳-马场桂林团播！Day6,video://https://www.douyu.com/6049122
 VG丶762-马场云南行,video://https://www.douyu.com/2492146
 WANJINNY,video://https://www.douyu.com/9567755
@@ -4687,19 +4687,19 @@ WawaOVO-呱呱呱呱呱呱呱呱呱 12808275,video://https://www.douyu.com/12808
 WessonC-无限服 盗贼,video://https://www.douyu.com/12910360
 W总动员,video://https://www.douyu.com/9480767
 XCin888,video://https://www.douyu.com/3617935
-YAQ一再遇佳人-初次相见，恰似久别重逢！,video://https://www.douyu.com/7892580
+YAQ一再遇佳人-初次相见 恰似久别重逢！,video://https://www.douyu.com/7892580
 YAQ一少女公式-距离0.01km点歌/歌厅互动,video://https://www.douyu.com/10920047
-YAQ一恰好心动-所有的好，都不如刚刚好！！！,video://https://www.douyu.com/4016775
+YAQ一恰好心动-所有的好 都不如刚刚好！！！,video://https://www.douyu.com/4016775
 YAQ一花花世界点唱厅-点唱/歌厅/音乐这个厅只唱歌 点歌看玩法,video://https://www.douyu.com/10755703
 YIKa777,video://https://www.douyu.com/8868213
 Yan松鼠大王-乐队主唱激情开麦！！！,video://https://www.douyu.com/12870535
 Yummy琪宝-不播咋办呢7934467,video://https://www.douyu.com/7934467
-Zy丶腰子-开心三角洲，快乐摸大红.,video://https://www.douyu.com/1222615
+Zy丶腰子-开心三角洲 快乐摸大红.,video://https://www.douyu.com/1222615
 aabb虽然菜但是蠢-善良之枪使用者（玩会儿粥,video://https://www.douyu.com/7573695
 a萌小翘臀,video://https://www.douyu.com/7552568
 bestthings丶放假,video://https://www.douyu.com/11752532
 byd小阿超-乱斗小猪头~不是爽局直接喷~,video://https://www.douyu.com/5283485
-cos娃娃爱打豆豆-3d麦技术流神之舌，一个用心做声音的主播,video://https://www.douyu.com/2399030
+cos娃娃爱打豆豆-3d麦技术流神之舌 一个用心做声音的主播,video://https://www.douyu.com/2399030
 csy影-每日心愿2飞机,video://https://www.douyu.com/5532877
 diyy刘頔-宁波小团双倍积分,video://https://www.douyu.com/231059
 douyu素酒-三国战纪：专业HACK20年作者,video://https://www.douyu.com/7892
@@ -4713,7 +4713,7 @@ iu可可曾-扫码给主播 主播给你印钞！,video://https://www.douyu.com/
 i妍霏-感谢哥哥们帮我拿下舞蹈分区第一！,video://https://www.douyu.com/9119044
 i悠丶-我在努力了23888,video://https://www.douyu.com/10739363
 i朱丽叶-被慌哥夸过的女人,video://https://www.douyu.com/12756577
-i泡芙芙-逆风对局，一点点找回节奏,video://https://www.douyu.com/11776083
+i泡芙芙-逆风对局 一点点找回节奏,video://https://www.douyu.com/11776083
 jio不一-【原神】深渊、活动、估号！,video://https://www.douyu.com/2713419
 kibbo-落魄少女打工记,video://https://www.douyu.com/319435
 kk6506,video://https://www.douyu.com/4579455
@@ -4741,7 +4741,7 @@ wtybill-竞技场比赛！,video://https://www.douyu.com/57321
 xiaoxiao1004,video://https://www.douyu.com/2569874
 xiaoyaoT-老纸不想打奥冲了！,video://https://www.douyu.com/10867242
 yaoyao说,video://https://www.douyu.com/884073
-yf海军丷全天带粉-免费带粉上车，5万场国一刘备 克亚瑟,video://https://www.douyu.com/8949741
+yf海军丷全天带粉-免费带粉上车 5万场国一刘备 克亚瑟,video://https://www.douyu.com/8949741
 zyz英梓-S11-黑队 南宁第6天~！,video://https://www.douyu.com/12899567
 z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105855
 、栗子-、栗子的直播间,video://https://www.douyu.com/12891859
@@ -4756,9 +4756,9 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 一只蘇l-宝可梦季前赛小猪冲！！！,video://https://www.douyu.com/895712
 一团肉松子-新驴酱 快乐每一天,video://https://www.douyu.com/12740109
 一块路过的曦瓜皮-我就是网吧大老板！,video://https://www.douyu.com/7375390
-一夜宝贝-免费带粉上车，五万场国服刘备一带四,video://https://www.douyu.com/12057253
+一夜宝贝-免费带粉上车 五万场国服刘备一带四,video://https://www.douyu.com/12057253
 一家之主金贝贝-小牧师今天就要满级啦,video://https://www.douyu.com/697600
-一弦镇尤章-目光所及，皆为仁杰！,video://https://www.douyu.com/9924085
+一弦镇尤章-目光所及 皆为仁杰！,video://https://www.douyu.com/9924085
 一朵老香菇解说,video://https://www.douyu.com/10050914
 一束光开始,video://https://www.douyu.com/8662684
 一条正弦sin,video://https://www.douyu.com/9497985
@@ -4784,11 +4784,11 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 下雨天的肖雨-要是你在就好了。,video://https://www.douyu.com/6851755
 不会玩游戏的黛儿-还是做做日常吧,video://https://www.douyu.com/8152503
 不会骑马的健身少年,video://https://www.douyu.com/8862198
-不喝酒的老陈-40岁中登，能笑着走出大坝吗,video://https://www.douyu.com/12616014
+不喝酒的老陈-40岁中登 能笑着走出大坝吗,video://https://www.douyu.com/12616014
 不太嘻哈的Ccj-S19金铲铲PC新赛季倒计时,video://https://www.douyu.com/660520
 不思异剧场,video://https://www.douyu.com/9297412
 不止150-团播冲冲冲,video://https://www.douyu.com/12824170
-不爱说话的绫-不定时在线，别跑空了哦,video://https://www.douyu.com/10393617
+不爱说话的绫-不定时在线 别跑空了哦,video://https://www.douyu.com/10393617
 不祥之刃c-心之钢卡特见过没？叠到一万血1V5！,video://https://www.douyu.com/5152641
 世界纪录大全,video://https://www.douyu.com/9406359
 丛林工程师,video://https://www.douyu.com/9804149
@@ -4850,7 +4850,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 亿口甜筒-认真经营我的小众直播间,video://https://www.douyu.com/12195609
 亿口蛋卷-听说我的老公在斗鱼,video://https://www.douyu.com/12920187
 仅一天天好运-请水友帮我起个俄语名字,video://https://www.douyu.com/7908181
-今日不服-国庆打造增幅强化金秋礼盒碰瓷，账号评估,video://https://www.douyu.com/276694
+今日不服-国庆打造增幅强化金秋礼盒碰瓷 账号评估,video://https://www.douyu.com/276694
 从不熬夜的熬夜-摇一个幸运筛子~,video://https://www.douyu.com/11362249
 仓鼠召唤-流放八年老玩家专业配装,video://https://www.douyu.com/415332
 仓鼠大逃亡,video://https://www.douyu.com/10354920
@@ -4863,14 +4863,14 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 传奇世界飞龙-重置版新区(鸿运),video://https://www.douyu.com/2041590
 伦帝电影说,video://https://www.douyu.com/9368091
 余初九-在郑州啦(艹皿艹&nbsp;),video://https://www.douyu.com/8955262
-余施施o-今天目标安稳撤离，不贪大红,video://https://www.douyu.com/11894418
+余施施o-今天目标安稳撤离 不贪大红,video://https://www.douyu.com/11894418
 佛山DRG呆呆-好好学习 天天向上 保持专注！,video://https://www.douyu.com/12828848
-佛山DRG柚子-系统正在连接中，请宿主查收,video://https://www.douyu.com/12828846
+佛山DRG柚子-系统正在连接中 请宿主查收,video://https://www.douyu.com/12828846
 佛山DRG梦岚-巅峰赛启动 88824,video://https://www.douyu.com/11739476
 佛山DRG花缘-挑战一晚上冲永恒钻石12468117,video://https://www.douyu.com/12468117
 佛曰影视,video://https://www.douyu.com/9671758
 作弊丶Skyline-【作弊】无限骑士练级大王！,video://https://www.douyu.com/1888622
-你们帅气的小咩-【冲分赛】剑三有困难，咩子哥帮忙！,video://https://www.douyu.com/180304
+你们帅气的小咩-【冲分赛】剑三有困难 咩子哥帮忙！,video://https://www.douyu.com/180304
 你好我是夏洛克-川:DY搜CF夏洛克,video://https://www.douyu.com/122943
 你是我的真爱吗m-RM轮播&amp;点播,video://https://www.douyu.com/4184217
 你的幂幂mm-伤害男人的事情我做不到 7988,video://https://www.douyu.com/11423067
@@ -4879,7 +4879,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 俄罗斯女孩安娜,video://https://www.douyu.com/9314604
 俞俊050402-第一死歌回归！！~,video://https://www.douyu.com/12848246
 倓张TanZ,video://https://www.douyu.com/9687221
-傅紅雪--喝奶茶，8000肝魂天,video://https://www.douyu.com/1534631
+傅紅雪--喝奶茶 8000肝魂天,video://https://www.douyu.com/1534631
 傲世十三-10月30号新区冲,video://https://www.douyu.com/452195
 傲天皇妃sama,video://https://www.douyu.com/2073
 傲娇一喵喵,video://https://www.douyu.com/9392610
@@ -4889,7 +4889,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 兔兔比比Ssy-✨声优✨有格调的男人爱看,video://https://www.douyu.com/6565750
 兔小茉zy-把我当成她再刷一次吧,video://https://www.douyu.com/12913292
 全职pk惜别-直播PK光环灯管不排队,video://https://www.douyu.com/338568
-八九不离食呀-万象棋日常排位，正常对局,video://https://www.douyu.com/12335772
+八九不离食呀-万象棋日常排位 正常对局,video://https://www.douyu.com/12335772
 八卦象棋大师-2026年二代闭关锁☞布局开战。,video://https://www.douyu.com/851040
 八幡老师1,video://https://www.douyu.com/9272043
 八月看大片,video://https://www.douyu.com/8816671
@@ -4903,7 +4903,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 农氏野钓,video://https://www.douyu.com/10103361
 冥王星丶丶,video://https://www.douyu.com/296575
 冬熊零食铺,video://https://www.douyu.com/10586105
-冰之树-快乐的树宝，今天欧气满满了吗,video://https://www.douyu.com/4686040
+冰之树-快乐的树宝 今天欧气满满了吗,video://https://www.douyu.com/4686040
 冰铃丶丶-冰铃：无限满级之后做些什么呢？,video://https://www.douyu.com/2667283
 冷冰冰e-想你的风还是吹到了江西~,video://https://www.douyu.com/12914756
 冷君聊大片,video://https://www.douyu.com/9666219
@@ -4949,7 +4949,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 南枫阿i-来这里起飞就好了,video://https://www.douyu.com/3436094
 博然讲电影,video://https://www.douyu.com/9561992
 卡司一明月-请接收你的宝贝！！,video://https://www.douyu.com/10939764
-卡司一星梦阁1-愿好运如春风常驻，轻抚岁月，温柔你每段路,video://https://www.douyu.com/10799022
+卡司一星梦阁1-愿好运如春风常驻 轻抚岁月 温柔你每段路,video://https://www.douyu.com/10799022
 卡司一遇见-一个全是少女甜妹的直播间,video://https://www.douyu.com/7766407
 卡密密尼,video://https://www.douyu.com/9013989
 卡皮君本人,video://https://www.douyu.com/9050486
@@ -4957,12 +4957,12 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 卿浅koi-❤️艾欧尼亚:来找我玩阿~,video://https://www.douyu.com/1365617
 卿离倾心,video://https://www.douyu.com/7286439
 压力洋哥,video://https://www.douyu.com/5297259
-原来只有我认真了-重生一世，我决定不当奶骑12829836,video://https://www.douyu.com/12829836
+原来只有我认真了-重生一世 我决定不当奶骑12829836,video://https://www.douyu.com/12829836
 又七七呀-每天都要开心 6120788,video://https://www.douyu.com/6120788
 双双vov-【非常757】新人成长中,video://https://www.douyu.com/12915452
-双唐唐唐唐-【双唐】阵营懂哥，不懂就问！,video://https://www.douyu.com/7263885
+双唐唐唐唐-【双唐】阵营懂哥 不懂就问！,video://https://www.douyu.com/7263885
 双笙陈元汐,video://https://www.douyu.com/6476693
-反骨甜妹LC-一个温柔有素质的嘴甜主播，0，0,video://https://www.douyu.com/6554261
+反骨甜妹LC-一个温柔有素质的嘴甜主播 0 0,video://https://www.douyu.com/6554261
 只想中奖噢,video://https://www.douyu.com/8357389
 只给胸小的送礼物-升升牌子吧,video://https://www.douyu.com/9644599
 叫我8宝就好了-我做事你不必放心,video://https://www.douyu.com/10542341
@@ -4992,7 +4992,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 吾恩5nn,video://https://www.douyu.com/9631914
 周六野Zoey,video://https://www.douyu.com/8912150
 周墨看电影,video://https://www.douyu.com/9505584
-周笙zs-哥哥可以刷点嘛，小钱办大事,video://https://www.douyu.com/771592
+周笙zs-哥哥可以刷点嘛 小钱办大事,video://https://www.douyu.com/771592
 周队长captain,video://https://www.douyu.com/9023539
 呼叫小含-来这里烧心就好啦,video://https://www.douyu.com/12899566
 咆哮丶土拨鼠,video://https://www.douyu.com/9564230
@@ -5014,12 +5014,12 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 唐司令说电影,video://https://www.douyu.com/8774345
 唱歌的兔子酱呀-西北第一甜妹！~,video://https://www.douyu.com/12909420
 唱歌的玩玩子-挑战30天不断播之第1天,video://https://www.douyu.com/7843479
-啊啊啊卜-听我碎碎念，陪我岁岁年年 。❤️,video://https://www.douyu.com/2336424
+啊啊啊卜-听我碎碎念 陪我岁岁年年 。❤️,video://https://www.douyu.com/2336424
 啦啦啦不是狗狗狗-大师赛：8点驴鸽vs方丈,video://https://www.douyu.com/633019
 喔唷童夕-今138钻粉！,video://https://www.douyu.com/4532833
 喜人电影,video://https://www.douyu.com/10348735
 喜剧电影笑不停,video://https://www.douyu.com/10298856
-喜子哥888-适合快节奏对局，速战速决,video://https://www.douyu.com/11870728
+喜子哥888-适合快节奏对局 速战速决,video://https://www.douyu.com/11870728
 喝水少年孙十一,video://https://www.douyu.com/9619048
 喵喵Miura-深渊探索任务活动,video://https://www.douyu.com/2537605
 喵喵喵的猫酱酱,video://https://www.douyu.com/11179077
@@ -5027,10 +5027,10 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 喵宝儿呢-❥有位  温柔猛妹 来玩~,video://https://www.douyu.com/5286532
 喵招诗雨,video://https://www.douyu.com/9651121
 喵来啦V,video://https://www.douyu.com/8657669
-喷火龙啊ovO-轮椅流上分，丢掉脑子就是胡！,video://https://www.douyu.com/1103352
+喷火龙啊ovO-轮椅流上分 丢掉脑子就是胡！,video://https://www.douyu.com/1103352
 嘉嘉suki-速通S11票选冠军备战熊掌S1,video://https://www.douyu.com/12899590
 嘉瑜吖-【非常757女团】休假都在干嘛,video://https://www.douyu.com/12912135
-嘻嘻大王、-少爷，小姐开播了！,video://https://www.douyu.com/12628721
+嘻嘻大王、-少爷 小姐开播了！,video://https://www.douyu.com/12628721
 四国军棋欠你幸福-不让我下军棋我就生气,video://https://www.douyu.com/280087
 回到过去子云云-新CD啦出玄晶！！！,video://https://www.douyu.com/5820922
 国士无双人物传奇,video://https://www.douyu.com/9544555
@@ -5039,19 +5039,19 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 圣暮冬-努力战斗！！~,video://https://www.douyu.com/12378388
 在下小苏Su,video://https://www.douyu.com/8658051
 在回忆中寻找,video://https://www.douyu.com/12065601
-地下城与勇士手游官方-DNFU嘉年华直播盛典，玩点新动作！,video://https://www.douyu.com/8727119
+地下城与勇士手游官方-DNFU嘉年华直播盛典 玩点新动作！,video://https://www.douyu.com/8727119
 地狱小猫921-宁波大行动~白银双倍+一元粉丝牌！,video://https://www.douyu.com/12868040
-地球胖丶驴酱-当胡中，看看能得吃多少馒头吧！,video://https://www.douyu.com/2057760
+地球胖丶驴酱-当胡中 看看能得吃多少馒头吧！,video://https://www.douyu.com/2057760
 塔莉娅QAQ-社恐文静内向的小女生,video://https://www.douyu.com/6770423
 墨宇工作室24h带粉-10分钟左右一局24小时有车位,video://https://www.douyu.com/10725261
 墨羽小祎-全新的宝可梦网游~,video://https://www.douyu.com/729589
 墨衣moyi-今天8点来哦,video://https://www.douyu.com/8834570
 墨逗电影,video://https://www.douyu.com/9614847
-墨道烟雨丶-钻粉狂欢！每天开心，健健康康！,video://https://www.douyu.com/10035066
+墨道烟雨丶-钻粉狂欢！每天开心 健健康康！,video://https://www.douyu.com/10035066
 夏derderOwO-【有车位】人体描边是怎样练成的,video://https://www.douyu.com/6540730
 夏利俊EWE路亚,video://https://www.douyu.com/9974427
 夏夜柚子树,video://https://www.douyu.com/9606419
-夏小草Zzz-广东人，天秤座,video://https://www.douyu.com/4254153
+夏小草Zzz-广东人 天秤座,video://https://www.douyu.com/4254153
 夏沫呆呆-23铁女战神很爱打本奥,video://https://www.douyu.com/457523
 夏目学姐-小金鱼下班啦~来哩来哩~,video://https://www.douyu.com/11340921
 外卖仙人成天,video://https://www.douyu.com/9498506
@@ -5097,8 +5097,8 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 奇妙博物馆,video://https://www.douyu.com/9409723
 奇怪电影,video://https://www.douyu.com/9440966
 奇点一可口可乐-斗鱼大事件！,video://https://www.douyu.com/8799916
-奇点一完美香遇-进来暴富，脱单✨没有哥冠,video://https://www.douyu.com/11739094
-奇谋绝境-【奇谋】挨打回来了，家人们！,video://https://www.douyu.com/7622179
+奇点一完美香遇-进来暴富 脱单✨没有哥冠,video://https://www.douyu.com/11739094
+奇谋绝境-【奇谋】挨打回来了 家人们！,video://https://www.douyu.com/7622179
 奇趣研究,video://https://www.douyu.com/8661456
 奈斯六一-天青色.等烟雨,video://https://www.douyu.com/6795737
 奥莉很努力呀-夜游哥时代激情澎湃！！10665467,video://https://www.douyu.com/10665467
@@ -5110,7 +5110,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 奶希Oops-你的电子小榨菜来咯,video://https://www.douyu.com/10705187
 奶酪味的小迷惑-【摄像头】你缺爱播吗？我挺爱播的~,video://https://www.douyu.com/4644645
 奶黄包yuki-林黛玉倒拔垂杨柳~,video://https://www.douyu.com/12300506
-好像是斑比zzZ-家人误解，朋友背叛，进来听我的复仇计划,video://https://www.douyu.com/11024042
+好像是斑比zzZ-家人误解 朋友背叛 进来听我的复仇计划,video://https://www.douyu.com/11024042
 好像视说故事,video://https://www.douyu.com/8891883
 好姐妹恋恋-葬送的芙莉恋喵,video://https://www.douyu.com/12154239
 妈见打ovo,video://https://www.douyu.com/9413151
@@ -5137,7 +5137,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 安安baby--世上唯一不变 12870567,video://https://www.douyu.com/12870567
 安小闫说电影x,video://https://www.douyu.com/1842621
 安琪儿的羽翼,video://https://www.douyu.com/9388783
-宋77o-ˇ ❤可爱要加冰，爱7要走心yo,video://https://www.douyu.com/4822328
+宋77o-ˇ ❤可爱要加冰 爱7要走心yo,video://https://www.douyu.com/4822328
 宋丹是鸟人-鸟、带水友吃饭,video://https://www.douyu.com/535049
 宋林晚-我的爱情大哥在哪里,video://https://www.douyu.com/12312921
 完美世界电竞频道-【预告】1日14点新加坡Major,video://https://www.douyu.com/6829849
@@ -5158,7 +5158,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 小丽说电影,video://https://www.douyu.com/9368016
 小乐碎片-钻石双倍嘻嘻哈哈,video://https://www.douyu.com/9680646
 小乔讲电影,video://https://www.douyu.com/8413908
-小乖吖吖丶-钻粉6倍+PVP/PVE部落，正式服预约,video://https://www.douyu.com/12411640
+小乖吖吖丶-钻粉6倍+PVP/PVE部落 正式服预约,video://https://www.douyu.com/12411640
 小书妤o-我想把你抱进夜里~新人,video://https://www.douyu.com/12916717
 小侠来了,video://https://www.douyu.com/9734042
 小儛电影嘚啵嘚,video://https://www.douyu.com/8362978
@@ -5168,7 +5168,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 小刚学长o,video://https://www.douyu.com/9701497
 小卑鄙丶iwnl-野排做行家里手！给自己找点罪受！,video://https://www.douyu.com/5532543
 小哈尼yo-s11的区我来了,video://https://www.douyu.com/11328146
-小唯FishepyzZo-唯唯？叽里咕噜说什么呢，听不懂只想撒娇,video://https://www.douyu.com/8690608
+小唯FishepyzZo-唯唯？叽里咕噜说什么呢 听不懂只想撒娇,video://https://www.douyu.com/8690608
 小圆a-新驴酱小圆&nbsp;下午见～,video://https://www.douyu.com/12795629
 小太V,video://https://www.douyu.com/9606954
 小姐姐Bie跑哦,video://https://www.douyu.com/8666258
@@ -5201,8 +5201,8 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 小猫今天开心吗-06白羊好骗恋爱脑,video://https://www.douyu.com/12909881
 小田大王0125-日流水保房凑一凑吧！,video://https://www.douyu.com/12846805
 小童节,video://https://www.douyu.com/12068394
-小童酱酱-小得盈满，爱逢其时,video://https://www.douyu.com/7208773
-小素同学丷-【有位】这游戏跟小素玩，不烧心~,video://https://www.douyu.com/6862124
+小童酱酱-小得盈满 爱逢其时,video://https://www.douyu.com/7208773
+小素同学丷-【有位】这游戏跟小素玩 不烧心~,video://https://www.douyu.com/6862124
 小红在农村,video://https://www.douyu.com/1492444
 小羊放映室,video://https://www.douyu.com/9433806
 小美佳呀-大王你今天想我了吗,video://https://www.douyu.com/10106809
@@ -5244,7 +5244,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 尚大人OwO,video://https://www.douyu.com/9656124
 尤优Baby-哎呀 我要晕倒在哥哥怀里了~,video://https://www.douyu.com/1769784
 尹夏恩-留子回国打工 老公你在哪,video://https://www.douyu.com/12828298
-尹寒希-唱歌主播，音乐播播间。,video://https://www.douyu.com/9664772
+尹寒希-唱歌主播 音乐播播间。,video://https://www.douyu.com/9664772
 屁屁鲁男孩,video://https://www.douyu.com/708526
 屁屁鸭家族LOVE,video://https://www.douyu.com/9461930
 居居侠ov0-【非常互娱】祝我生日快乐~,video://https://www.douyu.com/9501700
@@ -5252,7 +5252,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 山东棋王弈哥-继续冲击1000！！,video://https://www.douyu.com/844947
 山里记,video://https://www.douyu.com/9410236
 屿风体育,video://https://www.douyu.com/10329889
-岁月无居-深渊，幻境，幽境，探索,video://https://www.douyu.com/11290452
+岁月无居-深渊 幻境 幽境 探索,video://https://www.douyu.com/11290452
 岚仔ovo-国服野射{双区带粉/帮打},video://https://www.douyu.com/10816573
 峡谷杀神酱油瓶-训练驴酱杯比赛,video://https://www.douyu.com/6717704
 崽崽zaizaiya-12月05生日啦~8821062,video://https://www.douyu.com/8821062
@@ -5263,7 +5263,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 布偶君丶-单四上绝世！,video://https://www.douyu.com/9125856
 布布布bubububu-布布：我回来啦,video://https://www.douyu.com/11265503
 帅帅的汪团-新游放映直播间,video://https://www.douyu.com/4874542
-帽子戏法Chess-夺命象棋飞刀王，刁钻绝情手段,video://https://www.douyu.com/4487219
+帽子戏法Chess-夺命象棋飞刀王 刁钻绝情手段,video://https://www.douyu.com/4487219
 幕撩电影,video://https://www.douyu.com/9486015
 干煸红烧肉,video://https://www.douyu.com/488544
 年年酱牛肉-极品少御音~12619385,video://https://www.douyu.com/12619385
@@ -5272,7 +5272,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 庄尼兔拟音实验室,video://https://www.douyu.com/9546169
 庆皇龙利余,video://https://www.douyu.com/9524210
 开心不熬夜-就想陪着你啊~,video://https://www.douyu.com/7700766
-开心市民甜粥-【非常互娱】世界以痛吻我，我却报之以歌,video://https://www.douyu.com/8379291
+开心市民甜粥-【非常互娱】世界以痛吻我 我却报之以歌,video://https://www.douyu.com/8379291
 开心逛剧场,video://https://www.douyu.com/10329310
 开箱嘤嘤怪,video://https://www.douyu.com/10319056
 异灵术老师-二台露娜拉放羊一天,video://https://www.douyu.com/93589
@@ -5284,7 +5284,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 弹吉他的Miumiu,video://https://www.douyu.com/4564166
 当下频道,video://https://www.douyu.com/9389239
 彭枪枪OVO-长沙呛口小辣椒！,video://https://www.douyu.com/1369397
-彭皮皮丶-娱乐技术主播，各游戏大师！,video://https://www.douyu.com/5743523
+彭皮皮丶-娱乐技术主播 各游戏大师！,video://https://www.douyu.com/5743523
 影子叔V,video://https://www.douyu.com/9446338
 影视集装箱,video://https://www.douyu.com/8651489
 彼岸心属MADEIN伊藤美优,video://https://www.douyu.com/40471
@@ -5303,10 +5303,10 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 心底有场电影-在前行中阿,video://https://www.douyu.com/12162069
 忆暄Ethan,video://https://www.douyu.com/9570042
 快乐的小波子,video://https://www.douyu.com/9039399
-快乐罗卜-阵容成型一半，还缺关键组件,video://https://www.douyu.com/7298033
+快乐罗卜-阵容成型一半 还缺关键组件,video://https://www.douyu.com/7298033
 念儿o-风里雨里直播间等你 12346,video://https://www.douyu.com/6681257
-念念呀丶-奶骑23铁❤ 宝宝别生气了，你先听我狡辩,video://https://www.douyu.com/12036054
-怂小楠-余生那么长，陪我久些又何妨！,video://https://www.douyu.com/11295082
+念念呀丶-奶骑23铁❤ 宝宝别生气了 你先听我狡辩,video://https://www.douyu.com/12036054
+怂小楠-余生那么长 陪我久些又何妨！,video://https://www.douyu.com/11295082
 怕先生s-【怕先生】过个星吧 路过扔一点 谢谢,video://https://www.douyu.com/51814
 思思不爱哭-s11加油,video://https://www.douyu.com/12899568
 怠惰守夜,video://https://www.douyu.com/8842108
@@ -5316,7 +5316,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 恰饭丶DZZ-最后半月的s18,video://https://www.douyu.com/309763
 悦mmm-mm也想要被保护❤~,video://https://www.douyu.com/6464361
 想吃番番番茄-【小奶团】天下无双,video://https://www.douyu.com/11202927
-慧仪hya-到达宁波小团，今天有1元粉丝牌哦！,video://https://www.douyu.com/12899580
+慧仪hya-到达宁波小团 今天有1元粉丝牌哦！,video://https://www.douyu.com/12899580
 憨憨别犯困-备战妹jor,video://https://www.douyu.com/11180817
 懂懂1234,video://https://www.douyu.com/8729614
 懒懒suki-就是你最想要的那种感觉,video://https://www.douyu.com/12883163
@@ -5328,17 +5328,17 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 我们的渺渺-❤魔兽世界无限萌新老妹儿独狼跑商,video://https://www.douyu.com/6936684
 我叫孙火旺,video://https://www.douyu.com/9770949
 我叫鬼鬼呀-山林从不向四季起誓&nbsp;枯荣随缘,video://https://www.douyu.com/6496945
-我家猫呢-有车位：3X3，任务，猛攻！！！,video://https://www.douyu.com/462552
+我家猫呢-有车位：3X3 任务 猛攻！！！,video://https://www.douyu.com/462552
 我是YOLO啊,video://https://www.douyu.com/5077166
 我是一只粽子啊啊,video://https://www.douyu.com/8867276
-我是张晓剑-尝试换棋手，换一种对局思路,video://https://www.douyu.com/12565848
+我是张晓剑-尝试换棋手 换一种对局思路,video://https://www.douyu.com/12565848
 我是怪异君V,video://https://www.douyu.com/10279570
 我是理理y-三团联动冠军fmvp直播间！！！,video://https://www.douyu.com/9184805
 我是阿树酱,video://https://www.douyu.com/9486020
 我的超能力女友,video://https://www.douyu.com/9501159
 我砸晕了牛顿奥,video://https://www.douyu.com/1218414
 戒喵中心,video://https://www.douyu.com/8658212
-战争雷霆老铁-【战争雷霆4K】话不多，问必答，炮很猛,video://https://www.douyu.com/201321
+战争雷霆老铁-【战争雷霆4K】话不多 问必答 炮很猛,video://https://www.douyu.com/201321
 戰临丶Skyline-【戰临】大秘境,video://https://www.douyu.com/1555845
 戴萌兔,video://https://www.douyu.com/9522315
 扒圈圈V,video://https://www.douyu.com/9649913
@@ -5387,10 +5387,10 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 昆特牌之大哥食正野,video://https://www.douyu.com/7919720
 易惜文O-小事化面包 大事化蛋糕,video://https://www.douyu.com/11518380
 易说影视,video://https://www.douyu.com/10859591
-星华丶笨笨熊-万一有人看呢，没人看也播~,video://https://www.douyu.com/11362566
+星华丶笨笨熊-万一有人看呢 没人看也播~,video://https://www.douyu.com/11362566
 星宇丶9527-处处难关又如何~  9527,video://https://www.douyu.com/10089535
 星空茶茶,video://https://www.douyu.com/8635497
-是JAYA不是假牙-复活，手指持续燥热,video://https://www.douyu.com/5375579
+是JAYA不是假牙-复活 手指持续燥热,video://https://www.douyu.com/5375579
 是chshh,video://https://www.douyu.com/9570579
 是不是Pro,video://https://www.douyu.com/9475113
 是个小可爱iiii,video://https://www.douyu.com/9650782
@@ -5403,7 +5403,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 是小西瓜ya-【非常757女团】晚上晚点开播～,video://https://www.douyu.com/11552997
 是希文吖丶-【双倍】祝你今日愉快！,video://https://www.douyu.com/1334765
 是忆昔啊,video://https://www.douyu.com/9455518
-是步萌-23铁奶骑，前期没有盘魂，后期没有毒瓶！,video://https://www.douyu.com/5882839
+是步萌-23铁奶骑 前期没有盘魂 后期没有毒瓶！,video://https://www.douyu.com/5882839
 是真的林虎LinHu,video://https://www.douyu.com/9540113
 是纯洁上校,video://https://www.douyu.com/9666042
 是老欧啊-首先是快乐（直播时间19点-24点）,video://https://www.douyu.com/1151999
@@ -5439,7 +5439,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 有点尤n-所有欧气都给灵儿家 12911663,video://https://www.douyu.com/12911663
 有趣视频分享,video://https://www.douyu.com/1816353
 有部电影儿,video://https://www.douyu.com/9736479
-有鬼yougui-生活还得继续，仍需努力,video://https://www.douyu.com/8751648
+有鬼yougui-生活还得继续 仍需努力,video://https://www.douyu.com/8751648
 朔月OvO-全能人皇 在线点播~,video://https://www.douyu.com/12066052
 朔涵君,video://https://www.douyu.com/9354201
 望舒巴巴-上单万血心之钢乌鸦~看我极限1v5！！！,video://https://www.douyu.com/12867563
@@ -5456,7 +5456,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 李李超欧-【CSTG】茶超训练营,video://https://www.douyu.com/12485490
 李逵bikergirl-【非常互娱】备战妹jor独苗逵,video://https://www.douyu.com/9991833
 村野趣事荟,video://https://www.douyu.com/5794474
-来瓶海之言z-天胡开局，能否守住优势,video://https://www.douyu.com/12106111
+来瓶海之言z-天胡开局 能否守住优势,video://https://www.douyu.com/12106111
 杨山羊goat,video://https://www.douyu.com/6300365
 杨满月咕咕咕-25人英雄洛阳之战,video://https://www.douyu.com/6541597
 杨芋芋-【直播】有空可以帮打哦,video://https://www.douyu.com/8554124
@@ -5492,7 +5492,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 梁糕糕-蓝色星原公测啦~,video://https://www.douyu.com/11823943
 梦夫人啊,video://https://www.douyu.com/9384527
 梦幻张富贵丶-专业帮选号 估号 调号提升,video://https://www.douyu.com/7950984
-梦幻无梦君-109效率五门，菜就多练 空就多刷！,video://https://www.douyu.com/11249938
+梦幻无梦君-109效率五门 菜就多练 空就多刷！,video://https://www.douyu.com/11249938
 梦幻老张-十里桃花狮驼四女魃~,video://https://www.douyu.com/3851631
 梦见狐夭夭-赶作业的孩子伤不起,video://https://www.douyu.com/10804170
 梦觉教游泳,video://https://www.douyu.com/4531679
@@ -5507,7 +5507,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 橙汁oj-期待美好的12月～,video://https://www.douyu.com/12208911
 欧根er-有分同享带粉冲分！王者万象棋,video://https://www.douyu.com/5140547
 欧美电影(🚀),video://https://www.douyu.com/20415
-歌手QvQ-想过，删除闹钟的曰子。,video://https://www.douyu.com/6244666
+歌手QvQ-想过 删除闹钟的曰子。,video://https://www.douyu.com/6244666
 正直的陈易,video://https://www.douyu.com/9365118
 殇老板丶-【声控/人屠巅峰】官方推荐男主播,video://https://www.douyu.com/5637373
 每天吃不饱的力酱-想赚钱太难啦 950805,video://https://www.douyu.com/950805
@@ -5528,14 +5528,14 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 江花语-ios帮打滴滴~,video://https://www.douyu.com/8995624
 江轩琪-江色入怀 万事开怀。,video://https://www.douyu.com/12235225
 汪哥说电影,video://https://www.douyu.com/9312685
-沁沁好甜-新赛季，上分，冲冲冲,video://https://www.douyu.com/9672613
+沁沁好甜-新赛季 上分 冲冲冲,video://https://www.douyu.com/9672613
 沂沐啊,video://https://www.douyu.com/9481137
 沉郁观影,video://https://www.douyu.com/9393577
 沐沐喝咖啡-【小奶团】 要接拉提速48小时！,video://https://www.douyu.com/11404474
 沫子瞪片,video://https://www.douyu.com/8783035
 河北王总-进来看看好玩,video://https://www.douyu.com/5229256
 河南棋王李弈-挥剑一万次,video://https://www.douyu.com/12166316
-河畔的风1-连败开局，寻找翻盘机会,video://https://www.douyu.com/12234322
+河畔的风1-连败开局 寻找翻盘机会,video://https://www.douyu.com/12234322
 油兔不二字幕组,video://https://www.douyu.com/8850453
 泉小喵吖-【五毒】新赛季论剑找我呀,video://https://www.douyu.com/7975789
 洋房姐姐,video://https://www.douyu.com/9172774
@@ -5545,13 +5545,13 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 洛頔超月可楚山圆豆猫-到此一游。,video://https://www.douyu.com/6808817
 洛飕飕,video://https://www.douyu.com/9543361
 洞主丨歌神洞庭湖-欢乐时光已经开始了！,video://https://www.douyu.com/138243
-活力小秋-慢工出烂活，欲速则不达,video://https://www.douyu.com/11295790
-活泼开朗的媛ge-天上地下，唯我独尊。,video://https://www.douyu.com/12828271
+活力小秋-慢工出烂活 欲速则不达,video://https://www.douyu.com/11295790
+活泼开朗的媛ge-天上地下 唯我独尊。,video://https://www.douyu.com/12828271
 流小豆,video://https://www.douyu.com/2441228
 流心影者,video://https://www.douyu.com/9447717
 流星丶Meteor丶丶-钻粉138！备战妹jor！！！,video://https://www.douyu.com/11969011
 流离啊i-吾有一计可使汉室幽而复明,video://https://www.douyu.com/12845899
-流风卷云-控场卡牌搭配，限制敌方核心,video://https://www.douyu.com/12029566
+流风卷云-控场卡牌搭配 限制敌方核心,video://https://www.douyu.com/12029566
 浅笑Giao-家人们我来啦！,video://https://www.douyu.com/9177702
 浣茶茶-【直播中】幻想剧诗最后一天啦,video://https://www.douyu.com/10607332
 浩贤说电影,video://https://www.douyu.com/10535867
@@ -5566,7 +5566,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 涛哥测评,video://https://www.douyu.com/613850
 涛浪浪电影,video://https://www.douyu.com/5424258
 涵钰、-娶川渝婆娘享幸福人生,video://https://www.douyu.com/9111098
-淂意a-竞拍抢关键牌，争夺对局主动,video://https://www.douyu.com/12105694
+淂意a-竞拍抢关键牌 争夺对局主动,video://https://www.douyu.com/12105694
 淮秀帮官方,video://https://www.douyu.com/2519745
 深山老湿爱上林正英-山山：天梯冲个第一!,video://https://www.douyu.com/10061156
 淼漫迷,video://https://www.douyu.com/9455567
@@ -5595,20 +5595,20 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 火宗君丶,video://https://www.douyu.com/9580477
 火柴人HyunsDojo,video://https://www.douyu.com/9430394
 灬白衣飘雪灬-B桌回看！魂天陪你看比赛！激情解说！,video://https://www.douyu.com/12790256
-灭冠-新赛季，上大分！！,video://https://www.douyu.com/11571834
+灭冠-新赛季 上大分！！,video://https://www.douyu.com/11571834
 灵佑奇谈,video://https://www.douyu.com/9678207
 灵魂Su-办卡上车！有车位,video://https://www.douyu.com/12301277
 炸了毛的塘-命定之人是你吗 12147270,video://https://www.douyu.com/12147270
 炸毛张-对黑了对黑了~,video://https://www.douyu.com/209737
-点唱Live卿音-卿音欢迎你回家，享受音乐盛宴！,video://https://www.douyu.com/7903307
-点唱一余音-余音绕梁，温暖你的心！,video://https://www.douyu.com/5992344
+点唱Live卿音-卿音欢迎你回家 享受音乐盛宴！,video://https://www.douyu.com/7903307
+点唱一余音-余音绕梁 温暖你的心！,video://https://www.douyu.com/5992344
 然续续,video://https://www.douyu.com/9609171
 熊圆圆ouo-熊圆圆ouo的直播间,video://https://www.douyu.com/12899573
-燕徊硯-吃万象瓜，然后三橙受害！,video://https://www.douyu.com/6517467
+燕徊硯-吃万象瓜 然后三橙受害！,video://https://www.douyu.com/6517467
 爪子drumdoll,video://https://www.douyu.com/6428730
 爱吃甜烧饼-【蓝色星原】内测玩家 有问必答~,video://https://www.douyu.com/10200986
 爱吃鱼的石原-OB一下游戏之夜！！！,video://https://www.douyu.com/921393
-爱搬砖的老虎-最快搬砖，两天三亿,video://https://www.douyu.com/7191589
+爱搬砖的老虎-最快搬砖 两天三亿,video://https://www.douyu.com/7191589
 爱星影视,video://https://www.douyu.com/9476806
 爱玩客iVankr,video://https://www.douyu.com/317409
 爱看剧的家Fat喵,video://https://www.douyu.com/65943
@@ -5626,7 +5626,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 特工队丶甘肃小浩哥-饿死了 饿死了  饿死了,video://https://www.douyu.com/5768365
 特特zzz-桂林山水甲天下 8813116,video://https://www.douyu.com/8813116
 犀利影评,video://https://www.douyu.com/9647845
-狂小豆--如果我们之间有隔阂了，能发个纳尼重来不？,video://https://www.douyu.com/12901454
+狂小豆--如果我们之间有隔阂了 能发个纳尼重来不？,video://https://www.douyu.com/12901454
 狂拽酷炫,video://https://www.douyu.com/4332
 狂野的种马小说家,video://https://www.douyu.com/8849703
 狂阿弥爷,video://https://www.douyu.com/8975282
@@ -5636,7 +5636,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 猪弟驸马爷,video://https://www.douyu.com/8862501
 猫丶趴趴,video://https://www.douyu.com/1255068
 猫九撒嘛-【小奶团】魔王护勇闯巴克什,video://https://www.douyu.com/5131732
-猫叔灬灬-【猫叔】11月最后一天，随便玩玩~~~,video://https://www.douyu.com/47378
+猫叔灬灬-【猫叔】11月最后一天 随便玩玩~~~,video://https://www.douyu.com/47378
 猫叔说电影,video://https://www.douyu.com/9820039
 猫咪电影,video://https://www.douyu.com/11673725
 猫总白一航,video://https://www.douyu.com/9517105
@@ -5658,7 +5658,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 玥宛儿-感恩遇见 锦壤存念,video://https://www.douyu.com/12627621
 玥宝lucky-捕捉一只黏人小宝贝~~~,video://https://www.douyu.com/9724463
 玩剑圣的毛毛虫-十万把中单剑圣请指教,video://https://www.douyu.com/2845610
-玩命河豚-要上传说，来这就行。,video://https://www.douyu.com/10594301
+玩命河豚-要上传说 来这就行。,video://https://www.douyu.com/10594301
 玩机器丶Machine-小众宝藏结晶直播间 6657,video://https://www.douyu.com/6979222
 玩蛇姐姐-游戏高手来了,video://https://www.douyu.com/8458376
 珞珞说电影,video://https://www.douyu.com/3718888
@@ -5671,7 +5671,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 瑜岁岁a-21号回家了晚点见～,video://https://www.douyu.com/11916959
 瑟克斯潘克斯,video://https://www.douyu.com/9370434
 瓦岗寨主坑爹李,video://https://www.douyu.com/7661496
-甄知棒-阵容万花筒，你想看的都有,video://https://www.douyu.com/3014399
+甄知棒-阵容万花筒 你想看的都有,video://https://www.douyu.com/3014399
 甜亓一日进斗金-瞅啥瞅 不进来一胎八个,video://https://www.douyu.com/12410930
 甜心汤圆ouo-你是我朝夕相伴触手可及的虚拟,video://https://www.douyu.com/12385910
 甜瓜不是呆瓜-【甜瓜】钻粉狂欢卡！,video://https://www.douyu.com/8702345
@@ -5698,7 +5698,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 疯奶丶大硕-大锤八十小锤秒,video://https://www.douyu.com/5324055
 疯狂小潴潴,video://https://www.douyu.com/5522351
 白司令W-日常休息  明天来,video://https://www.douyu.com/5244979
-白妖妖呢-想课后辅导的猛男，进！！！,video://https://www.douyu.com/12697183
+白妖妖呢-想课后辅导的猛男 进！！！,video://https://www.douyu.com/12697183
 白燥No1,video://https://www.douyu.com/280064
 白白的胖胖呀-⭐️团长来咯⭐️,video://https://www.douyu.com/501761
 白纸挽风-万灵竞技受难视角,video://https://www.douyu.com/181756
@@ -5713,11 +5713,11 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 目黑川i-【目黑川】勤劳的小蜜蜂,video://https://www.douyu.com/8436373
 看不见的罗杰,video://https://www.douyu.com/8821917
 看个M啊,video://https://www.douyu.com/9720919
-睡懵的吱吱-感谢支持，祝健康好运,video://https://www.douyu.com/8708470
+睡懵的吱吱-感谢支持 祝健康好运,video://https://www.douyu.com/8708470
 睡懵的小亦-长相舒服 相处自在 没有大哥,video://https://www.douyu.com/11806770
 石头老纪,video://https://www.douyu.com/9047060
 石小蓉-让你舒服的房间♫钻粉138~,video://https://www.douyu.com/717613
-石页的第一根矛s-石页：海克斯大乱斗，精彩的博弈,video://https://www.douyu.com/593392
+石页的第一根矛s-石页：海克斯大乱斗 精彩的博弈,video://https://www.douyu.com/593392
 码咦呀嘿呼-好久没玩儿过了,video://https://www.douyu.com/12857603
 祀戎丶-【CSTG】祀戎：太空歌剧 远行星号,video://https://www.douyu.com/5888447
 祈风1v9-国服第一VN！一个打八百多个！,video://https://www.douyu.com/8302
@@ -5767,7 +5767,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 精彩短剧看不停,video://https://www.douyu.com/11824307
 糖心儿er-给你我所有的爱,video://https://www.douyu.com/12507522
 糯九丶-21铁奶骑❤️限量供应,video://https://www.douyu.com/12294361
-糯糯p-布 哩 布 咯，我 是 个 机 器 人,video://https://www.douyu.com/12598324
+糯糯p-布 哩 布 咯 我 是 个 机 器 人,video://https://www.douyu.com/12598324
 紫灵z-小众宝藏游戏 魔兽世界,video://https://www.douyu.com/2113049
 纆緣老给给,video://https://www.douyu.com/9543413
 红油钵钵鸡oi-救救钵钵鸡,video://https://www.douyu.com/12896973
@@ -5781,13 +5781,13 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 绮漫-十安--10w＋神豪正在观看,video://https://www.douyu.com/12432679
 绮漫-珍妮88888888-我要你明媚 不轻易流眼泪,video://https://www.douyu.com/12668921
 绮漫-肚肚0vo-有你在的话 我期待每个明天,video://https://www.douyu.com/12811596
-绮漫-青椰-小小的，很可爱,video://https://www.douyu.com/12872293
+绮漫-青椰-小小的 很可爱,video://https://www.douyu.com/12872293
 维塔利在野外,video://https://www.douyu.com/9804068
 维多利亚饼-好运来好运来好运来来来,video://https://www.douyu.com/12138977
 绵绵冰y-泥嚎！ 12242333,video://https://www.douyu.com/12242333
 罐装老K,video://https://www.douyu.com/9566210
 网友咸几几,video://https://www.douyu.com/2174405
-罗一可o-今天打房救救，凑凑,video://https://www.douyu.com/12235739
+罗一可o-今天打房救救 凑凑,video://https://www.douyu.com/12235739
 罗休休休,video://https://www.douyu.com/9403178
 罗先生699,video://https://www.douyu.com/12065805
 罗叔说戏,video://https://www.douyu.com/9788756
@@ -5807,17 +5807,17 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 老人家小熊猫君,video://https://www.douyu.com/753342
 老张zzzzzzzzZ-打打排位看看训练赛,video://https://www.douyu.com/6218591
 老杨怪-GMSCW开搞！！！,video://https://www.douyu.com/6141287
-老王已上山-【CSTG】随便玩玩，找寻快乐,video://https://www.douyu.com/9820663
+老王已上山-【CSTG】随便玩玩 找寻快乐,video://https://www.douyu.com/9820663
 老王的夜电影院,video://https://www.douyu.com/3498219
 老王追剧吧,video://https://www.douyu.com/9937291
 老电影故事,video://https://www.douyu.com/9167273
 老盆栽苏言-卧龙三尺之内必有凤雏,video://https://www.douyu.com/5301404
-老罗爱玩游戏-无限服：跑博学者，逛遍艾泽拉斯,video://https://www.douyu.com/503175
+老罗爱玩游戏-无限服：跑博学者 逛遍艾泽拉斯,video://https://www.douyu.com/503175
 老花一打九-大胆的把你当高手~,video://https://www.douyu.com/6153094
-老顾很白很白-安卓可帮打，随时上号,video://https://www.douyu.com/6158435
+老顾很白很白-安卓可帮打 随时上号,video://https://www.douyu.com/6158435
 考拉-24K音乐盒子-【极品点唱】第一首免费！,video://https://www.douyu.com/10952867
 耿枫QUQ-和平皮肤 和平小店咨询,video://https://www.douyu.com/7573365
-联众老菜鸟的棋中说奇-❤听鸟说甚，看花笑谁。,video://https://www.douyu.com/273956
+联众老菜鸟的棋中说奇-❤听鸟说甚 看花笑谁。,video://https://www.douyu.com/273956
 肖九拙-《狱中秘》11月29日晚间直播中,video://https://www.douyu.com/4369877
 肥宅小草,video://https://www.douyu.com/8887438
 肥肥超猛的-木乃伊小丑雪国购买入口,video://https://www.douyu.com/6113303
@@ -5841,9 +5841,9 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 花菜菜cc-【非常互娱】拌饭小菜,video://https://www.douyu.com/8066549
 芳芳说故事,video://https://www.douyu.com/9401905
 芽依依na-来看顶级魅魔,video://https://www.douyu.com/12707467
-芽妤ovo-没大哥，放心刷 12662936,video://https://www.douyu.com/12662936
+芽妤ovo-没大哥 放心刷 12662936,video://https://www.douyu.com/12662936
 芽芽MoM-大大怪将军 小小怪真的很想你,video://https://www.douyu.com/12913961
-苏绵绵zy-愿岁并谢，与长友兮,video://https://www.douyu.com/12876953
+苏绵绵zy-愿岁并谢 与长友兮,video://https://www.douyu.com/12876953
 苏阿灿户外-熊掌224S11,video://https://www.douyu.com/3903192
 若轻云之蔽月兮,video://https://www.douyu.com/9262563
 若雪abby-要怎样才可以吸引你,video://https://www.douyu.com/11714068
@@ -5857,7 +5857,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 荒野动物园,video://https://www.douyu.com/9663833
 荒野建筑指南,video://https://www.douyu.com/10226974
 荒野视界,video://https://www.douyu.com/10675329
-荣耀洋洋-【洋洋】小众，独立，单机游戏！,video://https://www.douyu.com/557171
+荣耀洋洋-【洋洋】小众 独立 单机游戏！,video://https://www.douyu.com/557171
 莉雅好酷呀-祝早安酱生日快乐 6006319,video://https://www.douyu.com/6006319
 莫子龍-每天玩24小时fconline,video://https://www.douyu.com/9464982
 莫湮湮-莫湮：执剑断仇收人包机票+月卡,video://https://www.douyu.com/513624
@@ -5922,41 +5922,41 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 起来啦小躺,video://https://www.douyu.com/8849047
 超wu的大白兔,video://https://www.douyu.com/2925299
 超神OP-群雄杯街机比赛正式开始！,video://https://www.douyu.com/42234
-超级B脸-是的，硬汉回来了,video://https://www.douyu.com/9760035
+超级B脸-是的 硬汉回来了,video://https://www.douyu.com/9760035
 超级无敌妞妞崽-高手小妞来惹,video://https://www.douyu.com/11829886
 超级无敌美少女叶子-❤️今天进来的人会暴富❤️,video://https://www.douyu.com/10105196
 趣评测李杰灵,video://https://www.douyu.com/751316
 跟着盟哥去探秘,video://https://www.douyu.com/1178229
-轩轩Alan-【小奶团】最近有点事，就播晚上场哟！,video://https://www.douyu.com/10963455
+轩轩Alan-【小奶团】最近有点事 就播晚上场哟！,video://https://www.douyu.com/10963455
 轩邈Elias,video://https://www.douyu.com/9412454
 转职官-第四季挑战服即将开启,video://https://www.douyu.com/11629234
-软芙绵绵爱跳舞-没人守护没人刷，绵绵老公在谁家？,video://https://www.douyu.com/12798406
+软芙绵绵爱跳舞-没人守护没人刷 绵绵老公在谁家？,video://https://www.douyu.com/12798406
 软萌宁宝-和平集市精英手册小店,video://https://www.douyu.com/5717917
 软软糯糯奶糖-粉丝牌免费帮肝,video://https://www.douyu.com/12647295
 轻娱-谬斯少女-【79厅】比封面可爱一点点,video://https://www.douyu.com/12838951
 轻娱、唇御-轻娱9厅唇、御-全厅等宠～,video://https://www.douyu.com/12694616
 轻娱丶八百烟娇-轻娱8厅  恭喜BLG夺冠！！！,video://https://www.douyu.com/8853345
 轻娱丶初恋岛-轻娱52厅-来压星穹,video://https://www.douyu.com/5757529
-轻娱丶十里桃花-轻娱10厅：全麦优质，等待大哥中,video://https://www.douyu.com/9264192
+轻娱丶十里桃花-轻娱10厅：全麦优质 等待大哥中,video://https://www.douyu.com/9264192
 轻娱丶幻晨沐岸-轻娱81厅-关注了你~快来看看是谁叭,video://https://www.douyu.com/12081347
 轻娱丶拾月阁-轻娱88厅  100w人正在观看,video://https://www.douyu.com/10594904
 轻娱丶春色撩人-轻娱28厅-今晚20点半厅战,video://https://www.douyu.com/9816403
 轻娱丶昭锦华阙-轻娱2厅：30号晚8:30需要哥哥投喂～,video://https://www.douyu.com/11977112
-轻娱丶晚巷酒馆-轻娱86厅 他刚走，速来~,video://https://www.douyu.com/11508661
-轻娱丶梦屿花栖-轻娱82厅：大哥别跑了，回来看看我们吧~,video://https://www.douyu.com/12182131
-轻娱丶萦芑如棠-轻娱80厅-新厅开业，欢迎捧场！！！,video://https://www.douyu.com/12880859
+轻娱丶晚巷酒馆-轻娱86厅 他刚走 速来~,video://https://www.douyu.com/11508661
+轻娱丶梦屿花栖-轻娱82厅：大哥别跑了 回来看看我们吧~,video://https://www.douyu.com/12182131
+轻娱丶萦芑如棠-轻娱80厅-新厅开业 欢迎捧场！！！,video://https://www.douyu.com/12880859
 轻娱丶西西里岛-轻娱83厅-30号晚20.30不见不散,video://https://www.douyu.com/10833327
-轻娱丶雾落际野-轻娱85厅-㊗佳佳，小洋菊都生日快乐鸭～,video://https://www.douyu.com/12417070
+轻娱丶雾落际野-轻娱85厅-㊗佳佳 小洋菊都生日快乐鸭～,video://https://www.douyu.com/12417070
 轻娱拾光屿-【7】10万人正在观看,video://https://www.douyu.com/10886679
 轻娱毒领疯骚-87精神病院,video://https://www.douyu.com/10729468
 辅助言-我是新手！ 10615728,video://https://www.douyu.com/10615728
 辣辣0o0-新驴酱upupup,video://https://www.douyu.com/12899462
 辣辣妹-dy篮区最后的常青树,video://https://www.douyu.com/241852
-辰仔owo-爆发阵容试玩，追求快速终结,video://https://www.douyu.com/7570583
+辰仔owo-爆发阵容试玩 追求快速终结,video://https://www.douyu.com/7570583
 辰哥说电影,video://https://www.douyu.com/9371407
 达不刘yl-爸爸我错了,video://https://www.douyu.com/12591548
 过往1908,video://https://www.douyu.com/8721095
-这个人就是一剑-我画地为牢啊，燕大哥。,video://https://www.douyu.com/252652
+这个人就是一剑-我画地为牢啊 燕大哥。,video://https://www.douyu.com/252652
 迪士尼o-O-s11来这里喂猪就好啦～,video://https://www.douyu.com/12157371
 迪奥丷-【迪奥】 该方舟了,video://https://www.douyu.com/11503751
 迷人的大魔猪-感谢阿玛给我的一切 阿玛睡个好觉,video://https://www.douyu.com/4365727
@@ -5964,7 +5964,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 迷离之道丶-迷离劫：乱斗萧炎！,video://https://www.douyu.com/514974
 追寻那解不开的问题,video://https://www.douyu.com/5727066
 追捕夏天的疯子-一款主角是光头的游戏,video://https://www.douyu.com/3730065
-退堂鼓演奏大师哇-高分段对局，容错空间很小,video://https://www.douyu.com/12360550
+退堂鼓演奏大师哇-高分段对局 容错空间很小,video://https://www.douyu.com/12360550
 逍遥自在白辰皓,video://https://www.douyu.com/8859276
 逐梦电影,video://https://www.douyu.com/4058285
 邦Sa-挑战吃10鸡！鸡王之王就是我！,video://https://www.douyu.com/5720533
@@ -5980,7 +5980,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 野蛮女友菡菡-惹我是吧 算你会挑软柿子,video://https://www.douyu.com/801429
 金枪娱,video://https://www.douyu.com/2798717
 金渐层沈同学,video://https://www.douyu.com/9516467
-金金--不能一直看，越看越有感觉,video://https://www.douyu.com/12872759
+金金--不能一直看 越看越有感觉,video://https://www.douyu.com/12872759
 鎏酸v,video://https://www.douyu.com/9546016
 鐵牛杰哥,video://https://www.douyu.com/8815425
 鑫酱盘动漫,video://https://www.douyu.com/9547575
@@ -5996,7 +5996,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 长乐点唱一盛夏光年-盛夏光年[点唱厅]----推西柚汁儿,video://https://www.douyu.com/10508463
 长官小笨蛋-⚠️已經消耗一次免費觀看次數！,video://https://www.douyu.com/12410205
 长庚旧梦,video://https://www.douyu.com/11288935
-长弓乌兰Ulan-我尴尬的沉默里，泪！水！在！滴！,video://https://www.douyu.com/3849066
+长弓乌兰Ulan-我尴尬的沉默里 泪！水！在！滴！,video://https://www.douyu.com/3849066
 阳仔骑行,video://https://www.douyu.com/9329185
 阿乐fps-新人主播！需要支持！谢谢喵！,video://https://www.douyu.com/7459835
 阿九筒的春天,video://https://www.douyu.com/3705679
@@ -6014,28 +6014,28 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 阿礼ovo-礼礼勇闯户外,video://https://www.douyu.com/12660062
 阿福Afuuu-【双倍】 Maybe not today,video://https://www.douyu.com/1967734
 阿魁方言配音,video://https://www.douyu.com/9442903
-阿鱼吃饱饱-闹你想闹的，麻了算我的,video://https://www.douyu.com/10695499
+阿鱼吃饱饱-闹你想闹的 麻了算我的,video://https://www.douyu.com/10695499
 阿鱼鱼鱼鱼呀-PVP部落  钻粉6.4倍！  ❤,video://https://www.douyu.com/9675547
 阿龙ccccc-S级ad驴酱杯备战,video://https://www.douyu.com/12845350
 陆海涛721-【小奶团】直播-雀神集市八折门票钻石,video://https://www.douyu.com/11069898
-陆铭昊-三角洲别联系我了，我怕伊莫误会,video://https://www.douyu.com/7730973
+陆铭昊-三角洲别联系我了 我怕伊莫误会,video://https://www.douyu.com/7730973
 陈浩南丶ABS-[钻粉5.4倍+双倍亲密]传奇威龙王！,video://https://www.douyu.com/9122413
 陈瀚Siri,video://https://www.douyu.com/759805
 陈阿脸-【暗黑】12/2新赛季❤,video://https://www.douyu.com/689342
-陌小陌-鼻炎犯了，话少,video://https://www.douyu.com/48261
+陌小陌-鼻炎犯了 话少,video://https://www.douyu.com/48261
 陶可可coco-魔女可❤今日有可！星夜疾驰！,video://https://www.douyu.com/2501233
 隐紫大人不会吐槽,video://https://www.douyu.com/9207457
 隐者丶丶-【小蜜蜂】马场寻桂之旅,video://https://www.douyu.com/7939731
 隔了吱儿罢-欢迎来到我的直播间啊 12895287,video://https://www.douyu.com/12895287
 雨凡呀-无限PVP部落/联盟❤快要打本本了~,video://https://www.douyu.com/9116168
 雨夜腾龙-环世界-阿菜,video://https://www.douyu.com/7702211
-雨子话-❤不一定要厉害，但一定要快乐~,video://https://www.douyu.com/307589
+雨子话-❤不一定要厉害 但一定要快乐~,video://https://www.douyu.com/307589
 雨家张时6512-咆哮复古小张,video://https://www.douyu.com/11435361
 雨帆灬-贼法大秘+无限服法骑,video://https://www.douyu.com/2805008
 雨忆动漫,video://https://www.douyu.com/9568700
 雨晨in-国服野射双区有位缺号打,video://https://www.douyu.com/7672810
 零奇零西-51级E老师大大升级快乐～E在即安心～～,video://https://www.douyu.com/9676000
-雷疯小叔-雷疯讲棋：努力直播，熬死所有人！,video://https://www.douyu.com/291514
+雷疯小叔-雷疯讲棋：努力直播 熬死所有人！,video://https://www.douyu.com/291514
 霜银-爆肝影之刃零,video://https://www.douyu.com/2689138
 霹雳舞大叔,video://https://www.douyu.com/1528853
 青龍丶-【青龍】影之刃零  沉浸不了一点式体验,video://https://www.douyu.com/11587373
@@ -6053,7 +6053,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 飞碟说官方,video://https://www.douyu.com/1449125
 飞行员欧文讲故事,video://https://www.douyu.com/9678790
 食人狂魔汉尼拔j-斗鱼No.1拔语,video://https://www.douyu.com/11921577
-饭饭不饿o-进来坐，一起吃口热饭,video://https://www.douyu.com/12915436
+饭饭不饿o-进来坐 一起吃口热饭,video://https://www.douyu.com/12915436
 饮月丶扶风-慢慢升级 不要心急,video://https://www.douyu.com/12625870
 饱饱咪呀-真男人不站门口 进来看看饱饱咪吧！！！！,video://https://www.douyu.com/12906152
 饼饼xox-那个过于喜欢你的妹妹,video://https://www.douyu.com/12869007
@@ -6061,15 +6061,15 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 香菜碎碎念鸭,video://https://www.douyu.com/9663665
 马小跳在这儿,video://https://www.douyu.com/9722147
 驯良-b级打野备战驴酱杯,video://https://www.douyu.com/5222700
-驴酱丶辰林-欸，突然出现~,video://https://www.douyu.com/552918
+驴酱丶辰林-欸 突然出现~,video://https://www.douyu.com/552918
 驴酱阿松-迈不开腿！张不开嘴,video://https://www.douyu.com/71091
 骚东-国服熊猫 90%胜率速推金牌顶级教学,video://https://www.douyu.com/539244
 骚易丶-开心每一天...,video://https://www.douyu.com/2207607
 高攀了这人间1,video://https://www.douyu.com/9651506
 高能恐怖片段君,video://https://www.douyu.com/10401475
-魏王杯杯酒-预告:12月4号4序本，主号开荒,video://https://www.douyu.com/6010360
+魏王杯杯酒-预告:12月4号4序本 主号开荒,video://https://www.douyu.com/6010360
 魔兽世界无限雄二-魔兽世界无限熊二,video://https://www.douyu.com/12912646
-魔兽神奇大叔-盗贼PVP备赛练习，PVE刷恶魔之击,video://https://www.douyu.com/207474
+魔兽神奇大叔-盗贼PVP备赛练习 PVE刷恶魔之击,video://https://www.douyu.com/207474
 魔术师丶西索,video://https://www.douyu.com/6610883
 鱼公益善-惠影湖北乐享生活--惠民观影活动发布仪式,video://https://www.douyu.com/686877
 鱼子酱大户-孤的王位孤的子民孤的一文宁,video://https://www.douyu.com/12666506
@@ -6078,7 +6078,7 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 鱼玥一初遇-这里好运常在！！！,video://https://www.douyu.com/12405960
 鱼玥一心动讯号-全斗鱼最开心的直播间～,video://https://www.douyu.com/9509418
 鱼玥一樱花之恋-新厅新遇新恋～,video://https://www.douyu.com/12472180
-鱼玥一知鸢予你-老婆不在家，一个人 偷偷看....,video://https://www.douyu.com/12171307
+鱼玥一知鸢予你-老婆不在家 一个人 偷偷看....,video://https://www.douyu.com/12171307
 鱼玥一第七秒-发财 被爱 好运常在 12786302,video://https://www.douyu.com/12786302
 鱼玥一遇见心动-心软的神 你在那,video://https://www.douyu.com/12165702
 鱼玥一闲情漫步-怀民亦未寝,video://https://www.douyu.com/12088690
@@ -6098,17 +6098,17 @@ z枫枫-排位渡劫局四出翻盘超激动,video://https://www.douyu.com/12105
 黄栗子Ye,video://https://www.douyu.com/9046097
 黑T毒物,video://https://www.douyu.com/3579219
 黑欢喜-耳石症犯了【双倍亲密】,video://https://www.douyu.com/2456621
-黑羽流浪的黑羽-【暗黑】萌新的福音，全职业导师~！,video://https://www.douyu.com/6718130
+黑羽流浪的黑羽-【暗黑】萌新的福音 全职业导师~！,video://https://www.douyu.com/6718130
 黑翼天王-深渊/日常/体力/任务/探索,video://https://www.douyu.com/11286102
 黑衣陌秦mq,video://https://www.douyu.com/9559308
-黑魔鬼鱼11-尝试全新搭配，探索对局玩法,video://https://www.douyu.com/12195943
+黑魔鬼鱼11-尝试全新搭配 探索对局玩法,video://https://www.douyu.com/12195943
 默陌丶丶-【钻粉狂欢】4K60帧！GTA6启动！,video://https://www.douyu.com/4872710
 齐司礼,video://https://www.douyu.com/9481340
 齐木楠雄的哦呼v,video://https://www.douyu.com/9415755
 龍奇少将-有那么一。。技术！！,video://https://www.douyu.com/8892381
 龙又z,video://https://www.douyu.com/9477915
 龙哥盘电影,video://https://www.douyu.com/9736161
-龙四爷攻略组-明天剧诗，后天测评挽昼！,video://https://www.douyu.com/479079
+龙四爷攻略组-明天剧诗 后天测评挽昼！,video://https://www.douyu.com/479079
 龙大人不喷火zZ,video://https://www.douyu.com/9437298
 龙视开心麻花街,video://https://www.douyu.com/9374862
 龙馍馍UP,video://https://www.douyu.com/1717648
@@ -6236,7 +6236,7 @@ YY用户,video://https://www.yy.com/1382736818
 超清鬼片 港片,video://https://www.yy.com/1335509613
 恐怖电影,video://https://www.yy.com/24066336
 经典燕双鹰,video://https://www.yy.com/22089862
-新主播，求照顾,video://https://www.yy.com/1382690406
+新主播 求照顾,video://https://www.yy.com/1382690406
 小太阳 正在直播,video://https://www.yy.com/29067083
 战狼7吴京退役,video://https://www.yy.com/1382773714
 五号特工组和平ff,video://https://www.yy.com/1414967772
@@ -6319,7 +6319,7 @@ YY用户,video://https://www.yy.com/1382736818
 亲爱的热爱的,video://https://www.yy.com/1354932433
 大汉贤后卫子夫,video://https://www.yy.com/1382735569
 仙剑奇侠传-神仙姐姐驾到,video://https://www.yy.com/1382749903
-北京爱情故事，心动不打烊,video://https://www.yy.com/1382744423
+北京爱情故事 心动不打烊,video://https://www.yy.com/1382744423
 密子君,video://https://www.yy.com/1382736717
 院线动作大片,video://https://www.yy.com/1382736900
 这部剧你居然没看过？,video://https://www.yy.com/1354932355
@@ -6420,7 +6420,7 @@ YY用户,video://https://www.yy.com/1382736818
 经典倚天屠龙记,video://https://www.yy.com/25444932
 国内动作大片,video://https://www.yy.com/1382745176
 国外科幻,video://https://www.yy.com/1382736800
-惊悚，恐怖欢迎点播,video://https://www.yy.com/67857780
+惊悚 恐怖欢迎点播,video://https://www.yy.com/67857780
 国产电影-就是闹着玩的,video://https://www.yy.com/1354931503
 国外经典—小鬼当家,video://https://www.yy.com/1354658064
 嘻嘻熙熙,video://https://www.yy.com/1382735585
@@ -6460,7 +6460,7 @@ YY用户,video://https://www.yy.com/1382736818
 国外高分大片,video://https://www.yy.com/1382736867
 名媛望族-精彩港剧,video://https://www.yy.com/1354932431
 你最爱的小龙女-神雕侠侣,video://https://www.yy.com/1354926637
-热血少年上线，《长歌行》开播,video://https://www.yy.com/1382736802
+热血少年上线 《长歌行》开播,video://https://www.yy.com/1382736802
 紧急营救,video://https://www.yy.com/1354926676
 本山快乐营1,video://https://www.yy.com/1354936209
 不用加班真开心,video://https://www.yy.com/1354930924
@@ -6470,21 +6470,21 @@ YY用户,video://https://www.yy.com/1382736818
 能耐大了第1季,video://https://www.yy.com/1354930195
 洪大哥系列,video://https://www.yy.com/1354888743
 银河护卫队-国外科幻巨作,video://https://www.yy.com/1382736815
-藏地密码：秘境探险，悬念拉满,video://https://www.yy.com/1382851576
+藏地密码：秘境探险 悬念拉满,video://https://www.yy.com/1382851576
 什么会让你快乐,video://https://www.yy.com/54886912
 百家讲坛-红楼梦篇,video://https://www.yy.com/1382741639
 致敬星爷致敬经典,video://https://www.yy.com/1354889048
 金牌喜剧班,video://https://www.yy.com/1354889009
 科幻电影-环太平洋,video://https://www.yy.com/1354936170
 溏心风暴之家好月圆,video://https://www.yy.com/1354888747
-忠诚无畏，战犬出击,video://https://www.yy.com/1354930225
+忠诚无畏 战犬出击,video://https://www.yy.com/1354930225
 当旺爸爸-港剧,video://https://www.yy.com/1354936208
 蝙蝠侠：侠影之谜,video://https://www.yy.com/1382736719
-生存大战，尽显人性,video://https://www.yy.com/1414864186
+生存大战 尽显人性,video://https://www.yy.com/1414864186
 怪医文三块-影视剧,video://https://www.yy.com/1354936154
 白鹿原-国内经典战争片,video://https://www.yy.com/1354931488
 电影,video://https://www.yy.com/1351496216
-绝境博弈，无路可逃,video://https://www.yy.com/1382851597
+绝境博弈 无路可逃,video://https://www.yy.com/1382851597
 国产动作电影,video://https://www.yy.com/1382736858
 超燃科幻大片：明日边缘,video://https://www.yy.com/1382736835
 欢乐集结号4,video://https://www.yy.com/1382736889
@@ -6504,7 +6504,7 @@ YY用户,video://https://www.yy.com/1382736818
 宫心计-港剧-古装,video://https://www.yy.com/1354933540
 刘旸教主脱口秀合集,video://https://www.yy.com/1354930189
 热血战争巨作,video://https://www.yy.com/1382745087
-抗日神片，燃爆抗战热血魂,video://https://www.yy.com/1354926600
+抗日神片 燃爆抗战热血魂,video://https://www.yy.com/1354926600
 本山快乐营2,video://https://www.yy.com/1382736718
 国家地理音乐风光纪录片,video://https://www.yy.com/1382749951
 能耐大了！德云社演技爆棚,video://https://www.yy.com/1354930915
@@ -6531,12 +6531,12 @@ BBC纪录片之王：地球无限,video://https://www.yy.com/1382735625
 宇宙护卫队--国漫,video://https://www.yy.com/1382736837
 东北奇缘：江湖情缘,video://https://www.yy.com/1354936238
 热血抗日电影,video://https://www.yy.com/1382749907
-悬疑反转，直击真相,video://https://www.yy.com/1354930954
+悬疑反转 直击真相,video://https://www.yy.com/1354930954
 憨豆先生勇闯美国！,video://https://www.yy.com/1382745190
 另类猪妖爆笑逆袭,video://https://www.yy.com/1354936155
 悬疑武侠电影—九门,video://https://www.yy.com/1382828768
-几米漫画改编，温暖你这个秋季,video://https://www.yy.com/1354936199
-时代剧，黄土高天,video://https://www.yy.com/1414864180
+几米漫画改编 温暖你这个秋季,video://https://www.yy.com/1354936199
+时代剧 黄土高天,video://https://www.yy.com/1414864180
 贾玲春晚小品,video://https://www.yy.com/1382736720
 PK地球神,video://https://www.yy.com/1382736872
 真实揭露全球军火贸易的黑暗史诗,video://https://www.yy.com/1354932409
@@ -6545,7 +6545,7 @@ PK地球神,video://https://www.yy.com/1382736872
 法国版《家有儿女》治愈所有不开心,video://https://www.yy.com/1382851137
 老牌经典喜剧-笨贼妙探,video://https://www.yy.com/1354932405
 致命武器3,video://https://www.yy.com/1382749918
-冰层覆盖地球，人类如何生存,video://https://www.yy.com/1382735573
+冰层覆盖地球 人类如何生存,video://https://www.yy.com/1382735573
 喜剧爱情电影：不期而遇,video://https://www.yy.com/1382745181
 陈意涵主演全新结局步步惊心,video://https://www.yy.com/1382745092
 燕双鹰猎鹰,video://https://www.yy.com/1414812324
@@ -6565,7 +6565,7 @@ A级保镖上演死亡任务,video://https://www.yy.com/1354936221
 小人国——介子鬼城,video://https://www.yy.com/1382749950
 大饭店：浮华饭店里的人情冷暖,video://https://www.yy.com/1382745099
 大台风,video://https://www.yy.com/1382735583
-拳拳到肉，搏击燃情,video://https://www.yy.com/1382736870
+拳拳到肉 搏击燃情,video://https://www.yy.com/1382736870
 颠覆秩序的声浪狂潮,video://https://www.yy.com/1354932426
 老夫少妻搞笑忘年恋,video://https://www.yy.com/1354932391
 机械战警1-3,video://https://www.yy.com/1382736854
@@ -6576,20 +6576,20 @@ A级保镖上演死亡任务,video://https://www.yy.com/1354936221
 太空生命？高分科幻电影开播,video://https://www.yy.com/1382851586
 搬山道人之落天荒,video://https://www.yy.com/1382736916
 迷宫终章：解药争夺与人性抉择,video://https://www.yy.com/1382749953
-笔墨传情，致敬经典——妙墨中国心,video://https://www.yy.com/1382745178
+笔墨传情 致敬经典——妙墨中国心,video://https://www.yy.com/1382745178
 笑傲江湖-电视剧,video://https://www.yy.com/1354936128
-古人踢足球，爆笑仙球大战,video://https://www.yy.com/1354930945
+古人踢足球 爆笑仙球大战,video://https://www.yy.com/1354930945
 TVB力作：团圆,video://https://www.yy.com/1382745094
-我的家人听不见，但我的爱你会听见,video://https://www.yy.com/1354936178
-笨贼一箩筐，笑出腹肌！,video://https://www.yy.com/1382741640
+我的家人听不见 但我的爱你会听见,video://https://www.yy.com/1354936178
+笨贼一箩筐 笑出腹肌！,video://https://www.yy.com/1382741640
 重启,video://https://www.yy.com/1354888736
 嗜血巨狼突袭人类,video://https://www.yy.com/1382735560
 致敬不屈的抗日英雄,video://https://www.yy.com/1382736817
 探险纪录片：荒野垂钓,video://https://www.yy.com/1382745111
 毒力觉醒的异能逆袭狂潮,video://https://www.yy.com/1354926735
-papi酱主演，北漂生活中的爱情与梦想,video://https://www.yy.com/1382745124
+papi酱主演 北漂生活中的爱情与梦想,video://https://www.yy.com/1382745124
 萌鸡小队S1-国漫,video://https://www.yy.com/1382736904
-最佳下饭小甜剧，暖心暖胃,video://https://www.yy.com/1382741637
+最佳下饭小甜剧 暖心暖胃,video://https://www.yy.com/1382741637
 程序员用AI复活挚爱,video://https://www.yy.com/1382749911
 天龙八部（国语版）,video://https://www.yy.com/1382736855
 巾帼枭雄之义海豪情,video://https://www.yy.com/1382736859
@@ -6623,14 +6623,14 @@ papi酱主演，北漂生活中的爱情与梦想,video://https://www.yy.com/138
 返乡青年撞破村中隐秘——村里有情况,video://https://www.yy.com/1382749940
 不一样的花木兰传奇,video://https://www.yy.com/1354930903
 梅艳芳主演喜剧电影,video://https://www.yy.com/1382735627
-狼叔终章，为守护变种人殊死一搏,video://https://www.yy.com/1382736913
+狼叔终章 为守护变种人殊死一搏,video://https://www.yy.com/1382736913
 悬疑剧-河神,video://https://www.yy.com/1353413683
 正邪边缘搅动的江湖风云,video://https://www.yy.com/1382735566
 高分动作片——创可贴,video://https://www.yy.com/1382735568
 无间归途,video://https://www.yy.com/1382735571
 浪客剑心：传说的完结篇,video://https://www.yy.com/1382736820
-硬汉搭档扫黑，致命武器2,video://https://www.yy.com/1382736865
-武状元落魄，神谕指引丐帮逆袭,video://https://www.yy.com/1382736882
+硬汉搭档扫黑 致命武器2,video://https://www.yy.com/1382736865
+武状元落魄 神谕指引丐帮逆袭,video://https://www.yy.com/1382736882
 西雅图未眠夜,video://https://www.yy.com/1354936231
 无双花木兰,video://https://www.yy.com/1382749917
 冒牌大保镖——三流团队乌龙喜剧,video://https://www.yy.com/1382735581
@@ -6705,7 +6705,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 乔·科伊热辣开麦,video://https://www.yy.com/1382735625
 买车前看一看 不然血亏,video://https://www.yy.com/1349602814
 亚洲笑星征服美国,video://https://www.yy.com/1382736920
-从溺水到冠军，热血泳坛励志传奇,video://https://www.yy.com/1382736723
+从溺水到冠军 热血泳坛励志传奇,video://https://www.yy.com/1382736723
 他的剧本我只是观众,video://https://www.yy.com/1356158015
 仙剑风云再起,video://https://www.yy.com/1354933556
 仙灵儿,video://https://www.yy.com/1382736887
@@ -6723,7 +6723,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 动物世界,video://https://www.yy.com/1382749889
 匪帮传奇故事,video://https://www.yy.com/1382749941
 十大经典港剧之《大时代》,video://https://www.yy.com/1354930891
-古装喜剧合集，还能玩起穿越？！,video://https://www.yy.com/1382749905
+古装喜剧合集 还能玩起穿越？！,video://https://www.yy.com/1382749905
 叶问全集,video://https://www.yy.com/1382828771
 吐槽大会 第1季,video://https://www.yy.com/1354936210
 吾儿可教-经典电视剧,video://https://www.yy.com/1354932391
@@ -6773,14 +6773,14 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 就是要疯狂,video://https://www.yy.com/1354936145
 尽享国内精彩战争片,video://https://www.yy.com/1382745094
 巨蛛嗜血狂,video://https://www.yy.com/1354930903
-异地演出，炸场奇遇,video://https://www.yy.com/1382735561
+异地演出 炸场奇遇,video://https://www.yy.com/1382735561
 异类入侵高能反转,video://https://www.yy.com/1354936217
 德鲁纳酒店-韩剧,video://https://www.yy.com/1354931488
 心动0距离,video://https://www.yy.com/1459168376
 心动信号甜蜜发酵,video://https://www.yy.com/1382736819
 心理追凶-港剧,video://https://www.yy.com/1354936207
 必看科幻片合集,video://https://www.yy.com/1354936221
-忠犬救主，一段感动人心的陪伴之旅,video://https://www.yy.com/1382736719
+忠犬救主 一段感动人心的陪伴之旅,video://https://www.yy.com/1382736719
 快递小哥变身英雄,video://https://www.yy.com/1354932405
 怀旧小品,video://https://www.yy.com/1382736821
 憨夫憨妇闯情关,video://https://www.yy.com/1382735581
@@ -6795,7 +6795,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 攻壳机动队,video://https://www.yy.com/1382745089
 斗破苍穹玄幻剧,video://https://www.yy.com/1356051105
 新主播求关注和支持,video://https://www.yy.com/1353454489
-新弦已张，静候谁的指尖与故事？,video://https://www.yy.com/1354936170
+新弦已张 静候谁的指尖与故事？,video://https://www.yy.com/1354936170
 新时代农村青年的热血奋斗记,video://https://www.yy.com/1382736715
 无罪推定-港剧,video://https://www.yy.com/1354936208
 星爷经典-百看不厌,video://https://www.yy.com/1382736808
@@ -6836,7 +6836,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 碟中谍系列-国外动作大片,video://https://www.yy.com/1354930181
 碟中谍系列电影,video://https://www.yy.com/1382736836
 神秘来客闯入,video://https://www.yy.com/1382736820
-笑果伴酒，快乐中秋,video://https://www.yy.com/1382745092
+笑果伴酒 快乐中秋,video://https://www.yy.com/1382745092
 第一滴血全集,video://https://www.yy.com/1354932355
 精彩动漫斗罗斗破,video://https://www.yy.com/76101626
 红楼梦1987经典版,video://https://www.yy.com/1382745084
@@ -6851,7 +6851,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 缉妖法海传-国内电影,video://https://www.yy.com/1354936203
 美女保镖出击！,video://https://www.yy.com/1354936231
 翡翠凤凰-影视剧,video://https://www.yy.com/1354926666
-老表，你好Hea！-精彩港剧,video://https://www.yy.com/1382736873
+老表 你好Hea！-精彩港剧,video://https://www.yy.com/1382736873
 聊斋志异S1,video://https://www.yy.com/1382736975
 聪明的顺溜之雄鹰小子S2-国漫,video://https://www.yy.com/1382736903
 艾迪格里芬：经典就是我,video://https://www.yy.com/1354932409
@@ -6867,7 +6867,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 豪哥带我们发财,video://https://www.yy.com/23402146
 赛道争锋！,video://https://www.yy.com/1382736853
 赵本山宋小宝小品大全,video://https://www.yy.com/1382745331
-赵牡丹，辛辣开麦,video://https://www.yy.com/1382736893
+赵牡丹 辛辣开麦,video://https://www.yy.com/1382736893
 超乎意料的国外侦探,video://https://www.yy.com/1382735543
 超激烈的猎食场面,video://https://www.yy.com/1382749898
 超炫科幻大片,video://https://www.yy.com/1382736840
@@ -6901,7 +6901,7 @@ YY果国际电影频道,video://https://www.yy.com/1382627144
 国内玄幻,video://https://www.yy.com/1354932444
 监狱风云2,video://https://www.yy.com/1354933540
 霸星降临,video://https://www.yy.com/1354936168
-一代经典电影，我很快乐,video://https://www.yy.com/1354932420
+一代经典电影 我很快乐,video://https://www.yy.com/1354932420
 叶问1-4-甄子丹,video://https://www.yy.com/1382745176
 英叔之古墓狂魔,video://https://www.yy.com/1354930894
 笑傲江湖吕颂贤版,video://https://www.yy.com/1507704566
