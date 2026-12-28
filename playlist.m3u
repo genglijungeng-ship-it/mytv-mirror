@@ -25197,7 +25197,21 @@ http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=1172267036
 #EXTINF:-1 tvg-id="HBO Hits台湾版" tvg-name="HBO Hits台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Hits台湾版·影视
 http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
 http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+http://96.44.160.246:9999/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
+https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
 http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
@@ -25214,12 +25228,6 @@ http://50.7.233.114:8278/Hbosignature/playlist.m3u8
 https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
-#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
-http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
-http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
 http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
@@ -25229,7 +25237,21 @@ http://159.69.66.238/hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版
 http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
 http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+http://96.44.160.246:9999/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
+https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
 http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
@@ -25246,12 +25268,6 @@ http://50.7.233.114:8278/Hbosignature/playlist.m3u8
 https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
-#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
-http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
-http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
 http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature台湾版" tvg-name="HBO Signature台湾版" group-title="HBO台湾版" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbo.png",HBO Signature台湾版·影视
@@ -25491,7 +25507,21 @@ http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=1172267036
 #EXTINF:-1 tvg-id="HBO HD" tvg-name="HBO HD" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohdtaiwan.png",HBO HD
 http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
 http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+http://96.44.160.246:9999/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
+https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
 http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
@@ -25508,10 +25538,6 @@ http://50.7.233.114:8278/Hbosignature/playlist.m3u8
 https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
-http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
-http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
 http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature
@@ -57739,7 +57765,21 @@ http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=1172267036
 #EXTINF:-1 tvg-id="HBO Hits" tvg-name="HBO Hits·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbohits.png",HBO Hits·影视
 http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
 http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+https://125.227.132.249:8080/hls/hbo_signature/index.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+http://96.44.160.246:9999/smt.php?id=Hbosignature
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+https://smt.giptv.indevs.in/Hbosignature/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
+https://smt.goiptv.us.ci/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
 http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
@@ -57756,12 +57796,6 @@ http://50.7.233.114:8278/Hbosignature/playlist.m3u8
 https://smart.pendy.dpdns.org/Smart.php?id=hbosignature_twn
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13534.ts
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
-http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
-http://www.stagzplay.net:8072/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
 http://stagzplay.net:8072/Hbosignature/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hbosignature.png",HBO Signature·影视
