@@ -183,7 +183,7 @@ TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 CinemaWorld,https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 My Cinema Europe HD 我的歐洲電影,https://clawcloud.goiptv.de5.net/litv.php?id=litv-ftv10&token=xiatianshigou
 人間衛視,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-HBO Hits,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
+HBO Hits,http://pili-live-hdl.qhmywl.com:80/dsdtv/c971b59822c6a91fab4bad8ca9b45f6b.m3u8
 TVBS精采台,http://2.1ll.l.cd:80/gat.php?id=tvbs-jc
 wedotv Movies,https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 东森幼幼 Yoyo TV,http://hk3.66678966.xyz/xh.php?id=ebc-yoyo
@@ -315,11 +315,11 @@ JET综合台,http://211.23.95.147:18881/live/45_h265.ts
 国家地理悠人,http://pili-live-hdl.qhmywl.com:80/dsdtv/0293b493509468a0a896adea05ad5e30.m3u8
 EYE TV旅游台,http://hk3.66678966.xyz/xh.php?id=eyetv-travel
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
-HBO,http://2.1ll.l.cd:80/gat.php?id=hbo
-Cinemax,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
-HBO Family,http://2.1ll.l.cd:80/gat.php?id=hbo-family
-HBO HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
-HBO Signature,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
+HBO,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+Cinemax,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
+HBO Family,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO HD,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+HBO Signature,http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
 EYE TV戏剧台,http://hk3.66678966.xyz/xh.php?id=eyetv-drama
 国兴卫视,http://pili-live-hdl.qhmywl.com:80/dsdtv/148acbf5aac2d7a9afc4b6ab6e8f05ec.m3u8
 ET综合台,http://pili-live-hdl.qhmywl.com:80/dsdtv/f6e19af652637cfde3c0f5d34822b4b5.m3u8
@@ -8331,16 +8331,16 @@ NHK総合,http://62.210.89.250:24696/?id=555fa67e237d3927
 「斗鱼」跑跑卡丁车,video://https://www.douyu.com/7722576
 「斗鱼」跑跑卡丁车•手游,video://https://www.douyu.com/6672862
 HBO台湾版,#genre#
-HBO台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo
-HBO台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
-HBO Hits台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
-HBO Hits台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
-HBO Signature台湾版,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-HBO Signature台湾版·影视,http://stagzplay.net:8072/hbosignature_twn/playlist.m3u8
-HBO Family台湾版,http://2.1ll.l.cd:80/gat.php?id=hbo-family
-HBO Family台湾版·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
-Cinemax台湾版,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
-Cinemax台湾版·影视,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
+HBO台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+HBO台湾版·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+HBO Hits台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/c971b59822c6a91fab4bad8ca9b45f6b.m3u8
+HBO Hits台湾版·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/c971b59822c6a91fab4bad8ca9b45f6b.m3u8
+HBO Signature台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
+HBO Signature台湾版·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
+HBO Family台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO Family台湾版·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+Cinemax台湾版,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
+Cinemax台湾版·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
 新疆,#genre#
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8
 兵团七师胡杨河新闻综合,https://liveout.btzx.com.cn/ybtkau/078syl.m3u8
@@ -9187,17 +9187,17 @@ ViuTVsix·影视,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 龙华戏剧·影视,https://8.fast.hidns.vip/163189/lhxj
 龙华经典·影视,https://cdn.qd.je/163189/lhjd
 龙祥时代·影视,http://live1.aesq.top:96/xhch/gat.php?id=lstime
-CINEMAX(TW)·影视,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
-Cinemax Asia Taiwan (1080p)·影视,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
+CINEMAX(TW)·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
+Cinemax Asia Taiwan (1080p)·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/mono.m3u8
-HBO·影视,http://2.1ll.l.cd:80/gat.php?id=hbo
-Cinemax·影视,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
-HBO Family·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
-HBO HD·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
-HBO Hits·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-signature
-HBO Signature·影视,http://php.jdshipin.com:8880/smt.php?id=Hbosignature
-HBO TW·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+HBO·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+Cinemax·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
+HBO Family·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+HBO HD·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+HBO Hits·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/c971b59822c6a91fab4bad8ca9b45f6b.m3u8
+HBO Signature·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
+HBO TW·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
 TVB Plus·影视,http://cdn5.163189.xyz/163189/tvbp
 SUPER煲劇·影视,https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id=SSIT
 SUPER劇場·影视,https://mytvsuper.858.qzz.io/jump?url=https://mytv.passwdword.xyz/mytv265.php?id=STVM
@@ -9239,9 +9239,9 @@ EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 风云剧场·影视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
 都市剧场·影视,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 邵氏影院·影视,http://www.goodiptv.club/douyu/4246519
-HBO台湾·影视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
-HBO家庭·影视,http://2.1ll.l.cd:80/gat.php?id=hbo-family
-CINEMAX台湾·影视,http://live1.aesq.top:96/xhch/gat.php?id=cinemax
+HBO台湾·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
+HBO家庭·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
+CINEMAX台湾·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
 🇸🇬 Astro频道,#genre#
 Astro Arena 2,http://62.210.89.250:24696/?id=b25841cf4b9f8bdb
 Astro Oasis,http://62.210.89.250:24696/?id=5f173fe71bad38a7
