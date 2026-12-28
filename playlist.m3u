@@ -23512,6 +23512,8 @@ http://70.39.201.210/gatt/?id=gat%3A%3Atvb-ylxw
 #EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/entertainmentnews.png" vpn="1",TVB娱乐新闻
 https://media-sync.onpod.ai/relay-003cba0577ef/s/3564.m3u8
 #EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowxingyingyue.png",NOW星影粤
+http://dl.rivn.top/yueshi.php?id=1056
+#EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowxingyingyue.png",NOW星影粤
 http://hk3.66678966.xyz/xh.php?id=now-superstars-y
 #EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowxingyingyue.png",NOW星影粤
 https://caonima.898757.xyz/l/Bj6nLC2E6PpfaWPB6aEvDNShIokqmpYGydya6VqlVPd10Bmrn3kvCY4NKtAbILG5/play
@@ -56131,6 +56133,8 @@ https://cdn12.178.indevs.in/163189/mce
 http://210.210.155.35:80/uq2663/h/h18/01.m3u8
 #EXTINF:-1 tvg-id="My Cinema Europe HD 我的歐洲電影" tvg-name="My Cinema Europe HD 我的歐洲電影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/mycinemaeuropehdwodeouzhoudianying.png",My Cinema Europe HD 我的歐洲電影·影视
 https://caonima.898757.xyz/l/qfJXLe_2Fn7xOUg55bxLyPOewlAk1eY3ktOzLFBvKvseiEQz84Y8IIGNpouQstdq/index.m3u8
+#EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowxingyingyue.png",NOW星影粤·影视
+http://dl.rivn.top/yueshi.php?id=1056
 #EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowxingyingyue.png",NOW星影粤·影视
 http://hk3.66678966.xyz/xh.php?id=now-superstars-y
 #EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/nowxingyingyue.png",NOW星影粤·影视
