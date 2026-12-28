@@ -2351,6 +2351,7 @@ CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ
 卫视4K,#genre#
 CCTV-4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.0.82:8000
 CCTV-8K,http://8.134.101.151/cctv8k
+CCTV16-4K,http://180.97.247.27/tlivecloud-ipv6.ysp.cctv.cn/ysp/2012492303.m3u8
 湖南卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.67:8000
 浙江卫视4K,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
 东方卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.69:8000
@@ -2365,6 +2366,7 @@ CCTV-8K,http://8.134.101.151/cctv8k
 江西卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.101:8000
 重庆卫视4K,http://njbobo.mycloudnas.com:4022/rtp/239.49.1.103:8000
 贵州卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.114:7980
+多彩文体4K,http://esxi.juzhijian.com:8822/rtp/239.16.20.39:10390
 地方台,#genre#
 中国教育3,https://live.v1.mk/api/ghyx.php?id=CETV3HD_2000
 国学频道,http://125.47.143.11:10000/rtp/225.1.4.196:1311
