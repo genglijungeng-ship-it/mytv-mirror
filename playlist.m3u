@@ -57827,6 +57827,80 @@ http://211.23.95.147:18881/live/71_h265.ts
 https://caonima.898757.xyz/l/7MQeDxXsPenWSHCNeRM8zG3ynbynZmfuPZXNWg4J-R6t9ZzefYA4MtvtMl1mxvXv/play
 #EXTINF:-1 tvg-id="CINEMAX台湾" tvg-name="CINEMAX台湾·影视" group-title="🎬 电影电视剧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/cinemax-hk.png",CINEMAX台湾·影视
 https://caonima.898757.xyz/l/UOJ3CngljWdJEAekmPwgKLA7ZIgIQ3uDe7rNpSgOFQd9BDKLsqBGTa7FiQt5bLOL/play
+#EXTINF:-1 tvg-id="Showcase Movie" tvg-name="Showcase Movie·影视" group-title="🎬 电影电视剧",Showcase Movie·影视
+http://php.jdshipin.com:8880/smt.php?id=Showcase_mega
+#EXTINF:-1 tvg-id="Showcase Movie" tvg-name="Showcase Movie·影视" group-title="🎬 电影电视剧",Showcase Movie·影视
+http://96.44.160.246:9999/smt.php?id=Showcase_mega
+#EXTINF:-1 tvg-id="Showcase Movie" tvg-name="Showcase Movie·影视" group-title="🎬 电影电视剧",Showcase Movie·影视
+http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-5782
+#EXTINF:-1 tvg-id="影迷数位电影 HD" tvg-name="影迷数位电影 HD·影视" group-title="🎬 电影电视剧",影迷数位电影 HD·影视
+http://pull-l3-cny.douyincdn.com/third/stream-6ea2b038f2ce633a65f0450895f6679e.m3u8
+#EXTINF:-1 tvg-id="影迷数位电影 HD" tvg-name="影迷数位电影 HD·影视" group-title="🎬 电影电视剧",影迷数位电影 HD·影视
+http://www.336699.live:1935/blockfour/4gtv-4gtv011.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="影迷数位电影 HD" tvg-name="影迷数位电影 HD·影视" group-title="🎬 电影电视剧",影迷数位电影 HD·影视
+https://tv.iill.top/litv/litv-ftv15
+#EXTINF:-1 tvg-id="影迷数位电影 HD" tvg-name="影迷数位电影 HD·影视" group-title="🎬 电影电视剧",影迷数位电影 HD·影视
+http://220.135.64.124:5050/litv-ftv15/index.m3u8?proxy=true
+#EXTINF:-1 tvg-id="影迷数位电影 HD" tvg-name="影迷数位电影 HD·影视" group-title="🎬 电影电视剧",影迷数位电影 HD·影视
+http://85.237.207.150:50007/of-litv-ftv15/index.m3u8
+#EXTINF:-1 tvg-id="Rock Extreme" tvg-name="Rock Extreme·影视" group-title="🎬 电影电视剧",Rock Extreme·影视
+http://www.336699.live:1935/blocksix/4gtv-live138.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="ROCKXSTREAM" tvg-logo="https://smart.946985.filegear-sg.me/logo/RockExtreme.png" group-title="🎬 电影电视剧" vpn="1" clearkey="56e7f3bf6e1f142a3ac51b2ca83e7919:ba733df582f18b4b9c990a52d61d2fc6",Rock Extreme·影视
+https://www.mpd.cc.cd/mytv265.php?id=RKEX
+#EXTINF:-1 tvg-id="AXN台湾 HD" tvg-name="AXN台湾 HD·影视" group-title="🎬 电影电视剧",AXN台湾 HD·影视
+http://pili-live-hdl.qhmywl.com:80/dsdtv/c762110b3eef8bcccce5863643dd66aa.m3u8
+#EXTINF:-1 tvg-id="AXN台湾 HD" tvg-name="AXN台湾 HD·影视" group-title="🎬 电影电视剧",AXN台湾 HD·影视
+http://php.jdshipin.com:8880/smt.php?id=axn_twn
+#EXTINF:-1 tvg-id="AXN台湾 HD" tvg-name="AXN台湾 HD·影视" group-title="🎬 电影电视剧",AXN台湾 HD·影视
+http://96.44.160.246:9999/smt.php?id=axn_twn
+#EXTINF:-1 tvg-id="AXN台湾 HD" tvg-name="AXN台湾 HD·影视" group-title="🎬 电影电视剧",AXN台湾 HD·影视
+http://xsmt.ccwu.cc/xsmt/smt.php?id=906
+#EXTINF:-1 tvg-id="AXN台湾 HD" tvg-name="AXN台湾 HD·影视" group-title="🎬 电影电视剧",AXN台湾 HD·影视
+http://125.227.210.55:4050/VideoInput/play.ts
+#EXTINF:-1 tvg-id="Warner HD" tvg-name="Warner HD·影视" group-title="🎬 电影电视剧",Warner HD·影视
+http://pili-live-hdl.qhmywl.com:80/dsdtv/a645bdeafb1216c23352144c3505bd8c.m3u8
+#EXTINF:-1 tvg-id="Warner HD" tvg-name="Warner HD·影视" group-title="🎬 电影电视剧",Warner HD·影视
+http://php.jdshipin.com:8880/smt.php?id=WarnerTV
+#EXTINF:-1 tvg-id="Warner HD" tvg-name="Warner HD·影视" group-title="🎬 电影电视剧",Warner HD·影视
+http://96.44.160.246:9999/smt.php?id=WarnerTV
+#EXTINF:-1 tvg-id="Warner HD" tvg-name="Warner HD·影视" group-title="🎬 电影电视剧",Warner HD·影视
+http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 tvg-id="HITS HD" tvg-name="HITS HD·影视" group-title="🎬 电影电视剧",HITS HD·影视
+http://pili-live-hdl.qhmywl.com:80/dsdtv/e6d6d3927102ce6e0e99187b52946497.m3u8
+#EXTINF:-1 tvg-id="HITS HD" tvg-name="HITS HD·影视" group-title="🎬 电影电视剧",HITS HD·影视
+http://php.jdshipin.com:8880/smt.php?id=Hits
+#EXTINF:-1 tvg-id="HITS HD" tvg-name="HITS HD·影视" group-title="🎬 电影电视剧",HITS HD·影视
+http://96.44.160.246:9999/smt.php?id=Hits
+#EXTINF:-1 tvg-id="HITS HD" tvg-name="HITS HD·影视" group-title="🎬 电影电视剧",HITS HD·影视
+http://www.336699.live:1935/blocksix/4gtv-live620.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="HITS HD" tvg-name="HITS HD·影视" group-title="🎬 电影电视剧",HITS HD·影视
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+http://pili-live-hdl.qhmywl.com:80/dsdtv/357252de83720e30d40c00bfba69c497.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+http://www.336699.live:1935/blocksix/4gtv-live069.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+http://hk3.66678966.xyz:8107/?id=hsj_001854
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+http://85.237.207.150:50007/of-4gtv-live069/index.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+https://media-sync.onpod.ai/relay-003cba0577ef/s/59.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld HD" tvg-name="CinemaWorld HD·影视" group-title="🎬 电影电视剧",CinemaWorld HD·影视
+https://ktpremium.world/live/80996723/20332/1124499.m3u8
+#EXTINF:-1 tvg-id="龙祥电影 HD" tvg-name="龙祥电影 HD·影视" group-title="🎬 电影电视剧",龙祥电影 HD·影视
+http://pull-l3-cny.douyincdn.com/third/stream-c32278dece9f79334a2a878aaa730e95.m3u8
+#EXTINF:-1 tvg-id="龙祥电影 HD" tvg-name="龙祥电影 HD·影视" group-title="🎬 电影电视剧",龙祥电影 HD·影视
+http://119.140.58.190:9901/hls/14/index.m3u8
+#EXTINF:-1 tvg-id="龙祥电影 HD" tvg-name="龙祥电影 HD·影视" group-title="🎬 电影电视剧",龙祥电影 HD·影视
+http://120.84.96.108:808/hls/35/index.m3u8
+#EXTINF:-1 tvg-id="龙祥电影 HD" tvg-name="龙祥电影 HD·影视" group-title="🎬 电影电视剧",龙祥电影 HD·影视
+https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+#EXTINF:-1 tvg-id="龙祥电影 HD" tvg-name="龙祥电影 HD·影视" group-title="🎬 电影电视剧",龙祥电影 HD·影视
+http://php.jdshipin.com:8880/smt.php?id=lungxiangtime_twn
+#EXTINF:-1 tvg-id="龙祥电影 HD" tvg-name="龙祥电影 HD·影视" group-title="🎬 电影电视剧",龙祥电影 HD·影视
+http://hk3.66678966.xyz/xh.php?id=lstime
 #EXTINF:-1 tvg-id="新疆维语综艺" tvg-name="新疆维语综艺" group-title="新疆" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E6%96%B0%E7%96%86%E7%BB%B4%E8%AF%AD%E7%BB%BC%E8%89%BA.png",新疆维语综艺
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="新疆维语综艺" tvg-name="新疆维语综艺" group-title="新疆" tvg-logo="https://gcore.jsdelivr.net/gh/CCSH/IPTV@main/logo/%E6%96%B0%E7%96%86%E7%BB%B4%E8%AF%AD%E7%BB%BC%E8%89%BA.png",新疆维语综艺
