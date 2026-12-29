@@ -1570,30 +1570,30 @@ https://caonima.898757.xyz/l/HaUK-STaRJ33mfwlrw7Nth8ZVWibTNLMMXDxrfIC6kgu0UxmjHC
 #EXTINF:-1 tvg-id="纬来综合台" tvg-name="纬来综合台" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/weilaizonghetai.png",纬来综合台
 https://media-sync.onpod.ai/relay-003cba0577ef/s/156.m3u8
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
-https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://dl.rivn.top/patv.php?action=play&id=live-6914
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://dl.rivn.top/patv.php?action=play&id=live-7049
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://php.jdshipin.com/TVOD/iptv.php?id=meiya
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://23.26.239.95:3599/xsj.php?id=meiah-movies
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
 http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+http://dl.rivn.top/patv.php?action=play&id=live-6914
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+http://dl.rivn.top/patv.php?action=play&id=live-7049
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+http://php.jdshipin.com/TVOD/iptv.php?id=meiya
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+http://23.26.239.95:3599/xsj.php?id=meiah-movies
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
 https://60.215.128.73:40759/今日影视/jrys_live_proxy/server/live.php?i=319
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
 https://play-drm.aliiptv.com/live/MeiAhMovieChannel.m3u8?verify=1790055496-Cj
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
 http://iptv.4666888.xyz/iptv2A.php?id=30
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
 http://50.7.38.210:8072/meiyamovie_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" vpn="1" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
 https://www.mpd.cc.cd/mytv265.php?id=CMAM
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png" clearkey="c5d6f2afbd6b276312b0471a653828e1:ecbbb4a3ffa2200ae69058e20e71e91b",美亚电影
 https://caonima.898757.xyz/l/7G3tYUxZ588dCBSOiWK_7R-o88DJXeewJcrMGRlgtJAflD4oEVPQSViSQU70L3qJ/index.m3u8
 #EXTINF:-1 tvg-id="華視" tvg-name="華視" group-title="台湾" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/huashi.png",華視
 http://220.135.64.124:5050/of-4gtv-4gtv041/index.m3u8?proxy=true
@@ -1912,13 +1912,31 @@ http://live.aesq.top:96/xhch/gat.php?id=now-baogu
 #EXTINF:-1 tvg-id="NOW星影" tvg-name="NOW星影" group-title="星火-不用翻墙" tvg-logo="",NOW星影
 http://live.aesq.top:96/xhch/gat.php?id=now-superstars
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://live1.aesq.top:96/xhch/gat.php?id=meiah-movies-y
+http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://live.aesq.top:96/xhch/gat.php?id=meiah-movies
+https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://live2.aesq.top:96/xhch/gat.php?id=meiah-movies-y
+http://dl.rivn.top/patv.php?action=play&id=live-6914
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
-http://live3.aesq.top:96/xhch/gat.php?id=meiah-movies-y
+http://dl.rivn.top/patv.php?action=play&id=live-7049
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+http://php.jdshipin.com/TVOD/iptv.php?id=meiya
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+http://23.26.239.95:3599/xsj.php?id=meiah-movies
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+https://60.215.128.73:40759/今日影视/jrys_live_proxy/server/live.php?i=319
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+https://play-drm.aliiptv.com/live/MeiAhMovieChannel.m3u8?verify=1790055496-Cj
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+http://iptv.4666888.xyz/iptv2A.php?id=30
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+http://50.7.38.210:8072/meiyamovie_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+https://www.mpd.cc.cd/mytv265.php?id=CMAM
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影
+https://caonima.898757.xyz/l/7G3tYUxZ588dCBSOiWK_7R-o88DJXeewJcrMGRlgtJAflD4oEVPQSViSQU70L3qJ/index.m3u8
 #EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingjingdian.png",天映经典
 http://live1.aesq.top:96/xhch/gat.php?id=cccm
 #EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" group-title="星火-不用翻墙" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/tianyingjingdian.png",天映经典
@@ -56354,6 +56372,8 @@ http://113.98.11.46:3000/mg/xgdy/625703337
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/logo999_1662.png",经典香港电影·影视
 http://mg.cttv.vip/625703337
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
+http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
 https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
 http://dl.rivn.top/patv.php?action=play&id=live-6914
@@ -56366,15 +56386,17 @@ http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
 http://23.26.239.95:3599/xsj.php?id=meiah-movies
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
-http://pulltx-live.genshuixue.com/live/mydytiVjdacIFnLKHUrRr.flv
+https://60.215.128.73:40759/今日影视/jrys_live_proxy/server/live.php?i=319
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
-http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
+https://play-drm.aliiptv.com/live/MeiAhMovieChannel.m3u8?verify=1790055496-Cj
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
 http://iptv.4666888.xyz/iptv2A.php?id=30
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
-https://caonima.898757.xyz/l/7G3tYUxZ588dCBSOiWK_7R-o88DJXeewJcrMGRlgtJAflD4oEVPQSViSQU70L3qJ/index.m3u8
+http://50.7.38.210:8072/meiyamovie_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
-https://media-sync.onpod.ai/relay-003cba0577ef/s/9762.m3u8
+https://www.mpd.cc.cd/mytv265.php?id=CMAM
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianying.png",美亚电影·影视
+https://caonima.898757.xyz/l/7G3tYUxZ588dCBSOiWK_7R-o88DJXeewJcrMGRlgtJAflD4oEVPQSViSQU70L3qJ/index.m3u8
 #EXTINF:-1 tvg-id="美亚电视C+" tvg-name="美亚电视C+·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianshic.png" vpn="1",美亚电视C+·影视
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/04.m3u8
 #EXTINF:-1 tvg-id="美亚电视C+" tvg-name="美亚电视C+·影视" group-title="🎬 电影电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/meiyadianshic.png" vpn="1",美亚电视C+·影视
