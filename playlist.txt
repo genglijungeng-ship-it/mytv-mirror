@@ -175,6 +175,15 @@ myTV SUPER 直播足球5台,https://www.mpd.cc.cd/mytv265.php?id=EVT5
 myTV SUPER 直播足球6台,https://www.mpd.cc.cd/mytv265.php?id=EVT6
 myTV SUPER 直播足球7台,https://www.mpd.cc.cd/mytv265.php?id=EVT7
 SUPER Kids Channel,https://www.mpd.cc.cd/mytv265.php?id=KID
+NOW华剧台,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-6442
+中国电影频道,https://live.tvfix.org/live/cmc/index.m3u8
+HOY 76,http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
+HOY 77,http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
+HOY 78,http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
+SUPER Game Show,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7770
+SUPER处境剧,http://ksyun-hdllive.miglass.mi.com/live/87667vd4ms3sws6ugwcgaymygprqt6cqg6ysaumphtz93mgm8z4b2xw9y7h6.flv
+SUPER FUN,http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
+曼联电视频道,https://bcovlive-a.akamaihd.net/r2d2c4ca5bf57456fb1d16255c1a535c8/eu-west-1/6058004203001/playlist.m3u8
 台湾,#genre#
 纬来体育台,http://php.jdshipin.com:8880/smt.php?id=videolandsport_twn
 Bloomberg TV,http://213.91.179.28:8000/play/a04m
@@ -412,6 +421,39 @@ Thrill惊栗电影台,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
 佛衛慈悲臺,https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
 電影原聲臺CMUSIC,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 国会频道2,http://220.135.64.124:5050/of-4gtv-4gtv085/index.m3u8?proxy=true
+BBC Earth,http://pili-live-hdl.qhmywl.com:80/dsdtv/f7146ac8e65cb75112431f87ddcea22e.m3u8
+探索频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/ef2748398207873cae12b151ae78b0af.m3u8
+动物星球,http://pili-live-hdl.qhmywl.com:80/dsdtv/eb7d8081fb5400bb7bfa08c8bcd8c45d.m3u8
+尼克儿童频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/a81b6e417028b6d72ed3e6ee7c42619b.m3u8
+东风卫视,http://pili-live-hdl.qhmywl.com:80/dsdtv/0b2e19ee2374470b5dede1013afcb4b5.m3u8
+高点综合台,http://pili-live-hdl.qhmywl.com:80/dsdtv/f11ea1c1918059c58b42c637fa9dc678.m3u8
+BBC Lifestyle,http://pili-live-hdl.qhmywl.com:80/dsdtv/5e80f4a9e17c991df381030c65856687.m3u8
+公视儿少台,https://cc.qquu.bid/nas2-hotel/stream/custom29.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+DreamWorks,http://pili-live-hdl.qhmywl.com:80/dsdtv/aae9c139f056e6c003448ba1e4908ee3.m3u8
+爱尔达体育MAX1,https://hami.gxdx.org/hami/1853.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+爱尔达体育MAX2,https://hami.gxdx.org/hami/1854.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+爱尔达体育MAX3,https://hami.gxdx.org/hami/1855.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+爱尔达体育MAX4,https://hami.gxdx.org/hami/1856.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+爱尔达体育MAX5,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7254
+爱尔达体育MAX6,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7256
+爱尔达体育MAX7,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7258
+爱尔达体育MAX8,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7260
+爱尔达体育MAX9,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7250
+爱尔达体育MAX10,http://us.huanqiuzhibo.cn/huanqiutv/player.php?id=ive-7252
+TRACE Sport Stars,http://pili-live-hdl.qhmywl.com:80/dsdtv/3b88f91a420e6cd59cd034ccf2a05c10.m3u8
+爱尔达宠物运动台,https://hami.gxdx.org/hami/1518.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+Love Nature,http://www.336699.live:1935/blocksix/4gtv-live208.stream/chunklist.m3u8
+Discovery科学频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/f82bcb85f1a67e5b4754f7be0661dc72.m3u8
+DMAX,http://pili-live-hdl.qhmywl.com:80/dsdtv/41a76576ae78436eb0951f2aee0c9bda.m3u8
+EVE,https://hami.gxdx.org/hami/1511.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+历史频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/998ce23199bda76900024601f6dd859d.m3u8
+罪案侦缉频道,http://pili-live-hdl.qhmywl.com:80/dsdtv/3b19a19852e7bdc6b6f238108c94cb82.m3u8
+Lifetime,http://www.336699.live:1935/blocksix/4gtv-live029.stream/chunklist.m3u8
+美食星球,http://pili-live-hdl.qhmywl.com:80/dsdtv/7f2e2b78b85222886ccb3792c905408e.m3u8
+Food Network,http://php.jdshipin.com:8880/smt.php?id=Foodnetwork_mega
+Smart知识台,http://pili-live-hdl.qhmywl.com:80/dsdtv/641befebabe286484103e2980e05694d.m3u8
+影迷数位纪实台,http://pili-live-hdl.qhmywl.com:80/dsdtv/a1d2d2be053776bb01c1aac37ac2dee4.m3u8
+WARNER TV,http://pili-live-hdl.qhmywl.com:80/dsdtv/a645bdeafb1216c23352144c3505bd8c.m3u8
 🌍 海外频道,#genre#
 KTV,https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 Travel XP 4K,https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
