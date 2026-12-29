@@ -183,7 +183,7 @@ TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 CinemaWorld,https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 My Cinema Europe HD 我的歐洲電影,https://clawcloud.goiptv.de5.net/litv.php?id=litv-ftv10&token=xiatianshigou
 人間衛視,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-HBO Hits,http://pili-live-hdl.qhmywl.com:80/dsdtv/c971b59822c6a91fab4bad8ca9b45f6b.m3u8
+HBO Hits,http://example.com/mytv-sync-test.m3u8
 TVBS精采台,http://2.1ll.l.cd:80/gat.php?id=tvbs-jc
 wedotv Movies,https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 东森幼幼 Yoyo TV,http://hk3.66678966.xyz/xh.php?id=ebc-yoyo
@@ -9195,7 +9195,7 @@ HBO·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d76
 Cinemax·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
 HBO Family·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/7e7ed5cc99029fd0d27e25009d7abdac.m3u8
 HBO HD·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
-HBO Hits·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/c971b59822c6a91fab4bad8ca9b45f6b.m3u8
+HBO Hits·影视,http://example.com/mytv-sync-test.m3u8
 HBO Signature·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/fcdd3a3c591bdd0b07a17a92cb555cc1.m3u8
 HBO TW·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/13e83b20bc716e68221da438d761d352.m3u8
 TVB Plus·影视,http://cdn5.163189.xyz/163189/tvbp
