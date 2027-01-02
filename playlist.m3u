@@ -59637,6 +59637,12 @@ http://64.81.113.190/manage/stream.php?f=JACKER&c=ykwT871nX9q44w0D3Kz-Uw&token=O
 http://ksyun-hdllive.miglass.mi.com/live/87667vd4ms3sws6ugwcgaymygprqt6cqg6ysaumphtz93mgm8z4b2xw9y7h6.flv
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hoytv.png",SUPER FUN
 http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
+#EXTINF:-1 tvg-id="MyTvSuper" tvg-name="MyTvSuper" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",MyTvSuper
+http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u6e6q5tb878bdvdw3dg6whpyza57wgct.flv
+#EXTINF:-1 tvg-id="爱回家super煲" tvg-name="super爱回家" group-title="香港" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png",super爱回家
+http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
+#EXTINF:-1 tvg-id="super亚视剧" tvg-name="亚视经典剧" group-title="香港",亚视经典剧
+http://ksyun-hdllive.miglass.mi.com/live/vkwnwjnwgmw4dn9ehcu5gek2gbq5hxxwezye7a3w3w8bfgx2yjju9xaknp8p.flv
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hoytv.png",曼联电视频道
 https://bcovlive-a.akamaihd.net/r2d2c4ca5bf57456fb1d16255c1a535c8/eu-west-1/6058004203001/playlist.m3u8
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="香港" tvg-logo="https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-mirror@main/logos/hoytv.png",曼联电视频道
