@@ -195,7 +195,7 @@ TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 CinemaWorld,https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 My Cinema Europe HD 我的歐洲電影,https://clawcloud.goiptv.de5.net/litv.php?id=litv-ftv10&token=xiatianshigou
 人間衛視,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-HBO Hits,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
+HBO Hits,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbohits_twn/playlist.m3u8
 TVBS精采台,http://2.1ll.l.cd:80/gat.php?id=tvbs-jc
 wedotv Movies,https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 东森幼幼 Yoyo TV,http://hk3.66678966.xyz/xh.php?id=ebc-yoyo
@@ -328,10 +328,10 @@ JET综合台,http://211.23.95.147:18881/live/45_h265.ts
 EYE TV旅游台,http://hk3.66678966.xyz/xh.php?id=eyetv-travel
 MOMO亲子台,http://85.237.207.150:50007/of-4gtv-live107/index.m3u8
 HBO,http://php.jdshipin.com/smt.php?id=hbohd_twn
-Cinemax,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
-HBO Family,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
+Cinemax,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/cinemax_twn/playlist.m3u8
+HBO Family,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/fyi_twn/playlist.m3u8
 HBO HD,http://php.jdshipin.com/smt.php?id=hbohd_twn
-HBO Signature,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+HBO Signature,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbosignature_twn/playlist.m3u8
 EYE TV戏剧台,http://hk3.66678966.xyz/xh.php?id=eyetv-drama
 国兴卫视,http://82.139.204.197:6868//jrysjk.php?token=WcaKoOD1eIzA6NSiZ2eABvILNhKKgpPB
 ET综合台,http://pili-live-hdl.qhmywl.com:80/dsdtv/f6e19af652637cfde3c0f5d34822b4b5.m3u8
@@ -8367,14 +8367,14 @@ NHK総合,http://62.210.89.250:24696/?id=555fa67e237d3927
 HBO台湾版,#genre#
 HBO台湾版,http://php.jdshipin.com/smt.php?id=hbohd_twn
 HBO台湾版·影视,http://php.jdshipin.com/smt.php?id=hbohd_twn
-HBO Hits台湾版,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
-HBO Hits台湾版·影视,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
-HBO Signature台湾版,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
-HBO Signature台湾版·影视,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
-HBO Family台湾版,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
-HBO Family台湾版·影视,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
-Cinemax台湾版,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
-Cinemax台湾版·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
+HBO Hits台湾版,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbohits_twn/playlist.m3u8
+HBO Hits台湾版·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbohits_twn/playlist.m3u8
+HBO Signature台湾版,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbosignature_twn/playlist.m3u8
+HBO Signature台湾版·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbosignature_twn/playlist.m3u8
+HBO Family台湾版,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/fyi_twn/playlist.m3u8
+HBO Family台湾版·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/fyi_twn/playlist.m3u8
+Cinemax台湾版,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/cinemax_twn/playlist.m3u8
+Cinemax台湾版·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/cinemax_twn/playlist.m3u8
 新疆,#genre#
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8
 兵团七师胡杨河新闻综合,https://liveout.btzx.com.cn/ybtkau/078syl.m3u8
@@ -9221,15 +9221,15 @@ ViuTVsix·影视,https://php.jdshipin.com:2096/smt.php?id=viusix_twn
 龙华经典·影视,https://cdn.qd.je/163189/lhjd
 龙祥时代·影视,http://php.jdshipin.com:8880/smt.php?id=lungxiangtime_twn
 CINEMAX(TW)·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
-Cinemax Asia Taiwan (1080p)·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
+Cinemax Asia Taiwan (1080p)·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/cinemax_twn/playlist.m3u8
 Cinemax精选·影视,http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
 Cinemax经典·影视,http://23.237.104.106:8080/USA_5STARMAX/mono.m3u8
 HBO·影视,http://php.jdshipin.com/smt.php?id=hbohd_twn
-Cinemax·影视,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
-HBO Family·影视,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
+Cinemax·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/cinemax_twn/playlist.m3u8
+HBO Family·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/fyi_twn/playlist.m3u8
 HBO HD·影视,http://php.jdshipin.com/smt.php?id=hbohd_twn
-HBO Hits·影视,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
-HBO Signature·影视,http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8
+HBO Hits·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbohits_twn/playlist.m3u8
+HBO Signature·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/hbosignature_twn/playlist.m3u8
 HBO TW·影视,http://php.jdshipin.com/smt.php?id=hbohd_twn
 TVB Plus·影视,http://cdn5.163189.xyz/163189/tvbp
 SUPER煲劇·影视,https://www.mpd.cc.cd/mytv265.php?id=SSIT
@@ -9273,7 +9273,7 @@ EYE戏剧台·影视,http://php.jdshipin.com:8880/smt.php?id=eyetvxiju_twn
 都市剧场·影视,http://39.77.162.173:4002/rtp/239.253.254.98:8000
 邵氏影院·影视,http://111.67.193.2:35455/douyu/4246519
 HBO台湾·影视,http://php.jdshipin.com/smt.php?id=hbohd_twn
-HBO家庭·影视,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
+HBO家庭·影视,https://hbo-fwd-9c80ba83.nz.episcloud.com/0b32e0e020c1/fyi_twn/playlist.m3u8
 CINEMAX台湾·影视,http://pili-live-hdl.qhmywl.com:80/dsdtv/9bece52b2f72795cc2f588f3d9e4eed3.m3u8
 Showcase Movie·影视,http://php.jdshipin.com:8880/smt.php?id=Showcase_mega
 影迷数位电影 HD·影视,http://pull-l3-cny.douyincdn.com/third/stream-6ea2b038f2ce633a65f0450895f6679e.m3u8
